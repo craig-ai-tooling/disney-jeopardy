@@ -16,7 +16,7 @@ export async function transcribe(audio, mime, hints = []) {
   // Biasing prompt: the vocabulary this clue's answer is likely drawn from.
   if (hints.length) form.append('prompt', `Disney trivia answer. Possible words: ${hints.join(', ')}.`);
   const t0 = Date.now();
-  const res = await fetch(`${URL_.replace(/\/$/, '')}/v1/audio/transcriptions`, { method: 'POST', body: form, signal: AbortSignal.timeout(15000) });
+  const res = await fetch(`${URL_.replace(/\/$/, '')}/v1/audio/transcriptions`, { method: 'POST', body: form, signal: AbortSignal.timeout(10000) });
   if (!res.ok) throw new Error(`whisper ${res.status}`);
   const { text } = await res.json();
   return { text: String(text || '').trim(), ms: Date.now() - t0 };

@@ -8,6 +8,20 @@ let S = null, me = saved.pid || null, sock = null, draft = '', recording = null,
 const prefName = localStorage.djName || '';
 let avatar = localStorage.djAvatar || Object.keys(AVATARS)[Math.floor(Math.random() * 12)];
 
+// Mic consent is asked once at join so the permission prompt never interrupts an answer.
+let sttOn = false; fetch('/api/info').then((r) => r.json()).then((i) => { sttOn = Boolean(i.stt); if (S) render(); }).catch(() => {});
+const voiceCapable = () => Boolean(navigator.mediaDevices?.getUserMedia && window.MediaRecorder && sttOn) || Boolean(window.SpeechRecognition || window.webkitSpeechRecognition);
+const micChoice = () => localStorage.djMic || '';
+async function askMic(yes) {
+  if (!yes) { localStorage.djMic = 'no'; return render(); }
+  try { const st = await navigator.mediaDevices.getUserMedia({ audio: true }); st.getTracks().forEach((t) => t.stop()); localStorage.djMic = 'yes'; toast('Mic ready. Hold the mic button to answer out loud.'); }
+  catch { localStorage.djMic = 'no'; toast('No mic access. You can still type or tap answers.'); }
+  render();
+}
+const micCard = () => (!micChoice() && voiceCapable() ? `<div class="card micask"><b>${MIC} Answer out loud?</b><div class="muted">Allow the mic now so it won't pop up mid-answer. You can always type instead.</div>
+  <div class="row"><button id="micyes">Allow mic</button><button id="micno" class="secondary">Type only</button></div></div>` : '');
+const BUZZ_TIP = `<div class="card tip"><b class="gold">Buzzer tip</b><div>Wait for the button to turn red and say <b>BUZZ!</b>, then tap once. Tapping early locks you out for a split second, so spamming makes you slower, not faster.</div></div>`;
+
 const toast = (msg) => { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('on'), 2200); };
 const vibrate = (p) => navigator.vibrate?.(p);
 const send = (m) => sock?.send(m);
@@ -20,6 +34,7 @@ function connect(name) {
     else if (m.t === 'joined') { me = m.pid; localStorage[key] = JSON.stringify({ pid: me }); }
     else if (m.t === 'state') { const prevPhase = S?.phase; S = m; onPhase(prevPhase); render(); }
     else if (m.t === 'toast') toast(m.msg);
+    else if (m.t === 'early') { toast('Too early! Locked for a moment. Wait for BUZZ!'); vibrate(200); const b = $('#buzz'); if (b) { b.classList.remove('early'); void b.offsetWidth; b.classList.add('early'); } }
     else if (m.t === 'error') { toast(m.msg); if (/room|full/i.test(m.msg) && !S) renderJoin(m.msg); }
     else if (m.t === 'closed' && m.code === 4000) app.innerHTML = '<h2>You joined from another tab.</h2>';
   });
@@ -85,15 +100,18 @@ function answerBox(kind) {
   if (S.answerMode === 'mc' || (kind === 'clue' && c.mode === 'mc')) {
     return `<div class="choices">${choices.map((x) => `<button data-choice="${esc(x)}" class="secondary ${(c.eliminated || []).includes(x) ? 'out' : ''}" ${(c.eliminated || []).includes(x) ? 'disabled' : ''}>${esc(x)}</button>`).join('')}</div>`;
   }
-  return `<input id="ans" type="text" maxlength="80" placeholder="Type your answer" value="${esc(draft)}" autocomplete="off" autocorrect="off" spellcheck="false">
+  // The mic sits beside the text box at the top, away from where the buzzer thumb lands.
+  const mic = micChoice() === 'yes' && voiceCapable() ? `<button id="mic" class="mic small" aria-label="Hold to say it">${MIC}</button>` : '';
+  return `<div class="ansrow"><input id="ans" type="text" maxlength="80" placeholder="Type your answer" value="${esc(draft)}" autocomplete="off" autocorrect="off" spellcheck="false">${mic}</div>
+    ${mic ? '<div class="muted" style="font-size:13px">Hold the mic to say it, or type.</div>' : ''}
     <button id="submit">Submit</button>
-    <button id="mic" class="mic">${MIC} Hold to say it</button>
     <div class="muted" style="font-size:13px">Close spellings count. No need for "What is…"</div>`;
 }
 
 function bindAnswer() {
   // Choices stay locked briefly after winning the buzz so a leftover buzzer tap can't pick an answer.
   const wait = answerAt + CHOICE_LOCK_MS - performance.now();
+  $$('#submit, #mic').forEach((b) => { if (wait > 0) { b.disabled = true; b.classList.add('arming'); setTimeout(() => { b.disabled = false; b.classList.remove('arming'); }, wait); } });
   $$('[data-choice]').forEach((b) => {
     b.onclick = () => { sfx('pick'); send({ t: 'answer', choice: b.dataset.choice }); b.disabled = true; };
     if (wait > 0 && !b.disabled) { b.disabled = true; b.classList.add('arming'); setTimeout(() => { b.disabled = false; b.classList.remove('arming'); }, wait); }
@@ -108,38 +126,46 @@ function bindAnswer() {
   const mic = $('#mic'); if (mic) bindMic(mic);
 }
 
-// Push-to-talk: record with MediaRecorder, send to the server's Whisper endpoint; fall back to browser speech recognition.
+// Push-to-talk: record with MediaRecorder and send to the server's Whisper endpoint. Every failure ends
+// back at the text box within a few seconds instead of leaving "Thinking…" on screen.
 function bindMic(btn) {
+  const idle = btn.innerHTML; let held = false;
+  const reset = (msg) => { btn.innerHTML = idle; btn.classList.remove('rec', 'busy'); btn.disabled = false; if (msg) toast(msg); $('#ans')?.focus(); };
   const start = async (e) => {
-    e.preventDefault(); if (recording) return;
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
-      const type = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/webm'].find((t) => window.MediaRecorder?.isTypeSupported?.(t)) || '';
-      const rec = new MediaRecorder(stream, type ? { mimeType: type } : undefined);
-      const chunks = []; rec.ondataavailable = (ev) => chunks.push(ev.data);
-      rec.onstop = async () => {
-        stream.getTracks().forEach((t) => t.stop());
-        const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' });
-        btn.textContent = 'Thinking…';
-        try {
-          const r = await fetch(`/api/audio?room=${S.code}&pid=${me}`, { method: 'POST', headers: { 'content-type': blob.type }, body: blob });
-          if (!r.ok) throw new Error(r.status);
-          const { text } = await r.json(); toast(text ? `Heard: “${text}”` : "Didn't catch that");
-        } catch { browserSpeech(); }
-      };
-      recording = rec; rec.start(); btn.classList.add('rec'); btn.innerHTML = '<span class="recdot"></span> Listening… let go to send'; vibrate(30);
-      setTimeout(() => recording === rec && stop(), 7000);
-    } catch { browserSpeech(); }
+    e.preventDefault(); if (recording || btn.disabled) return; held = true;
+    if (!sttOn || !window.MediaRecorder) return browserSpeech();
+    let stream;
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }); } catch { return reset('No mic access. Type it instead!'); }
+    if (!held) { stream.getTracks().forEach((t) => t.stop()); return reset('Hold the mic while you talk.'); }
+    const type = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/webm'].find((t) => window.MediaRecorder.isTypeSupported?.(t)) || '';
+    const rec = new MediaRecorder(stream, type ? { mimeType: type } : undefined);
+    const chunks = []; rec.ondataavailable = (ev) => chunks.push(ev.data);
+    rec.onstop = async () => {
+      stream.getTracks().forEach((t) => t.stop());
+      const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' });
+      if (blob.size < 1500) return reset('Too short. Hold the mic while you talk.');
+      btn.classList.add('busy'); btn.disabled = true; btn.innerHTML = '…';
+      const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 12000);
+      try {
+        const r = await fetch(`/api/audio?room=${S.code}&pid=${me}`, { method: 'POST', headers: { 'content-type': blob.type }, body: blob, signal: ctl.signal });
+        if (!r.ok) throw new Error(r.status);
+        const { text } = await r.json();
+        reset(text ? `Heard: “${text}”` : "Didn't catch that. Try again or type it!");
+      } catch { reset("Voice isn't working right now. Type it instead!"); } finally { clearTimeout(to); }
+    };
+    recording = rec; rec.start(); btn.classList.add('rec'); btn.innerHTML = '<span class="recdot"></span>'; vibrate(30);
+    setTimeout(() => recording === rec && stop(), 7000);
   };
-  const stop = () => { if (!recording) return; const r = recording; recording = null; btn.classList.remove('rec'); try { r.stop(); } catch {} };
+  const stop = () => { held = false; if (!recording) return; const r = recording; recording = null; btn.classList.remove('rec'); try { r.stop(); } catch {} };
   btn.addEventListener('pointerdown', start); btn.addEventListener('pointerup', stop); btn.addEventListener('pointerleave', stop); btn.addEventListener('pointercancel', stop);
+  btn.addEventListener('contextmenu', (e) => e.preventDefault());
 }
 function browserSpeech() {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   if (!SR) return toast('Voice not available here — type it!');
   const r = new SR(); r.lang = 'en-US'; r.maxAlternatives = 3;
   r.onresult = (e) => { const t = e.results[0][0].transcript; toast(`Heard: “${t}”`); const inp = $('#ans'); if (inp) { inp.value = t; draft = t; } send({ t: 'answer', text: t }); };
-  r.onerror = () => toast("Didn't catch that — type it!");
+  r.onerror = () => toast("Didn't catch that. Type it!");
   r.start(); toast('Speak now…');
 }
 
@@ -159,6 +185,7 @@ function lobby() {
   return `${top()}<img class="logo" src="/theme/logo-cut.webp" alt="">
     <div class="card"><div class="muted">Tonight's episode</div><h2 class="gold" style="margin:4px 0">${esc(S.board?.title || '')}</h2>${S.board?.difficulty ? `<div class="muted">Difficulty: ${esc(S.board.difficulty)}</div>` : ''}
       <div class="muted">${S.players.length} player${S.players.length === 1 ? '' : 's'} in · room ${esc(S.code)}</div></div>
+    ${micCard()}${BUZZ_TIP}
     <div class="card">
       <label class="toggle">Always multiple choice <input type="checkbox" id="mc" ${p?.alwaysMc ? 'checked' : ''}></label>
       <label class="toggle">I'll be the moderator (still playing) <input type="checkbox" id="mod" ${set.moderator === me ? 'checked' : ''}></label>
@@ -168,7 +195,10 @@ function lobby() {
       <button id="start">Start the show</button><button class="secondary" id="shuffle">Different episode</button>
       <div class="row">${['easy', 'medium', 'hard', 'superfan'].map((d) => `<button class="${S.board?.difficulty === d ? '' : 'secondary'}" data-diff="${d}" style="font-size:13px;padding:6px 4px">${d}</button>`).join('')}</div>
       <label class="toggle">Host controls pacing <input type="checkbox" id="pace" ${set.autoAdvance === false ? 'checked' : ''}></label>
-      <div class="row">${['mc', 'typed', 'mixed'].map((m) => `<button class="${set.mode === m ? '' : 'secondary'}" data-mode="${m}" style="font-size:15px">${{ mc: 'Multiple choice', typed: 'Type/speak', mixed: 'Mixed' }[m]}</button>`).join('')}</div></div>`
+      <div class="muted">Answers</div>
+      <div class="row">${['mc', 'typed', 'mixed'].map((m) => `<button class="${set.mode === m ? '' : 'secondary'}" data-mode="${m}" style="font-size:15px">${{ mc: 'Multiple choice', typed: 'Type/speak', mixed: 'Mixed' }[m]}</button>`).join('')}</div>
+      <div class="muted">Host narration</div>
+      <div class="row">${['off', 'light', 'full'].map((n) => `<button class="${(set.narration || 'light') === n ? '' : 'secondary'}" data-narr="${n}" style="font-size:15px">${{ off: 'None', light: 'Light', full: 'Full show' }[n]}</button>`).join('')}</div></div>`
       : '<div class="muted">Waiting for the captain to start…</div>'}`;
 }
 function bindLobby() {
@@ -180,6 +210,7 @@ function bindLobby() {
   $('#pace') && ($('#pace').onchange = (e) => send({ t: 'settings', settings: { autoAdvance: !e.target.checked } }));
   $$('[data-diff]').forEach((b) => b.onclick = () => send({ t: 'shuffle', difficulty: b.dataset.diff }));
   $$('[data-mode]').forEach((b) => b.onclick = () => send({ t: 'settings', settings: { mode: b.dataset.mode } }));
+  $$('[data-narr]').forEach((b) => b.onclick = () => send({ t: 'settings', settings: { narration: b.dataset.narr } }));
 }
 
 function boardPick() {
@@ -247,7 +278,7 @@ function render() {
   let h = '';
   if (ph === 'lobby') h = lobby();
   else if (ph === 'hostDraft') h = `${top()}<h2 class="gold">Vote for tonight's host!</h2><div class="hostpick">${S.hosts.map((x) => `<button data-host="${x.id}" class="${S.myVote === x.id ? '' : 'secondary'}"><img src="${x.img}" alt=""><span>${esc(x.name)}</span></button>`).join('')}</div>`;
-  else if (ph === 'coldOpen' || ph === 'intro' || ph === 'categories') h = `${top()}<img class="logo" src="/theme/logo.webp" alt=""><h2>${ph === 'categories' ? `Category ${S.catIdx + 1}: ${esc(S.board.categories[S.catIdx].title)}` : esc(S.board.title)}</h2><div class="muted">Eyes on the TV!</div>${S.captain === me ? '<button class="secondary" id="next">Skip ▶</button>' : ''}`;
+  else if (ph === 'coldOpen' || ph === 'intro' || ph === 'categories') h = `${top()}<img class="logo" src="/theme/logo.webp" alt=""><h2>${ph === 'categories' ? `Category ${S.catIdx + 1}: ${esc(S.board.categories[S.catIdx].title)}` : esc(S.board.title)}</h2><div class="muted">Eyes on the TV!</div>${micCard()}${BUZZ_TIP}${S.captain === me ? '<button class="secondary" id="next">Skip ▶</button>' : ''}`;
   else if (ph === 'board') h = S.control === me ? boardPick() : `${top()}<h2>${esc(P(S.control)?.name)} is picking…</h2><div class="muted">Get your thumb ready.</div>`;
   else if (ph === 'ddWager') h = S.control === me ? `${top()}<h2 class="gold">DAILY DOUBLE!</h2>${wagerBox(Math.max(mine().score, 1000), 'How much do you wager?')}` : `${top()}<h2 class="gold">Daily Double!</h2><div class="muted">${esc(P(S.control)?.name)} is wagering…</div>`;
   else if (ph === 'reading' || ph === 'buzzing') {
@@ -284,6 +315,8 @@ function render() {
   $('#buzz') && $('#buzz').addEventListener('pointerdown', (e) => { e.preventDefault(); vibrate(40); send({ t: 'buzz', rt: buzzSeenAt ? Math.round(performance.now() - buzzSeenAt) : undefined }); });
   $$('[data-host]').forEach((b) => b.onclick = () => { sfx('pick'); vibrate(20); send({ t: 'voteHost', id: b.dataset.host }); });
   $('#next') && ($('#next').onclick = () => send({ t: 'next' }));
+  $('#micyes') && ($('#micyes').onclick = () => askMic(true));
+  $('#micno') && ($('#micno').onclick = () => askMic(false));
   $('#again') && ($('#again').onclick = () => send({ t: 'newGame' }));
   $('#challenge') && ($('#challenge').onclick = () => send({ t: 'challenge' }));
   if (ph === 'ddWager' && S.control === me) bindWager(Math.max(mine().score, 1000));

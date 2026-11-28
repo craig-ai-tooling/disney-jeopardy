@@ -12,8 +12,11 @@ const DIFFICULTIES = ['easy', 'medium', 'hard', 'superfan'];
 const CODE_CHARS = 'ABCDEFGHJKMNPQRSTUVWXYZ';
 const SCALE = Number(process.env.TIME_SCALE || 1);
 const HYPE = ['[excited]', '[playfully]', '[dramatically]'];
+const core = (t) => plain(t).toLowerCase().replace(/^(a|an|the)\s+/, '').replace(/[^a-z0-9 ]/g, '').trim();
+const mentions = (text, q) => { const t = core(text); return [q.answer, ...(q.accept || [])].map(core).some((a) => a.length > 2 && t.includes(a)); };
 const hype = (t) => (!t || /^\s*\[/.test(t) ? t : `${HYPE[t.length % HYPE.length]} ${t}`);
 const BUZZ_WINDOW = 250;
+const NARRATION = ['off', 'light', 'full'];
 const T = { buzz: 9000, answer: 15000, answerTyped: 22000, ddWager: 25000, finalWager: 35000, finalThink: 35000, ruling: 20000, reveal: 6000, earlyLock: 300, draft: 30000 };
 
 const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = crypto.randomInt(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -50,7 +53,7 @@ export class Room {
     this.tvId = tvId;
     this.tv = null;
     this.players = new Map();
-    this.settings = { mode: 'mixed', moderator: null, negatives: true, buzzMs: T.buzz, voice: true, host: 'draft', autoAdvance: true };
+    this.settings = { mode: 'mc', moderator: null, negatives: true, buzzMs: T.buzz, voice: true, host: 'draft', autoAdvance: true, narration: 'light' };
     this.host = HOSTS[0];
     this.hostVotes = new Map();
     this.phase = 'lobby';
@@ -79,14 +82,15 @@ export class Room {
 
   prefetchBoard() {
     const b = this.board;
-    if (!b || !this.settings.voice) return;
+    if (!b || !this.settings.voice || this.settings.narration === 'off') return;
     const v = this.rooms.voice;
     const who = voiceFor(this.host);
-    const lines = [[b.intro, who]];
-    for (const c of b.categories) {
-      lines.push([c.intro, who]);
-      for (const q of c.clues) lines.push([hype(q.clue), who], [q.reveal, who]);
-    }
+    const full = this.chatter();
+    const lines = full ? [[b.intro, who]] : [];
+    b.categories.forEach((c, i) => {
+      lines.push([this.catLine(i), who]);
+      for (const q of c.clues) lines.push([hype(q.clue), who], ...(full ? [[q.reveal, who]] : [[`It's ${q.answer}!`, who]]));
+    });
     v.prefetch(lines);
   }
 
@@ -116,7 +120,7 @@ export class Room {
       const used = new Set([...this.players.values()].map((x) => x.color));
       p = { id: id(), name: '', score: 0, color: COLORS.find((c) => !used.has(c)) || COLORS[0], avatar: AVATARS[this.players.size % AVATARS.length], alwaysMc: false, joined: now() };
       this.players.set(p.id, p);
-      this.say(`${plain(name) || 'A new player'} has entered the game!`, false);
+      this.chatter() && this.say(`${plain(name) || 'A new player'} has entered the game!`, false);
     }
     p.name = String(name || p.name || 'Player').replace(/\s+/g, ' ').trim().slice(0, 16) || 'Player';
     if (AVATARS.includes(avatar)) p.avatar = avatar;
@@ -177,6 +181,7 @@ export class Room {
     if (typeof s.negatives === 'boolean') this.settings.negatives = s.negatives;
     if (typeof s.voice === 'boolean') this.settings.voice = s.voice;
     if (typeof s.autoAdvance === 'boolean') this.settings.autoAdvance = s.autoAdvance;
+    if (NARRATION.includes(s.narration)) this.settings.narration = s.narration;
     if (s.host === 'draft' || HOSTS.some((h) => h.id === s.host)) this.settings.host = s.host;
     if ('moderator' in s) this.settings.moderator = this.players.has(s.moderator) ? s.moderator : null;
     if ([6000, 9000, 12000, 15000].includes(s.buzzMs)) this.settings.buzzMs = s.buzzMs;
@@ -229,6 +234,7 @@ export class Room {
   coldOpen() {
     this.phase = 'coldOpen';
     this.prefetchBoard();
+    if (this.settings.narration === 'off') { this.broadcast(); return this.setTimer(1500, () => this.advance()); }
     this.say(coldOpen({ host: this.host.name, players: [...this.players.values()].map((p) => p.name), theme: this.board.theme }), true, 'cold');
     this.broadcast();
   }
@@ -238,22 +244,33 @@ export class Room {
     this.clearTimer();
     this.narrating = tag;
     Promise.resolve(this.say(text, true, tag)).then(() => {
-      if (this.narrating === tag && !this.timer) this.setTimer(6000 + plain(text).split(/\s+/).length * 450, () => this.advance());
+      if (this.narrating === tag && !this.timer) this.setTimer((this.settings.narration === 'off' ? 1500 : 6000) + plain(text).split(/\s+/).length * 450, () => this.advance());
     });
     this.broadcast();
   }
 
   advance() {
-    if (this.phase === 'coldOpen') { this.phase = 'intro'; return this.narrate(`${this.board.intro}`, 'intro'); }
-    if (this.phase === 'intro') { this.phase = 'categories'; this.catIdx = 0; return this.narrate(this.board.categories[0].intro, 'cat:0'); }
+    if (this.phase === 'coldOpen') {
+      this.phase = 'intro';
+      if (!this.chatter()) { this.phase = 'categories'; this.catIdx = 0; return this.narrate(this.catLine(0), 'cat:0'); }
+      return this.narrate(`${this.board.intro}`, 'intro');
+    }
+    if (this.phase === 'intro') { this.phase = 'categories'; this.catIdx = 0; return this.narrate(this.catLine(0), 'cat:0'); }
     if (this.phase === 'categories') {
       this.catIdx++;
-      if (this.catIdx < 5) return this.narrate(this.board.categories[this.catIdx].intro, `cat:${this.catIdx}`);
+      if (this.catIdx < 5) return this.narrate(this.catLine(this.catIdx), `cat:${this.catIdx}`);
       return this.toBoard();
     }
     if (this.phase === 'reveal') return this.afterReveal();
     if (this.phase === 'finalReveal') return this.finalStep();
     if (this.phase === 'podium') return this.reset();
+  }
+
+  // Full narration reads every intro and quip; light and off keep only what the game needs.
+  chatter() { return this.settings.narration === 'full'; }
+  catLine(i) {
+    const c = this.board.categories[i];
+    return this.chatter() ? c.intro : `${['First up', 'Next', 'Then', 'Also on the board', 'And finally'][i]}: ${c.title}!`;
   }
 
   toBoard() {
@@ -339,7 +356,7 @@ export class Room {
   buzz(p, m) {
     const c = this.clue;
     if (!c || c.attempted.has(p.id)) return;
-    if (this.phase === 'reading') { c.lockouts.set(p.id, now() + T.earlyLock); return this.sendTo(p.ws, { t: 'toast', msg: 'Too early! Wait for the lights.' }); }
+    if (this.phase === 'reading') { c.lockouts.set(p.id, now() + T.earlyLock); return this.sendTo(p.ws, { t: 'early', ms: T.earlyLock }); }
     if (this.phase === 'answering' && c.answerer && c.answerer !== p.id && !c.buzzOrder?.some((b) => b.pid === p.id)) {
       const w = this.players.get(c.answerer);
       return this.sendTo(p.ws, { t: 'toast', msg: `${w?.name || 'Someone'} beat you to it!` });
@@ -430,7 +447,7 @@ export class Room {
     this.phase = 'reveal';
     const c = this.clue;
     c.revealedAt = now();
-    const text = winner ? `${this.cheer(winner, c.q.answer)} ${String(c.q.reveal || '').replace(/^\s*(\[[^\]]*\]\s*)?the correct answer is[^!.?]*[!.?]\s*/i, '')}` : c.q.reveal;
+    const text = this.revealLine(c.q, winner);
     this.say(text, true, `rev-${c.seq}`);
     if (pending) this.openRuling(pending);
     else this.autoNext(3000 + plain(text).split(/\s+/).length * 380, () => this.afterReveal());
@@ -501,7 +518,19 @@ export class Room {
     this.toBoard();
   }
 
+  // One line that names the answer once: the cheer names it unless the quip already does.
+  revealLine(q, winner) {
+    const quip = String(q.reveal || '').replace(/^\s*(\[[^\]]*\]\s*)?the correct answer is[^!.?]*[!.?]\s*/i, '').trim();
+    if (!this.chatter()) return winner ? this.cheer(winner, q.answer) : `It's ${q.answer}!`;
+    if (!winner) return q.reveal;
+    return `${this.cheer(winner, mentions(quip, q) ? '' : q.answer)} ${quip}`.trim();
+  }
+
   cheer(p, a) {
+    if (!a) {
+      const s = [`[excited] ¡Sí! Way to go, ${p.name}!`, `[laughs] Look at ${p.name} go!`, `[excited] That is CORRECT, ${p.name}!`, `[gasps] Ohhh, ${p.name}, you genius!`, `Ding ding ding! ${p.name} gets it!`];
+      return s[crypto.randomInt(s.length)];
+    }
     const s = [`[excited] ¡Sí! ${a}! Way to go, ${p.name}!`, `[laughs] ${a}! Look at ${p.name} go!`, `[excited] ${a}! That is CORRECT, ${p.name}!`, `[gasps] Ohhh, ${a}! ${p.name}, you genius!`, `Ding ding ding! ${a}! ${p.name} gets it!`];
     return s[crypto.randomInt(s.length)];
   }
@@ -632,9 +661,10 @@ export class Room {
     if (!text || !this.tv) return;
     const v = this.rooms.voice;
     const msg = { t: 'say', text: plain(text), tag: tag || null };
-    const send = (url) => this.sendTo(this.tv, { ...msg, url: this.settings.voice ? url : null });
-    const ready = this.settings.voice ? v.cached(text, voiceId) : null;
-    if (ready || !this.settings.voice || v.disabled) return send(ready);
+    const voiced = this.settings.voice && this.settings.narration !== 'off';
+    const send = (url) => this.sendTo(this.tv, { ...msg, url: voiced ? url : null });
+    const ready = voiced ? v.cached(text, voiceId) : null;
+    if (ready || !voiced || v.disabled) return send(ready);
     // Wait for a fresh clip; if ElevenLabs never delivers, the TV shows the line as a subtitle only.
     return Promise.race([v.get(text, voiceId), new Promise((r) => setTimeout(() => r(null), wait ? 9000 : 5000))]).then(send, () => send(null));
   }
