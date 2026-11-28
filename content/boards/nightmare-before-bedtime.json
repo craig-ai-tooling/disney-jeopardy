@@ -195,19 +195,18 @@
         },
         {
           "value": 1000,
-          "clue": "Phil Collins won an Oscar for this song, sung as a lullaby by Kala the gorilla.",
-          "answer": "You'll Be in My Heart",
+          "clue": "In 1941, Mrs. Jumbo cradles her son through the bars of her cage during this Oscar-nominated lullaby.",
+          "answer": "Baby Mine",
           "accept": [
-            "you'll be in my heart",
-            "youll be in my heart"
+            "baby mine"
           ],
           "choices": [
-            "You'll Be in My Heart",
-            "Two Worlds",
-            "Strangers Like Me",
-            "Son of Man"
+            "Baby Mine",
+            "Casey Junior",
+            "Stay Awake",
+            "Feed the Birds"
           ],
-          "reveal": "[excited] From Tarzan, 1999. Phil originally wrote it as a lullaby for his own daughter.",
+          "reveal": "[sniffles] Baby Mine. Excuse me, I have something in my eye. Both eyes. It's fine.",
           "dailyDouble": true
         }
       ]

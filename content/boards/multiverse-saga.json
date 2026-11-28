@@ -432,18 +432,21 @@
         },
         {
           "value": 800,
-          "clue": "At Hong Kong Disneyland, the Iron Man Experience and Stark Expo are found in this land.",
-          "answer": "Tomorrowland",
+          "clue": "Disney California Adventure's Avengers Campus, which opened in 2021, was built on the site of this closed Pixar land.",
+          "answer": "A Bug's Land",
           "accept": [
-            "tomorrowland"
+            "a bug's land",
+            "a bugs land",
+            "bugs land",
+            "bug's land"
           ],
           "choices": [
-            "Tomorrowland",
-            "Adventureland",
-            "Toy Story Land",
-            "Grizzly Gulch"
+            "A Bug's Land",
+            "Hollywood Land",
+            "Paradise Pier",
+            "Condor Flats"
           ],
-          "reveal": "[excited] Tony fits right in with the future.",
+          "reveal": "[laughs] Flik moved out, Spider-Man moved in. Honestly? Both are bug-adjacent.",
           "dailyDouble": false
         },
         {

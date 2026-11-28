@@ -197,20 +197,19 @@
         },
         {
           "value": 1000,
-          "clue": "This flamboyant keyboard player leads the Electric Mayhem band.",
-          "answer": "Dr. Teeth",
+          "clue": "Electric Mayhem's bald, sunglasses-wearing sax player Zoot was performed from the start by this puppeteer, also Dr. Bunsen Honeydew.",
+          "answer": "Dave Goelz",
           "accept": [
-            "dr. teeth",
-            "doctor teeth",
-            "dr teeth"
+            "dave goelz",
+            "goelz"
           ],
           "choices": [
-            "Dr. Teeth",
-            "Floyd Pepper",
-            "Zoot",
-            "Janice"
+            "Dave Goelz",
+            "Jerry Nelson",
+            "Richard Hunt",
+            "Frank Oz"
           ],
-          "reveal": "Teeth! Look for that gold tooth. [laughs] The band's drummer is Animal, of course.",
+          "reveal": "[excited] Dave Goelz! Zoot, Bunsen AND a certain whatever-he-is with a hooked nose. Busy hands.",
           "dailyDouble": false
         }
       ]
