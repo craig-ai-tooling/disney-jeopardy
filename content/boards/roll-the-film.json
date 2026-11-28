@@ -1,0 +1,688 @@
+{
+  "id": "roll-the-film",
+  "title": "Roll the Film!",
+  "theme": "Real footage: 1920s Disney cartoons in motion, Oswald and Alice, and ride clips from the parks",
+  "difficulty": "hard",
+  "tags": [
+    "video",
+    "history",
+    "mickey mouse",
+    "silly symphonies",
+    "parks"
+  ],
+  "intro": "[excited] Lights down, projector on, it's ROLL THE FILM! Tonight most of the clues MOVE: real cartoons from the 1920s and real rides from the parks. [chuckles] No popcorn on the controller, please.",
+  "categories": [
+    {
+      "id": "mickey-shorts",
+      "title": "Mickey in Motion",
+      "kind": "film",
+      "format": "video",
+      "intro": "[excited] Roll the clip! Each of these is a real black-and-white Mickey cartoon from 1928 or 1929. Name the short!",
+      "clues": [
+        {
+          "value": 200,
+          "clue": "Toot toot! Name this 1928 cartoon that made Mickey a star.",
+          "answer": "Steamboat Willie",
+          "accept": [
+            "steamboat willie",
+            "steamboat willy"
+          ],
+          "choices": [
+            "Steamboat Willie",
+            "Plane Crazy",
+            "The Gallopin' Gaucho",
+            "The Barn Dance"
+          ],
+          "reveal": "[laughs] Whistle while you steer! Steamboat Willie opened in November 1928, and Mickey has been captain ever since.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--mickey-shorts-200.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Steamboat_Willie_(1928)_by_Walt_Disney.webm",
+              "license": "Public domain",
+              "author": "Walt Disney / Ub Iwerks / Johnny Cannon / Les Clark / Wilfred Jackson / Bert Lew"
+            }
+          }
+        },
+        {
+          "value": 400,
+          "clue": "Mickey builds his own flying machine in this short inspired by Charles Lindbergh.",
+          "answer": "Plane Crazy",
+          "accept": [
+            "plane crazy"
+          ],
+          "choices": [
+            "Plane Crazy",
+            "Steamboat Willie",
+            "The Gallopin' Gaucho",
+            "Mickey's Choo-Choo"
+          ],
+          "reveal": "[chuckles] Plane Crazy was actually the first Mickey ever made, tested silent in 1928 and re-released with sound in 1929. Buckle up!",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--mickey-shorts-400.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Plane_Crazy_(1929)_with_sound.webm",
+              "license": "Public domain",
+              "author": "Walt Disney / Ub Iwerks / Carl W. Stalling"
+            }
+          }
+        },
+        {
+          "value": 600,
+          "clue": "Mickey tangos with Minnie in an Argentine cantina in this 1928 short.",
+          "answer": "The Gallopin' Gaucho",
+          "accept": [
+            "gallopin gaucho",
+            "galloping gaucho",
+            "gallopin' gaucho"
+          ],
+          "choices": [
+            "The Gallopin' Gaucho",
+            "Plane Crazy",
+            "The Barn Dance",
+            "The Karnival Kid"
+          ],
+          "reveal": "[excited] Ole! Mickey rides an ostrich to the rescue in this swashbuckling Douglas Fairbanks spoof.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--mickey-shorts-600.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:The_Gallopin%27_Gaucho_(1928,_With_Sound).webm",
+              "license": "Public domain",
+              "author": "Walt Disney / Ub Iwerks / Carl W. Stalling"
+            }
+          }
+        },
+        {
+          "value": 800,
+          "clue": "Mickey speaks his very first words, 'Hot dogs! Hot dogs!', in this 1929 short.",
+          "answer": "The Karnival Kid",
+          "accept": [
+            "karnival kid",
+            "carnival kid"
+          ],
+          "choices": [
+            "The Karnival Kid",
+            "Mickey's Follies",
+            "The Opry House",
+            "The Barn Dance"
+          ],
+          "reveal": "[laughs] Hot dogs! Hot dogs! The Karnival Kid finally gave Mickey a speaking voice, and he has not stopped talking since.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--mickey-shorts-800.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:The_Karnival_Kid_(1929).webm",
+              "license": "Public domain",
+              "author": "Walt Disney / Ub Iwerks / Carl W. Stalling"
+            }
+          }
+        },
+        {
+          "value": 1000,
+          "clue": "Mickey sings his first theme song, 'Minnie's Yoo Hoo,' in this 1929 barnyard revue.",
+          "answer": "Mickey's Follies",
+          "accept": [
+            "mickey's follies",
+            "mickeys follies"
+          ],
+          "choices": [
+            "Mickey's Follies",
+            "The Opry House",
+            "The Jazz Fool",
+            "The Barnyard Battle"
+          ],
+          "reveal": "[sings] Yoo hoo! Mickey's Follies introduced the song that later opened Mickey Mouse Club meetings in movie theaters across the country.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--mickey-shorts-1000.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Mickey%27s_Follies_(1929).webm",
+              "license": "Public domain",
+              "author": "Walt Disney / Ub Iwerks / Carl W. Stalling"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "silly-symphonies",
+      "title": "Silly Symphonies",
+      "kind": "film",
+      "format": "video",
+      "intro": "[chuckles] Music, mayhem and zero Mickey. Watch the clip and name the Silly Symphony!",
+      "clues": [
+        {
+          "value": 200,
+          "clue": "Name the 1929 cartoon that kicked off the Silly Symphonies series.",
+          "answer": "The Skeleton Dance",
+          "accept": [
+            "skeleton dance"
+          ],
+          "choices": [
+            "The Skeleton Dance",
+            "Hell's Bells",
+            "The Haunted House",
+            "Night"
+          ],
+          "reveal": "[laughs] Rattle those bones! Ub Iwerks animated nearly every frame of The Skeleton Dance himself.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--silly-symphonies-200.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:The_Skeleton_Dance_(1929).webm",
+              "license": "Public domain",
+              "author": "Walt Disney / Ub Iwerks / Carl W. Stalling"
+            }
+          }
+        },
+        {
+          "value": 400,
+          "clue": "Name this 1930 seasonal Silly Symphony.",
+          "answer": "Winter",
+          "accept": [
+            "winter"
+          ],
+          "choices": [
+            "Winter",
+            "Autumn",
+            "Springtime",
+            "Summer"
+          ],
+          "reveal": "[shivers] Brrr! Winter was one of four season shorts, and those bears were NOT happy about being woken up.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--silly-symphonies-400.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Winter_(1930)_(SD).webm",
+              "license": "Public domain",
+              "author": "Burt Gillett"
+            }
+          }
+        },
+        {
+          "value": 600,
+          "clue": "Name this 1929 Silly Symphony set in a fiery underworld.",
+          "answer": "Hell's Bells",
+          "accept": [
+            "hell's bells",
+            "hells bells"
+          ],
+          "choices": [
+            "Hell's Bells",
+            "El Terrible Toreador",
+            "The Merry Dwarfs",
+            "Cannibal Capers"
+          ],
+          "reveal": "[spooky laugh] Hell's Bells ends with the big boss himself chasing a little devil into a pit. Fiery stuff for 1929!",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--silly-symphonies-600.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Hell%27s_Bells_(1929).webm",
+              "license": "Public domain",
+              "author": "Walt Disney / Ub Iwerks / Carl W. Stalling"
+            }
+          }
+        },
+        {
+          "value": 800,
+          "clue": "Name this 1930 Silly Symphony.",
+          "answer": "Night",
+          "accept": [
+            "night"
+          ],
+          "choices": [
+            "Night",
+            "Midnight in a Toy Shop",
+            "Frolicking Fish",
+            "Arctic Antics"
+          ],
+          "reveal": "[whispers] Shhh... owls, frogs and fireflies throw a whole moonlit party in Night. Best not to wake the neighbors.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--silly-symphonies-800.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Night_(1930).webm",
+              "license": "Public domain",
+              "author": "Walt Disney Studios"
+            }
+          }
+        },
+        {
+          "value": 1000,
+          "clue": "Name this 1930 Silly Symphony starring a chorus line of dancing bugs.",
+          "answer": "Summer",
+          "accept": [
+            "summer"
+          ],
+          "choices": [
+            "Summer",
+            "Springtime",
+            "Autumn",
+            "Monkey Melodies"
+          ],
+          "reveal": "[laughs] Caterpillars, beetles and a spider-web bandstand: Summer was the hottest bug ballet of 1930.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--silly-symphonies-1000.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Silly_Symphonies_-_Summer_(1930).webm",
+              "license": "Public domain",
+              "author": "Walt Disney Studios"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "oswald-and-alice",
+      "title": "Before the Mouse",
+      "kind": "theme",
+      "format": "video",
+      "intro": "[gasps] Before there was a mouse, Walt had a rabbit and a real little girl in a cartoon world. Name what you see!",
+      "clues": [
+        {
+          "value": 200,
+          "clue": "Name this lucky character, Walt's cartoon star before Mickey.",
+          "answer": "Oswald the Lucky Rabbit",
+          "accept": [
+            "oswald",
+            "oswald the lucky rabbit",
+            "lucky rabbit"
+          ],
+          "choices": [
+            "Oswald the Lucky Rabbit",
+            "Julius the Cat",
+            "Felix the Cat",
+            "Bosko"
+          ],
+          "reveal": "[excited] Walt lost Oswald to Universal in 1928, which is exactly why he dreamed up a certain mouse on the train ride home.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--oswald-and-alice-200.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:The_Mechanical_Cow_(1927).webm",
+              "license": "Public domain",
+              "author": "Walt Disney"
+            }
+          }
+        },
+        {
+          "value": 400,
+          "clue": "This live-action girl starred alongside cartoons in which 1920s Disney series?",
+          "answer": "Alice Comedies",
+          "accept": [
+            "alice comedies",
+            "alice comedy",
+            "the alice comedies"
+          ],
+          "choices": [
+            "Alice Comedies",
+            "Out of the Inkwell",
+            "Aesop's Fables",
+            "Silly Symphonies"
+          ],
+          "reveal": "[giggles] More than 50 Alice Comedies came out between 1923 and 1927, and four different girls played Alice.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--oswald-and-alice-400.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Alice_the_Whaler_(1927).webm",
+              "license": "Public domain",
+              "author": "Walt Disney"
+            }
+          }
+        },
+        {
+          "value": 600,
+          "clue": "Name this 1927 Oswald short.",
+          "answer": "The Mechanical Cow",
+          "accept": [
+            "mechanical cow"
+          ],
+          "choices": [
+            "The Mechanical Cow",
+            "Trolley Troubles",
+            "Oh Teacher",
+            "The Ocean Hop"
+          ],
+          "reveal": "[laughs] Moo-chanical! The Mechanical Cow rolls around on wheels and serves milk straight from the tap.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--oswald-and-alice-600.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:The_Mechanical_Cow_(1927).webm",
+              "license": "Public domain",
+              "author": "Walt Disney"
+            }
+          }
+        },
+        {
+          "value": 800,
+          "clue": "Name this 1927 Oswald holiday short, lost for decades until a copy turned up in Norway in 2014.",
+          "answer": "Empty Socks",
+          "accept": [
+            "empty socks"
+          ],
+          "choices": [
+            "Empty Socks",
+            "Sleigh Bells",
+            "Trolley Troubles",
+            "Oh Teacher"
+          ],
+          "reveal": "[gasps] Ho ho ho! Empty Socks is Disney's very first Christmas cartoon, with Oswald playing Santa for a house full of kids.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--oswald-and-alice-800.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Oswald_The_Lucky_Rabbit_in_Empty_Socks_(1927).webm",
+              "license": "Public domain",
+              "author": "Walt Disney"
+            }
+          }
+        },
+        {
+          "value": 1000,
+          "clue": "That's 21-year-old Walt himself at the easel. Name this 1923 Kansas City pilot film.",
+          "answer": "Alice's Wonderland",
+          "accept": [
+            "alice's wonderland",
+            "alices wonderland"
+          ],
+          "choices": [
+            "Alice's Wonderland",
+            "Alice's Day at Sea",
+            "Alice Gets in Dutch",
+            "Alice the Toreador"
+          ],
+          "reveal": "[excited] Walt carried the Alice's Wonderland reel to Hollywood, and it sold a whole series. Not bad for a pilot!",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--oswald-and-alice-1000.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Alice%27s_Wonderland_(1923).webm",
+              "license": "Public domain",
+              "author": "Laugh-O-Gram Films"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ride-the-clip",
+      "title": "Ride the Clip",
+      "kind": "parks",
+      "format": "video",
+      "intro": "[whoops] Keep your hands and arms inside the TV! Watch the clip or study the photo and name the attraction.",
+      "clues": [
+        {
+          "value": 200,
+          "clue": "Which attraction is this?",
+          "answer": "Big Thunder Mountain Railroad",
+          "accept": [
+            "big thunder mountain railroad",
+            "big thunder mountain",
+            "big thunder"
+          ],
+          "choices": [
+            "Big Thunder Mountain Railroad",
+            "Seven Dwarfs Mine Train",
+            "Expedition Everest",
+            "Matterhorn Bobsleds"
+          ],
+          "reveal": "[whoops] Hang on to your hats! The wildest ride in the wilderness has been rattling riders since 1979.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--ride-the-clip-200.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Big_Thunder_Mountain_Railroad_on_ride_POV_video.webm",
+              "license": "CC BY 3.0",
+              "author": "https://www.youtube.com/user/thedisneyblog"
+            }
+          }
+        },
+        {
+          "value": 400,
+          "clue": "Which attraction is this?",
+          "answer": "Mad Tea Party",
+          "accept": [
+            "mad tea party",
+            "teacups",
+            "tea cups",
+            "mad teacups"
+          ],
+          "choices": [
+            "Mad Tea Party",
+            "Dumbo the Flying Elephant",
+            "King Arthur Carrousel",
+            "Alice in Wonderland"
+          ],
+          "reveal": "[dizzy] Whoa... spin that wheel and the Mad Tea Party spins you right back. An opening-day original from 1955!",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/roll-the-film--ride-the-clip-400.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:TeacupsMadTeaParty_wb.jpg",
+              "license": "CC BY-SA 3.0",
+              "author": "Ellen Levy Finch"
+            }
+          }
+        },
+        {
+          "value": 600,
+          "clue": "Which Disneyland attraction is this?",
+          "answer": "Casey Jr. Circus Train",
+          "accept": [
+            "casey jr",
+            "casey junior",
+            "casey jr circus train",
+            "casey junior circus train"
+          ],
+          "choices": [
+            "Casey Jr. Circus Train",
+            "Storybook Land Canal Boats",
+            "Disneyland Railroad",
+            "Mr. Toad's Wild Ride"
+          ],
+          "reveal": "[sings] I think I can! Casey Jr. chugs past the same miniature villages the canal boats float by, just from up on the hill.",
+          "dailyDouble": false,
+          "format": "video",
+          "media": {
+            "type": "video",
+            "file": "media/roll-the-film--ride-the-clip-600.mp4",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Casie%E2%80%99s_Jr._Circus_Train.webm",
+              "license": "CC0",
+              "author": "coolgurl5555"
+            }
+          }
+        },
+        {
+          "value": 800,
+          "clue": "Name the attraction that uses this ride vehicle.",
+          "answer": "Haunted Mansion",
+          "accept": [
+            "haunted mansion",
+            "the haunted mansion"
+          ],
+          "choices": [
+            "Haunted Mansion",
+            "Pirates of the Caribbean",
+            "Peter Pan's Flight",
+            "Snow White's Enchanted Wish"
+          ],
+          "reveal": "[spooky] Welcome, foolish mortals! The Doom Buggies ride an Omnimover chain that never stops moving, so hop in quick.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/roll-the-film--ride-the-clip-800.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Doombuggies,_Haunted_Mansion,_Disneyland.jpg",
+              "license": "CC BY-SA 2.0",
+              "author": "Cory Doctorow"
+            }
+          }
+        },
+        {
+          "value": 1000,
+          "clue": "Which attraction's exterior is this, up close?",
+          "answer": "Spaceship Earth",
+          "accept": [
+            "spaceship earth"
+          ],
+          "choices": [
+            "Spaceship Earth",
+            "Space Mountain",
+            "Mission: SPACE",
+            "Test Track"
+          ],
+          "reveal": "[gasps] Look closer! Spaceship Earth wears 11,324 triangular panels, and the rain that hits them drains into World Showcase Lagoon.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/roll-the-film--ride-the-clip-1000.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Spaceship_Earth_tiles_(close).jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Benjamin D. Esham (bdesham)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "studio-vault",
+      "title": "From the Studio Vault",
+      "kind": "fan",
+      "format": "text",
+      "intro": "[chuckles] No clips here, just the deep history behind the footage. Dust off your film reels!",
+      "clues": [
+        {
+          "value": 200,
+          "clue": "Before settling on Mickey, Walt wanted to name his new mouse this.",
+          "answer": "Mortimer",
+          "accept": [
+            "mortimer",
+            "mortimer mouse"
+          ],
+          "choices": [
+            "Mortimer",
+            "Marvin",
+            "Melvin",
+            "Maximilian"
+          ],
+          "reveal": "[laughs] Lillian Disney talked Walt out of Mortimer. Mickey just sounded friendlier!",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "clue": "This 1932 Silly Symphony was the first full-color three-strip Technicolor cartoon, and it won the first Oscar for animated shorts.",
+          "answer": "Flowers and Trees",
+          "accept": [
+            "flowers and trees"
+          ],
+          "choices": [
+            "Flowers and Trees",
+            "Three Little Pigs",
+            "The Old Mill",
+            "Father Noah's Ark"
+          ],
+          "reveal": "[excited] Flowers and Trees started in black and white, and Walt had it redone in color mid-production. Talk about a glow-up!",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "This composer scored The Skeleton Dance and pushed Walt to launch the Silly Symphonies.",
+          "answer": "Carl Stalling",
+          "accept": [
+            "carl stalling",
+            "stalling"
+          ],
+          "choices": [
+            "Carl Stalling",
+            "Leigh Harline",
+            "Frank Churchill",
+            "Paul J. Smith"
+          ],
+          "reveal": "[sings] Da-da-da! Carl Stalling later spent decades scoring Looney Tunes at Warner Bros. Small cartoon world!",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "In 2006 Disney got Oswald back from NBCUniversal by letting this Monday Night Football announcer leave ESPN for NBC.",
+          "answer": "Al Michaels",
+          "accept": [
+            "al michaels",
+            "michaels"
+          ],
+          "choices": [
+            "Al Michaels",
+            "John Madden",
+            "Bob Costas",
+            "Jim Nantz"
+          ],
+          "reveal": "[laughs] One rabbit for one sportscaster! The lucky rabbit came home 78 years after Walt lost him.",
+          "dailyDouble": true
+        },
+        {
+          "value": 1000,
+          "clue": "Walt's Kansas City studio that went bankrupt in 1923, just before he moved to Hollywood.",
+          "answer": "Laugh-O-Gram Studio",
+          "accept": [
+            "laugh-o-gram",
+            "laugh o gram",
+            "laughogram",
+            "laugh-o-gram studio",
+            "laugh-o-gram films"
+          ],
+          "choices": [
+            "Laugh-O-Gram Studio",
+            "Iwerks-Disney Commercial Artists",
+            "Kansas City Film Ad Company",
+            "Disney Brothers Studio"
+          ],
+          "reveal": "[gasps] Laugh-O-Gram went under in 1923, so Walt bought a one-way train ticket west with about forty dollars in his pocket.",
+          "dailyDouble": false
+        }
+      ]
+    }
+  ]
+}
