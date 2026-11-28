@@ -423,19 +423,19 @@
         },
         {
           "value": 1000,
-          "clue": "Tokyo DisneySea's jungle port, home of Indiana Jones Adventure: Temple of the Crystal Skull, is called Lost blank Delta.",
-          "answer": "River",
+          "clue": "Disneyland's Indiana Jones ride is the Temple of the Forbidden Eye. Tokyo DisneySea's is the Temple of this.",
+          "answer": "The Crystal Skull",
           "accept": [
-            "river",
-            "lost river delta"
+            "the crystal skull",
+            "crystal skull"
           ],
           "choices": [
-            "River",
-            "Jungle",
-            "Temple",
-            "Island"
+            "The Crystal Skull",
+            "Doom",
+            "The Golden Idol",
+            "The Sun God"
           ],
-          "reveal": "Lost River Delta. [excited] Bring a map, and maybe a whip.",
+          "reveal": "[spooky] It opened in 2001, years before Indy ever saw one on film. Don't look into its eyes!",
           "dailyDouble": false
         }
       ]

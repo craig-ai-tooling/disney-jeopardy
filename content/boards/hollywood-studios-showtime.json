@@ -430,34 +430,36 @@
         },
         {
           "value": 600,
-          "clue": "Disney-MGM Studios opened on May 1 of this year.",
-          "answer": "1989",
+          "clue": "Robin Williams and Walter Cronkite starred in Back to Neverland, the film that opened this 1989 animation studio tour.",
+          "answer": "The Magic of Disney Animation",
           "accept": [
-            "1989"
+            "the magic of disney animation",
+            "magic of disney animation"
           ],
           "choices": [
-            "1989",
-            "1982",
-            "1994",
-            "1971"
+            "The Magic of Disney Animation",
+            "The Art of Disney Animation",
+            "Animation Academy",
+            "Walt Disney Presents"
           ],
-          "reveal": "[laughs] It's the third Walt Disney World park, opened while there were real film and animation studios working inside.",
+          "reveal": "[laughs] Robin Williams got shrunk into a Lost Boy, and guests watched real animators at work through the glass.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "The park officially changed its name to Disney's Hollywood Studios in this year.",
-          "answer": "2008",
+          "clue": "Imported from Disneyland Paris, this car-and-motorcycle stunt show roared on the Studios backlot from 2005 to 2016.",
+          "answer": "Lights, Motors, Action!",
           "accept": [
-            "2008"
+            "lights motors action",
+            "lights motors action extreme stunt show"
           ],
           "choices": [
-            "2008",
-            "2001",
-            "2015",
-            "1999"
+            "Lights, Motors, Action!",
+            "Indiana Jones Epic Stunt Spectacular!",
+            "Streets of America Stunt Show",
+            "Hollywood Hot Wheels Showdown"
           ],
-          "reveal": "[whispers] Fans still call it MGM sometimes. Old habits die hard.",
+          "reveal": "[revs engine] In Paris it was called Moteurs... Action! Same burnouts, more croissants.",
           "dailyDouble": true
         },
         {

@@ -337,7 +337,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At Disney California Adventure, superheroes recruit guests in this Marvel-themed land.",
+          "clue": "Name this Marvel land at Disney California Adventure.",
           "answer": "Avengers Campus",
           "accept": [
             "avengers campus"
@@ -358,7 +358,7 @@
         },
         {
           "value": 400,
-          "clue": "On WEB SLINGERS at Avengers Campus, guests help this hero catch runaway Spider-Bots.",
+          "clue": "On this ride, guests help which hero catch Spider-Bots?",
           "answer": "Spider-Man",
           "accept": [
             "spider-man",
@@ -386,7 +386,7 @@
         },
         {
           "value": 600,
-          "clue": "Guardians of the Galaxy: Cosmic Rewind, one of the longest enclosed coasters in the world, is at this Walt Disney World park.",
+          "clue": "This coaster is in which Walt Disney World park?",
           "answer": "EPCOT",
           "accept": [
             "epcot"
@@ -407,7 +407,7 @@
         },
         {
           "value": 800,
-          "clue": "Guardians of the Galaxy: Mission BREAKOUT! took over this classic drop-tower ride's building at Disney California Adventure.",
+          "clue": "This ride's building first housed which drop ride?",
           "answer": "The Twilight Zone Tower of Terror",
           "accept": [
             "the twilight zone tower of terror",
@@ -434,7 +434,7 @@
         },
         {
           "value": 1000,
-          "clue": "On Mission BREAKOUT!, Rocket recruits guests to free the Guardians, who are being held captive by this Marvel character.",
+          "clue": "Which villain holds the Guardians captive on this ride?",
           "answer": "The Collector",
           "accept": [
             "the collector",
@@ -526,20 +526,19 @@
         },
         {
           "value": 800,
-          "clue": "In Encanto, Mirabel's big sister Luisa has this magical gift.",
-          "answer": "Super strength",
+          "clue": "In Encanto, this cousin of Mirabel's has the gift of hearing everything, even a pin drop in town.",
+          "answer": "Dolores",
           "accept": [
-            "super strength",
-            "strength",
-            "superstrength"
+            "dolores",
+            "dolores madrigal"
           ],
           "choices": [
-            "Super strength",
-            "Perfect hearing",
-            "Shape-shifting",
-            "Healing with food"
+            "Dolores",
+            "Camilo",
+            "Antonio",
+            "Isabela"
           ],
-          "reveal": "She can carry a church, a house and a few donkeys. The surface pressure is real.",
+          "reveal": "[whispers] We don't talk about Bruno... because Dolores can hear us!",
           "dailyDouble": false
         },
         {

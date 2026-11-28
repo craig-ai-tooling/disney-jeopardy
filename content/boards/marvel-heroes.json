@@ -383,7 +383,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At Pym Test Kitchen, seen here, food comes supersized or shrunk thanks to this tiny hero's Pym Particles.",
+          "clue": "Food here is resized by whose particles?",
           "answer": "Ant-Man",
           "accept": [
             "ant-man",
@@ -412,7 +412,7 @@
         },
         {
           "value": 400,
-          "clue": "This sleek Avengers aircraft perches on top of Avengers Headquarters at Disney California Adventure. Name the jet type.",
+          "clue": "Name this Avengers jet type.",
           "answer": "Quinjet",
           "accept": [
             "quinjet",
@@ -439,7 +439,7 @@
         },
         {
           "value": 600,
-          "clue": "The Iron Man Experience, the first Marvel ride at any Disney park, opened in 2017 at this resort.",
+          "clue": "The Iron Man Experience opened at which resort?",
           "answer": "Hong Kong Disneyland",
           "accept": [
             "hong kong disneyland",
@@ -467,7 +467,7 @@
         },
         {
           "value": 800,
-          "clue": "This Quinjet sits at Avengers Campus in Disneyland Paris, where Flight Force pairs riders with Iron Man and which hero?",
+          "clue": "Flight Force pairs Iron Man with which hero?",
           "answer": "Captain Marvel",
           "accept": [
             "captain marvel",
@@ -493,7 +493,7 @@
         },
         {
           "value": 1000,
-          "clue": "Before Avengers Campus opened in 2021, this part of Disney California Adventure was home to this Pixar-themed kids' land.",
+          "clue": "Which Pixar land stood here before 2021?",
           "answer": "A Bug's Land",
           "accept": [
             "a bug's land",
@@ -587,19 +587,20 @@
         },
         {
           "value": 800,
-          "clue": "Disney bought Marvel Entertainment in this year.",
-          "answer": "2009",
+          "clue": "Marvel's longtime Nick Fury made his first MCU appearance in the post-credits scene of 2008's Iron Man.",
+          "answer": "Samuel L. Jackson",
           "accept": [
-            "2009",
-            "two thousand nine"
+            "samuel l jackson",
+            "samuel jackson",
+            "sam jackson"
           ],
           "choices": [
-            "2009",
-            "2012",
-            "2006",
-            "2004"
+            "Samuel L. Jackson",
+            "Laurence Fishburne",
+            "Don Cheadle",
+            "Djimon Hounsou"
           ],
-          "reveal": "About four billion dollars. [laughs] Pretty good deal in hindsight.",
+          "reveal": "[dramatically] I'm here to talk to you about the Avengers Initiative. Chills!",
           "dailyDouble": false
         },
         {

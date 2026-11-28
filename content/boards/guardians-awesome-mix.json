@@ -370,34 +370,37 @@
         },
         {
           "value": 800,
-          "clue": "Mission: BREAKOUT! opened in this year.",
-          "answer": "2017",
+          "clue": "Mission: BREAKOUT! took over the building of this Twilight Zone drop ride at Disney California Adventure.",
+          "answer": "The Twilight Zone Tower of Terror",
           "accept": [
-            "2017"
+            "tower of terror",
+            "the twilight zone tower of terror",
+            "twilight zone tower of terror"
           ],
           "choices": [
-            "2017",
-            "2015",
-            "2019",
-            "2021"
+            "The Twilight Zone Tower of Terror",
+            "Superstar Limo",
+            "Muppet*Vision 3D",
+            "Soarin' Over California"
           ],
-          "reveal": "[chuckles] Four years before the rest of Avengers Campus arrived.",
+          "reveal": "[laughs] Out went the elevator to the fifth dimension, in came Rocket with a jailbreak and a mixtape.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "The ride's building first opened as a Tower of Terror in this year.",
-          "answer": "2004",
+          "clue": "This Oscar-winning actor reprised his role as Taneleer Tivan on video in Mission: BREAKOUT!",
+          "answer": "Benicio del Toro",
           "accept": [
-            "2004"
+            "benicio del toro",
+            "del toro"
           ],
           "choices": [
-            "2004",
-            "1999",
-            "2001",
-            "2007"
+            "Benicio del Toro",
+            "Javier Bardem",
+            "Andy García",
+            "Oscar Isaac"
           ],
-          "reveal": "[excited] Then the Collector moved in.",
+          "reveal": "[chuckles] As eccentric on the ride as on film. Please don't touch the exhibits!",
           "dailyDouble": false
         }
       ]
@@ -499,7 +502,7 @@
         },
         {
           "value": 800,
-          "clue": "These golden, easily offended aliens chase the Guardians in Vol. 2. Name them. Pictured: a gleaming golden palace with golden statues and golden robed figures on a golden staircase.",
+          "clue": "Name these golden, easily offended aliens who chase the Guardians.",
           "answer": "The Sovereign",
           "accept": [
             "sovereign",
@@ -521,7 +524,7 @@
         },
         {
           "value": 1000,
-          "clue": "Rocket swipes these valuable power cells from the Sovereign. Name them. Pictured: a metal carrying case holding glowing blue cylindrical batteries humming with energy.",
+          "clue": "Name these power cells Rocket swipes from the Sovereign.",
           "answer": "Anulax batteries",
           "accept": [
             "anulax batteries",
