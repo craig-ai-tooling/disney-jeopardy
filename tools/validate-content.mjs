@@ -28,7 +28,7 @@ function checkAnswerBlock(f, where, c) {
     if (new Set(c.choices.map((x) => String(x).toLowerCase())).size !== 4) err(f, `${where}: choices not unique`);
   }
   if (!str(c.reveal, 300)) err(f, `${where}: reveal missing or > 300 chars`);
-  else if (OLD_REVEAL.test(c.reveal)) warn(f, `${where}: reveal starts with "The correct answer is" (write a quip that names the answer once)`);
+  else if (OLD_REVEAL.test(c.reveal)) err(f, `${where}: reveal starts with "The correct answer is" (write a quip that names the answer once)`);
 }
 
 const seenBoards = new Set();
@@ -47,7 +47,7 @@ function checkBoard(f, b) {
   };
   checkArt('board', b.art, `media/${b.id}.jpg`);
   if (!Array.isArray(b.categories) || b.categories.length !== 5) return err(f, 'need exactly 5 categories');
-  let dd = 0;
+  let dd = 0, pictures = 0;
   const catIds = new Set();
   for (const cat of b.categories) {
     const w = `category ${cat.id}`;
@@ -79,6 +79,7 @@ function checkBoard(f, b) {
       if (['picture', 'zoom', 'video'].includes(cat.format) && !c.media) err(f, `${cw}: ${cat.format} needs media`);
       // Picture-only clue: the image IS the clue, shown nearly full-screen; the clue text is just a short caption.
       if (c.format !== undefined && !FORMATS.includes(c.format)) err(f, `${cw}: format must be one of ${FORMATS}`);
+      if ((c.format || cat.format) === 'picture') pictures++;
       if (c.format === 'picture') {
         if (c.media?.type !== 'image') err(f, `${cw}: picture-only clue needs an image`);
         else if (!c.media.source) warn(f, `${cw}: picture-only clue should use real artwork (media.source)`);
@@ -90,6 +91,7 @@ function checkBoard(f, b) {
     });
   }
   if (dd !== 1) err(f, `board must have exactly 1 dailyDouble (has ${dd})`);
+  if (pictures < 2) err(f, `board needs at least 2 picture-only clues (has ${pictures})`);
 }
 
 const seenFilms = new Set();
