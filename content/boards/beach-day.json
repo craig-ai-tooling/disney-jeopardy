@@ -40,7 +40,7 @@
             "A duck",
             "A seagull"
           ],
-          "reveal": "The correct answer is a rooster. Heihei's squawks come from Alan Tudyk, who also voiced King Candy. [laughs] Zero brain cells, one hundred percent heart.",
+          "reveal": "[laughs] A rooster! Heihei, the dimmest chicken to ever cross an ocean. Rocks? Delicious.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Tui",
             "Te Ka"
           ],
-          "reveal": "The correct answer is Maui. [sarcastic] What can I say except... you're WELCOME! His animated tattoos, especially Mini Maui, were hand drawn by legendary Disney animator Eric Goldberg.",
+          "reveal": "[singing] You're welcome! [laughs] Maui, demigod of wind and sea and very large tattoos.",
           "dailyDouble": false
         },
         {
@@ -73,12 +73,12 @@
             "Motufetu",
             "Te Fiti"
           ],
-          "reveal": "The correct answer is Motunui. Lalotai is the Realm of Monsters, and [whispers] trust me, you do NOT want to vacation there.",
+          "reveal": "[excited] Motunui! Coconuts, pigs, and a girl who just couldn't stay on the beach.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "This giant, treasure-obsessed coconut crab sings 'Shiny' down in the Realm of Monsters",
+          "clue": "Name this Moana character",
           "answer": "Tamatoa",
           "accept": [
             "tamatoa"
@@ -89,8 +89,18 @@
             "Te Ka",
             "Matangi"
           ],
-          "reveal": "The correct answer is Tamatoa, voiced by Jemaine Clement of Flight of the Conchords. Fun fact: he'd rather be shiny, like a treasure from a sunken pirate wreck.",
-          "dailyDouble": false
+          "reveal": "[singing] Shiny! [laughs] Tamatoa, the crab who glued half the ocean's treasure to his shell.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/beach-day--making-waves-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Tamatoa_Moana.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Animation Studios"
+            }
+          }
         },
         {
           "value": 1000,
@@ -109,7 +119,7 @@
             "Tom MacDougall",
             "Kristen Anderson-Lopez"
           ],
-          "reveal": "The correct answer is Opetaia Foa'i. He sings on We Know The Way, and his band Te Vaka performs on the soundtrack. [excited] Give yourself a BIG pat on the back if you knew that one!",
+          "reveal": "[impressed] Opetaia Foa'i! The Te Vaka frontman gave Moana's songs their Pacific heartbeat.",
           "dailyDouble": false
         }
       ]
@@ -139,7 +149,7 @@
             "A shrimp",
             "A crayfish"
           ],
-          "reveal": "The correct answer is a crab. And if you guessed lobster, Sebastian would like a word. [chuckles] Probably a very long, very Jamaican word.",
+          "reveal": "[singing] Under the sea! [laughs] Sebastian's a crab. A very stressed crab.",
           "dailyDouble": false
         },
         {
@@ -155,7 +165,7 @@
             "Bruce",
             "Gill"
           ],
-          "reveal": "The correct answer is Crush, totally voiced by director Andrew Stanton himself. [excited] Righteous! Grab some shell, dude.",
+          "reveal": "[surfer voice] Crush, dude! A hundred and fifty years young and still totally righteous.",
           "dailyDouble": false
         },
         {
@@ -171,12 +181,12 @@
             "Flounder",
             "Jetsam"
           ],
-          "reveal": "The correct answer is Scuttle, voiced by Buddy Hackett. [chuckles] Fun fact: his snarfblatt, also known as a pipe, is apparently a musical instrument.",
+          "reveal": "[laughs] Scuttle! The world's worst human-object expert. It's a dinglehopper!",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In Finding Dory, this grumpy octopus who is missing a tentacle gets called a 'septopus'",
+          "clue": "Name this Finding Dory character",
           "answer": "Hank",
           "accept": [
             "hank"
@@ -187,8 +197,18 @@
             "Bailey",
             "Gerald"
           ],
-          "reveal": "The correct answer is Hank. He reportedly took Pixar about two years to build, so give him a round of applause. All seven arms worth.",
-          "dailyDouble": false
+          "reveal": "[chuckles] Hank! Seven arms, zero patience, and a master of camouflage. A septopus.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/beach-day--shell-yeah-800.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Finding-Dory-Hank.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Pixar Animation Studios"
+            }
+          }
         },
         {
           "value": 1000,
@@ -203,7 +223,7 @@
             "Arista",
             "Attina"
           ],
-          "reveal": "The correct answer is Alexa. The real sisters are Aquata, Andrina, Arista, Attina, Adella and Alana. [laughs] King Triton REALLY committed to the letter A.",
+          "reveal": "[impressed] Alexa! Ariel's sisters are Aquata, Andrina, Arista, Attina, Adella and Alana. Alexa just plays music.",
           "dailyDouble": false
         }
       ]
@@ -232,7 +252,7 @@
             "Melody",
             "Vanellope"
           ],
-          "reveal": "The correct answer is Ariel. Fun fact: her shade of red hair needed its own custom paint color, named Ariel.",
+          "reveal": "[excited] Ariel! Red hair, green fin, lilac shells. A swimsuit with legs optional.",
           "palette": [
             "#1FA37A",
             "#7A3FA0",
@@ -255,7 +275,7 @@
             "Angel",
             "Grover"
           ],
-          "reveal": "The correct answer is Stitch. Experiment 626 can't swim, so he's strictly a sand castle guy on beach day. [chuckles]",
+          "reveal": "[laughs] Stitch! Blue, fluffy, and he sinks like a rock. Beach day for the dog-who-isn't-a-dog.",
           "palette": [
             "#3C6FD8",
             "#9CC3F0",
@@ -277,7 +297,7 @@
             "Lilo",
             "Mirabel"
           ],
-          "reveal": "The correct answer is Moana. Her necklace holds the heart of Te Fiti, so please... don't lose it in the sand.",
+          "reveal": "[cheering] Moana! Ready for the ocean, any time it calls.",
           "palette": [
             "#C1440E",
             "#E2B97B",
@@ -300,7 +320,7 @@
             "Yzma",
             "Madam Mim"
           ],
-          "reveal": "The correct answer is Ursula. Animators based her look partly on the drag performer Divine. [mischievously] Poor unfortunate souls who missed that one!",
+          "reveal": "[spooky] Ursula! Lavender, black and a lot of attitude. Poor unfortunate soul.",
           "palette": [
             "#A88BC7",
             "#111111",
@@ -324,7 +344,7 @@
             "Pocahontas",
             "Esmeralda"
           ],
-          "reveal": "The correct answer is Kida, princess of Atlantis. Her full name is Kidagakash. [laughs] Bonus points if you can spell that without looking!",
+          "reveal": "[impressed] Kida! Atlantis royalty with a glowing crystal. The deepest dive of the round.",
           "palette": [
             "#F5F5F0",
             "#B07A4F",
@@ -349,7 +369,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This Walt Disney World water park is themed to a ski resort where all the snow melted",
+          "clue": "Which Disney water park is this?",
           "answer": "Blizzard Beach",
           "accept": [
             "blizzard beach",
@@ -361,7 +381,7 @@
             "Castaway Cay",
             "Stormalong Bay"
           ],
-          "reveal": "The correct answer is Blizzard Beach. It's home to Summit Plummet, one of the tallest, fastest free-fall slides around. [excited] Brrr-illiant!",
+          "reveal": "[laughs] Blizzard Beach! A ski resort in Florida. What could go wrong? Everything melted, that's what.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -371,32 +391,11 @@
               "license": "CC BY 2.0",
               "author": "Jeff Kays"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "At Typhoon Lagoon, this shipwrecked shrimp boat sits atop Mount Mayday and blasts a geyser of water into the air",
-          "answer": "Miss Tilly",
-          "accept": [
-            "miss tilly",
-            "tilly"
-          ],
-          "choices": [
-            "Miss Tilly",
-            "Miss Adventure",
-            "Lady Lagoon",
-            "Sea Biscuit"
-          ],
-          "reveal": "The correct answer is Miss Tilly. Legend says a typhoon tossed her onto the mountain. [sighs] Talk about a rough day at the office.",
-          "dailyDouble": false,
-          "media": {
-            "type": "image",
-            "prompt": "A battered wooden shrimp boat impaled on top of a rocky tropical mountain, spraying a tall geyser of water into the sky above a wave pool full of swimmers. Original illustration, cinematic 16:9 composition, rich color, soft volumetric light, no text, no logos, no recognizable characters.",
-            "file": "media/beach-day--surfs-up-400.jpg"
-          }
-        },
-        {
-          "value": 600,
           "clue": "Opened in 1998, this was the first private island in the Bahamas for Disney Cruise Line guests",
           "answer": "Castaway Cay",
           "accept": [
@@ -410,11 +409,11 @@
             "Treasure Cay",
             "Discovery Island"
           ],
-          "reveal": "The correct answer is Castaway Cay. And yes, Cay is pronounced key, so STOP saying 'Castaway Kay' at dinner parties. [laughs]",
+          "reveal": "[cheerful] Castaway Cay! Disney Cruise Line's private island since 1998. Sand, sun, and Mickey ice cream bars.",
           "dailyDouble": false
         },
         {
-          "value": 800,
+          "value": 600,
           "clue": "This Disney resort and spa on Oahu's Ko Olina coast opened in 2011",
           "answer": "Aulani",
           "accept": [
@@ -426,8 +425,30 @@
             "Ohana",
             "Moana Surfrider"
           ],
-          "reveal": "The correct answer is Aulani. Its name roughly means a messenger of a chief in Hawaiian, and it has its own lazy river called Waikolohe Stream.",
-          "dailyDouble": true
+          "reveal": "[dreamy] Aulani! Disney's Hawaiian resort on Oahu, opened in 2011. Aloha, superfan.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "At Typhoon Lagoon, this shipwrecked shrimp boat sits atop Mount Mayday and blasts a geyser of water into the air",
+          "answer": "Miss Tilly",
+          "accept": [
+            "miss tilly",
+            "tilly"
+          ],
+          "choices": [
+            "Miss Tilly",
+            "Miss Adventure",
+            "Lady Lagoon",
+            "Sea Biscuit"
+          ],
+          "reveal": "[excited] Miss Tilly! Stuck on Mount Mayday and still spouting water every half hour. Persistent boat.",
+          "dailyDouble": true,
+          "media": {
+            "type": "image",
+            "prompt": "A battered wooden shrimp boat impaled on top of a rocky tropical mountain, spraying a tall geyser of water into the sky above a wave pool full of swimmers. Original illustration, cinematic 16:9 composition, rich color, soft volumetric light, no text, no logos, no recognizable characters.",
+            "file": "media/beach-day--surfs-up-800.jpg"
+          }
         },
         {
           "value": 1000,
@@ -443,7 +464,7 @@
             "Shipwreck Cove",
             "Mayday Falls"
           ],
-          "reveal": "The correct answer is Stormalong Bay, named after the legendary giant sailor Alfred Bulltop Stormalong. [excited] Sand-bottom pools... all the beach, none of the seagulls.",
+          "reveal": "[impressed] Stormalong Bay! Three acres of sandy-bottom pool, and a shipwreck slide. Who needs the ocean?",
           "dailyDouble": false
         }
       ]
@@ -473,7 +494,7 @@
             "Marlin Yarn",
             "Squirt Shirt"
           ],
-          "reveal": "The correct answer is a Dory Story. [singing] Just keep reading, just keep reading... [dramatic pause] Wait, what were we doing?",
+          "reveal": "[laughs] Dory Story! Just keep rhyming, just keep rhyming.",
           "dailyDouble": false
         },
         {
@@ -489,7 +510,7 @@
             "Flounder Rounder",
             "Ariel Barrel"
           ],
-          "reveal": "The correct answer is the Scuttle Shuttle. [laughs] Next stop, the dinglehopper store.",
+          "reveal": "[chuckles] Scuttle Shuttle! Next stop: Dinglehopper Drive.",
           "dailyDouble": false
         },
         {
@@ -505,7 +526,7 @@
             "Bruce Loose",
             "Crush Brush"
           ],
-          "reveal": "The correct answer is a Crush Rush. Totally gnarly traffic out on the East Australian Current today, dudes.",
+          "reveal": "[surfer voice] Crush Rush! Totally gnarly speed, dude.",
           "dailyDouble": false
         },
         {
@@ -521,7 +542,7 @@
             "Dory Story",
             "Crush Brush"
           ],
-          "reveal": "The correct answer is a Gill Bill. [chuckles] Payment accepted in pebbles... and escape plans.",
+          "reveal": "[laughs] Gill Bill! Please pay by the end of tank cleaning day.",
           "dailyDouble": false
         },
         {
@@ -537,7 +558,7 @@
             "Bruce Juice",
             "Nemo Memo"
           ],
-          "reveal": "The correct answer is a Squirt Shirt. Squirt was voiced by Nicholas Bird, the son of Pixar director Brad Bird. [excited] Jellyman, offspring, offspring, jellyman!",
+          "reveal": "[cheering] Squirt Shirt! Size extra-small. Very extra-small.",
           "dailyDouble": false
         }
       ]
