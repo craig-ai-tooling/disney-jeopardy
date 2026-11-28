@@ -40,7 +40,7 @@
             "Launchpad",
             "Gyro"
           ],
-          "reveal": "The correct answer is Louie! [laughs] Red, blue and green. In the 2017 series they finally got their own personalities.",
+          "reveal": "[laughs] Louie wears green, in case you need a cheat sheet for the triplets. Red is Huey, blue is Dewey.",
           "dailyDouble": false
         },
         {
@@ -58,7 +58,7 @@
             "The Coin Castle",
             "The Treasure Tower"
           ],
-          "reveal": "The correct answer is the Money Bin! [chuckles] Please, do not try diving into your piggy bank at home.",
+          "reveal": "[chuckles] The Money Bin: Scrooge's vault, swimming pool and gym, all in one. Please do not dive into YOUR piggy bank.",
           "dailyDouble": false
         },
         {
@@ -76,12 +76,12 @@
             "Fenton Crackshell",
             "Darkwing Duck"
           ],
-          "reveal": "The correct answer is Launchpad McQuack! [laughs] He later became Darkwing Duck's sidekick. Any landing you can walk away from, right?",
+          "reveal": "[laughs] Launchpad McQuack's motto: any landing you can walk away from is a good one. He later became Darkwing Duck's sidekick!",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "This sorceress keeps trying to steal Scrooge's lucky Number One Dime.",
+          "clue": "Name this DuckTales sorceress.",
           "answer": "Magica De Spell",
           "accept": [
             "magica de spell",
@@ -94,23 +94,34 @@
             "Goldie O'Gilt",
             "Lena"
           ],
-          "reveal": "The correct answer is Magica De Spell! [mischievously] She wants to melt it into a magic amulet. Scrooge would rather melt first.",
-          "dailyDouble": false
+          "reveal": "[mischievously] Magica De Spell has been after that Number One Dime since 1961. Scrooge would rather melt first.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/disney-afternoon--life-is-like-a-hurricane-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Scrooge-McDuck-Magica-De-Spell.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 1000,
-          "clue": "In the 1987 DuckTales, Scrooge's loyal English butler is named this.",
-          "answer": "Duckworth",
+          "clue": "In the 2017 DuckTales reboot, this Scottish actor took over the voice of Scrooge McDuck from Alan Young.",
+          "answer": "David Tennant",
           "accept": [
-            "duckworth"
+            "david tennant",
+            "tennant"
           ],
           "choices": [
-            "Duckworth",
-            "Bentley",
-            "Jeeves",
-            "Mrs. Beakley"
+            "David Tennant",
+            "Billy Connolly",
+            "Ewan McGregor",
+            "Gerard Butler"
           ],
-          "reveal": "The correct answer is Duckworth! [chuckles] Prim, proper and always unimpressed. Mrs. Beakley ran the house, too.",
+          "reveal": "[excited] David Tennant brought a real Scottish burr to Scrooge, after Alan Young had voiced the old duck for decades. Bagpipes optional.",
           "dailyDouble": false
         }
       ]
@@ -140,12 +151,12 @@
             "Pete",
             "Gilbert"
           ],
-          "reveal": "The correct answer is Max! [laughs] He grew up to star in A Goofy Movie. Ah-hyuck!",
+          "reveal": "[laughs] Max grew up to star in A Goofy Movie in 1995. Ah-hyuck, the family resemblance is strong.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "In TaleSpin, this Jungle Book bear flies a cargo seaplane called the Sea Duck.",
+          "clue": "Name this cargo pilot.",
           "answer": "Baloo",
           "accept": [
             "baloo"
@@ -156,8 +167,18 @@
             "Little John",
             "King Louie"
           ],
-          "reveal": "The correct answer is Baloo! [chuckles] From bare necessities to cargo deliveries. Still pretty relaxed about deadlines.",
-          "dailyDouble": false
+          "reveal": "[chuckles] Baloo traded the bare necessities for the Sea Duck, and he's still pretty relaxed about deadlines.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/disney-afternoon--after-school-special-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Baloo_and_Kit_Drumming_Up_Business_TaleSpin.JPG",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 600,
@@ -174,12 +195,12 @@
             "Gizmoduck",
             "Negaduck"
           ],
-          "reveal": "The correct answer is Darkwing Duck! [dramatic pause] Let's get dangerous! The most dramatic duck in Saint Canard.",
+          "reveal": "[dramatic pause] Let's get dangerous! Darkwing Duck, the most dramatic mallard in Saint Canard.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In Gargoyles, the clan's winged leader, who turns to stone by day, is named this.",
+          "clue": "Name this gargoyle.",
           "answer": "Goliath",
           "accept": [
             "goliath"
@@ -190,8 +211,18 @@
             "Brooklyn",
             "Lexington"
           ],
-          "reveal": "The correct answer is Goliath! [whispers] Asleep for a thousand years, then awakened in Manhattan. That's one long nap.",
-          "dailyDouble": false
+          "reveal": "[whispers] Goliath slept in stone for a thousand years, then woke up on a Manhattan skyscraper. Keith David gave him that thunder voice.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/disney-afternoon--after-school-special-800.jpg",
+            "source": {
+              "url": "https://gargoyles.fandom.com/wiki/File:Goliath.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 1000,
@@ -207,7 +238,7 @@
             "1987",
             "1993"
           ],
-          "reveal": "The correct answer is 1990! [excited] DuckTales, Rescue Rangers, Gummi Bears and TaleSpin, all in one afternoon. Peak childhood.",
+          "reveal": "[excited] 1990 gave us DuckTales, Rescue Rangers, Gummi Bears and TaleSpin, all in one afternoon. Peak childhood.",
           "dailyDouble": true
         }
       ]
@@ -238,7 +269,7 @@
             "Kim Possible",
             "Recess"
           ],
-          "reveal": "The correct answer is Phineas and Ferb! [laughs] A giant backyard roller coaster, built in one afternoon. Mom will NEVER see it.",
+          "reveal": "[laughs] Phineas and Ferb built a backyard roller coaster in one afternoon. Mom will NEVER see it.",
           "media": {
             "type": "image",
             "prompt": "A sunny suburban backyard with a towering homemade roller coaster built from wood and metal looping over a tall tree, a little teal fedora hat resting on the grass, original artwork, no people, no characters, no text, no logos",
@@ -260,7 +291,7 @@
             "Vampirina",
             "Puppy Dog Pals"
           ],
-          "reveal": "The correct answer is Doc McStuffins! [chuckles] A backyard clinic for toys. Time for your checkup!",
+          "reveal": "[chuckles] Doc McStuffins runs a backyard clinic for toys. Time for your checkup!",
           "media": {
             "type": "image",
             "prompt": "A cheerful backyard playhouse clinic for stuffed toys, a pink toy stethoscope and a doctor's bag on a little table, a big pastel checkup book and bandages for teddy bears, original artwork, no people, no characters, no text, no logos",
@@ -281,7 +312,7 @@
             "Amphibia",
             "Kim Possible"
           ],
-          "reveal": "The correct answer is Gravity Falls! [whispers] Trust no one. Especially in the Mystery Shack gift shop.",
+          "reveal": "[whispers] Gravity Falls says trust no one. Especially the Mystery Shack gift shop.",
           "media": {
             "type": "image",
             "prompt": "A spooky Oregon pine forest at night with a ramshackle wooden tourist-trap cabin, a weathered leather journal with a gold six-fingered hand on its cover lying on a stump, fireflies glowing, original artwork, no people, no characters, no text, no logos",
@@ -302,7 +333,7 @@
             "TaleSpin",
             "Darkwing Duck"
           ],
-          "reveal": "The correct answer is Gargoyles! [gasps] Stone by day, warriors by night, perched on a castle on top of a skyscraper.",
+          "reveal": "[gasps] Gargoyles! Stone by day, warriors by night, living in a castle on top of a skyscraper.",
           "media": {
             "type": "image",
             "file": "media/disney-afternoon--after-school-zoom-800.jpg",
@@ -327,7 +358,7 @@
             "Gravity Falls",
             "Star vs. the Forces of Evil"
           ],
-          "reveal": "The correct answer is Amphibia! [excited] A girl, a magic music box and a whole swamp town of frogs. Hop to it!",
+          "reveal": "[excited] A girl, a magic music box and a whole swamp town of frogs. Amphibia, hop to it!",
           "media": {
             "type": "image",
             "file": "media/disney-afternoon--after-school-zoom-1000.jpg",
@@ -366,7 +397,7 @@
             "Disney California Adventure",
             "EPCOT"
           ],
-          "reveal": "The correct answer is Disneyland! [excited] A whole cartoon town where nothing is straight. Not even the lampposts.",
+          "reveal": "[excited] Disneyland got Mickey's Toontown in 1993, a whole cartoon town where nothing is straight. Not even the lampposts.",
           "dailyDouble": false
         },
         {
@@ -385,7 +416,7 @@
             "Timon and Pumbaa",
             "Mickey and Minnie"
           ],
-          "reveal": "The correct answer is Chip 'n' Dale! [laughs] It's Chip 'n' Dale's GADGETcoaster now. Gadget built it, but the chipmunks got top billing.",
+          "reveal": "[laughs] It's Chip 'n' Dale's GADGETcoaster now. Gadget built it, but the chipmunks got top billing.",
           "dailyDouble": false
         },
         {
@@ -403,7 +434,7 @@
             "Major Monogram",
             "Pinky"
           ],
-          "reveal": "The correct answer is Perry the Platypus! [chuckles] Agent P's World Showcase Adventure ran from 2012 to 2020. Curse you, Perry the Platypus!",
+          "reveal": "[chuckles] Agent P's World Showcase Adventure ran from 2012 to 2020. Curse you, Perry the Platypus!",
           "dailyDouble": false
         },
         {
@@ -420,7 +451,7 @@
             "Hannah Montana",
             "Raven Baxter"
           ],
-          "reveal": "The correct answer is Kim Possible! [excited] Call me, beep me, if you want to reach me. Mission accomplished.",
+          "reveal": "[excited] Call me, beep me! Kim Possible's Kimmunicators sent spies all over World Showcase.",
           "dailyDouble": false
         },
         {
@@ -438,7 +469,7 @@
             "TaleSpin",
             "Chip 'n Dale: Rescue Rangers"
           ],
-          "reveal": "The correct answer is DuckTales! [laughs] Three games, one World Showcase. Even the spy games get remakes.",
+          "reveal": "[laughs] DuckTales World Showcase Adventure made it three games in one World Showcase. Even the spy games get reboots.",
           "dailyDouble": false
         }
       ]
@@ -468,7 +499,7 @@
             "Start",
             "Stop"
           ],
-          "reveal": "The correct answer is end! [laughs] Phineas and Ferb then spend all hundred and four days building rockets. Overachievers.",
+          "reveal": "[laughs] School comes along just to END it, so Phineas and Ferb use every one of those hundred and four days. Overachievers.",
           "dailyDouble": false
         },
         {
@@ -485,7 +516,7 @@
             "Saint Canard",
             "Spoonerville"
           ],
-          "reveal": "The correct answer is Duckburg! [excited] Race cars, lasers, aeroplanes... it's a duck blur! Woo-oo!",
+          "reveal": "[excited] Life is like a hurricane, here in Duckburg! Race cars, lasers, aeroplanes. Woo-oo!",
           "dailyDouble": false
         },
         {
@@ -502,7 +533,7 @@
             "Facts",
             "Snacks"
           ],
-          "reveal": "The correct answer is slack! [chuckles] Chip 'n Dale Rescue Rangers! No case is too big, no case is too small.",
+          "reveal": "[chuckles] Picking up the slack since 1989, it's Chip 'n Dale Rescue Rangers! No case is too big, no case is too small.",
           "dailyDouble": false
         },
         {
@@ -522,7 +553,7 @@
             "D.D.",
             "The Rangers"
           ],
-          "reveal": "The correct answer is D.W.! [dramatic pause] Let's get dangerous. He'd want me to say that.",
+          "reveal": "[dramatic pause] When there's trouble, you call D.W. Let's get dangerous. He'd want me to say that.",
           "dailyDouble": false
         },
         {
@@ -538,7 +569,7 @@
             "Spare",
             "Bear"
           ],
-          "reveal": "The correct answer is share! [excited] They're the Gummi Bears! Bouncing here and there and everywhere, since 1985.",
+          "reveal": "[excited] Stories to share: it's the Gummi Bears! Bouncing here and there and everywhere since 1985.",
           "dailyDouble": false
         }
       ]
