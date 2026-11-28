@@ -48,6 +48,7 @@ const res = await fetch(info.image, { headers: { 'user-agent': UA } });
 if (!res.ok) throw new Error(`download failed ${res.status} ${info.image}`);
 const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'dj-fetch-'));
 const tmp = path.join(tmpDir, 'orig');
+process.on('exit', () => fs.rmSync(tmpDir, { recursive: true, force: true }));
 fs.writeFileSync(tmp, Buffer.from(await res.arrayBuffer()));
 // Normalise orientation first so --crop fractions refer to the image as displayed.
 const upright = path.join(tmpDir, 'upright.png');
@@ -63,7 +64,6 @@ if (opt.crop) {
 const max = Number(opt.max || 1600);
 args.push('-resize', `${max}x${max}>`, ...(opt.im ? opt.im.split(' ') : []), '-strip', '-interlace', 'JPEG', '-quality', String(opt.quality || 82), path.join(root, 'content', out));
 execFileSync('convert', args);
-fs.rmSync(tmpDir, { recursive: true });
 const size = fs.statSync(path.join(root, 'content', out)).size;
 const dims = execFileSync('identify', ['-format', '%wx%h', path.join(root, 'content', out)]).toString();
 console.error(`wrote content/${out} ${dims} ${(size / 1024).toFixed(0)} KB`);
