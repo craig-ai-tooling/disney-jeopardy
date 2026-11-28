@@ -279,7 +279,7 @@ function render() {
   if (ph === 'lobby') h = lobby();
   else if (ph === 'hostDraft') h = `${top()}<h2 class="gold">Vote for tonight's host!</h2><div class="hostpick">${S.hosts.map((x) => `<button data-host="${x.id}" class="${S.myVote === x.id ? '' : 'secondary'}"><img src="${x.img}" alt=""><span>${esc(x.name)}</span></button>`).join('')}</div>`;
   else if (ph === 'coldOpen' || ph === 'intro' || ph === 'categories') h = `${top()}<img class="logo" src="/theme/logo.webp" alt=""><h2>${ph === 'categories' ? `Category ${S.catIdx + 1}: ${esc(S.board.categories[S.catIdx].title)}` : esc(S.board.title)}</h2><div class="muted">Eyes on the TV!</div>${micCard()}${BUZZ_TIP}${S.captain === me ? '<button class="secondary" id="next">Skip ▶</button>' : ''}`;
-  else if (ph === 'board') h = S.control === me ? boardPick() : `${top()}<h2>${esc(P(S.control)?.name)} is picking…</h2><div class="muted">Get your thumb ready.</div>`;
+  else if (ph === 'board') h = S.control === me ? boardPick() : `${top()}<h2>${esc(P(S.control)?.name)} is picking…</h2><div class="muted">Get your thumb ready.</div>${micCard()}`;
   else if (ph === 'ddWager') h = S.control === me ? `${top()}<h2 class="gold">DAILY DOUBLE!</h2>${wagerBox(Math.max(mine().score, 1000), 'How much do you wager?')}` : `${top()}<h2 class="gold">Daily Double!</h2><div class="muted">${esc(P(S.control)?.name)} is wagering…</div>`;
   else if (ph === 'reading' || ph === 'buzzing') {
     if (c.dailyDouble) h = `${top()}<h2>Daily Double</h2><div class="muted">${c.ddPlayer === me ? 'Listen up — it\'s all yours.' : `${esc(P(c.ddPlayer)?.name)} is answering.`}</div>`;

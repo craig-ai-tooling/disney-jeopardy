@@ -19,6 +19,10 @@ test('a correct answer names the answer once', () => {
     assert.equal(count(t, 'rabbit'), 1, t);
     const u = r.revealLine({ answer: 'Fantasia', reveal: "That's Fantasia, Walt's big experiment!" }, ana);
     assert.equal(count(u, 'fantasia'), 1, u);
+    const k = r.revealLine({ answer: 'Kim Possible', reveal: 'Call me, beep me on the Kimmunicator!' }, ana);
+    assert.equal(count(k, 'kim possible'), 1, k);
+    const i = r.revealLine({ answer: 'I', reveal: 'I is for Incredible!' }, ana);
+    assert.ok(!/^\S*\s*\S*\s*I!/.test(i) && count(` ${i} `, ' i ') === 1, i);
     const v = r.revealLine({ answer: 'Fantasia', reveal: 'Walt called it his big experiment!' }, ana);
     assert.equal(count(v, 'fantasia'), 1, v);
   }
@@ -35,4 +39,7 @@ test('light and off narration drop quips and intros', () => {
   assert.equal(r.catLine(0), 'A long category intro.');
   r.applySettings({ narration: 'loud' });
   assert.equal(r.settings.narration, 'full');
+  r.applySettings({ narration: 'off' });
+  r.applySettings({ voice: true });
+  assert.equal(r.settings.narration, 'light', 'turning TV voice on undoes None');
 });
