@@ -27,6 +27,24 @@
       "clues": [
         {
           "value": 200,
+          "clue": "The Marvel Cinematic Universe began in 2008 with this film starring Robert Downey Jr.",
+          "answer": "Iron Man",
+          "accept": [
+            "iron man",
+            "iron man 1",
+            "ironman"
+          ],
+          "choices": [
+            "Iron Man",
+            "The Incredible Hulk",
+            "Captain America: The First Avenger",
+            "Thor"
+          ],
+          "reveal": "[chuckles] 'I am Iron Man' was improvised, and it changed movies forever.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
           "clue": "Thor's mighty hammer goes by this name.",
           "answer": "Mjolnir",
           "accept": [
@@ -44,7 +62,7 @@
           "dailyDouble": false
         },
         {
-          "value": 400,
+          "value": 600,
           "clue": "Thanos hunts down all six of these to complete his gauntlet.",
           "answer": "The Infinity Stones",
           "accept": [
@@ -60,24 +78,6 @@
             "The Kyber Stones"
           ],
           "reveal": "Space, Mind, Reality, Power, Time and Soul. Collect them all... but please don't.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "The Marvel Cinematic Universe began in 2008 with this film starring Robert Downey Jr.",
-          "answer": "Iron Man",
-          "accept": [
-            "iron man",
-            "iron man 1",
-            "ironman"
-          ],
-          "choices": [
-            "Iron Man",
-            "The Incredible Hulk",
-            "Captain America: The First Avenger",
-            "Thor"
-          ],
-          "reveal": "[chuckles] 'I am Iron Man' was improvised, and it changed movies forever.",
           "dailyDouble": false
         },
         {
@@ -542,19 +542,19 @@
         },
         {
           "value": 400,
-          "clue": "Disney bought Marvel Entertainment in this year.",
-          "answer": "2009",
+          "clue": "This 2014 Oscar winner was the first Walt Disney Animation film based on a Marvel comic.",
+          "answer": "Big Hero 6",
           "accept": [
-            "2009",
-            "two thousand nine"
+            "big hero 6",
+            "big hero six"
           ],
           "choices": [
-            "2009",
-            "2012",
-            "2006",
-            "2004"
+            "Big Hero 6",
+            "Bolt",
+            "Wreck-It Ralph",
+            "Zootopia"
           ],
-          "reveal": "About four billion dollars. [laughs] Pretty good deal in hindsight.",
+          "reveal": "Baymax is technically a Marvel hero. [laughs] Fist bump. Ba-la-la-la.",
           "dailyDouble": false
         },
         {
@@ -578,19 +578,19 @@
         },
         {
           "value": 800,
-          "clue": "This 2014 Oscar winner was the first Walt Disney Animation film based on a Marvel comic.",
-          "answer": "Big Hero 6",
+          "clue": "Disney bought Marvel Entertainment in this year.",
+          "answer": "2009",
           "accept": [
-            "big hero 6",
-            "big hero six"
+            "2009",
+            "two thousand nine"
           ],
           "choices": [
-            "Big Hero 6",
-            "Bolt",
-            "Wreck-It Ralph",
-            "Zootopia"
+            "2009",
+            "2012",
+            "2006",
+            "2004"
           ],
-          "reveal": "Baymax is technically a Marvel hero. [laughs] Fist bump. Ba-la-la-la.",
+          "reveal": "About four billion dollars. [laughs] Pretty good deal in hindsight.",
           "dailyDouble": false
         },
         {

@@ -29,23 +29,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Toy Story 2, greedy Al plans to sell Woody to a toy museum in this country.",
-          "answer": "Japan",
-          "accept": [
-            "japan",
-            "tokyo"
-          ],
-          "choices": [
-            "Japan",
-            "Germany",
-            "England",
-            "Canada"
-          ],
-          "reveal": "[excited] Woody was headed to a museum in Tokyo. [laughs] Not without Andy!",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
           "clue": "Woody's Roundup gang includes Jessie, Stinky Pete and this loyal horse.",
           "answer": "Bullseye",
           "accept": [
@@ -63,7 +46,41 @@
           "dailyDouble": false
         },
         {
+          "value": 400,
+          "clue": "In Toy Story 2, greedy Al plans to sell Woody to a toy museum in this country.",
+          "answer": "Japan",
+          "accept": [
+            "japan",
+            "tokyo"
+          ],
+          "choices": [
+            "Japan",
+            "Germany",
+            "England",
+            "Canada"
+          ],
+          "reveal": "[excited] Woody was headed to a museum in Tokyo. [laughs] Not without Andy!",
+          "dailyDouble": false
+        },
+        {
           "value": 600,
+          "clue": "Lotso, the bear in charge of Sunnyside Daycare in Toy Story 3, smells like this fruit.",
+          "answer": "Strawberries",
+          "accept": [
+            "strawberries",
+            "strawberry"
+          ],
+          "choices": [
+            "Strawberries",
+            "Bananas",
+            "Cherries",
+            "Grapes"
+          ],
+          "reveal": "[whispers] Sweet smell, sour bear. Don't trust him.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "In Toy Story, Buzz Lightyear first learns he's a toy when he sees a TV ad for this toy store.",
           "answer": "Al's Toy Barn",
           "accept": [
@@ -78,23 +95,6 @@
             "Second Chance Antiques"
           ],
           "reveal": "[laughs] Not a flying toy. A falling-with-style toy.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Lotso, the bear in charge of Sunnyside Daycare in Toy Story 3, smells like this fruit.",
-          "answer": "Strawberries",
-          "accept": [
-            "strawberries",
-            "strawberry"
-          ],
-          "choices": [
-            "Strawberries",
-            "Bananas",
-            "Cherries",
-            "Grapes"
-          ],
-          "reveal": "[whispers] Sweet smell, sour bear. Don't trust him.",
           "dailyDouble": false
         },
         {
@@ -514,24 +514,6 @@
         },
         {
           "value": 600,
-          "clue": "The very first Disney Store opened in 1987 inside a shopping mall in this Southern California city.",
-          "answer": "Glendale",
-          "accept": [
-            "glendale",
-            "glendale california",
-            "glendale galleria"
-          ],
-          "choices": [
-            "Glendale",
-            "Anaheim",
-            "Burbank",
-            "Pasadena"
-          ],
-          "reveal": "[gasps] The Glendale Galleria. [laughs] Right near Walt Disney Imagineering's headquarters.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "In 2024, a popcorn bucket of this little purple dragon from Epcot became a viral, hard-to-get souvenir.",
           "answer": "Figment",
           "accept": [
@@ -547,7 +529,7 @@
           "dailyDouble": false
         },
         {
-          "value": 1000,
+          "value": 800,
           "clue": "In 2017, this shiny pinkish metallic color became a huge Disney merch trend, appearing on Minnie ears and more.",
           "answer": "Rose gold",
           "accept": [
@@ -560,6 +542,24 @@
             "Copper"
           ],
           "reveal": "[chuckles] Rose gold ears were everywhere. True fashionista points!",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "The very first Disney Store opened in 1987 inside a shopping mall in this Southern California city.",
+          "answer": "Glendale",
+          "accept": [
+            "glendale",
+            "glendale california",
+            "glendale galleria"
+          ],
+          "choices": [
+            "Glendale",
+            "Anaheim",
+            "Burbank",
+            "Pasadena"
+          ],
+          "reveal": "[gasps] The Glendale Galleria. [laughs] Right near Walt Disney Imagineering's headquarters.",
           "dailyDouble": false
         }
       ]

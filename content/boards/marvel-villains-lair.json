@@ -59,23 +59,6 @@
         },
         {
           "value": 600,
-          "clue": "In Black Panther, Killmonger's Wakandan birth name is this.",
-          "answer": "N'Jadaka",
-          "accept": [
-            "n'jadaka",
-            "njadaka"
-          ],
-          "choices": [
-            "N'Jadaka",
-            "N'Jobu",
-            "M'Baku",
-            "W'Kabi"
-          ],
-          "reveal": "[excited] N'Jobu was his father.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Ego, Star-Lord's father, is a living one of these.",
           "answer": "Planet",
           "accept": [
@@ -93,7 +76,7 @@
           "dailyDouble": false
         },
         {
-          "value": 1000,
+          "value": 800,
           "clue": "Thor: Ragnarok's goddess of death, Hela, is this relation to Thor.",
           "answer": "Older sister",
           "accept": [
@@ -108,6 +91,23 @@
             "Mother"
           ],
           "reveal": "[dramatically] Family secrets, Asgard style.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "In Black Panther, Killmonger's Wakandan birth name is this.",
+          "answer": "N'Jadaka",
+          "accept": [
+            "n'jadaka",
+            "njadaka"
+          ],
+          "choices": [
+            "N'Jadaka",
+            "N'Jobu",
+            "M'Baku",
+            "W'Kabi"
+          ],
+          "reveal": "[excited] N'Jobu was his father.",
           "dailyDouble": false
         }
       ]
@@ -125,6 +125,23 @@
       "clues": [
         {
           "value": 200,
+          "clue": "This black alien symbiote with a white spider emblem became one of Spidey's fiercest foes.",
+          "answer": "Venom",
+          "accept": [
+            "venom",
+            "eddie brock"
+          ],
+          "choices": [
+            "Venom",
+            "Carnage",
+            "Toxin",
+            "Morbius"
+          ],
+          "reveal": "[excited] We are... the correct answer.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
           "clue": "This masked monarch of Latveria is the Fantastic Four's greatest enemy.",
           "answer": "Doctor Doom",
           "accept": [
@@ -144,7 +161,7 @@
           "dailyDouble": false
         },
         {
-          "value": 400,
+          "value": 600,
           "clue": "This planet-eating cosmic giant sends the Silver Surfer ahead as his herald.",
           "answer": "Galactus",
           "accept": [
@@ -157,23 +174,6 @@
             "Knull"
           ],
           "reveal": "[chuckles] He's always hungry.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "This black alien symbiote with a white spider emblem became one of Spidey's fiercest foes.",
-          "answer": "Venom",
-          "accept": [
-            "venom",
-            "eddie brock"
-          ],
-          "choices": [
-            "Venom",
-            "Carnage",
-            "Toxin",
-            "Morbius"
-          ],
-          "reveal": "[excited] We are... the correct answer.",
           "dailyDouble": false
         },
         {
@@ -483,23 +483,38 @@
         },
         {
           "value": 400,
-          "clue": "On Cosmic Rewind, the Guardians race to stop a world-eating Celestial known as this, the Searcher.",
-          "answer": "Eson",
+          "clue": "The Iron Man Experience sends riders soaring over the skyline of this city.",
+          "answer": "Hong Kong",
           "accept": [
-            "eson",
-            "eson the searcher"
+            "hong kong"
           ],
           "choices": [
-            "Eson",
-            "Arishem",
-            "Tiamut",
-            "Ego"
+            "Hong Kong",
+            "Tokyo",
+            "Shanghai",
+            "Singapore"
           ],
-          "reveal": "The Searcher! [excited] Big, hungry, rewindable.",
+          "reveal": "[excited] Victoria Harbour never looked so armored.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "This copycat villain from the Black Widow film has stalked the grounds of Avengers Campus.",
+          "answer": "Taskmaster",
+          "accept": [
+            "taskmaster"
+          ],
+          "choices": [
+            "Taskmaster",
+            "Crossbones",
+            "Batroc",
+            "Ghost"
+          ],
+          "reveal": "[dramatically] Watch closely, they learn your moves.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "In Hong Kong's Nano Battle!, riders blast swarm bots sent by this HYDRA scientist.",
           "answer": "Arnim Zola",
           "accept": [
@@ -516,35 +531,20 @@
           "dailyDouble": false
         },
         {
-          "value": 800,
-          "clue": "The Iron Man Experience sends riders soaring over the skyline of this city.",
-          "answer": "Hong Kong",
-          "accept": [
-            "hong kong"
-          ],
-          "choices": [
-            "Hong Kong",
-            "Tokyo",
-            "Shanghai",
-            "Singapore"
-          ],
-          "reveal": "[excited] Victoria Harbour never looked so armored.",
-          "dailyDouble": false
-        },
-        {
           "value": 1000,
-          "clue": "This copycat villain from the Black Widow film has stalked the grounds of Avengers Campus.",
-          "answer": "Taskmaster",
+          "clue": "On Cosmic Rewind, the Guardians race to stop a world-eating Celestial known as this, the Searcher.",
+          "answer": "Eson",
           "accept": [
-            "taskmaster"
+            "eson",
+            "eson the searcher"
           ],
           "choices": [
-            "Taskmaster",
-            "Crossbones",
-            "Batroc",
-            "Ghost"
+            "Eson",
+            "Arishem",
+            "Tiamut",
+            "Ego"
           ],
-          "reveal": "[dramatically] Watch closely, they learn your moves.",
+          "reveal": "The Searcher! [excited] Big, hungry, rewindable.",
           "dailyDouble": false
         }
       ]

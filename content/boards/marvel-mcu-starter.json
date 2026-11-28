@@ -63,22 +63,6 @@
         },
         {
           "value": 600,
-          "clue": "Captain America's famous round shield is made mostly of this rare metal.",
-          "answer": "Vibranium",
-          "accept": [
-            "vibranium"
-          ],
-          "choices": [
-            "Vibranium",
-            "Adamantium",
-            "Uru",
-            "Carbonadium"
-          ],
-          "reveal": "[excited] Light, tough, and it bounces back like your host after a bad joke.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "In the movie Black Panther, T'Challa is king of this hidden African nation.",
           "answer": "Wakanda",
           "accept": [
@@ -91,6 +75,22 @@
             "Genosha"
           ],
           "reveal": "[excited] Wakanda forever!",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Captain America's famous round shield is made mostly of this rare metal.",
+          "answer": "Vibranium",
+          "accept": [
+            "vibranium"
+          ],
+          "choices": [
+            "Vibranium",
+            "Adamantium",
+            "Uru",
+            "Carbonadium"
+          ],
+          "reveal": "[excited] Light, tough, and it bounces back like your host after a bad joke.",
           "dailyDouble": false
         },
         {
@@ -125,6 +125,24 @@
       "clues": [
         {
           "value": 200,
+          "clue": "In the Disney+ series Hawkeye, Kate Bishop adopts this one-eyed golden retriever who loves pizza.",
+          "answer": "Lucky",
+          "accept": [
+            "lucky",
+            "lucky the pizza dog",
+            "pizza dog"
+          ],
+          "choices": [
+            "Lucky",
+            "Goose",
+            "Cosmo",
+            "Buddy"
+          ],
+          "reveal": "[excited] The Pizza Dog! One eye, all heart, extra cheese.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
           "clue": "Carol Danvers' cat Goose looks like an ordinary orange tabby but is really this tentacled alien creature.",
           "answer": "Flerken",
           "accept": [
@@ -138,26 +156,6 @@
             "Chitauri"
           ],
           "reveal": "[excited] Tentacles in the tummy. [laughs] Do not scratch behind those ears.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
-          "clue": "Cosmo, the talking space dog in Guardians of the Galaxy Vol. 3, was once a test dog in this country's space program.",
-          "answer": "Soviet Union",
-          "accept": [
-            "soviet union",
-            "ussr",
-            "russia",
-            "soviet",
-            "the soviet union"
-          ],
-          "choices": [
-            "Soviet Union",
-            "United States",
-            "China",
-            "France"
-          ],
-          "reveal": "Cosmo is a very good girl. [excited] Good girl!",
           "dailyDouble": false
         },
         {
@@ -179,6 +177,26 @@
         },
         {
           "value": 800,
+          "clue": "Cosmo, the talking space dog in Guardians of the Galaxy Vol. 3, was once a test dog in this country's space program.",
+          "answer": "Soviet Union",
+          "accept": [
+            "soviet union",
+            "ussr",
+            "russia",
+            "soviet",
+            "the soviet union"
+          ],
+          "choices": [
+            "Soviet Union",
+            "United States",
+            "China",
+            "France"
+          ],
+          "reveal": "Cosmo is a very good girl. [excited] Good girl!",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
           "clue": "In Thor: Ragnarok, Hela rides into battle with this giant wolf at her side.",
           "answer": "Fenris",
           "accept": [
@@ -193,24 +211,6 @@
             "Ratatoskr"
           ],
           "reveal": "[dramatically] Big wolf, bad attitude.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
-          "clue": "In the Disney+ series Hawkeye, Kate Bishop adopts this one-eyed golden retriever who loves pizza.",
-          "answer": "Lucky",
-          "accept": [
-            "lucky",
-            "lucky the pizza dog",
-            "pizza dog"
-          ],
-          "choices": [
-            "Lucky",
-            "Goose",
-            "Cosmo",
-            "Buddy"
-          ],
-          "reveal": "[excited] The Pizza Dog! One eye, all heart, extra cheese.",
           "dailyDouble": false
         }
       ]
@@ -368,24 +368,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At Avengers Campus, this family ride lets you sling webs with your own hand motions to catch runaway Spider-Bots.",
-          "answer": "WEB SLINGERS: A Spider-Man Adventure",
-          "accept": [
-            "web slingers",
-            "web slingers a spider-man adventure",
-            "webslingers"
-          ],
-          "choices": [
-            "WEB SLINGERS: A Spider-Man Adventure",
-            "Spider-Bot Smash",
-            "Swing City",
-            "Web Warriors"
-          ],
-          "reveal": "[excited] Wave those arms, sling those webs, save the day.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
           "clue": "Avengers Campus opened in 2021 inside this California theme park.",
           "answer": "Disney California Adventure",
           "accept": [
@@ -403,7 +385,41 @@
           "dailyDouble": false
         },
         {
+          "value": 400,
+          "clue": "Guardians of the Galaxy: Cosmic Rewind, a spinning coaster set to classic hits, is found at this Walt Disney World park.",
+          "answer": "EPCOT",
+          "accept": [
+            "epcot"
+          ],
+          "choices": [
+            "EPCOT",
+            "Magic Kingdom",
+            "Disney Hollywood Studios",
+            "Disney Animal Kingdom"
+          ],
+          "reveal": "[excited] One of the longest enclosed coasters in the world.",
+          "dailyDouble": false
+        },
+        {
           "value": 600,
+          "clue": "At Avengers Campus, this family ride lets you sling webs with your own hand motions to catch runaway Spider-Bots.",
+          "answer": "WEB SLINGERS: A Spider-Man Adventure",
+          "accept": [
+            "web slingers",
+            "web slingers a spider-man adventure",
+            "webslingers"
+          ],
+          "choices": [
+            "WEB SLINGERS: A Spider-Man Adventure",
+            "Spider-Bot Smash",
+            "Swing City",
+            "Web Warriors"
+          ],
+          "reveal": "[excited] Wave those arms, sling those webs, save the day.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "Guardians of the Galaxy - Mission: BREAKOUT! took over the building of this spooky drop ride.",
           "answer": "The Twilight Zone Tower of Terror",
           "accept": [
@@ -418,22 +434,6 @@
             "Big Thunder Mountain"
           ],
           "reveal": "[excited] Out with the haunted hotel, in with the dancing raccoon.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Guardians of the Galaxy: Cosmic Rewind, a spinning coaster set to classic hits, is found at this Walt Disney World park.",
-          "answer": "EPCOT",
-          "accept": [
-            "epcot"
-          ],
-          "choices": [
-            "EPCOT",
-            "Magic Kingdom",
-            "Disney Hollywood Studios",
-            "Disney Animal Kingdom"
-          ],
-          "reveal": "[excited] One of the longest enclosed coasters in the world.",
           "dailyDouble": true
         },
         {
@@ -485,39 +485,6 @@
         },
         {
           "value": 400,
-          "clue": "On Disney Junior's Spidey and His Amazing Friends, Miles Morales goes by this hero name.",
-          "answer": "Spin",
-          "accept": [
-            "spin"
-          ],
-          "choices": [
-            "Spin",
-            "Spark",
-            "Webster",
-            "Spider-Kid"
-          ],
-          "reveal": "[excited] Peter, Gwen and Miles, the cutest web-slinging team on TV.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "On Moon Girl and Devil Dinosaur, Lunella Lafayette protects this Manhattan neighborhood.",
-          "answer": "Lower East Side",
-          "accept": [
-            "lower east side",
-            "the lower east side"
-          ],
-          "choices": [
-            "Lower East Side",
-            "Harlem",
-            "Hell's Kitchen",
-            "Greenwich Village"
-          ],
-          "reveal": "[excited] A genius kid, a giant red dinosaur, and one very lucky neighborhood.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Baymax asks every patient to rate this on a scale of one to ten.",
           "answer": "Pain",
           "accept": [
@@ -536,7 +503,23 @@
           "dailyDouble": false
         },
         {
-          "value": 1000,
+          "value": 600,
+          "clue": "On Disney Junior's Spidey and His Amazing Friends, Miles Morales goes by this hero name.",
+          "answer": "Spin",
+          "accept": [
+            "spin"
+          ],
+          "choices": [
+            "Spin",
+            "Spark",
+            "Webster",
+            "Spider-Kid"
+          ],
+          "reveal": "[excited] Peter, Gwen and Miles, the cutest web-slinging team on TV.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "Big Hero 6 takes place in this city, a mashup of two famous Pacific cities.",
           "answer": "San Fransokyo",
           "accept": [
@@ -550,6 +533,23 @@
             "Bay City"
           ],
           "reveal": "[excited] Cable cars, cherry blossoms, and robots. Dreamy.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "On Moon Girl and Devil Dinosaur, Lunella Lafayette protects this Manhattan neighborhood.",
+          "answer": "Lower East Side",
+          "accept": [
+            "lower east side",
+            "the lower east side"
+          ],
+          "choices": [
+            "Lower East Side",
+            "Harlem",
+            "Hell's Kitchen",
+            "Greenwich Village"
+          ],
+          "reveal": "[excited] A genius kid, a giant red dinosaur, and one very lucky neighborhood.",
           "dailyDouble": false
         }
       ]

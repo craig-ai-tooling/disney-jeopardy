@@ -168,23 +168,6 @@
         },
         {
           "value": 600,
-          "clue": "In the U.S. version of Zootopia, the ZNN news co-anchor is this antlered animal. In Japan, it's a raccoon dog instead.",
-          "answer": "A moose",
-          "accept": [
-            "moose",
-            "a moose"
-          ],
-          "choices": [
-            "A moose",
-            "An elk",
-            "A reindeer",
-            "A deer"
-          ],
-          "reveal": "[laughs] Different countries got different anchors, so a panda in China and a koala in Australia. Global news, literally.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "At the start of Up, young Carl watches a newsreel about this famous explorer, his childhood hero.",
           "answer": "Charles Muntz",
           "accept": [
@@ -200,6 +183,23 @@
             "Carl Fredricksen"
           ],
           "reveal": "[gasps] Never meet your heroes, especially if they have a pack of talking dogs.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "In the U.S. version of Zootopia, the ZNN news co-anchor is this antlered animal. In Japan, it's a raccoon dog instead.",
+          "answer": "A moose",
+          "accept": [
+            "moose",
+            "a moose"
+          ],
+          "choices": [
+            "A moose",
+            "An elk",
+            "A reindeer",
+            "A deer"
+          ],
+          "reveal": "[laughs] Different countries got different anchors, so a panda in China and a koala in Australia. Global news, literally.",
           "dailyDouble": false
         },
         {

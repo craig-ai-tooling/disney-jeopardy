@@ -160,6 +160,25 @@
         },
         {
           "value": 600,
+          "clue": "Agent Coulson, the S.H.I.E.L.D. agent who connected Phase One, has this first name.",
+          "answer": "Phil",
+          "accept": [
+            "phil",
+            "phillip",
+            "phil coulson",
+            "phillip coulson"
+          ],
+          "choices": [
+            "Phil",
+            "Clint",
+            "Jasper",
+            "Grant"
+          ],
+          "reveal": "[warmly] Agent Coulson, collector of vintage trading cards.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "In The Incredible Hulk, soldier Emil Blonsky transforms into this monster.",
           "answer": "Abomination",
           "accept": [
@@ -176,7 +195,7 @@
           "dailyDouble": false
         },
         {
-          "value": 800,
+          "value": 1000,
           "clue": "In the first Thor movie, the banished god crash-lands in this U.S. state.",
           "answer": "New Mexico",
           "accept": [
@@ -189,25 +208,6 @@
             "Texas"
           ],
           "reveal": "[laughs] He walked into a pet store asking for a horse.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
-          "clue": "Agent Coulson, the S.H.I.E.L.D. agent who connected Phase One, has this first name.",
-          "answer": "Phil",
-          "accept": [
-            "phil",
-            "phillip",
-            "phil coulson",
-            "phillip coulson"
-          ],
-          "choices": [
-            "Phil",
-            "Clint",
-            "Jasper",
-            "Grant"
-          ],
-          "reveal": "[warmly] Agent Coulson, collector of vintage trading cards.",
           "dailyDouble": false
         }
       ]
@@ -241,6 +241,24 @@
         },
         {
           "value": 400,
+          "clue": "This many years pass between the Snap and the Avengers' time heist in Endgame.",
+          "answer": "Five",
+          "accept": [
+            "5",
+            "five",
+            "five years"
+          ],
+          "choices": [
+            "Five",
+            "Two",
+            "Ten",
+            "One"
+          ],
+          "reveal": "Years! [chuckles] Long enough for Scott to miss a lot.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "In Avengers: Endgame, the heroes travel through time by way of this tiny realm.",
           "answer": "Quantum Realm",
           "accept": [
@@ -257,7 +275,7 @@
           "dailyDouble": false
         },
         {
-          "value": 600,
+          "value": 800,
           "clue": "Thor forges this new axe at Nidavellir in Infinity War.",
           "answer": "Stormbreaker",
           "accept": [
@@ -271,10 +289,10 @@
             "Mjolnir"
           ],
           "reveal": "[excited] Bring me Thanos!",
-          "dailyDouble": false
+          "dailyDouble": true
         },
         {
-          "value": 800,
+          "value": 1000,
           "clue": "Thanos' fearsome adopted children are known by this group name.",
           "answer": "The Black Order",
           "accept": [
@@ -289,24 +307,6 @@
             "The Ravagers"
           ],
           "reveal": "[dramatically] Terrible family reunions.",
-          "dailyDouble": true
-        },
-        {
-          "value": 1000,
-          "clue": "This many years pass between the Snap and the Avengers' time heist in Endgame.",
-          "answer": "Five",
-          "accept": [
-            "5",
-            "five",
-            "five years"
-          ],
-          "choices": [
-            "Five",
-            "Two",
-            "Ten",
-            "One"
-          ],
-          "reveal": "Years! [chuckles] Long enough for Scott to miss a lot.",
           "dailyDouble": false
         }
       ]
@@ -465,6 +465,22 @@
       "clues": [
         {
           "value": 200,
+          "clue": "Avengers Campus opened at Disney California Adventure in this year.",
+          "answer": "2021",
+          "accept": [
+            "2021"
+          ],
+          "choices": [
+            "2021",
+            "2019",
+            "2020",
+            "2023"
+          ],
+          "reveal": "[excited] Recruits finally reported for duty.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
           "clue": "Doctor Strange performs mystic arts at this temple-like spot in Avengers Campus.",
           "answer": "Ancient Sanctum",
           "accept": [
@@ -481,7 +497,7 @@
           "dailyDouble": false
         },
         {
-          "value": 400,
+          "value": 600,
           "clue": "The queue for EPCOT's Cosmic Rewind is a gallery celebrating this planet, home of the Nova Corps.",
           "answer": "Xandar",
           "accept": [
@@ -494,22 +510,6 @@
             "Sakaar"
           ],
           "reveal": "[excited] The Wonders of Xandar pavilion, very educational.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Avengers Campus opened at Disney California Adventure in this year.",
-          "answer": "2021",
-          "accept": [
-            "2021"
-          ],
-          "choices": [
-            "2021",
-            "2019",
-            "2020",
-            "2023"
-          ],
-          "reveal": "[excited] Recruits finally reported for duty.",
           "dailyDouble": false
         },
         {

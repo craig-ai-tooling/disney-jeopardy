@@ -221,6 +221,22 @@
       "clues": [
         {
           "value": 200,
+          "clue": "This Earth, Wind and Fire hit is one of Cosmic Rewind's possible soundtracks.",
+          "answer": "September",
+          "accept": [
+            "september"
+          ],
+          "choices": [
+            "September",
+            "Boogie Wonderland",
+            "Let's Groove",
+            "Shining Star"
+          ],
+          "reveal": "[sings] Ba-dee-ya!",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
           "clue": "Cosmic Rewind sits in this EPCOT neighborhood, which used to be part of Future World.",
           "answer": "World Discovery",
           "accept": [
@@ -236,7 +252,7 @@
           "dailyDouble": false
         },
         {
-          "value": 400,
+          "value": 600,
           "clue": "Cosmic Rewind's show building once housed this attraction full of dinosaurs and solar panels.",
           "answer": "Universe of Energy",
           "accept": [
@@ -251,10 +267,10 @@
             "Wonders of Life"
           ],
           "reveal": "[chuckles] Ellen and Bill Nye, we salute you.",
-          "dailyDouble": false
+          "dailyDouble": true
         },
         {
-          "value": 600,
+          "value": 800,
           "clue": "Each ride on Cosmic Rewind is set to one of this many classic songs.",
           "answer": "Six",
           "accept": [
@@ -268,22 +284,6 @@
             "Ten"
           ],
           "reveal": "[excited] Spin the cosmic jukebox.",
-          "dailyDouble": true
-        },
-        {
-          "value": 800,
-          "clue": "This Earth, Wind and Fire hit is one of Cosmic Rewind's possible soundtracks.",
-          "answer": "September",
-          "accept": [
-            "september"
-          ],
-          "choices": [
-            "September",
-            "Boogie Wonderland",
-            "Let's Groove",
-            "Shining Star"
-          ],
-          "reveal": "[sings] Ba-dee-ya!",
           "dailyDouble": false
         },
         {

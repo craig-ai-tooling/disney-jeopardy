@@ -471,6 +471,24 @@
         },
         {
           "value": 400,
+          "clue": "In the Kingdom Hearts video games, Donald and Goofy serve this king.",
+          "answer": "King Mickey",
+          "accept": [
+            "king mickey",
+            "mickey",
+            "mickey mouse"
+          ],
+          "choices": [
+            "King Mickey",
+            "King Triton",
+            "King Louie",
+            "King Hubert"
+          ],
+          "reveal": "[excited] Mouse, monarch, keyblade master. Not bad for a guy in red shorts.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "Prince Naveen comes to New Orleans from this faraway kingdom.",
           "answer": "Maldonia",
           "accept": [
@@ -486,7 +504,7 @@
           "dailyDouble": false
         },
         {
-          "value": 600,
+          "value": 800,
           "clue": "Elsa gives Kristoff this official royal title at the end of Frozen.",
           "answer": "Official Arendelle Ice Master and Deliverer",
           "accept": [
@@ -502,24 +520,6 @@
             "Arendelle Ice Guard"
           ],
           "reveal": "[laughs] He got a new sled AND a title. Best sled upgrade ever.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "In the Kingdom Hearts video games, Donald and Goofy serve this king.",
-          "answer": "King Mickey",
-          "accept": [
-            "king mickey",
-            "mickey",
-            "mickey mouse"
-          ],
-          "choices": [
-            "King Mickey",
-            "King Triton",
-            "King Louie",
-            "King Hubert"
-          ],
-          "reveal": "[excited] Mouse, monarch, keyblade master. Not bad for a guy in red shorts.",
           "dailyDouble": false
         },
         {

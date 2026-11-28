@@ -145,6 +145,23 @@
         },
         {
           "value": 400,
+          "clue": "He doesn't own a single cow, but this man has been the voice of Goofy since 1987, and his last name is a farm job.",
+          "answer": "Bill Farmer",
+          "accept": [
+            "bill farmer",
+            "farmer"
+          ],
+          "choices": [
+            "Bill Farmer",
+            "Tony Anselmo",
+            "Jim Cummings",
+            "Bill Rancher"
+          ],
+          "reveal": "[laughs] Gawrsh. He's been Goofy for over three decades, and his name is the best part of this category.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "Three dairy cows try to save the Patch of Heaven farm in this 2004 film, with songs by Alan Menken.",
           "answer": "Home on the Range",
           "accept": [
@@ -160,7 +177,7 @@
           "dailyDouble": false
         },
         {
-          "value": 600,
+          "value": 800,
           "clue": "Butch, Nash and Ramsey are T. rex ranchers herding longhorns in this Pixar film.",
           "answer": "The Good Dinosaur",
           "accept": [
@@ -174,23 +191,6 @@
             "Elemental"
           ],
           "reveal": "[excited] Dinosaur cowboys. Somebody at Pixar had a really great Tuesday.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "He doesn't own a single cow, but this man has been the voice of Goofy since 1987, and his last name is a farm job.",
-          "answer": "Bill Farmer",
-          "accept": [
-            "bill farmer",
-            "farmer"
-          ],
-          "choices": [
-            "Bill Farmer",
-            "Tony Anselmo",
-            "Jim Cummings",
-            "Bill Rancher"
-          ],
-          "reveal": "[laughs] Gawrsh. He's been Goofy for over three decades, and his name is the best part of this category.",
           "dailyDouble": false
         },
         {

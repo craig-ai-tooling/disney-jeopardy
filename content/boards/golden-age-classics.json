@@ -492,6 +492,22 @@
         },
         {
           "value": 400,
+          "clue": "When You Wish Upon a Star won the Academy Award for Best Original Song for this 1940 film.",
+          "answer": "Pinocchio",
+          "accept": [
+            "pinocchio"
+          ],
+          "choices": [
+            "Pinocchio",
+            "Snow White and the Seven Dwarfs",
+            "Dumbo",
+            "Bambi"
+          ],
+          "reveal": "Jiminy Cricket sings it, and decades later it became the Disney anthem you hear before nearly every movie.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "Baloo the bear teaches Mowgli to forget about his worries and his strife in The Bare Necessities, from this 1967 film.",
           "answer": "The Jungle Book",
           "accept": [
@@ -505,22 +521,6 @@
             "The Sword in the Stone"
           ],
           "reveal": "[sighs] It was the last animated feature Walt personally worked on before he passed away in 1966.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "When You Wish Upon a Star won the Academy Award for Best Original Song for this 1940 film.",
-          "answer": "Pinocchio",
-          "accept": [
-            "pinocchio"
-          ],
-          "choices": [
-            "Pinocchio",
-            "Snow White and the Seven Dwarfs",
-            "Dumbo",
-            "Bambi"
-          ],
-          "reveal": "Jiminy Cricket sings it, and decades later it became the Disney anthem you hear before nearly every movie.",
           "dailyDouble": false
         },
         {

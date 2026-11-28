@@ -27,6 +27,40 @@
       "clues": [
         {
           "value": 200,
+          "clue": "Captain America Comics #1 famously shows Cap punching this dictator on the cover, months before the U.S. entered the war.",
+          "answer": "Adolf Hitler",
+          "accept": [
+            "adolf hitler",
+            "hitler"
+          ],
+          "choices": [
+            "Adolf Hitler",
+            "Benito Mussolini",
+            "Hideki Tojo",
+            "Joseph Stalin"
+          ],
+          "reveal": "[excited] A bold cover from March 1941.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "clue": "Captain America was created by Joe Simon and this legendary artist.",
+          "answer": "Jack Kirby",
+          "accept": [
+            "jack kirby",
+            "kirby"
+          ],
+          "choices": [
+            "Jack Kirby",
+            "Steve Ditko",
+            "Bill Everett",
+            "Carl Burgos"
+          ],
+          "reveal": "[excited] The King of comics.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "Marvel's publisher launched its first comics in 1939 under this company name.",
           "answer": "Timely Comics",
           "accept": [
@@ -44,7 +78,7 @@
           "dailyDouble": false
         },
         {
-          "value": 400,
+          "value": 800,
           "clue": "Marvel Comics #1 introduced the android Human Torch and this hot-tempered undersea prince.",
           "answer": "Namor the Sub-Mariner",
           "accept": [
@@ -60,40 +94,6 @@
             "Attuma"
           ],
           "reveal": "[chuckles] Ankle wings since 1939.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Captain America Comics #1 famously shows Cap punching this dictator on the cover, months before the U.S. entered the war.",
-          "answer": "Adolf Hitler",
-          "accept": [
-            "adolf hitler",
-            "hitler"
-          ],
-          "choices": [
-            "Adolf Hitler",
-            "Benito Mussolini",
-            "Hideki Tojo",
-            "Joseph Stalin"
-          ],
-          "reveal": "[excited] A bold cover from March 1941.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Captain America was created by Joe Simon and this legendary artist.",
-          "answer": "Jack Kirby",
-          "accept": [
-            "jack kirby",
-            "kirby"
-          ],
-          "choices": [
-            "Jack Kirby",
-            "Steve Ditko",
-            "Bill Everett",
-            "Carl Burgos"
-          ],
-          "reveal": "[excited] The King of comics.",
           "dailyDouble": false
         },
         {
@@ -128,6 +128,22 @@
       "clues": [
         {
           "value": 200,
+          "clue": "Doctor Strange made his debut in 1963 in this fittingly named anthology.",
+          "answer": "Strange Tales",
+          "accept": [
+            "strange tales"
+          ],
+          "choices": [
+            "Strange Tales",
+            "Tales of Suspense",
+            "Journey into Mystery",
+            "Tales to Astonish"
+          ],
+          "reveal": "[dramatically] Issue 110, by Lee and Ditko.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
           "clue": "The Incredible Hulk #1 smashed onto newsstands in this year.",
           "answer": "1962",
           "accept": [
@@ -143,7 +159,7 @@
           "dailyDouble": false
         },
         {
-          "value": 400,
+          "value": 600,
           "clue": "Iron Man debuted in 1963 in this anthology series.",
           "answer": "Tales of Suspense",
           "accept": [
@@ -159,7 +175,7 @@
           "dailyDouble": false
         },
         {
-          "value": 600,
+          "value": 800,
           "clue": "Hank Pym first shrank in the pages of this anthology series.",
           "answer": "Tales to Astonish",
           "accept": [
@@ -172,22 +188,6 @@
             "Amazing Adventures"
           ],
           "reveal": "[chuckles] Small hero, big title.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Doctor Strange made his debut in 1963 in this fittingly named anthology.",
-          "answer": "Strange Tales",
-          "accept": [
-            "strange tales"
-          ],
-          "choices": [
-            "Strange Tales",
-            "Tales of Suspense",
-            "Journey into Mystery",
-            "Tales to Astonish"
-          ],
-          "reveal": "[dramatically] Issue 110, by Lee and Ditko.",
           "dailyDouble": true
         },
         {
@@ -259,6 +259,24 @@
         },
         {
           "value": 600,
+          "clue": "Stan Lee was born with this name.",
+          "answer": "Stanley Lieber",
+          "accept": [
+            "stanley lieber",
+            "stanley martin lieber",
+            "lieber"
+          ],
+          "choices": [
+            "Stanley Lieber",
+            "Stanley Goodman",
+            "Stanley Lieberman",
+            "Stanley Kirby"
+          ],
+          "reveal": "[warmly] Stan Lee was a pen name that stuck.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "In this production style, artists drew from a plot outline and the writer added dialogue later.",
           "answer": "The Marvel Method",
           "accept": [
@@ -275,7 +293,7 @@
           "dailyDouble": false
         },
         {
-          "value": 800,
+          "value": 1000,
           "clue": "Marvel's official 1960s fan club had this alliterative name.",
           "answer": "Merry Marvel Marching Society",
           "accept": [
@@ -290,24 +308,6 @@
             "Friends of Ol' Marvel"
           ],
           "reveal": "[sings] Membership kit included a record.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
-          "clue": "Stan Lee was born with this name.",
-          "answer": "Stanley Lieber",
-          "accept": [
-            "stanley lieber",
-            "stanley martin lieber",
-            "lieber"
-          ],
-          "choices": [
-            "Stanley Lieber",
-            "Stanley Goodman",
-            "Stanley Lieberman",
-            "Stanley Kirby"
-          ],
-          "reveal": "[warmly] Stan Lee was a pen name that stuck.",
           "dailyDouble": false
         }
       ]

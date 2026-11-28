@@ -64,6 +64,25 @@
         },
         {
           "value": 600,
+          "clue": "In Hocus Pocus, Winifred poisoned her old flame Billy Butcherson and then sewed this shut so he couldn't spill her secrets.",
+          "answer": "His mouth",
+          "accept": [
+            "mouth",
+            "his mouth",
+            "lips",
+            "his lips"
+          ],
+          "choices": [
+            "His mouth",
+            "His eyes",
+            "His coffin",
+            "His pockets"
+          ],
+          "reveal": "[laughs] When Billy finally cuts the stitches, the first thing he does is cough up three hundred years of moths.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "In the 2005 Disney Channel movie Twitches, real-life twin Tia Mowry plays one twin witch. This sister plays the other.",
           "answer": "Tamera Mowry",
           "accept": [
@@ -81,7 +100,7 @@
           "dailyDouble": false
         },
         {
-          "value": 800,
+          "value": 1000,
           "clue": "In Halloweentown, Marnie learns she's a witch from her grandmother Aggie, played by this Singin' in the Rain legend.",
           "answer": "Debbie Reynolds",
           "accept": [
@@ -95,25 +114,6 @@
             "Betty White"
           ],
           "reveal": "She played Aggie Cromwell in four Halloweentown movies. [excited] Now that's a grandma with range.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
-          "clue": "In Hocus Pocus, Winifred poisoned her old flame Billy Butcherson and then sewed this shut so he couldn't spill her secrets.",
-          "answer": "His mouth",
-          "accept": [
-            "mouth",
-            "his mouth",
-            "lips",
-            "his lips"
-          ],
-          "choices": [
-            "His mouth",
-            "His eyes",
-            "His coffin",
-            "His pockets"
-          ],
-          "reveal": "[laughs] When Billy finally cuts the stitches, the first thing he does is cough up three hundred years of moths.",
           "dailyDouble": false
         }
       ]

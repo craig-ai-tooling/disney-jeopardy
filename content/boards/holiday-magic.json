@@ -27,24 +27,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Mickey's Christmas Carol, Mickey Mouse plays this kind-hearted, underpaid clerk",
-          "answer": "Bob Cratchit",
-          "accept": [
-            "bob cratchit",
-            "cratchit",
-            "bob"
-          ],
-          "choices": [
-            "Bob Cratchit",
-            "Ebenezer Scrooge",
-            "Jacob Marley",
-            "Fred"
-          ],
-          "reveal": "Scrooge even scolds him for using one extra lump of coal. [sighs] Brrr.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
           "clue": "Fittingly, this famously rich and stingy Disney duck plays Ebenezer Scrooge",
           "answer": "Scrooge McDuck",
           "accept": [
@@ -59,6 +41,24 @@
             "Daisy Duck"
           ],
           "reveal": "[laughs] Talk about typecasting! His name literally came from the original Dickens story.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "clue": "In Mickey's Christmas Carol, Mickey Mouse plays this kind-hearted, underpaid clerk",
+          "answer": "Bob Cratchit",
+          "accept": [
+            "bob cratchit",
+            "cratchit",
+            "bob"
+          ],
+          "choices": [
+            "Bob Cratchit",
+            "Ebenezer Scrooge",
+            "Jacob Marley",
+            "Fred"
+          ],
+          "reveal": "Scrooge even scolds him for using one extra lump of coal. [sighs] Brrr.",
           "dailyDouble": false
         },
         {
@@ -497,22 +497,6 @@
         },
         {
           "value": 800,
-          "clue": "In Toy Story 4, Bo Peep's three-headed sheep are named Billy, Goat and this",
-          "answer": "Gruff",
-          "accept": [
-            "gruff"
-          ],
-          "choices": [
-            "Gruff",
-            "Buck",
-            "Fluffy",
-            "Clover"
-          ],
-          "reveal": "Billy, Goat and Gruff, a sheep named after a goat fairy tale. [chuckles] Pixar loves a good pun as much as I do.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "In Toy Story 2, Al plans to sell the Woody's Roundup collection to a toy museum in this country",
           "answer": "Japan",
           "accept": [
@@ -525,6 +509,22 @@
             "Canada"
           ],
           "reveal": ", to the Konishi Toy Museum in Tokyo. Stinky Pete wanted to go so badly he'd rather live in a museum than a kid's room.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "In Toy Story 4, Bo Peep's three-headed sheep are named Billy, Goat and this",
+          "answer": "Gruff",
+          "accept": [
+            "gruff"
+          ],
+          "choices": [
+            "Gruff",
+            "Buck",
+            "Fluffy",
+            "Clover"
+          ],
+          "reveal": "Billy, Goat and Gruff, a sheep named after a goat fairy tale. [chuckles] Pixar loves a good pun as much as I do.",
           "dailyDouble": false
         }
       ]

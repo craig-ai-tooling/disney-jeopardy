@@ -168,22 +168,6 @@
         },
         {
           "value": 600,
-          "clue": "In Moana, Maui's lost magical fishhook ends up in this realm of monsters.",
-          "answer": "Lalotai",
-          "accept": [
-            "lalotai"
-          ],
-          "choices": [
-            "Lalotai",
-            "Motunui",
-            "Te Fiti",
-            "Pulotu"
-          ],
-          "reveal": "[gasps] A whole upside-down world of monsters. Not a great spot to drop your keys.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "In Coco, Miguel ends up in the Land of the Dead after taking this from Ernesto de la Cruz's tomb.",
           "answer": "His guitar",
           "accept": [
@@ -199,6 +183,22 @@
             "His sombrero"
           ],
           "reveal": "[chuckles] Turns out, borrowing from the dead is a big no-no.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "In Moana, Maui's lost magical fishhook ends up in this realm of monsters.",
+          "answer": "Lalotai",
+          "accept": [
+            "lalotai"
+          ],
+          "choices": [
+            "Lalotai",
+            "Motunui",
+            "Te Fiti",
+            "Pulotu"
+          ],
+          "reveal": "[gasps] A whole upside-down world of monsters. Not a great spot to drop your keys.",
           "dailyDouble": false
         },
         {
