@@ -18,9 +18,9 @@
   "categories": [
     {
       "id": "emoji-irl",
-      "title": "Emoji IRL",
+      "title": "Snapshot Safari",
       "kind": "parks",
-      "intro": "Our Parks category is real photos, plus an emoji hint! [chuckles] Name the park spot in the picture.",
+      "intro": "[chuckles] Time to put the phones down! This picture category is all real park photos, no emojis and no hints. Name the spot!",
       "format": "picture",
       "art": {
         "prompt": "A giant smartphone lying on a picnic blanket in a theme park, its screen glowing with bubbles of mountains, towers and boats, real rides blurred behind Original illustration, 16:9, rich saturated colors, cinematic lighting, no people, no characters, no text, no logos.",
@@ -29,7 +29,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🏔️🛷 This snowy mountain coaster opened at Disneyland in 1959. Name it.",
+          "clue": "Name this attraction.",
           "answer": "Matterhorn Bobsleds",
           "accept": [
             "matterhorn",
@@ -42,7 +42,7 @@
             "Space Mountain",
             "Big Thunder Mountain Railroad"
           ],
-          "reveal": "[excited] The correct answer is the Matterhorn Bobsleds! It was the first tubular steel roller coaster. [laughs] Watch out for Harold the Abominable Snowman!",
+          "reveal": "[laughs] Matterhorn Bobsleds: the first tubular steel coaster. Watch out for Harold the Abominable Snowman!",
           "media": {
             "type": "image",
             "file": "media/emoji-extravaganza--emoji-irl-200.jpg",
@@ -52,11 +52,12 @@
               "author": "JeroenZ85"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "🥐🗼🎨 This EPCOT World Showcase pavilion has its own mini Eiffel Tower. Name the country.",
+          "clue": "Name this World Showcase country.",
           "answer": "France",
           "accept": [
             "france",
@@ -68,7 +69,7 @@
             "Germany",
             "Canada"
           ],
-          "reveal": "The correct answer is France! [chuckles] The Eiffel Tower there is built with forced perspective. And the pastries? Ooh la la!",
+          "reveal": "[chuckles] France's Eiffel Tower is built with forced perspective. And the pastries? Ooh la la!",
           "media": {
             "type": "image",
             "file": "media/emoji-extravaganza--emoji-irl-400.jpg",
@@ -78,11 +79,12 @@
               "author": "ckramer from Laurel, MD, USA"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "🏯🎎🍣 This EPCOT pavilion is home to a five-story pagoda. Name the country.",
+          "clue": "Name this World Showcase country.",
           "answer": "Japan",
           "accept": [
             "japan",
@@ -94,7 +96,7 @@
             "Morocco",
             "Norway"
           ],
-          "reveal": "[excited] The correct answer is Japan! The pagoda is inspired by one at Horyuji temple in Nara. [laughs] And the Mitsukoshi store is a souvenir paradise.",
+          "reveal": "[excited] Japan's five-story pagoda is inspired by one at Horyuji temple in Nara.",
           "media": {
             "type": "image",
             "file": "media/emoji-extravaganza--emoji-irl-600.jpg",
@@ -104,11 +106,12 @@
               "author": "Benjamin D. Esham (bdesham)"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "🎡🎢🍬 This Disney California Adventure area, with its giant wheel and loop coaster, opened in 2018. Name it.",
+          "clue": "Name this Disney California Adventure land.",
           "answer": "Pixar Pier",
           "accept": [
             "pixar pier"
@@ -119,7 +122,7 @@
             "Buena Vista Street",
             "Avengers Campus"
           ],
-          "reveal": "The correct answer is Pixar Pier! [laughs] It replaced Paradise Pier, and the coaster became the Incredicoaster. Hold on to your baby Jack-Jack!",
+          "reveal": "[laughs] Pixar Pier replaced Paradise Pier in 2018. Hold on to your baby Jack-Jack!",
           "media": {
             "type": "image",
             "file": "media/emoji-extravaganza--emoji-irl-800.jpg",
@@ -129,11 +132,12 @@
               "author": "Benoît Prieur"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "🛶🌲🙋 Guests paddle these themselves on Disneyland's Rivers of America. Name the attraction.",
+          "clue": "Name this Disneyland attraction.",
           "answer": "Davy Crockett's Explorer Canoes",
           "accept": [
             "canoes",
@@ -148,7 +152,7 @@
             "Sailing Ship Columbia",
             "Tom Sawyer Island Rafts"
           ],
-          "reveal": "[excited] The correct answer is Davy Crockett's Explorer Canoes! The only Disneyland attraction where you're the engine. [laughs] Paddle, people, paddle!",
+          "reveal": "[laughs] On Davy Crockett's Explorer Canoes, you're the engine. Paddle, people, paddle!",
           "media": {
             "type": "image",
             "file": "media/emoji-extravaganza--emoji-irl-1000.jpg",
@@ -158,7 +162,8 @@
               "author": "Jonnyboyca."
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -186,7 +191,7 @@
             "Turbo",
             "Wreck-It Ralph"
           ],
-          "reveal": "[excited] The correct answer is Cars! Ka-chow! [laughs] Radiator Springs is waiting at Disney California Adventure.",
+          "reveal": "[excited] Ka-chow! Radiator Springs from Cars is waiting at Disney California Adventure.",
           "dailyDouble": false
         },
         {
@@ -203,7 +208,7 @@
             "Bolt",
             "Chicken Little"
           ],
-          "reveal": "The correct answer is Zootopia! [chuckles] Judy Hopps and Nick Wilde. And don't forget Flash, the fastest sloth at the DMV.",
+          "reveal": "[chuckles] Judy Hopps and Nick Wilde crack the case in Zootopia. And don't forget Flash, the fastest sloth at the DMV.",
           "dailyDouble": false
         },
         {
@@ -219,7 +224,7 @@
             "Wish",
             "Elemental"
           ],
-          "reveal": "[excited] The correct answer is Encanto! Mirabel, Casita and that magic candle. [whispers] We don't talk about Bruno.",
+          "reveal": "[whispers] Mirabel, Casita and that magic candle in Encanto. We don't talk about Bruno.",
           "dailyDouble": false
         },
         {
@@ -236,7 +241,7 @@
             "Bolt",
             "Strange World"
           ],
-          "reveal": "The correct answer is Big Hero 6! [laughs] Baymax is your personal healthcare companion. Fist bump: ba-la-la-la-la!",
+          "reveal": "[laughs] Baymax is your personal healthcare companion. Fist bump: ba-la-la-la-la!",
           "dailyDouble": false
         },
         {
@@ -254,7 +259,7 @@
             "Strange World",
             "The Little Mermaid"
           ],
-          "reveal": "[excited] The correct answer is Atlantis: The Lost Empire! Milo Thatch reads the Shepherd's Journal, and Mike Mignola helped design the look. [chuckles] Nerd points!",
+          "reveal": "[chuckles] Milo Thatch reads the Shepherd's Journal, and Mike Mignola helped design the look of Atlantis. Nerd points!",
           "dailyDouble": true
         }
       ]
@@ -285,7 +290,7 @@
             "What Else Can I Do?",
             "The Family Madrigal"
           ],
-          "reveal": "[excited] The correct answer is We Don't Talk About Bruno! It hit number one on the Billboard Hot 100. [laughs] So now we do talk about Bruno. A lot.",
+          "reveal": "[laughs] We Don't Talk About Bruno hit number one on the Billboard Hot 100. So now we talk about Bruno. A lot.",
           "dailyDouble": false
         },
         {
@@ -301,7 +306,7 @@
             "Kiss the Girl",
             "Poor Unfortunate Souls"
           ],
-          "reveal": "The correct answer is Under the Sea! [chuckles] Sebastian's big number won the Oscar for Best Original Song.",
+          "reveal": "[chuckles] Sebastian's big number Under the Sea won the Oscar for Best Original Song.",
           "dailyDouble": false
         },
         {
@@ -317,7 +322,7 @@
             "I Just Can't Wait to Be King",
             "Be Prepared"
           ],
-          "reveal": "[laughs] The correct answer is Hakuna Matata! It means no worries for the rest of your days. [chuckles] Pumbaa's flatulence is part of the lyrics.",
+          "reveal": "[laughs] Hakuna Matata: no worries for the rest of your days. Pumbaa's flatulence is part of the lyrics.",
           "dailyDouble": false
         },
         {
@@ -335,7 +340,7 @@
             "I Will Go Sailing No More",
             "When She Loved Me"
           ],
-          "reveal": "The correct answer is You've Got a Friend in Me! [excited] Randy Newman sings it himself. Woody approved.",
+          "reveal": "[excited] Randy Newman sings You've Got a Friend in Me himself. Woody approved.",
           "dailyDouble": false
         },
         {
@@ -355,7 +360,7 @@
             "Trust in Me",
             "That's What Friends Are For"
           ],
-          "reveal": "[excited] The correct answer is I Wan'na Be Like You! Louis Prima voiced King Louie. [laughs] The Sherman Brothers wrote it.",
+          "reveal": "[laughs] Louis Prima voiced King Louie, and the Sherman Brothers wrote I Wan'na Be Like You.",
           "dailyDouble": false
         }
       ]
@@ -385,7 +390,7 @@
             "Kilimanjaro Safaris",
             "Tom Sawyer Island"
           ],
-          "reveal": "[laughs] The correct answer is the Jungle Cruise! [chuckles] The backside of water. The skippers never get tired of that one, and neither do I.",
+          "reveal": "[chuckles] The backside of water! Jungle Cruise skippers never get tired of that one, and neither do I.",
           "dailyDouble": false
         },
         {
@@ -405,7 +410,7 @@
             "Mission: SPACE",
             "Living with the Land"
           ],
-          "reveal": "The correct answer is Soarin'! [excited] The smells are pumped into the theater. [laughs] Your nose gets a ride too.",
+          "reveal": "[laughs] On Soarin', the smells are pumped into the theater. Your nose gets a ride too.",
           "dailyDouble": false
         },
         {
@@ -421,7 +426,7 @@
             "Tomorrowland Speedway",
             "Radiator Springs Racers"
           ],
-          "reveal": "[excited] The correct answer is Test Track! [laughs] It's one of the fastest Disney rides in Florida. Hold on to your fender.",
+          "reveal": "[excited] Test Track is one of the fastest Disney rides in Florida. Hold on to your fender.",
           "dailyDouble": false
         },
         {
@@ -439,7 +444,7 @@
             "Gorilla Falls Exploration Trail",
             "Jungle Cruise"
           ],
-          "reveal": "The correct answer is Kilimanjaro Safaris! [chuckles] Real giraffes, real elephants, and a driver who knows every bump in the road.",
+          "reveal": "[chuckles] Kilimanjaro Safaris: real giraffes, real elephants, and a driver who knows every bump in the road.",
           "dailyDouble": false
         },
         {
@@ -457,7 +462,7 @@
             "Maelstrom",
             "Frozen Ever After"
           ],
-          "reveal": "[excited] The correct answer is the Gran Fiesta Tour starring the Three Caballeros! It replaced El Río del Tiempo in 2007. [laughs] Donald gets lost, again.",
+          "reveal": "[laughs] The Gran Fiesta Tour replaced El Rio del Tiempo in 2007. Donald gets lost, again.",
           "dailyDouble": false
         }
       ]
@@ -488,7 +493,7 @@
             "Goofy",
             "Donald"
           ],
-          "reveal": "[excited] The correct answer is a Hidden Mickey! [laughs] Once you start spotting them, you can't stop. Every plate, every gear, every bubble.",
+          "reveal": "[laughs] Once you start spotting Hidden Mickeys, you can't stop. Every plate, every gear, every bubble.",
           "dailyDouble": false
         },
         {
@@ -505,7 +510,7 @@
             "Tinker Bell",
             "Oswald"
           ],
-          "reveal": "The correct answer is Mickey Mouse! [sighs] Walt and Mickey looking down Main Street. Gets me every time.",
+          "reveal": "[sighs] Walt and Mickey Mouse looking down Main Street. Gets me every time.",
           "dailyDouble": false
         },
         {
@@ -523,7 +528,7 @@
             "A pencil",
             "A train"
           ],
-          "reveal": "[excited] The correct answer is a mouse! [chuckles] Walt said that in 1954, the year before Disneyland opened.",
+          "reveal": "[chuckles] It was all started by a mouse. Walt said that in 1954, the year before Disneyland opened.",
           "dailyDouble": false
         },
         {
@@ -543,7 +548,7 @@
             "Grauman's Chinese Theatre",
             "The Hollywood Tower Hotel"
           ],
-          "reveal": "The correct answer is the Sorcerer's Hat! [laughs] Now the Chinese Theatre has its view back. Some fans miss the hat, though.",
+          "reveal": "[laughs] Now the Chinese Theatre has its view back. Some fans still miss the Sorcerer's Hat, though.",
           "dailyDouble": false
         },
         {
@@ -560,7 +565,7 @@
             "John Hench",
             "Rolly Crump"
           ],
-          "reveal": "[excited] The correct answer is Blaine Gibson! He also sculpted many of the presidents in the Hall of Presidents. [chuckles] True nerd points!",
+          "reveal": "[excited] Blaine Gibson also sculpted many of the presidents in the Hall of Presidents. True nerd points!",
           "dailyDouble": false
         }
       ]
