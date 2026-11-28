@@ -200,20 +200,20 @@
         },
         {
           "value": 1000,
-          "clue": "In 1996, Disney finished buying Capital Cities, the parent company of this TV network.",
-          "answer": "ABC",
+          "clue": "In 2004, Disney bought this famous puppet troupe and its characters from the Jim Henson Company.",
+          "answer": "The Muppets",
           "accept": [
-            "abc",
-            "american broadcasting company",
-            "capital cities/abc"
+            "the muppets",
+            "muppets",
+            "the muppet show"
           ],
           "choices": [
-            "ABC",
-            "CBS",
-            "NBC",
-            "Fox"
+            "The Muppets",
+            "Sesame Street",
+            "Fraggle Rock",
+            "The Dark Crystal"
           ],
-          "reveal": "[gasps] 21st Century Fox cost about 71 billion dollars. That's a LOT of churros, and a lot of Simpsons.",
+          "reveal": "[laughs] It's time to play the music! Sesame Street stayed with Sesame Workshop, so no Big Bird for the Mouse.",
           "dailyDouble": true
         }
       ]
