@@ -79,18 +79,18 @@
         },
         {
           "value": 800,
-          "clue": "Coco won the Oscar for Best Original Song for this tender tune.",
-          "answer": "Remember Me",
+          "clue": "Miguel, Coco's music-loving hero, is voiced by this young actor.",
+          "answer": "Anthony Gonzalez",
           "accept": [
-            "remember me"
+            "anthony gonzalez"
           ],
           "choices": [
-            "Remember Me",
-            "Un Poco Loco",
-            "The World Es Mi Familia",
-            "Proud Corazón"
+            "Anthony Gonzalez",
+            "Gael García Bernal",
+            "Benjamin Bratt",
+            "Edward James Olmos"
           ],
-          "reveal": "[whispers] Remember Me. Grab the tissues. I said TISSUES. Plural.",
+          "reveal": "[cheering] Anthony Gonzalez! He was about twelve and already sang better than all of us.",
           "dailyDouble": false
         },
         {
@@ -187,21 +187,18 @@
         },
         {
           "value": 800,
-          "clue": "These songwriting brothers wrote the ride's famous song.",
-          "answer": "The Sherman Brothers",
+          "clue": "This Disney Legend, wife of animator Marc Davis, designed the costumes for the ride's hundreds of dolls.",
+          "answer": "Alice Davis",
           "accept": [
-            "sherman brothers",
-            "the sherman brothers",
-            "richard and robert sherman",
-            "shermans"
+            "alice davis"
           ],
           "choices": [
-            "The Sherman Brothers",
-            "The Gershwin Brothers",
-            "The Everly Brothers",
-            "The Jonas Brothers"
+            "Alice Davis",
+            "Mary Blair",
+            "Harriet Burns",
+            "Retta Scott"
           ],
-          "reveal": "[laughs] The Sherman Brothers wrote it as a round you could sing in any language. Mission accomplished.",
+          "reveal": "[impressed] Alice Davis! Hundreds of tiny outfits, every one hand-designed.",
           "dailyDouble": false
         },
         {
@@ -274,7 +271,7 @@
             "Spain",
             "France"
           ],
-          "reveal": "[laughs] Luca's seaside summer in Italy. Silenzio, Bruno!",
+          "reveal": "[laughs] Italy! Luca's seaside summer of gelato and Vespa dreams.",
           "media": {
             "type": "image",
             "file": "media/small-world--zoom-around-the-world-400.jpg",
@@ -526,21 +523,19 @@
         },
         {
           "value": 800,
-          "clue": "Mulan's grandmother gives her this lucky cricket for good fortune.",
-          "answer": "Cri-Kee",
+          "clue": "In Luca, Alberto teaches Luca to silence his fears by shouting Silenzio this name.",
+          "answer": "Bruno",
           "accept": [
-            "cri-kee",
-            "crikee",
-            "cri kee",
-            "cricket"
+            "bruno",
+            "silenzio bruno"
           ],
           "choices": [
-            "Cri-Kee",
-            "Jiminy",
-            "Chirpy",
-            "Kiki"
+            "Bruno",
+            "Bravo",
+            "Basta",
+            "Bella"
           ],
-          "reveal": "[chuckles] Cri-Kee: lucky? Debatable. Cute? Absolutely.",
+          "reveal": "[shouts] Silenzio, Bruno! Works on fear and on noisy neighbors.",
           "dailyDouble": false
         },
         {

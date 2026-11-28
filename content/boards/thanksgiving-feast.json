@@ -183,21 +183,18 @@
         },
         {
           "value": 800,
-          "clue": "During 'Be Our Guest', Lumiere urges Belle to try this mystery dish, adding 'it's delicious, don't believe me, ask the dishes'",
-          "answer": "The grey stuff",
+          "clue": "Tony and Joe serenade Lady and the Tramp over spaghetti with this song.",
+          "answer": "Bella Notte",
           "accept": [
-            "the grey stuff",
-            "grey stuff",
-            "gray stuff",
-            "the gray stuff"
+            "bella notte"
           ],
           "choices": [
-            "The grey stuff",
-            "The cheese souffle",
-            "The pudding",
-            "The pate"
+            "Bella Notte",
+            "He's a Tramp",
+            "La La Lu",
+            "What Is a Baby"
           ],
-          "reveal": "[laughs] The grey stuff: Be Our Guest serves a sweet version. Better than it sounds.",
+          "reveal": "[sings] Bella Notte! Oh, this is the night. Pass the meatballs.",
           "dailyDouble": false
         },
         {

@@ -195,19 +195,21 @@
         },
         {
           "value": 1000,
-          "clue": "A single tomato tree grown at EPCOT's Land pavilion set a Guinness record by producing more than 32,000 of these in one year.",
-          "answer": "Tomatoes",
+          "clue": "The Flower & Garden Festival's scavenger hunt, Spike's Pollen-Nation Exploration, stars this kind of cartoon insect who pestered Donald Duck.",
+          "answer": "A bee",
           "accept": [
-            "tomatoes",
-            "tomato"
+            "bee",
+            "a bee",
+            "honeybee",
+            "spike the bee"
           ],
           "choices": [
-            "Tomatoes",
-            "Pumpkins",
-            "Peppers",
-            "Strawberries"
+            "A bee",
+            "A wasp",
+            "A ladybug",
+            "A grasshopper"
           ],
-          "reveal": "[laughs] 32,194 tomatoes from one tree. That's a lot of salsa.",
+          "reveal": "[buzzing] A bee! Spike has been stinging Donald since the 1940s.",
           "dailyDouble": false
         }
       ]
@@ -505,20 +507,19 @@
         },
         {
           "value": 800,
-          "clue": "In Fantasia, Mickey enchants a broom to carry water in this segment.",
-          "answer": "The Sorcerer's Apprentice",
+          "clue": "The Sorcerer's Apprentice in Fantasia is set to a symphonic poem by this French composer.",
+          "answer": "Paul Dukas",
           "accept": [
-            "the sorcerer's apprentice",
-            "sorcerers apprentice",
-            "sorcerer's apprentice"
+            "paul dukas",
+            "dukas"
           ],
           "choices": [
-            "The Sorcerer's Apprentice",
-            "Night on Bald Mountain",
-            "The Nutcracker Suite",
-            "The Pastoral Symphony"
+            "Paul Dukas",
+            "Camille Saint-Saëns",
+            "Claude Debussy",
+            "Maurice Ravel"
           ],
-          "reveal": "[gasps] The Sorcerer's Apprentice: bucket after bucket after bucket.",
+          "reveal": "[conducts] Paul Dukas! He wrote it in 1897, decades before Mickey grabbed the hat.",
           "dailyDouble": false
         },
         {
