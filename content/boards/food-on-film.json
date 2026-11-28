@@ -40,7 +40,7 @@
             "Fish people",
             "Dragons"
           ],
-          "reveal": "The correct answer is sea monsters! [gasps] Get wet and the scales pop right out. Not ideal on a rainy day.",
+          "reveal": "[gasps] Get wet and the scales pop right out. Not ideal on a rainy day.",
           "dailyDouble": false
         },
         {
@@ -57,7 +57,7 @@
             "A Fiat",
             "A Ducati"
           ],
-          "reveal": "The correct answer is a Vespa! [laughs] Piacere, Girolamo Trombetta! They just want to ride off and see the world.",
+          "reveal": "[laughs] Piacere, Girolamo Trombetta! They just want a Vespa to ride off and see the world.",
           "dailyDouble": false
         },
         {
@@ -75,24 +75,23 @@
             "Gelato",
             "Fish"
           ],
-          "reveal": "The correct answer is pasta! [chuckles] A triathlon where one event is eating. Sign me up immediately.",
+          "reveal": "[chuckles] A triathlon where one event is eating pasta. Sign me up immediately.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "The smug local bully who has won the Portorosso Cup five years in a row is named this.",
-          "answer": "Ercole Visconti",
+          "clue": "Portorosso bully Ercole Visconti never goes anywhere without his two henchmen, Ciccio and this boy.",
+          "answer": "Guido",
           "accept": [
-            "ercole",
-            "ercole visconti"
+            "guido"
           ],
           "choices": [
-            "Ercole Visconti",
+            "Guido",
+            "Giacomo",
             "Massimo",
-            "Ciccio",
-            "Guido"
+            "Lorenzo"
           ],
-          "reveal": "The correct answer is Ercole Visconti! [sighs] Ercole and his Vespa. Nobody likes him, and he likes himself enough for everybody.",
+          "reveal": "[sighs] Guido and Ciccio: two henchmen, zero independent thoughts. Ercole likes himself enough for all three.",
           "dailyDouble": false
         },
         {
@@ -112,7 +111,7 @@
             "Lasagna",
             "Penne arrabbiata"
           ],
-          "reveal": "[excited] The correct answer is trenette al pesto! A flat ribbon pasta with basil pesto, a specialty of the Italian Riviera, where Luca is set. Delizioso!",
+          "reveal": "[excited] Trenette al pesto is a flat ribbon pasta with basil, a specialty of the Italian Riviera. Delizioso!",
           "dailyDouble": false
         }
       ]
@@ -142,7 +141,7 @@
             "Maple syrup",
             "Peanut butter"
           ],
-          "reveal": "The correct answer is honey! [chuckles] Or as Pooh spells it, H-U-N-N-Y. Oh bother.",
+          "reveal": "[chuckles] Or as Pooh spells it, H-U-N-N-Y. Oh bother.",
           "dailyDouble": false
         },
         {
@@ -160,7 +159,7 @@
             "Grilled cheese",
             "Ham"
           ],
-          "reveal": "The correct answer is peanut butter! [laughs] Pudge controls the weather, so you have to keep him happy. That's just science.",
+          "reveal": "[laughs] Pudge controls the weather, so you have to keep him happy. That's just science.",
           "dailyDouble": false
         },
         {
@@ -176,7 +175,7 @@
             "Anchovies",
             "Spinach"
           ],
-          "reveal": "The correct answer is broccoli! [laughs] Congratulations, San Francisco, you ruined pizza. Anger said it best.",
+          "reveal": "[laughs] Congratulations, San Francisco, you ruined pizza. Anger said it best.",
           "dailyDouble": false
         },
         {
@@ -193,7 +192,7 @@
             "Tomato soup",
             "Potato soup"
           ],
-          "reveal": "[excited] The correct answer is hazelnut soup! [whispers] Mother Gothel's way of saying I love you. Totally not a manipulation tactic.",
+          "reveal": "[whispers] Hazelnut soup is Mother Gothel's way of saying I love you. Totally not a manipulation tactic.",
           "dailyDouble": true
         },
         {
@@ -210,7 +209,7 @@
             "Cherry",
             "Blueberry"
           ],
-          "reveal": "The correct answer is gooseberry pie! [chuckles] Grumpy pretends not to care, but you know he wanted a slice.",
+          "reveal": "[chuckles] Grumpy pretends not to care about the gooseberry pie, but you know he wanted a slice.",
           "dailyDouble": false
         }
       ]
@@ -228,7 +227,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the movie that made this dish famous.",
+          "clue": "Name this film from one frame.",
           "answer": "Ratatouille",
           "accept": [
             "ratatouille"
@@ -239,17 +238,22 @@
             "Chef",
             "The Princess and the Frog"
           ],
-          "reveal": "The correct answer is Ratatouille! A peasant dish that made the toughest food critic in Paris remember his mom's cooking. [sighs] Beautiful.",
+          "reveal": "[sighs] Ratatouille: a peasant dish that made the toughest critic in Paris remember his mom's cooking. Beautiful.",
           "media": {
             "type": "image",
-            "prompt": "Original painterly digital illustration, 4:3, no people, no characters, no logos, no text or lettering. An elegant white plate with a spiral of thinly sliced zucchini, eggplant, tomato and yellow squash arranged in a neat fan over red pepper sauce, a sprig of herb on top, in a candlelit Paris bistro.",
-            "file": "media/food-on-film--name-that-movie-meal-200.jpg"
+            "file": "media/food-on-film--name-that-movie-meal-200.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Cameo_dug_rata2E.JPG",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Name the movie where these powdered treats are a dream come true.",
+          "clue": "Name this film from one frame.",
           "answer": "The Princess and the Frog",
           "accept": [
             "the princess and the frog",
@@ -261,7 +265,7 @@
             "Coco",
             "Encanto"
           ],
-          "reveal": "The correct answer is The Princess and the Frog! Tiana's beignets are so good Charlotte orders them by the dozen. [laughs] Okay, by the hundred.",
+          "reveal": "[laughs] Tiana's beignets are so good Charlotte orders them by the dozen. Okay, by the hundred.",
           "media": {
             "type": "image",
             "file": "media/food-on-film--name-that-movie-meal-400.jpg",
@@ -271,7 +275,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
@@ -286,7 +291,7 @@
             "Moana",
             "Wish"
           ],
-          "reveal": "The correct answer is Encanto! Julieta's arepas con queso heal anything. [chuckles] Bruno's gift would be more useful if it came with arepas.",
+          "reveal": "[chuckles] Julieta's arepas heal anything. Bruno's gift would be more useful if it came with arepas.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, 4:3, no people, no characters, no logos, no text or lettering. A plate of golden grilled corn cakes stuffed with melting white cheese on a colourful tiled kitchen counter, a small bandage beside the plate, yellow butterflies floating in the sunlight.",
@@ -307,7 +312,7 @@
             "Raya and the Last Dragon",
             "Turning Red"
           ],
-          "reveal": "The correct answer is Mulan! Mushu makes her porridge with egg eyes and a bacon smile. [laughs] Then the porridge looks back at her.",
+          "reveal": "[laughs] Mushu makes her porridge with egg eyes and a bacon smile. Then the porridge looks back at her.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, 4:3, no people, no characters, no logos, no text or lettering. A wooden bowl of rice porridge with two fried eggs for eyes and a strip of bacon for a smiling mouth, on a table in a traditional Chinese farmhouse at dawn, a rooster outside the window.",
@@ -317,7 +322,7 @@
         },
         {
           "value": 1000,
-          "clue": "Name the movie where this drink's bottle cap becomes a badge of friendship.",
+          "clue": "This pair bonds over a grape soda badge. Name the film.",
           "answer": "Up",
           "accept": [
             "up"
@@ -328,13 +333,18 @@
             "Inside Out",
             "WALL-E"
           ],
-          "reveal": "[excited] The correct answer is Up! Little Ellie gives Carl a grape soda cap and makes him a member of her club. [sighs] Now I need a moment.",
+          "reveal": "[sighs] Little Ellie makes Carl a member of her club with a bottle cap. Now I need a moment.",
           "media": {
             "type": "image",
-            "prompt": "Original painterly digital illustration, 4:3, no people, no characters, no logos, no text or lettering. A purple grape soda bottle cap pinned like a badge onto a knitted sweater vest, next to an empty glass jar and a tiny wooden toy blimp, warm attic light.",
-            "file": "media/food-on-film--name-that-movie-meal-1000.jpg"
+            "file": "media/food-on-film--name-that-movie-meal-1000.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:EllieCarl-kids.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -363,7 +373,7 @@
             "Blue Bayou",
             "Tiana's Kitchen"
           ],
-          "reveal": "The correct answer is Tiana's Palace! [excited] Beignets AND gumbo. Tiana finally got her restaurant... and so did we.",
+          "reveal": "[excited] Beignets AND gumbo. Tiana finally got her restaurant, and so did we.",
           "dailyDouble": false
         },
         {
@@ -379,7 +389,7 @@
             "Dune",
             "The Abyss"
           ],
-          "reveal": "The correct answer is Avatar! [laughs] Pandora: The World of Avatar opened in 2017. The food is not blue. I checked.",
+          "reveal": "[laughs] Pandora opened in 2017. The food is not blue. I checked.",
           "dailyDouble": false
         },
         {
@@ -396,7 +406,7 @@
             "Purple",
             "Pink"
           ],
-          "reveal": "The correct answer is blue milk! [chuckles] Green milk is also on the menu, which comes from a sea cow. Bon appétit, galaxy.",
+          "reveal": "[chuckles] Green milk is also on the menu, and it comes from a sea cow. Bon appétit, galaxy.",
           "dailyDouble": false
         },
         {
@@ -415,7 +425,7 @@
             "Hulk",
             "Doctor Strange"
           ],
-          "reveal": "The correct answer is Ant-Man! [laughs] Giant pretzels, tiny burgers. Pym particles are great for portion control.",
+          "reveal": "[laughs] Giant pretzels, tiny burgers. Pym particles are great for portion control.",
           "dailyDouble": false
         },
         {
@@ -434,7 +444,7 @@
             "Les Chefs de France",
             "Le Cellier"
           ],
-          "reveal": "[excited] The correct answer is Bistrot Chez Rémy! Giant plates, giant forks, and you're the size of a rat. [chuckles] Ego would approve.",
+          "reveal": "[chuckles] Giant plates, giant forks, and you're the size of a rat. Ego would approve.",
           "dailyDouble": false
         }
       ]
@@ -465,7 +475,7 @@
             "Cheese",
             "Ice"
           ],
-          "reveal": "The correct answer is candy! [laughs] The cops are donuts and the race track is frosting. My dentist hates this game.",
+          "reveal": "[laughs] The cops are donuts and the race track is frosting. My dentist hates this game.",
           "dailyDouble": false
         },
         {
@@ -481,7 +491,7 @@
             "Try Me",
             "Bite Me"
           ],
-          "reveal": "The correct answer is Eat Me! Drink Me shrinks her, Eat Me makes her grow. [chuckles] Wonderland portion sizes are wild.",
+          "reveal": "[chuckles] Drink Me shrinks her, Eat Me makes her grow. Wonderland portion sizes are wild.",
           "dailyDouble": false
         },
         {
@@ -500,7 +510,7 @@
             "Milk à la Madame",
             "Soufflé Edgar"
           ],
-          "reveal": "The correct answer is crème de la crème à la Edgar! [gasps] Rule number one: never trust a butler who names dessert after himself.",
+          "reveal": "[gasps] Rule number one: never trust a butler who names dessert after himself.",
           "dailyDouble": false
         },
         {
@@ -516,7 +526,7 @@
             "Neverland",
             "Candy Island"
           ],
-          "reveal": "The correct answer is Pleasure Island! [whispers] And then the donkeys get shipped off. Kids' movie, everybody.",
+          "reveal": "[whispers] And then the donkeys get shipped off. Kids' movie, everybody.",
           "dailyDouble": false
         },
         {
@@ -537,7 +547,7 @@
             "Pop rocks and soda",
             "Lava cake and cream"
           ],
-          "reveal": "[excited] The correct answer is Diet Cola and Mentos! Diet Cola Mountain, where Ralph saves the day with a very big fizz. [laughs] Do not try this at home.",
+          "reveal": "[laughs] Ralph saves the day with a very big fizz. Do not try this at home.",
           "dailyDouble": false
         }
       ]
