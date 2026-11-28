@@ -245,19 +245,25 @@
         },
         {
           "value": 1000,
-          "clue": "When IllumiNations: Reflections of Earth closed in 2019, this short-lived fireworks show filled in until Harmonious arrived.",
-          "answer": "Epcot Forever",
+          "clue": "The soaring score of EPCOT's IllumiNations: Reflections of Earth, which ran nightly from 1999 to 2019, was composed by this man.",
+          "answer": "Gavin Greenaway",
           "accept": [
-            "epcot forever"
+            "gavin greenaway",
+            "greenaway"
           ],
           "choices": [
-            "Epcot Forever",
-            "Luminous: The Symphony of Us",
-            "Wondrous Journeys",
-            "Wishes"
+            "Gavin Greenaway",
+            "Don Dorsey",
+            "Bruce Broughton",
+            "Mark Hammond"
           ],
-          "reveal": "[chuckles] Epcot Forever: the placeholder show with kites, Figment, and the world's longest pause before a finale.",
-          "dailyDouble": false
+          "reveal": "[sighs] Gavin Greenaway's score plus a giant glowing Earth. Twenty years of happy tears on the World Showcase Lagoon.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "prompt": "Original illustration, 16:9, vivid colors, theme-park concept-art style, no text, no logos, no characters, no people: a giant glowing globe floating on a dark lagoon ringed by flaming torches and fireworks, world-pavilion skyline around it",
+            "file": "media/parades-and-fireworks--light-up-the-sky-1000.jpg"
+          }
         }
       ]
     },
