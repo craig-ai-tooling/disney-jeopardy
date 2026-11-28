@@ -33,8 +33,11 @@ cat.clues = olds.map((old, i) => {
 });
 cat.clues.forEach((c, i) => { if ('dailyDouble' in c || i === ddSlot) c.dailyDouble = i === ddSlot; });
 
-// Two-phase rename so swapped files don't overwrite each other.
 const abs = (f) => path.join(root, 'content', f);
+const sources = new Set(moves.map(([from]) => from));
+const clobber = moves.filter(([from, to]) => fs.existsSync(abs(from)) && fs.existsSync(abs(to)) && !sources.has(to));
+if (clobber.length) { console.error(`refusing to overwrite media not referenced by this category: ${clobber.map(([, to]) => to).join(', ')}`); process.exit(1); }
+// Two-phase rename so swapped files don't overwrite each other.
 const staged = moves.filter(([from]) => fs.existsSync(abs(from))).map(([from, to]) => { const tmp = `${abs(from)}.reorder-tmp`; fs.renameSync(abs(from), tmp); return [tmp, abs(to)]; });
 for (const [tmp, to] of staged) fs.renameSync(tmp, to);
 fs.writeFileSync(file, `${JSON.stringify(board, null, 2)}\n`);
