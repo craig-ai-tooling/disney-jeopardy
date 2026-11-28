@@ -223,19 +223,20 @@
         },
         {
           "value": 800,
-          "clue": "Every Disney ship has a godmother. The Disney Fantasy's is this practically perfect nanny.",
-          "answer": "Mary Poppins",
+          "clue": "Most Disney ships have a celebrity godmother, but the Disney Wonder's is this tiny pixie-dust-sprinkling fairy.",
+          "answer": "Tinker Bell",
           "accept": [
-            "mary poppins",
-            "poppins"
+            "tinker bell",
+            "tinkerbell",
+            "tink"
           ],
           "choices": [
-            "Mary Poppins",
             "Tinker Bell",
+            "Mary Poppins",
             "The Fairy Godmother",
-            "Jennifer Hudson"
+            "Minnie Mouse"
           ],
-          "reveal": "[cheerful] A spoonful of sugar helps the champagne bottle go down. Tinker Bell got the Wonder.",
+          "reveal": "[cheerful] Tinker Bell christened the Wonder with a sprinkle of pixie dust. Mariah Carey got the Fantasy.",
           "dailyDouble": false,
           "media": {
             "type": "image",
