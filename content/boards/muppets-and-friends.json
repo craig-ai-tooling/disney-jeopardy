@@ -78,19 +78,21 @@
         },
         {
           "value": 800,
-          "clue": "In The Muppet Christmas Carol, Gonzo narrates the story playing this famous author.",
-          "answer": "Charles Dickens",
+          "clue": "In The Muppet Christmas Carol, Statler and Waldorf play these chained-up former business partners of Scrooge.",
+          "answer": "The Marley Brothers",
           "accept": [
-            "charles dickens",
-            "dickens"
+            "marley brothers",
+            "the marley brothers",
+            "jacob and robert marley",
+            "the marleys"
           ],
           "choices": [
-            "Charles Dickens",
-            "Mark Twain",
-            "Robert Louis Stevenson",
-            "Hans Christian Andersen"
+            "The Marley Brothers",
+            "The Fozziwig Brothers",
+            "The Cratchit Brothers",
+            "The Ghosts of Christmas Past"
           ],
-          "reveal": "With Rizzo the Rat as his sidekick. [chuckles] Light the lamp, not the rat!",
+          "reveal": "[laughs] Jacob and Robert Marley, doomed to wear chains forever... and still heckling. Some things never change.",
           "dailyDouble": false
         },
         {
@@ -591,19 +593,19 @@
         },
         {
           "value": 1000,
-          "clue": "The Walt Disney Company bought the Muppets in this year.",
-          "answer": "2004",
+          "clue": "Since 2017, this longtime Muppet performer, once Big Bird's understudy, has been the voice of Kermit.",
+          "answer": "Matt Vogel",
           "accept": [
-            "2004",
-            "two thousand four"
+            "matt vogel",
+            "vogel"
           ],
           "choices": [
-            "2004",
-            "1990",
-            "2009",
-            "2012"
+            "Matt Vogel",
+            "Eric Jacobson",
+            "Dave Goelz",
+            "Bill Barretta"
           ],
-          "reveal": "Talks actually started with Jim Henson himself back in 1989.",
+          "reveal": "[excited] Matt Vogel went from Big Bird's understudy to the frog himself. Talk about a promotion! Hi-ho!",
           "dailyDouble": false
         }
       ]

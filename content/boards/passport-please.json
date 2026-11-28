@@ -27,7 +27,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Miguel's loyal, goofy street dog, a hairless Xoloitzcuintli, has this name.",
+          "clue": "Name this Xolo street dog",
           "answer": "Dante",
           "accept": [
             "dante"
@@ -38,8 +38,18 @@
             "Bruno",
             "Pascal"
           ],
-          "reveal": "The correct answer is Dante! [chuckles] Named after the poet who wrote about a journey through the afterlife. Pepita is the giant winged alebrije cat.",
-          "dailyDouble": false
+          "reveal": "[chuckles] Named after the poet who wrote about a journey through the afterlife. Pepita is the giant winged alebrije cat.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/passport-please--remember-me-200.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Coco_Dante3.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -57,7 +67,7 @@
             "Las Posadas",
             "Mexican Independence Day"
           ],
-          "reveal": "The correct answer is... Día de los Muertos, the Day of the Dead! Marigold petals form a bridge so spirits can visit their families.",
+          "reveal": "[excited] Marigold petals form a glowing bridge so spirits can visit their families. Prettiest bridge in Pixar history.",
           "dailyDouble": false
         },
         {
@@ -78,25 +88,24 @@
             "Weaving",
             "Pottery"
           ],
-          "reveal": "The correct answer is shoemaking! [laughs] Imelda swung a shoe like a weapon. Never cross a Rivera woman holding a shoe.",
+          "reveal": "[laughs] Imelda swung a shoe like a weapon. Never cross a Rivera woman holding a shoe.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Miguel believes this famous singer and movie star is his great-great-grandfather.",
-          "answer": "Ernesto de la Cruz",
+          "clue": "Ernesto de la Cruz is voiced by this actor, best known as Detective Rey Curtis on Law & Order.",
+          "answer": "Benjamin Bratt",
           "accept": [
-            "ernesto de la cruz",
-            "de la cruz",
-            "ernesto"
+            "benjamin bratt",
+            "bratt"
           ],
           "choices": [
-            "Ernesto de la Cruz",
-            "Héctor",
-            "Chicharrón",
-            "Papá Julio"
+            "Benjamin Bratt",
+            "Gael García Bernal",
+            "Edward James Olmos",
+            "Antonio Banderas"
           ],
-          "reveal": "The correct answer is Ernesto de la Cruz! [whispers] Spoiler alert: it's actually Héctor, and Ernesto is a villain. Seize your moment, but not someone else's song.",
+          "reveal": "[laughs] Benjamin Bratt plays the smoothest bad guy in the Land of the Dead. Seize your moment, Ernesto.",
           "dailyDouble": false
         },
         {
@@ -113,7 +122,7 @@
             "San Miguel",
             "Santa Rosa"
           ],
-          "reveal": "The correct answer is Santa Cecilia! [mischievously] Saint Cecilia is the patron saint of musicians. A town named for music, in a family that bans it. Pixar loves irony.",
+          "reveal": "[mischievously] Saint Cecilia is the patron saint of musicians. A town named for music, in a family that bans it. Pixar loves irony.",
           "dailyDouble": false
         }
       ]
@@ -142,7 +151,7 @@
             "London",
             "Venice"
           ],
-          "reveal": "The correct answer is Paris! [laughs] Remy gets a gorgeous view of the city from the rooftops. Most rats only get a view of the sewer.",
+          "reveal": "[laughs] Remy gets a gorgeous view of the city from the rooftops. Most rats only get a view of the sewer.",
           "dailyDouble": false
         },
         {
@@ -158,7 +167,7 @@
             "Spain",
             "France"
           ],
-          "reveal": "The correct answer is Italy! [excited] The fictional town of Portorosso is on the Italian Riviera. Silenzio, Bruno!",
+          "reveal": "[excited] The fictional town of Portorosso is on the Italian Riviera. Silenzio, Bruno!",
           "dailyDouble": false
         },
         {
@@ -174,7 +183,7 @@
             "Montreal",
             "Ottawa"
           ],
-          "reveal": "The correct answer is Toronto! [chuckles] The CN Tower even gets a starring role. Big red panda energy.",
+          "reveal": "[chuckles] The CN Tower even gets a starring role. Big red panda energy.",
           "dailyDouble": false
         },
         {
@@ -192,7 +201,7 @@
             "Maui",
             "The Big Island"
           ],
-          "reveal": "The correct answer is... Kauai, the Garden Isle! Stitch lands on one of the most remote inhabited places on Earth, and still finds trouble.",
+          "reveal": "[laughs] Kauai, the Garden Isle! Stitch crash-lands on one of the most remote places on Earth and still finds trouble.",
           "dailyDouble": true
         },
         {
@@ -208,7 +217,7 @@
             "Peru",
             "Argentina"
           ],
-          "reveal": "The correct answer is Venezuela! [gasps] Pixar artists traveled to the tepuis near Angel Falls, the tallest waterfall on Earth, for research.",
+          "reveal": "[gasps] Pixar artists traveled to the tepuis near Angel Falls, the tallest waterfall on Earth, for research.",
           "dailyDouble": false
         }
       ]
@@ -237,7 +246,7 @@
             "Tangled",
             "Brother Bear"
           ],
-          "reveal": "The correct answer is... Frozen! Arendelle was inspired by Norway's fjords and stave churches. Do you want to build a snowman? Too late, next clue.",
+          "reveal": "[chuckles] Arendelle was inspired by Norway's fjords and stave churches. Do you want to build a snowman? Too late, next clue.",
           "media": {
             "type": "image",
             "file": "media/passport-please--zoomed-in-postcards-200.jpg",
@@ -262,7 +271,7 @@
             "Mulan",
             "Moana"
           ],
-          "reveal": "The correct answer is Aladdin! [excited] The fictional city of Agrabah, with its domed palace, busy market and one VERY famous lamp.",
+          "reveal": "[excited] The fictional city of Agrabah, with its domed palace, busy market and one VERY famous lamp.",
           "media": {
             "type": "image",
             "file": "media/passport-please--zoomed-in-postcards-400.jpg",
@@ -288,7 +297,7 @@
             "Zootopia",
             "Dinosaur"
           ],
-          "reveal": "The correct answer is The Lion King! [dramatic pause] Pride Rock at sunrise on the African savanna. Everything the light touches is our kingdom.",
+          "reveal": "[dramatic pause] Pride Rock at sunrise on the African savanna. Everything the light touches is our kingdom.",
           "media": {
             "type": "image",
             "prompt": "A jutting granite rock formation rising over an African savanna at sunrise, acacia trees, golden grass, distant herds of zebra and antelope, warm orange sky. No people, no lions or other characters, no text.",
@@ -309,7 +318,7 @@
             "Lady and the Tramp",
             "Cars 2"
           ],
-          "reveal": "The correct answer is Luca! [chuckles] An Italian Riviera fishing village with a Vespa dream. Pixar director Enrico Casarosa grew up in that part of Italy.",
+          "reveal": "[chuckles] An Italian Riviera fishing village with a Vespa dream. Pixar director Enrico Casarosa grew up in that part of Italy.",
           "media": {
             "type": "image",
             "prompt": "Sunny pastel fishing village on the Italian Riviera, colorful stacked houses over a turquoise harbor, a small wooden boat, a red vintage scooter parked on cobblestones, a plate of trenette al pesto on a cafe table. No people, no characters, no text.",
@@ -332,7 +341,7 @@
             "Beauty and the Beast",
             "The Aristocats"
           ],
-          "reveal": "The correct answer is... The Hunchback of Notre Dame! Bells, gargoyles and the rooftops of medieval Paris. EVERY other choice was set in France too, so well done.",
+          "reveal": "[excited] Bells, gargoyles and medieval Paris rooftops. Every other choice was set in France too, so well done.",
           "media": {
             "type": "image",
             "prompt": "View from a Gothic cathedral bell tower at dusk: a massive bronze bell, weathered stone gargoyle carvings, flying buttresses, and the rooftops of medieval Paris and the Seine below, dramatic purple sky. No people, no characters, no text.",
@@ -367,7 +376,7 @@
             "Big Ben",
             "The CN Tower"
           ],
-          "reveal": "The correct answer is the Eiffel Tower! [whispers] It's only about a tenth of the size, but forced perspective makes it look far away. Bonjour!",
+          "reveal": "[whispers] It's only about a tenth of the size, but forced perspective makes it look far away. Bonjour!",
           "dailyDouble": false
         },
         {
@@ -383,7 +392,7 @@
             "Canada",
             "United Kingdom"
           ],
-          "reveal": "The correct answer is Norway! [laughs] Fitting, since Arendelle was inspired by Norwegian fjords. Elsa felt right at home.",
+          "reveal": "[laughs] Fitting, since Arendelle was inspired by Norwegian fjords. Elsa felt right at home.",
           "dailyDouble": false
         },
         {
@@ -399,12 +408,12 @@
             "Germany",
             "Morocco"
           ],
-          "reveal": "The correct answer is France! [gasps] You get chased through Gusteau's kitchen at rat level. Delicious and slightly terrifying.",
+          "reveal": "[gasps] You get chased through Gusteau's kitchen at rat level. Delicious and slightly terrifying.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Gran Fiesta Tour Starring The Three Caballeros floats you through this pavilion, which is housed inside a pyramid.",
+          "clue": "Which World Showcase pavilion is this?",
           "answer": "Mexico",
           "accept": [
             "mexico"
@@ -415,24 +424,33 @@
             "Japan",
             "Morocco"
           ],
-          "reveal": "The correct answer is Mexico! [chuckles] Inside it's always twilight, with a smoking volcano and Donald Duck going missing. Again.",
-          "dailyDouble": false
+          "reveal": "[chuckles] Inside it's always twilight, with a smoking volcano and Donald Duck going missing. Again.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/passport-please--world-showcase-800.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:PyramidmexEPCOT.jpg",
+              "license": "CC BY-SA 3.0",
+              "author": "TheGreatGlobetrotter"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "World Showcase is made up of pavilions for this many countries.",
-          "answer": "11",
+          "clue": "Opened in 1984, this country's pavilion was the first added to World Showcase, built with tiles from its own artisans.",
+          "answer": "Morocco",
           "accept": [
-            "11",
-            "eleven"
+            "morocco"
           ],
           "choices": [
-            "11",
-            "9",
-            "12",
-            "14"
+            "Morocco",
+            "Norway",
+            "Spain",
+            "Egypt"
           ],
-          "reveal": "The correct answer is... eleven! Mexico, Norway, China, Germany, Italy, the United States, Japan, Morocco, France, the United Kingdom and Canada. Drinking around the world is a long walk.",
+          "reveal": "[excited] Morocco's king sent craftsmen to lay those tiles by hand. No two are alike. Kind of like my jokes.",
           "dailyDouble": false
         }
       ]
@@ -464,7 +482,7 @@
             "A hot air balloon",
             "A dragon"
           ],
-          "reveal": "The correct answer is the magic carpet! [laughs] Carpet is honestly the best actor in that movie, and he never says a word.",
+          "reveal": "[laughs] Carpet is honestly the best actor in that movie, and he never says a word.",
           "dailyDouble": false
         },
         {
@@ -482,7 +500,7 @@
             "Kites",
             "Umbrellas"
           ],
-          "reveal": "The correct answer is balloons! [chuckles] Carl was a balloon salesman, so he had a good supplier.",
+          "reveal": "[chuckles] Carl was a balloon salesman, so he had a good supplier.",
           "dailyDouble": false
         },
         {
@@ -500,7 +518,7 @@
             "Moon sand",
             "Fairy wings"
           ],
-          "reveal": "The correct answer is pixie dust! [excited] Faith, trust, and a little bit of pixie dust. Second star to the right, and straight on till morning.",
+          "reveal": "[excited] Faith, trust, and a little bit of pixie dust. Second star to the right, and straight on till morning.",
           "dailyDouble": false
         },
         {
@@ -516,7 +534,7 @@
             "Evinrude",
             "Archimedes"
           ],
-          "reveal": "The correct answer is... Orville! His brother Wilbur takes over in The Rescuers Down Under. Named after the Wright brothers, of course.",
+          "reveal": "[laughs] Named after Orville Wright, of course. His brother Wilbur takes over in The Rescuers Down Under.",
           "dailyDouble": false
         },
         {
@@ -533,7 +551,7 @@
             "The World Grand Prix",
             "The Sky Kings Classic"
           ],
-          "reveal": "The correct answer is the Wings Around the Globe rally! [excited] A crop duster afraid of heights winning a world race. That's the Disney dream.",
+          "reveal": "[excited] A crop duster afraid of heights winning a world race. That's the Disney dream.",
           "dailyDouble": false
         }
       ]

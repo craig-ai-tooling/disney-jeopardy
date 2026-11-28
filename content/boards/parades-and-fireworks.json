@@ -43,7 +43,7 @@
             "An iguana",
             "A gecko"
           ],
-          "reveal": "The correct answer is a chameleon. [laughs] Pascal changes color to hide, but he can NEVER hide that attitude.",
+          "reveal": "[laughs] Pascal changes color to hide, but he can NEVER hide that attitude.",
           "dailyDouble": false
         },
         {
@@ -63,7 +63,7 @@
             "A broom",
             "A paintbrush"
           ],
-          "reveal": "[excited] The correct answer is a frying pan. Frying pans, who knew, right? Flynn certainly didn't.",
+          "reveal": "[excited] Frying pans, who knew, right? Flynn certainly didn't.",
           "dailyDouble": false
         },
         {
@@ -81,7 +81,7 @@
             "Frederick Fitzgerald",
             "Edmund Fletcher"
           ],
-          "reveal": "The correct answer is Eugene Fitzherbert. [chuckles] Not quite as dashing as Flynn Rider, but unlike the wanted posters, his nose is perfect.",
+          "reveal": "[chuckles] Not quite as dashing as Flynn Rider, but unlike the wanted posters, his nose is perfect.",
           "dailyDouble": false
         },
         {
@@ -99,25 +99,24 @@
             "The Rusty Anchor",
             "The Cozy Cub"
           ],
-          "reveal": "And the correct answer is the Snuggly Duckling. [mischievously] Hook Hand wanted to be a concert pianist. We love a dreamer.",
+          "reveal": "[mischievously] Hook Hand wanted to be a concert pianist. Everybody at that pub has a dream. We love a dreamer.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "The kingdom releases lanterns every year on the lost princess's birthday. How old does Rapunzel turn in the film?",
-          "answer": "18",
+          "clue": "Alan Menken wrote Tangled's Oscar-nominated I See the Light with this lyricist, his partner on Sister Act the musical.",
+          "answer": "Glenn Slater",
           "accept": [
-            "18",
-            "18 years old",
-            "eighteen"
+            "glenn slater",
+            "slater"
           ],
           "choices": [
-            "18",
-            "16",
-            "17",
-            "21"
+            "Glenn Slater",
+            "Howard Ashman",
+            "Stephen Schwartz",
+            "Tim Rice"
           ],
-          "reveal": "[gasps] Oh, this one is TOUGH. The correct answer is... 18. Eighteen years of lanterns, and she finally got to see them up close. [sniffles] Cue happy tears.",
+          "reveal": "[sighs] Glenn Slater wrote the words, Mandy and Zachary sang them in a boat, and I cried into a lantern.",
           "dailyDouble": false
         }
       ]
@@ -135,7 +134,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Before many Disney fireworks shows, which tiny pixie flies down from the top of the castle?",
+          "clue": "Name this pixie",
           "answer": "Tinker Bell",
           "accept": [
             "tinker bell",
@@ -149,7 +148,7 @@
             "Silvermist",
             "The Blue Fairy"
           ],
-          "reveal": "[chuckles] The correct answer is Tinker Bell. [laughs] She has been flying over the castle since the 1960s, and she's never once missed her mark.",
+          "reveal": "[chuckles] [laughs] She has been flying over the castle since the 1960s, and she's never once missed her mark.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -159,11 +158,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Walt Disney Pictures / Disney Television"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Which Disneyland nighttime show on the Rivers of America has Mickey battling villains with water, fire, and his imagination?",
+          "clue": "Name this nighttime show",
           "answer": "Fantasmic!",
           "accept": [
             "fantasmic!",
@@ -176,7 +176,7 @@
             "Harmonious",
             "Wondrous Journeys"
           ],
-          "reveal": "The correct answer is Fantasmic! Some imagination, huh? Mickey versus a giant dragon is never a fair fight for the dragon.",
+          "reveal": "Some imagination, huh? Mickey versus a giant dragon is never a fair fight for the dragon.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -186,7 +186,8 @@
               "license": "CC BY 2.0",
               "author": "HarshLight"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -204,7 +205,7 @@
             "Epcot",
             "Disney's Hollywood Studios"
           ],
-          "reveal": "[excited] The correct answer is Disney California Adventure. [laughs] Stand in the splash zone at your own risk. You have been warned.",
+          "reveal": "[excited] [laughs] Stand in the splash zone at your own risk. You have been warned.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -230,7 +231,7 @@
             "Wondrous Journeys",
             "Fantasy in the Sky"
           ],
-          "reveal": "The correct answer is Happily Ever After. Disney fans begged and begged, and their wish came true.",
+          "reveal": "Disney fans begged and begged, and their wish came true.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -244,19 +245,18 @@
         },
         {
           "value": 1000,
-          "clue": "Epcot's long-running nighttime show IllumiNations: Reflections of Earth took its final bow in what year?",
-          "answer": "2019",
+          "clue": "When IllumiNations: Reflections of Earth closed in 2019, this short-lived fireworks show filled in until Harmonious arrived.",
+          "answer": "Epcot Forever",
           "accept": [
-            "2019",
-            "twenty nineteen"
+            "epcot forever"
           ],
           "choices": [
-            "2019",
-            "2015",
-            "2017",
-            "2020"
+            "Epcot Forever",
+            "Luminous: The Symphony of Us",
+            "Wondrous Journeys",
+            "Wishes"
           ],
-          "reveal": "[whispers] Only the true Disney nerds got this one. The correct answer is... 2019. [chuckles] After about twenty years over World Showcase Lagoon, that giant Earth globe finally rested.",
+          "reveal": "[chuckles] Epcot Forever: the placeholder show with kites, Figment, and the world's longest pause before a finale.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -292,7 +292,7 @@
             "Tinker Bell",
             "Mulan"
           ],
-          "reveal": "The correct answer is Ariel. [mischievously] Green tail, purple seashells, and that famous red hair. You can spot her float from a mile away.",
+          "reveal": "[mischievously] Green tail, purple seashells, and that famous red hair. You can spot her float from a mile away.",
           "palette": [
             "#1FA37A",
             "#7A4BA3",
@@ -315,7 +315,7 @@
             "Pluto",
             "Chip"
           ],
-          "reveal": "[chuckles] The correct answer is Donald Duck. A sailor shirt and hat, but famously, no pants. Classic Donald.",
+          "reveal": "[chuckles] A sailor shirt and hat, but famously, no pants. Classic Donald.",
           "palette": [
             "#FFFFFF",
             "#1E4FA0",
@@ -339,7 +339,7 @@
             "Aurora",
             "Rapunzel"
           ],
-          "reveal": "The correct answer is Belle. [laughs] That golden ball gown is one of the most iconic dresses in animation.",
+          "reveal": "[laughs] That golden ball gown is one of the most iconic dresses in animation.",
           "palette": [
             "#F6CF3E",
             "#E2A91E",
@@ -362,7 +362,7 @@
             "Mulan",
             "Ariel"
           ],
-          "reveal": "[excited] The correct answer is Snow White. Blue bodice, yellow skirt, red bow, and the original Disney princess.",
+          "reveal": "[excited] Blue bodice, yellow skirt, red bow, and the original Disney princess.",
           "palette": [
             "#1C4E9D",
             "#F8D74A",
@@ -386,7 +386,7 @@
             "Horace Horsecollar",
             "Pete"
           ],
-          "reveal": "[dramatic pause] And the correct answer is... Goofy. [laughs] Orange turtleneck, black vest, blue pants, and that floppy green hat. Ah-hyuck!",
+          "reveal": "[laughs] Orange turtleneck, black vest, blue pants and that floppy green hat. Ah-hyuck!",
           "palette": [
             "#F37A1F",
             "#111111",
@@ -425,7 +425,7 @@
             "SpectroMagic",
             "Festival of Fantasy"
           ],
-          "reveal": "And the correct answer is the Main Street Electrical Parade. Ladies and gentlemen, boys and girls! You know the rest.",
+          "reveal": "[excited] Ladies and gentlemen, boys and girls! You know the rest. Half a million twinkling lights and counting.",
           "dailyDouble": false
         },
         {
@@ -442,7 +442,7 @@
             "Pete's Dragon",
             "Raya and the Last Dragon"
           ],
-          "reveal": "The correct answer is Sleeping Beauty. [chuckles] It's Maleficent, in her full steampunk dragon form, breathing real fire.",
+          "reveal": "[chuckles] It's Maleficent, in her full steampunk dragon form, breathing real fire.",
           "dailyDouble": false
         },
         {
@@ -461,7 +461,7 @@
             "Tokyo Disneyland",
             "Shanghai Disneyland"
           ],
-          "reveal": "[chuckles] The correct answer is Hong Kong Disneyland. [mischievously] It came to Disneyland a year later for the 60th anniversary.",
+          "reveal": "[chuckles] [mischievously] It came to Disneyland a year later for the 60th anniversary.",
           "dailyDouble": false
         },
         {
@@ -478,25 +478,26 @@
             "Light Fantastic",
             "Glow Waltz"
           ],
-          "reveal": "[dramatic pause] The correct answer is... Baroque Hoedown. Beep boop boop beep boop. You heard it. Don't lie.",
+          "reveal": "[laughs] Beep boop boop beep boop. You just heard it in your head. Don't lie.",
           "dailyDouble": true
         },
         {
           "value": 1000,
-          "clue": "Which park hosted the nighttime parade SpectroMagic from 1991 to 2010?",
-          "answer": "Magic Kingdom",
+          "clue": "The Main Street Electrical Parade's bouncy theme was created by electronic pioneers Perrey and Kingsley on this instrument.",
+          "answer": "Moog synthesizer",
           "accept": [
-            "magic kingdom",
-            "the magic kingdom",
-            "walt disney world"
+            "moog synthesizer",
+            "moog",
+            "moog synth",
+            "synthesizer"
           ],
           "choices": [
-            "Magic Kingdom",
-            "Disneyland",
-            "Epcot",
-            "Tokyo Disneyland"
+            "Moog synthesizer",
+            "Theremin",
+            "Hammond organ",
+            "Calliope"
           ],
-          "reveal": "Drumroll, please... the correct answer is Magic Kingdom. [laughs] SpectroMagic had fiber optics everywhere, and fans still miss it.",
+          "reveal": "[excited] A Moog synthesizer! Bleep-bloop-bleep... that one song has been stuck in my head since the seventies.",
           "dailyDouble": false
         }
       ]
@@ -526,7 +527,7 @@
             "Tarzan",
             "Zootopia"
           ],
-          "reveal": "The correct answer is The Lion King. [sarcastic] Easy one, folks. The title gave it away.",
+          "reveal": "[sarcastic] Easy one, folks. The title gave it away.",
           "dailyDouble": false
         },
         {
@@ -544,7 +545,7 @@
             "Aladdin",
             "Cinderella"
           ],
-          "reveal": "And the correct answer is Beauty and the Beast. [laughs] Live on stage since 1991. No one performs like Gaston.",
+          "reveal": "[laughs] Live on stage since 1991, and still no one performs like Gaston.",
           "dailyDouble": false
         },
         {
@@ -562,7 +563,7 @@
             "The Last Crusade",
             "Kingdom of the Crystal Skull"
           ],
-          "reveal": "The correct answer is Raiders of the Lost Ark. Yes, the giant boulder rolls, and yes, they pick audience members as extras.",
+          "reveal": "That's Raiders of the Lost Ark! Yes, the giant boulder rolls, and yes, they pick audience members as extras.",
           "dailyDouble": false
         },
         {
@@ -585,7 +586,7 @@
             "His magic wand",
             "His golden key"
           ],
-          "reveal": "[chuckles] The correct answer is Mickey's sorcerer hat. Donald never learns. Not from Fantasia, not from anything.",
+          "reveal": "[chuckles] Donald never learns. Not from Fantasia, not from anything.",
           "dailyDouble": false
         },
         {
@@ -603,7 +604,7 @@
             "Edgar Allan Poe",
             "Washington Irving"
           ],
-          "reveal": "[gasps] Oh, this one is TOUGH. The correct answer is... Mark Twain. [mischievously] Ben Franklin even climbs a staircase in that show. Pretty impressive for a robot.",
+          "reveal": "[gasps] Tough one! Mark Twain banters with Ben Franklin, who even climbs a staircase. Pretty impressive for a robot.",
           "dailyDouble": false
         }
       ]

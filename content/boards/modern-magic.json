@@ -53,7 +53,7 @@
             "Hacienda",
             "El Hogar"
           ],
-          "reveal": "That's Casita! It opens doors, waves shutters, and passes Mirabel the salt. [laughs] Honestly, the best roommate in Disney history.",
+          "reveal": "It opens doors, waves shutters, and passes Mirabel the salt. [laughs] Honestly, the best roommate in Disney history.",
           "dailyDouble": false
         },
         {
@@ -73,7 +73,7 @@
             "Talking to animals",
             "Making flowers bloom"
           ],
-          "reveal": "That's seeing the future! He told Pepa it looked like rain on her wedding day. [chuckles] He swears it was just a joke. Pepa controls the weather, so... that one's on HER.",
+          "reveal": "He told Pepa it looked like rain on her wedding day. [chuckles] He swears it was just a joke. Pepa controls the weather, so... that one's on HER.",
           "dailyDouble": false
         },
         {
@@ -174,19 +174,20 @@
         },
         {
           "value": 800,
-          "clue": "Big Hero 6 takes place in this futuristic mashup of two famous cities.",
-          "answer": "San Fransokyo",
+          "clue": "Big Hero 6's kindly robotics professor turns out to be this masked villain's true identity.",
+          "answer": "Robert Callaghan",
           "accept": [
-            "san fransokyo",
-            "sanfransokyo"
+            "robert callaghan",
+            "professor callaghan",
+            "callaghan"
           ],
           "choices": [
-            "San Fransokyo",
-            "Tokyopolis",
-            "Neo Francisco",
-            "New Tokyo Bay"
+            "Robert Callaghan",
+            "Alistair Krei",
+            "Yama",
+            "Abigail Callaghan"
           ],
-          "reveal": "Look closely and you'll see the Golden Gate Bridge with Japanese-style towers. [excited] Very cool design.",
+          "reveal": "[gasps] Professor Callaghan was Yokai the whole time! Never trust a guy who survives a fire that suspiciously well.",
           "dailyDouble": false
         },
         {
@@ -379,19 +380,20 @@
         },
         {
           "value": 800,
-          "clue": "This EPCOT walk-through attraction, opened in 2023, lets guests play with living water inspired by a demigod's ocean adventure.",
-          "answer": "Journey of Water, Inspired by Moana",
+          "clue": "Magic Kingdom got TRON Lightcycle / Run in 2023, but the coaster first launched in 2016 at this park.",
+          "answer": "Shanghai Disneyland",
           "accept": [
-            "journey of water",
-            "journey of water inspired by moana"
+            "shanghai disneyland",
+            "shanghai disney",
+            "shanghai"
           ],
           "choices": [
-            "Journey of Water, Inspired by Moana",
-            "Moana's Ocean Voyage",
-            "Wayfinder's Lagoon",
-            "The Ocean Calls"
+            "Shanghai Disneyland",
+            "Tokyo Disneyland",
+            "Hong Kong Disneyland",
+            "Disneyland Paris"
           ],
-          "reveal": "The water jumps away from you, chases you, and sometimes splashes you. Bring a towel, or don't... [chuckles] it's Florida.",
+          "reveal": "[excited] Shanghai Disneyland had the lightcycles first. Florida waited seven years to hop on.",
           "dailyDouble": false
         },
         {

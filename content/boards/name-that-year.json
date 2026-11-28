@@ -40,7 +40,7 @@
             "A crow",
             "A swan"
           ],
-          "reveal": "The correct answer is a parrot! [chuckles] And it has opinions. LOTS of opinions.",
+          "reveal": "[chuckles] And it has opinions. LOTS of opinions.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Admiral Boom",
             "Uncle Albert"
           ],
-          "reveal": "The correct answer is Bert! Chim chiminey, chim chiminey... [laughs] you know the rest.",
+          "reveal": "Chim chiminey, chim chiminey... [laughs] you know the rest.",
           "dailyDouble": false
         },
         {
@@ -74,7 +74,7 @@
             "1967",
             "1971"
           ],
-          "reveal": "The correct answer is 1964! [excited] What a year for Walt and the Sherman Brothers.",
+          "reveal": "[excited] What a year for Walt and the Sherman Brothers.",
           "dailyDouble": false
         },
         {
@@ -91,7 +91,7 @@
             "42",
             "12"
           ],
-          "reveal": "The correct answer is number 17, Cherry Tree Lane! [whispers] Watch out for the Admiral's cannon.",
+          "reveal": "[whispers] Watch out for the Admiral's cannon.",
           "dailyDouble": false
         },
         {
@@ -109,7 +109,7 @@
             "46",
             "60"
           ],
-          "reveal": "[dramatic pause] The correct answer is 54 years! Practically perfect timing, if you ask me.",
+          "reveal": "[dramatic pause] Practically perfect timing, if you ask me.",
           "dailyDouble": false
         }
       ]
@@ -118,16 +118,16 @@
       "id": "premiere-night",
       "title": "Premiere Night",
       "kind": "theme",
-      "intro": "[excited] Roll out the red carpet! Name the year each of these classics premiered.",
+      "intro": "[excited] Roll out the red carpet! It's a picture category: one frame from a classic. Name the year it premiered.",
       "art": {
         "prompt": "A glamorous vintage movie palace marquee at night with spotlights sweeping the sky, a red carpet and velvet ropes, bulbs glowing, no text on the marquee Original illustration, cinematic 16:9 composition, rich color, soft volumetric light, no text, no logos, no recognizable characters.",
         "file": "media/name-that-year--premiere-night.jpg"
       },
-      "format": "text",
+      "format": "picture",
       "clues": [
         {
           "value": 200,
-          "clue": "Name the year this film premiered: Frozen",
+          "clue": "Name the year this film premiered",
           "answer": "2013",
           "accept": [
             "2013",
@@ -140,12 +140,22 @@
             "2016",
             "2019"
           ],
-          "reveal": "The correct answer is 2013! [laughs] And we still can't let it go.",
-          "dailyDouble": false
+          "reveal": "[laughs] And we still can't let it go.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/name-that-year--premiere-night-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Frozen_-_Elsa's_Iconic_Let_it_Go_Pose.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Name the year this film premiered: The Lion King",
+          "clue": "Name the year this film premiered",
           "answer": "1994",
           "accept": [
             "1994",
@@ -158,12 +168,22 @@
             "1991",
             "1998"
           ],
-          "reveal": "The correct answer is 1994! [excited] The circle of life started spinning thirty-plus years ago.",
-          "dailyDouble": false
+          "reveal": "[excited] The circle of life started spinning thirty-plus years ago.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/name-that-year--premiere-night-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Pride-Rock-Dawn-(The_Lion_King).jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Name the year this film premiered: Beauty and the Beast (the animated original)",
+          "clue": "Name the year this film premiered",
           "answer": "1991",
           "accept": [
             "1991",
@@ -176,12 +196,22 @@
             "1994",
             "1987"
           ],
-          "reveal": "The correct answer is 1991! A tale as old as time... well, as old as 1991.",
-          "dailyDouble": false
+          "reveal": "A tale as old as time... well, as old as 1991.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/name-that-year--premiere-night-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Beauty-and-the-beast-disneyscreencaps.com-7353.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Name the year this film premiered: Peter Pan",
+          "clue": "Name the year this film premiered",
           "answer": "1953",
           "accept": [
             "1953",
@@ -194,12 +224,22 @@
             "1955",
             "1959"
           ],
-          "reveal": "The correct answer is 1953! [chuckles] Peter never grew up, but the film sure did.",
-          "dailyDouble": true
+          "reveal": "[chuckles] Peter never grew up, but the film sure did.",
+          "dailyDouble": true,
+          "media": {
+            "type": "image",
+            "file": "media/name-that-year--premiere-night-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Peter_Pan_flying_round_big_Ben.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "Name the year this film premiered: Bambi",
+          "clue": "Name the year this film premiered",
           "answer": "1942",
           "accept": [
             "1942",
@@ -212,8 +252,18 @@
             "1937",
             "1946"
           ],
-          "reveal": "[gasps] The correct answer is 1942! Released in the middle of World War Two.",
-          "dailyDouble": false
+          "reveal": "[gasps] Released in the middle of World War Two.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/name-that-year--premiere-night-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Bambi-teenage-thumper.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -243,7 +293,7 @@
             "1959",
             "1963"
           ],
-          "reveal": "The correct answer is 1955! [excited] July 17th, the day Walt's dream opened its gates.",
+          "reveal": "[excited] July 17th, the day Walt's dream opened its gates.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -266,7 +316,7 @@
             "1992",
             "1995"
           ],
-          "reveal": "The correct answer is 1989! Today we call it Disney's Hollywood Studios.",
+          "reveal": "Today we call it Disney's Hollywood Studios.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -289,7 +339,7 @@
             "1995",
             "1999"
           ],
-          "reveal": "The correct answer is 1992! [laughs] Ooh la la! It's Disneyland Paris now.",
+          "reveal": "[laughs] Ooh la la! It's Disneyland Paris now.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -312,7 +362,7 @@
             "2008",
             "2011"
           ],
-          "reveal": "The correct answer is 2005! [chuckles] Same year Disneyland turned 50. Happy birthday, everybody!",
+          "reveal": "[chuckles] Same year Disneyland turned 50. Happy birthday, everybody!",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -335,7 +385,7 @@
             "2014",
             "2019"
           ],
-          "reveal": "The correct answer is 2016! [excited] Home of the biggest Disney castle in the world.",
+          "reveal": "[excited] Home of the biggest Disney castle in the world.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -371,7 +421,7 @@
             "2030",
             "2025"
           ],
-          "reveal": "The correct answer is 2028! [excited] One hundred candles on one giant cake!",
+          "reveal": "[excited] One hundred candles on one giant cake!",
           "dailyDouble": false
         },
         {
@@ -389,7 +439,7 @@
             "2020",
             "2022"
           ],
-          "reveal": "The correct answer is 2021! The World's Most Magical Celebration ran for eighteen months.",
+          "reveal": "The World's Most Magical Celebration ran for eighteen months.",
           "dailyDouble": false
         },
         {
@@ -407,7 +457,7 @@
             "2024",
             "2020"
           ],
-          "reveal": "The correct answer is 2023! [chuckles] Forty years young.",
+          "reveal": "[chuckles] Forty years young.",
           "dailyDouble": false
         },
         {
@@ -425,7 +475,7 @@
             "2020",
             "2021"
           ],
-          "reveal": "The correct answer is 2019! November 12th, to be exact. [laughs] Goodbye, free time.",
+          "reveal": "November 12th, to be exact. [laughs] Goodbye, free time.",
           "dailyDouble": false
         },
         {
@@ -443,7 +493,7 @@
             "2012",
             "2019"
           ],
-          "reveal": "[dramatic pause] The correct answer is 2009! Lucasfilm followed in 2012.",
+          "reveal": "[dramatic pause] Lucasfilm followed in 2012.",
           "dailyDouble": false
         }
       ]
@@ -473,7 +523,7 @@
             "A hot air balloon",
             "A flying car"
           ],
-          "reveal": "The correct answer is a time machine! [laughs] Keep moving forward!",
+          "reveal": "[laughs] Keep moving forward!",
           "dailyDouble": false
         },
         {
@@ -489,7 +539,7 @@
             "Yen Sid",
             "Archimedes"
           ],
-          "reveal": "The correct answer is Merlin! [chuckles] He even wears a Bermuda vacation outfit. Very trendy.",
+          "reveal": "[chuckles] He even wears a Bermuda vacation outfit. Very trendy.",
           "dailyDouble": false
         },
         {
@@ -507,7 +557,7 @@
             "The Time Crystals",
             "The Tesseracts"
           ],
-          "reveal": "The correct answer is the Infinity Stones! [excited] Whatever it takes!",
+          "reveal": "[excited] Whatever it takes!",
           "dailyDouble": false
         },
         {
@@ -524,7 +574,7 @@
             "Bud Robinson",
             "Gaston Robinson"
           ],
-          "reveal": "The correct answer is Cornelius Robinson! [gasps] Lewis was his own future all along.",
+          "reveal": "[gasps] Lewis was his own future all along.",
           "dailyDouble": false
         },
         {
@@ -543,7 +593,7 @@
             "Stanley",
             "Frankie"
           ],
-          "reveal": "The correct answer is Goob! [sighs] Catch the ball, Goob... CATCH THE BALL!",
+          "reveal": "[sighs] Catch the ball, Goob... CATCH THE BALL!",
           "dailyDouble": false
         }
       ]

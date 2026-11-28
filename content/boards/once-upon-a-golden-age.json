@@ -44,7 +44,7 @@
             "A peach",
             "A plum"
           ],
-          "reveal": "The correct answer is an apple! [laughs] Rule number one of fairy tales: never take fruit from a stranger in a cloak.",
+          "reveal": "[laughs] Rule number one of fairy tales: never take fruit from a stranger in a cloak.",
           "dailyDouble": false
         },
         {
@@ -60,7 +60,7 @@
             "Sleepy",
             "Doc"
           ],
-          "reveal": "The correct answer is Dopey. [chuckles] He does not talk, but those ears say plenty.",
+          "reveal": "[chuckles] He does not talk, but those ears say plenty.",
           "dailyDouble": false
         },
         {
@@ -80,24 +80,24 @@
             "The Silly Song",
             "Someday My Prince Will Come"
           ],
-          "reveal": "The correct answer is Heigh-Ho! [excited] It's home from work we go. Nobody has ever been this happy about a commute.",
+          "reveal": "[excited] It's home from work we go. Nobody has ever been this happy about a commute.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Snow White and the Seven Dwarfs premiered in this year, as Disney's first full-length animated feature.",
-          "answer": "1937",
+          "clue": "This operatic 18-year-old gave Snow White her singing and speaking voice.",
+          "answer": "Adriana Caselotti",
           "accept": [
-            "1937",
-            "nineteen thirty seven"
+            "adriana caselotti",
+            "caselotti"
           ],
           "choices": [
-            "1937",
-            "1934",
-            "1940",
-            "1942"
+            "Adriana Caselotti",
+            "Ilene Woods",
+            "Mary Costa",
+            "Kathryn Beaumont"
           ],
-          "reveal": "The correct answer is 1937. Hollywood called it Disney's Folly. [laughs] It became one of the biggest hits of its time. Folly THAT.",
+          "reveal": "[sighs] Walt's contract kept Adriana Caselotti from singing in almost anything else. Talk about a poisoned apple.",
           "dailyDouble": false
         },
         {
@@ -114,7 +114,7 @@
             "Five",
             "Eight"
           ],
-          "reveal": "The correct answer is seven! [gasps] One big Oscar and seven tiny ones, presented by Shirley Temple in 1939. The cutest trophy ever made.",
+          "reveal": "[gasps] One big Oscar and seven tiny ones, presented by Shirley Temple in 1939. The cutest trophy ever made.",
           "dailyDouble": false
         }
       ]
@@ -147,7 +147,7 @@
             "A secret",
             "A riddle"
           ],
-          "reveal": "The correct answer is a lie! [chuckles] Good thing that doesn't happen to game show hosts. My nose would be out the door by now.",
+          "reveal": "[chuckles] Good thing that doesn't happen to game show hosts. My nose would be out the door by now.",
           "dailyDouble": false
         },
         {
@@ -165,7 +165,7 @@
             "Fairy Godmother",
             "The Blue Fairy"
           ],
-          "reveal": "The correct answer is Tinker Bell! [excited] All it takes is faith and trust... and a little bit of pixie dust.",
+          "reveal": "[excited] All it takes is faith and trust... and a little bit of pixie dust.",
           "dailyDouble": false
         },
         {
@@ -181,7 +181,7 @@
             "Friend Owl",
             "Miss Bunny"
           ],
-          "reveal": "The correct answer is Thumper. [mischievously] If you can't say something nice, don't say nothing at all. Words to live by.",
+          "reveal": "[mischievously] If you can't say something nice, don't say nothing at all. Words to live by.",
           "dailyDouble": false
         },
         {
@@ -199,7 +199,7 @@
             "Mei and Lin",
             "Sun and Moon"
           ],
-          "reveal": "The correct answer is Si and Am. [sighs] They wrecked the goldfish bowl and blamed the dog. Classic cats.",
+          "reveal": "[sighs] They wrecked the goldfish bowl and blamed the dog. Classic cats.",
           "dailyDouble": false
         },
         {
@@ -216,7 +216,7 @@
             "The Sword in the Stone",
             "One Hundred and One Dalmatians"
           ],
-          "reveal": "The correct answer is The Jungle Book. [sighs] Walt passed away in December 1966, and the film came out the next fall. What a way to say goodbye.",
+          "reveal": "[sighs] Walt passed away in December 1966, and the film came out the next fall. What a way to say goodbye.",
           "dailyDouble": false
         }
       ]
@@ -234,7 +234,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the film.",
+          "clue": "Name the film from this prop",
           "answer": "Cinderella",
           "accept": [
             "cinderella"
@@ -245,13 +245,18 @@
             "Snow White and the Seven Dwarfs",
             "Alice in Wonderland"
           ],
-          "reveal": "The correct answer is Cinderella! [laughs] One glass slipper left on the palace steps at midnight. Least practical shoe ever, best plot device ever.",
+          "reveal": "[laughs] One glass slipper left on the palace steps at midnight. Least practical shoe ever, best plot device ever.",
           "media": {
             "type": "image",
-            "prompt": "A single sparkling glass slipper resting on a sweeping marble palace staircase at midnight, a giant clock tower glowing in the background and a pumpkin-shaped silhouette rolling away under moonlight. Original illustration, no people, no recognizable characters, no text or logos.",
-            "file": "media/once-upon-a-golden-age--prop-shop-200.jpg"
+            "file": "media/once-upon-a-golden-age--prop-shop-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Cinderella's_glass_slippers.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -266,7 +271,7 @@
             "The Sword in the Stone",
             "Dumbo"
           ],
-          "reveal": "The correct answer is Pinocchio. [chuckles] A woodcarver's workshop full of cuckoo clocks? It has to be Geppetto's place.",
+          "reveal": "[chuckles] A woodcarver's workshop full of cuckoo clocks? It has to be Geppetto's place.",
           "media": {
             "type": "image",
             "prompt": "A cozy Old World woodcarver's workshop at night packed with hand-carved cuckoo clocks and music boxes, wood shavings on a bench, a goldfish bowl on the windowsill and a bright wishing star shining through the window. Original illustration, no people, no recognizable characters, no text or logos.",
@@ -276,7 +281,7 @@
         },
         {
           "value": 600,
-          "clue": "Name the film.",
+          "clue": "Name the film this castle comes from",
           "answer": "Sleeping Beauty",
           "accept": [
             "sleeping beauty"
@@ -287,7 +292,7 @@
             "Cinderella",
             "Peter Pan"
           ],
-          "reveal": "[whispers] The correct answer is Sleeping Beauty. Touch the spindle of a spinning wheel... and down you go. Spooky.",
+          "reveal": "[whispers] Touch the spindle of a spinning wheel... and down you go. Spooky.",
           "media": {
             "type": "image",
             "file": "media/once-upon-a-golden-age--prop-shop-600.jpg",
@@ -297,7 +302,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -313,7 +319,7 @@
             "Make Mine Music",
             "Melody Time"
           ],
-          "reveal": "[laughs] The correct answer is Fantasia! The Sorcerer's Apprentice. Never let a broom do your chores. It will NOT stop.",
+          "reveal": "[laughs] The Sorcerer's Apprentice. Never let a broom do your chores. It will NOT stop.",
           "media": {
             "type": "image",
             "prompt": "A tall pointed deep-blue wizard's hat decorated with silver stars and crescent moons floating in a flooding stone cellar, wooden buckets and an army of straw brooms marching through the rising water. Original illustration, no people, no recognizable characters, no text or logos.",
@@ -323,7 +329,7 @@
         },
         {
           "value": 1000,
-          "clue": "Name the film.",
+          "clue": "Name the film from one frame",
           "answer": "The Adventures of Ichabod and Mr. Toad",
           "accept": [
             "the adventures of ichabod and mr toad",
@@ -338,7 +344,7 @@
             "The Wind in the Willows",
             "Make Mine Music"
           ],
-          "reveal": "The correct answer is The Adventures of Ichabod and Mr. Toad, from 1949. [excited] A flaming pumpkin for Sleepy Hollow and a wild motorcar for Mr. Toad. Two stories, one film!",
+          "reveal": "Toad, from 1949. [excited] A flaming pumpkin for Sleepy Hollow and a wild motorcar for Mr. Toad. Two stories, one film!",
           "media": {
             "type": "image",
             "file": "media/once-upon-a-golden-age--prop-shop-1000.jpg",
@@ -348,7 +354,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -379,7 +386,7 @@
             "Mad Tea Party",
             "Alice in Wonderland"
           ],
-          "reveal": "The correct answer is Peter Pan's Flight. [laughs] The lines are long... but you get to FLY. Worth it.",
+          "reveal": "[laughs] The lines are long... but you get to FLY. Worth it.",
           "dailyDouble": false
         },
         {
@@ -399,7 +406,7 @@
             "Unbirthday Spin",
             "Wonderland Whirl"
           ],
-          "reveal": "The correct answer is the Mad Tea Party! [chuckles] Spin that wheel hard. A very merry unbirthday to your stomach.",
+          "reveal": "[chuckles] Spin that wheel hard. A very merry unbirthday to your stomach.",
           "dailyDouble": false
         },
         {
@@ -418,7 +425,7 @@
             "Astro Orbiter",
             "The Magic Carpets of Aladdin"
           ],
-          "reveal": "The correct answer is Dumbo the Flying Elephant! [excited] Pro tip: hold the lever all the way up. You deserve the altitude.",
+          "reveal": "[excited] Pro tip: hold the lever all the way up. You deserve the altitude.",
           "dailyDouble": false
         },
         {
@@ -438,7 +445,7 @@
             "Alice in Wonderland",
             "Peter Pan's Flight"
           ],
-          "reveal": "[laughs] The correct answer is Mr. Toad's Wild Ride! Spoiler alert, the ride literally ends somewhere very hot. Wild indeed.",
+          "reveal": "[laughs] Toad's Wild Ride! Spoiler alert, the ride literally ends somewhere very hot. Wild indeed.",
           "dailyDouble": false
         },
         {
@@ -455,7 +462,7 @@
             "Moby",
             "Gulpo"
           ],
-          "reveal": "[gasps] The correct answer is Monstro! Just like Geppetto, you get swallowed... but these boats sail right back out into miniature fairy-tale villages.",
+          "reveal": "[gasps] Just like Geppetto, you get swallowed... but these boats sail right back out into miniature fairy-tale villages.",
           "dailyDouble": true
         }
       ]
@@ -485,7 +492,7 @@
             "Dream",
             "Rainbow"
           ],
-          "reveal": "The correct answer is star! [sighs] Makes no difference who you are. This one is basically the Disney national anthem.",
+          "reveal": "[sighs] Makes no difference who you are. This one is basically the Disney national anthem.",
           "dailyDouble": false
         },
         {
@@ -501,7 +508,7 @@
             "Bee",
             "Bah"
           ],
-          "reveal": "The correct answer is Boo! [laughs] Put 'em together and what have you got? A pumpkin carriage and a great answer.",
+          "reveal": "[laughs] Put 'em together and what have you got? A pumpkin carriage and a great answer.",
           "dailyDouble": false
         },
         {
@@ -517,7 +524,7 @@
             "Away",
             "Smooth"
           ],
-          "reveal": "The correct answer is down! [chuckles] In the most delightful way. Doctors everywhere still have mixed feelings.",
+          "reveal": "[chuckles] In the most delightful way. Doctors everywhere still have mixed feelings.",
           "dailyDouble": false
         },
         {
@@ -534,7 +541,7 @@
             "Star",
             "Song"
           ],
-          "reveal": "The correct answer is dream! Once Upon a Dream, and the tune comes from Tchaikovsky's ballet. [whispers] Fancy.",
+          "reveal": "Once Upon a Dream, and the tune comes from Tchaikovsky's ballet. [whispers] Fancy.",
           "dailyDouble": false
         },
         {
@@ -551,7 +558,7 @@
             "Bella Luna",
             "Dolce Vita"
           ],
-          "reveal": "[excited] The correct answer is Bella Notte! Sung by Tony and Joe while two dogs share one noodle. Peak romance.",
+          "reveal": "[excited] Sung by Tony and Joe while two dogs share one noodle. Peak romance.",
           "dailyDouble": false
         }
       ]
