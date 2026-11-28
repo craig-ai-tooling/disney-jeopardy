@@ -41,7 +41,7 @@
             "Will Turner",
             "Davy Jones"
           ],
-          "reveal": "The correct answer is Captain Jack Sparrow. [laughs] Captain! Never forget the Captain, or he will give you that look.",
+          "reveal": "[laughs] CAPTAIN Jack Sparrow. Never forget the Captain, or he will give you that look.",
           "dailyDouble": false
         },
         {
@@ -59,7 +59,7 @@
             "The Interceptor",
             "Queen Anne's Revenge"
           ],
-          "reveal": "[excited] The correct answer is the Black Pearl. It's right there in the title, folks. [chuckles] Free points for paying attention.",
+          "reveal": "[chuckles] The Black Pearl is right there in the title, folks. Free points for paying attention.",
           "dailyDouble": false
         },
         {
@@ -78,7 +78,7 @@
             "Seawater",
             "Fog"
           ],
-          "reveal": "The correct answer is moonlight. [chuckles] Great news for their tanning budget, terrible news for their dating lives.",
+          "reveal": "[chuckles] Moonlight turns them to bones. Great news for their tanning budget, terrible news for their dating lives.",
           "dailyDouble": false
         },
         {
@@ -96,7 +96,7 @@
             "Gibbs",
             "Pintel"
           ],
-          "reveal": "And the correct answer is Jack. [mischievously] Barbossa named his monkey after his old captain, which is the pettiest thing a pirate has ever done.",
+          "reveal": "[mischievously] Barbossa named his monkey Jack after his old captain, the pettiest thing a pirate has ever done.",
           "dailyDouble": false
         },
         {
@@ -115,7 +115,7 @@
             "Port Royal",
             "Shipwreck Cove"
           ],
-          "reveal": "[dramatic pause] The correct answer is... Isla de Muerta, the Island of the Dead. Not a great spot for a beach vacation.",
+          "reveal": "[dramatic pause] Isla de Muerta, the Island of the Dead. Not a great spot for a beach vacation.",
           "dailyDouble": false
         }
       ]
@@ -144,7 +144,7 @@
             "Los Angeles",
             "San Diego"
           ],
-          "reveal": "[chuckles] The correct answer is Anaheim. [laughs] Walt bought orange groves there, so technically the happiest place on Earth used to be a juice farm.",
+          "reveal": "[laughs] Walt bought orange groves in Anaheim, so the happiest place on Earth used to be a juice farm.",
           "dailyDouble": false
         },
         {
@@ -161,7 +161,7 @@
             "1960",
             "1971"
           ],
-          "reveal": "The correct answer is 1955. July 17th, to be exact. Happy birthday, Disneyland!",
+          "reveal": "[excited] July 17th, 1955, to be exact. Happy birthday, Disneyland!",
           "dailyDouble": false
         },
         {
@@ -183,28 +183,11 @@
             "The Emporium",
             "The Main Street Cinema"
           ],
-          "reveal": "[excited] The correct answer is the Fire Station. A lamp still glows in the window to show Walt is always with us. [sniffles] I'm not crying, you're crying.",
+          "reveal": "[sniffles] A lamp still glows in the Fire Station window to show Walt is always with us. I'm not crying, you're crying.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Opening day in 1955 was so chaotic, with melted asphalt and broken water fountains, that employees nicknamed it what?",
-          "answer": "Black Sunday",
-          "accept": [
-            "black sunday",
-            "black sunday 1955"
-          ],
-          "choices": [
-            "Black Sunday",
-            "Mad Monday",
-            "Meltdown Day",
-            "Terrible Tuesday"
-          ],
-          "reveal": "The correct answer is Black Sunday. High heels got stuck in the fresh asphalt. Rough first day at the office.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "Which Disneyland attraction, opened in 1959, was the world's first tubular steel roller coaster?",
           "answer": "Matterhorn Bobsleds",
           "accept": [
@@ -219,7 +202,24 @@
             "Big Thunder Mountain Railroad",
             "Gadget's Go Coaster"
           ],
-          "reveal": "Drumroll, please... the correct answer is the Matterhorn Bobsleds. [chuckles] Every steel coaster you love owes a thank you to this mountain.",
+          "reveal": "[laughs] Black Sunday: high heels got stuck in the fresh asphalt. Rough first day at the office.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "Opening day in 1955 was so chaotic, with melted asphalt and broken water fountains, that employees nicknamed it what?",
+          "answer": "Black Sunday",
+          "accept": [
+            "black sunday",
+            "black sunday 1955"
+          ],
+          "choices": [
+            "Black Sunday",
+            "Mad Monday",
+            "Meltdown Day",
+            "Terrible Tuesday"
+          ],
+          "reveal": "[chuckles] Every steel coaster you love owes a thank-you to the Matterhorn Bobsleds.",
           "dailyDouble": false
         }
       ]
@@ -228,7 +228,7 @@
       "id": "across-the-esplanade",
       "title": "Across the Esplanade",
       "kind": "parks",
-      "intro": "Let's walk across the plaza to Disneyland's sister park, Disney California Adventure. [excited] It's a PICTURE category, so feast your eyes!",
+      "intro": "Let's walk across the plaza to Disneyland's sister park, Disney California Adventure. [excited] It's a PICTURE category: no hints, just photos!",
       "art": {
         "prompt": "Original digital painting, cinematic 16:9, rich saturated colors, warm magical lighting, storybook theme-park atmosphere, no text, no logos, no recognizable characters, no people's faces: a sunlit California seaside pier with a big wheel and a looping coaster, red-rock desert mountains shaped like car tail fins in the distance",
         "file": "media/disneyland-resort--across-the-esplanade.jpg"
@@ -237,7 +237,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which Disney California Adventure land brings Radiator Springs to life?",
+          "clue": "Name this land.",
           "answer": "Cars Land",
           "accept": [
             "cars land",
@@ -250,7 +250,7 @@
             "Hollywood Land",
             "Grizzly Peak"
           ],
-          "reveal": "The correct answer is Cars Land. [mischievously] Ka-chow! The Cadillac Range glows at sunset and it is gorgeous.",
+          "reveal": "[mischievously] Ka-chow! Cars Land glows at sunset and it is gorgeous.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -260,11 +260,12 @@
               "license": "CC BY 2.0",
               "author": "HarshLight from San Jose, CA, USA"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Which Cars Land attraction races guests side by side through Ornament Valley?",
+          "clue": "Name this attraction.",
           "answer": "Radiator Springs Racers",
           "accept": [
             "radiator springs racers",
@@ -277,7 +278,7 @@
             "Mater's Junkyard Jamboree",
             "Test Track"
           ],
-          "reveal": "[chuckles] The correct answer is Radiator Springs Racers. [whispers] Pro tip, the winning car is random, so stop leaning forward. It doesn't help.",
+          "reveal": "[whispers] Pro tip on Radiator Springs Racers: the winning car is random, so stop leaning forward. It doesn't help.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -287,36 +288,39 @@
               "license": "CC BY-SA 3.0",
               "author": "Alfred A. Si"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Grizzly River Run splashes riders at the base of a mountain shaped like which animal?",
-          "answer": "A grizzly bear",
+          "clue": "Name this rapids ride.",
+          "answer": "Grizzly River Run",
           "accept": [
-            "a grizzly bear",
-            "a bear",
-            "bear",
-            "grizzly",
-            "grizzly bear"
+            "grizzly river run",
+            "grizzly river"
           ],
           "choices": [
-            "A grizzly bear",
-            "An eagle",
-            "A bighorn sheep",
-            "A wolf"
+            "Grizzly River Run",
+            "Kali River Rapids",
+            "Roaring Rapids",
+            "Big Grizzly Mountain Runaway Mine Cars"
           ],
-          "reveal": "The correct answer is a grizzly bear. The land is LITERALLY called Grizzly Peak. [sarcastic] Did the bear give it away?",
+          "reveal": "[laughs] Grizzly River Run, right under that bear-shaped peak. You WILL get soaked.",
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "Original illustration, 16:9, vivid colors, theme-park concept-art style, no text, no logos, no characters, no people: a rocky mountain peak carved by nature into the shape of a roaring bear's head above a whitewater river with round rafts",
-            "file": "media/disneyland-resort--across-the-esplanade-600.jpg"
-          }
+            "file": "media/disneyland-resort--across-the-esplanade-600.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Grizzly_River_Run.jpg",
+              "license": "Public domain",
+              "author": "Gdgourou at French Wikipedia"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Before it became the Incredicoaster in 2018, Pixar Pier's big coaster went by what name?",
+          "clue": "What was this coaster called before 2018?",
           "answer": "California Screamin'",
           "accept": [
             "california screamin'",
@@ -330,7 +334,7 @@
             "Goofy's Sky School",
             "Soarin' Over California"
           ],
-          "reveal": "[excited] The correct answer is California Screamin'. Now the Incredibles chase baby Jack-Jack around the track instead.",
+          "reveal": "[excited] It was California Screamin'. Now the Incredibles chase baby Jack-Jack around the track instead.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -340,29 +344,36 @@
               "license": "CC BY 2.0",
               "author": "Jeremy Thompson"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "In what year did Disney California Adventure open next door to Disneyland?",
-          "answer": "2001",
+          "clue": "Name this Cars Land rock formation.",
+          "answer": "Cadillac Range",
           "accept": [
-            "2001",
-            "two thousand one"
+            "cadillac range",
+            "the cadillac range",
+            "cadillac mountains"
           ],
           "choices": [
-            "2001",
-            "1998",
-            "2003",
-            "2005"
+            "Cadillac Range",
+            "Willys Butte",
+            "Tailfin Peak",
+            "Chrome Canyon"
           ],
-          "reveal": "[gasps] Oh, this one is TOUGH. The correct answer is... 2001. [laughs] It has had a big glow-up since then. We don't talk about the early years.",
+          "reveal": "[gasps] The Cadillac Range! Look closely: those peaks are shaped like classic car tailfins and hood ornaments.",
           "dailyDouble": true,
           "media": {
             "type": "image",
-            "prompt": "Original illustration, 16:9, vivid colors, theme-park concept-art style, no text, no logos, no characters, no people: a bright California-themed theme-park entrance plaza with a golden bridge sculpture and blue sky, dated postcard feel",
-            "file": "media/disneyland-resort--across-the-esplanade-1000.jpg"
-          }
+            "file": "media/disneyland-resort--across-the-esplanade-1000.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Cadillac_Range_(28926774500).jpg",
+              "license": "CC BY 2.0",
+              "author": "HarshLight from San Jose, CA, USA"
+            }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -392,7 +403,7 @@
             "Mad Tea Party",
             "King Arthur Carrousel"
           ],
-          "reveal": "And the correct answer is Dumbo the Flying Elephant. Big ears, big smiles, and a VERY long line for a ninety second spin.",
+          "reveal": "[laughs] Dumbo: big ears, big smiles, and a VERY long line for a ninety-second spin.",
           "dailyDouble": false
         },
         {
@@ -411,7 +422,7 @@
             "Jungle Cruise",
             "Pirates of the Caribbean"
           ],
-          "reveal": "The correct answer is it's a small world. And now that song is stuck in your head for the rest of the night. [laughs] You're welcome.",
+          "reveal": "[laughs] Now it's a small world is stuck in your head for the rest of the night. You're welcome.",
           "dailyDouble": false
         },
         {
@@ -428,7 +439,7 @@
             "Phantom Manor",
             "Tower of Terror"
           ],
-          "reveal": "[chuckles] The correct answer is the Haunted Mansion. [mischievously] There's always room for one more, so hurry back.",
+          "reveal": "[mischievously] There's always room for one more at the Haunted Mansion, so hurry back.",
           "dailyDouble": false
         },
         {
@@ -447,7 +458,7 @@
             "Adventureland Treehouse",
             "Indiana Jones Adventure"
           ],
-          "reveal": "The correct answer is Walt Disney's Enchanted Tiki Room, the first attraction to use Audio-Animatronics. Those birds were pioneers.",
+          "reveal": "[excited] The Enchanted Tiki Room was the first attraction with Audio-Animatronics. Those birds were pioneers.",
           "dailyDouble": false
         },
         {
@@ -467,7 +478,7 @@
             "Pinocchio's Daring Journey",
             "Snow White's Enchanted Wish"
           ],
-          "reveal": "[whispers] Only the true Disney nerds got this one. The correct answer is... Mr. Toad's Wild Ride. [laughs] It's been running since 1955 and the ending still goes somewhere very warm.",
+          "reveal": "[laughs] Mr. Toad's been driving since 1955, and the ending still goes somewhere very warm.",
           "dailyDouble": false
         }
       ]
@@ -498,7 +509,7 @@
             "Castle of Magical Dreams",
             "Enchanted Storybook Castle"
           ],
-          "reveal": "The correct answer is Sleeping Beauty Castle. It's smaller than Cinderella's castle in Florida, but it's the original, baby.",
+          "reveal": "[excited] Sleeping Beauty Castle is smaller than Florida's, but it's the original, baby.",
           "dailyDouble": false
         },
         {
@@ -518,7 +529,7 @@
             "Squirrels",
             "Snakes"
           ],
-          "reveal": "And the correct answer is mice. [laughs] The irony of cats patrolling Mickey's house is not lost on me.",
+          "reveal": "[laughs] Cats chasing mice in Mickey's house. The irony is not lost on me.",
           "dailyDouble": false
         },
         {
@@ -536,7 +547,7 @@
             "Adventureland",
             "Frontierland"
           ],
-          "reveal": "The correct answer is New Orleans Square. Look for the little 33 by the door. No, you can't just walk in. [sighs] I tried.",
+          "reveal": "[sighs] Look for the little 33 by the door in New Orleans Square. No, you can't just walk in. I tried.",
           "dailyDouble": false
         },
         {
@@ -555,7 +566,7 @@
             "Lichtenstein Castle",
             "Eltz Castle"
           ],
-          "reveal": "[chuckles] The correct answer is Neuschwanstein Castle. King Ludwig the Second built it in the 1800s, and Walt borrowed the vibe.",
+          "reveal": "[chuckles] King Ludwig the Second built Neuschwanstein in the 1800s, and Walt borrowed the vibe.",
           "dailyDouble": false
         },
         {
@@ -572,7 +583,7 @@
             "1995",
             "2005"
           ],
-          "reveal": "[dramatic pause] And the correct answer is... 1983, when the New Fantasyland opened. [mischievously] If you saw it, you are an elite Disney nerd and I salute you.",
+          "reveal": "[mischievously] 1983, for the New Fantasyland. If you saw it, you are an elite Disney nerd and I salute you.",
           "dailyDouble": false
         }
       ]
