@@ -186,22 +186,19 @@
         },
         {
           "value": 800,
-          "clue": "In the 2013 film Planes, Dusty Crophopper is this kind of plane who dreams of air racing.",
-          "answer": "A crop duster",
+          "clue": "In 2013's Planes, Dusty Crophopper is trained by this grizzled WWII Navy Corsair voiced by Stacy Keach.",
+          "answer": "Skipper Riley",
           "accept": [
-            "crop duster",
-            "a crop duster",
-            "cropduster",
-            "crop-duster",
-            "crop dusting plane"
+            "skipper riley",
+            "skipper"
           ],
           "choices": [
-            "A crop duster",
-            "A cargo plane",
-            "A seaplane",
-            "A fighter jet"
+            "Skipper Riley",
+            "Bulldog",
+            "Ripslinger",
+            "Chug"
           ],
-          "reveal": "He's afraid of heights, which is a real problem for a plane.",
+          "reveal": "[engine roars] Jolly Wrenches, assemble.",
           "dailyDouble": false
         },
         {
@@ -440,20 +437,18 @@
         },
         {
           "value": 1000,
-          "clue": "This spinning Magic Kingdom ride sends rockets whirling high above Tomorrowland, on top of the PeopleMover station.",
-          "answer": "Astro Orbiter",
+          "clue": "Disneyland's Skyway gondolas, which opened in 1956, carried guests between Fantasyland and this land.",
+          "answer": "Tomorrowland",
           "accept": [
-            "astro orbiter",
-            "the astro orbiter",
-            "star jets"
+            "tomorrowland"
           ],
           "choices": [
-            "Astro Orbiter",
-            "Rocket Jets",
-            "Orbitron",
-            "Astro Jets"
+            "Tomorrowland",
+            "Frontierland",
+            "Adventureland",
+            "Main Street, U.S.A."
           ],
-          "reveal": "You ride an elevator just to get to the launch pad.",
+          "reveal": "[whistles] Straight through the Matterhorn, no less.",
           "dailyDouble": false
         }
       ]
@@ -526,24 +521,19 @@
         },
         {
           "value": 800,
-          "clue": "In The Rocketeer, stunt pilot Cliff Secord flies using this.",
-          "answer": "A rocket pack",
+          "clue": "In The Rocketeer, Cliff Secord's rocket pack was built by this real-life aviation tycoon, played by Terry O'Quinn.",
+          "answer": "Howard Hughes",
           "accept": [
-            "rocket pack",
-            "a rocket pack",
-            "jetpack",
-            "jet pack",
-            "a jetpack",
-            "rocket",
-            "a rocket"
+            "howard hughes",
+            "hughes"
           ],
           "choices": [
-            "A rocket pack",
-            "Glider wings",
-            "A flying car",
-            "A hot air balloon"
+            "Howard Hughes",
+            "Charles Lindbergh",
+            "Wiley Post",
+            "Jimmy Doolittle"
           ],
-          "reveal": "Set in 1938 Los Angeles. [excited] And yes, he wears a cool finned helmet.",
+          "reveal": "[jet whoosh] Spruce Goose not included.",
           "dailyDouble": false
         },
         {

@@ -99,18 +99,19 @@
         },
         {
           "value": 1000,
-          "clue": "Ariana DeBose sings this big I want song as Asha in Wish.",
-          "answer": "This Wish",
+          "clue": "This frequent Disney voice actor plays Valentino, Asha's goat who gains the power of speech in Wish.",
+          "answer": "Alan Tudyk",
           "accept": [
-            "this wish"
+            "alan tudyk",
+            "tudyk"
           ],
           "choices": [
-            "This Wish",
-            "At All Costs",
-            "Knowing What I Know Now",
-            "I'm a Star"
+            "Alan Tudyk",
+            "Josh Gad",
+            "John Leguizamo",
+            "Frank Welker"
           ],
-          "reveal": "Written by Julia Michaels and Benjamin Rice.",
+          "reveal": "[bleats] Disney's good-luck charm, now in pajamas.",
           "dailyDouble": false
         }
       ]
@@ -182,21 +183,18 @@
         },
         {
           "value": 800,
-          "clue": "In the Disney+ series Loki, this bureaucratic organization polices the Sacred Timeline.",
-          "answer": "The Time Variance Authority",
+          "clue": "In Loki, this chirpy cartoon clock is the TVA's mascot, and she knows a lot more than she lets on.",
+          "answer": "Miss Minutes",
           "accept": [
-            "time variance authority",
-            "the time variance authority",
-            "tva",
-            "the tva"
+            "miss minutes"
           ],
           "choices": [
-            "The Time Variance Authority",
-            "S.H.I.E.L.D.",
-            "The Time Keepers' Guild",
-            "The Chronos Agency"
+            "Miss Minutes",
+            "Mobius",
+            "Ravonna Renslayer",
+            "He Who Remains"
           ],
-          "reveal": "Or the TVA! [laughs] Take a number. Time is extremely relative there.",
+          "reveal": "[giggles] Hiya! Tick tock, the timeline's on the clock.",
           "dailyDouble": true
         },
         {
@@ -381,20 +379,19 @@
         },
         {
           "value": 400,
-          "clue": "Disneyland's Remember... Dreams Come True fireworks premiered to celebrate the park's 50th anniversary in this year.",
-          "answer": "2005",
+          "clue": "Happily Ever After returned to Magic Kingdom's skies in 2023, replacing this short-lived fireworks show.",
+          "answer": "Disney Enchantment",
           "accept": [
-            "2005",
-            "two thousand five",
-            "two thousand and five"
+            "disney enchantment",
+            "enchantment"
           ],
           "choices": [
-            "2005",
-            "2000",
-            "2003",
-            "2008"
+            "Disney Enchantment",
+            "Fantasy in the Sky",
+            "Once Upon a Time",
+            "Celebrate America"
           ],
-          "reveal": "[excited] Fifty years after that first opening day in July 1955.",
+          "reveal": "[fireworks booming] It came, it sparkled, it handed the sky back.",
           "dailyDouble": false
         },
         {
@@ -521,20 +518,19 @@
         },
         {
           "value": 800,
-          "clue": "In Inside Out, Riley's dreams are filmed like movies in this studio inside her mind.",
-          "answer": "Dream Productions",
+          "clue": "In Inside Out, guards Frank and Dave keep watch over this dark place where Riley's deepest fears are locked away.",
+          "answer": "The Subconscious",
           "accept": [
-            "dream productions",
-            "dream production",
-            "dream studios"
+            "the subconscious",
+            "subconscious"
           ],
           "choices": [
-            "Dream Productions",
-            "Dreamland Pictures",
-            "Imagination Land",
-            "Headquarters"
+            "The Subconscious",
+            "Long Term Memory",
+            "The Memory Dump",
+            "Imagination Land"
           ],
-          "reveal": "[chuckles] Every night is opening night.",
+          "reveal": "[whispers] Don't wake the clown. Too late.",
           "dailyDouble": false
         },
         {

@@ -463,23 +463,19 @@
         },
         {
           "value": 1000,
-          "clue": "Walt's private Disneyland apartment sits above this Main Street building, and a lamp stays lit in its window in his honor.",
-          "answer": "The Fire Station",
+          "clue": "Alongside Ronald Reagan and Bob Cummings, this host of TV's House Party anchored ABC's live opening-day broadcast.",
+          "answer": "Art Linkletter",
           "accept": [
-            "fire station",
-            "the fire station",
-            "firehouse",
-            "fire house",
-            "the firehouse",
-            "main street fire station"
+            "art linkletter",
+            "linkletter"
           ],
           "choices": [
-            "The Fire Station",
-            "City Hall",
-            "The Emporium",
-            "Main Street Cinema"
+            "Art Linkletter",
+            "Ed Sullivan",
+            "Steve Allen",
+            "Arthur Godfrey"
           ],
-          "reveal": "[whispers] When the lamp was on, cast members knew Walt was home. It still glows today.",
+          "reveal": "[crowd cheers] Live TV, ninety minutes, and nearly everything went wrong. Perfect.",
           "dailyDouble": false
         }
       ]

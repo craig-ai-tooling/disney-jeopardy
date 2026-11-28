@@ -95,18 +95,19 @@
         },
         {
           "value": 1000,
-          "clue": "In Homeward Bound, Michael J. Fox voices this goofy young American bulldog.",
-          "answer": "Chance",
+          "clue": "In 1993's Homeward Bound, this Oscar-winning veteran actor voices Shadow, the wise old golden retriever.",
+          "answer": "Don Ameche",
           "accept": [
-            "chance"
+            "don ameche",
+            "ameche"
           ],
           "choices": [
-            "Chance",
-            "Shadow",
-            "Sassy",
-            "Rocket"
+            "Don Ameche",
+            "Wilford Brimley",
+            "Jack Lemmon",
+            "Ralph Bellamy"
           ],
-          "reveal": "[chuckles] Sally Field is Sassy the cat and Don Ameche is wise old Shadow.",
+          "reveal": "[barks] It was his last film role, and he was a very good boy.",
           "dailyDouble": false
         }
       ]
@@ -386,38 +387,36 @@
         },
         {
           "value": 400,
-          "clue": "Disney's Animal Kingdom opened on Earth Day of this year.",
-          "answer": "1998",
+          "clue": "Disney's Animal Kingdom opened in April 1998 on this environmental holiday.",
+          "answer": "Earth Day",
           "accept": [
-            "1998",
-            "nineteen ninety eight",
-            "nineteen ninety-eight"
+            "earth day"
           ],
           "choices": [
-            "1998",
-            "1994",
-            "1996",
-            "2000"
+            "Earth Day",
+            "Arbor Day",
+            "World Environment Day",
+            "World Wildlife Day"
           ],
-          "reveal": "It opened on April 22nd, Earth Day. Nahtazu, as they say. Not a zoo.",
+          "reveal": "[jungle drums] Very on-brand, Animal Kingdom.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "The Twilight Zone Tower of Terror first dropped riders at Disney-MGM Studios in this year.",
-          "answer": "1994",
+          "clue": "Opened at Disney-MGM Studios in 1994, the Twilight Zone Tower of Terror drops guests down this haunted hotel's elevator shaft.",
+          "answer": "Hollywood Tower Hotel",
           "accept": [
-            "1994",
-            "nineteen ninety four",
-            "nineteen ninety-four"
+            "hollywood tower hotel",
+            "the hollywood tower hotel",
+            "hollywood tower"
           ],
           "choices": [
-            "1994",
-            "1989",
-            "1992",
-            "1997"
+            "Hollywood Tower Hotel",
+            "Hotel Hightower",
+            "Sunset Plaza Hotel",
+            "Hollywood Roosevelt Hotel"
           ],
-          "reveal": "[gasps] It opened in July, and people are still screaming.",
+          "reveal": "[elevator dings] Checkout is fast. Very fast.",
           "dailyDouble": false
         },
         {
@@ -537,18 +536,19 @@
         },
         {
           "value": 1000,
-          "clue": "In this 1999 movie, a teen surfer from Hawaii moves to Vermont and takes up snowboarding.",
-          "answer": "Johnny Tsunami",
+          "clue": "In 1998's Halloweentown, this sinister mayor schemes to rule the mortal world.",
+          "answer": "Kalabar",
           "accept": [
-            "johnny tsunami"
+            "kalabar",
+            "mayor kalabar"
           ],
           "choices": [
-            "Johnny Tsunami",
-            "Brink!",
-            "Rip Girls",
-            "Motocrossed"
+            "Kalabar",
+            "Kal",
+            "Luke",
+            "Benny"
           ],
-          "reveal": "[chuckles] Big waves become big snow. Tough trade.",
+          "reveal": "[cackles] Never trust a politician in a cape.",
           "dailyDouble": false
         }
       ]

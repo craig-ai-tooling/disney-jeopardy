@@ -97,18 +97,22 @@
         },
         {
           "value": 1000,
-          "clue": "In 2019's House of X, mutants build a nation on this living island.",
-          "answer": "Krakoa",
+          "clue": "Herb Trimpe drew Wolverine's first full appearance, but this Marvel art director designed his original costume.",
+          "answer": "John Romita Sr.",
           "accept": [
-            "krakoa"
+            "john romita sr",
+            "john romita sr.",
+            "john romita senior",
+            "john romita",
+            "romita"
           ],
           "choices": [
-            "Krakoa",
-            "Genosha",
-            "Madripoor",
-            "Utopia"
+            "John Romita Sr.",
+            "Dave Cockrum",
+            "John Byrne",
+            "Jim Lee"
           ],
-          "reveal": "[excited] The island that once tried to eat the X-Men.",
+          "reveal": "[snikt] Yellow and blue. Very subtle for a guy with claws.",
           "dailyDouble": false
         }
       ]
@@ -374,18 +378,20 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The first live-action X-Men film hit theaters in this year.",
-          "answer": "2000",
+          "clue": "In 2000's X-Men, this Star Trek captain played Professor Charles Xavier.",
+          "answer": "Patrick Stewart",
           "accept": [
-            "2000"
+            "patrick stewart",
+            "sir patrick stewart",
+            "stewart"
           ],
           "choices": [
-            "2000",
-            "1997",
-            "2003",
-            "2006"
+            "Patrick Stewart",
+            "Ian McKellen",
+            "James McAvoy",
+            "Kelsey Grammer"
           ],
-          "reveal": "[excited] Black leather, big hair, millennium vibes.",
+          "reveal": "[dramatically] Make it so, Cerebro.",
           "dailyDouble": false
         },
         {

@@ -84,19 +84,22 @@
         },
         {
           "value": 800,
-          "clue": "Legend says Walt first wanted to name his new mouse this, until his wife Lillian suggested Mickey.",
-          "answer": "Mortimer",
+          "clue": "Steamboat Willie premiered on November 18, 1928, at this Broadway movie house.",
+          "answer": "The Colony Theatre",
           "accept": [
-            "mortimer",
-            "mortimer mouse"
+            "colony theatre",
+            "the colony theatre",
+            "colony theater",
+            "the colony theater",
+            "the colony"
           ],
           "choices": [
-            "Mortimer",
-            "Marvin",
-            "Milton",
-            "Maxwell"
+            "The Colony Theatre",
+            "The Roxy Theatre",
+            "The Strand Theatre",
+            "Radio City Music Hall"
           ],
-          "reveal": "[laughs] Lillian thought it sounded too pompous. Mortimer Mouse did show up later, though, as Mickey's rival for Minnie.",
+          "reveal": "[whistles] Toot toot! Opening night, and a star is born.",
           "dailyDouble": false
         },
         {
@@ -509,20 +512,18 @@
         },
         {
           "value": 1000,
-          "clue": "Walt's term for constantly improving an attraction or show, even after it's finished.",
-          "answer": "Plussing",
+          "clue": "Before it became Walt Disney Imagineering in 1986, the design company was WED Enterprises. WED stood for this.",
+          "answer": "Walter Elias Disney",
           "accept": [
-            "plussing",
-            "plus",
-            "plus it"
+            "walter elias disney"
           ],
           "choices": [
-            "Plussing",
-            "Blue-skying",
-            "Weenie-ing",
-            "Storyboarding"
+            "Walter Elias Disney",
+            "Walt's Engineering Division",
+            "Walt and Edna Disney",
+            "Walt's Entertainment Design"
           ],
-          "reveal": "[excited] Walt said Disneyland will never be completed as long as there is imagination left in the world. Plus it up, people!",
+          "reveal": "[chuckles] He signed the whole company with his initials.",
           "dailyDouble": false
         }
       ],

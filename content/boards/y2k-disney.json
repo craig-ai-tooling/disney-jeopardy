@@ -177,21 +177,21 @@
         },
         {
           "value": 800,
-          "clue": "Zack and Cody live in a fancy Boston hotel with this name.",
-          "answer": "The Tipton",
+          "clue": "On The Suite Life of Zack & Cody, this fussy manager of the Tipton Hotel is forever shouting, No running in my lobby!",
+          "answer": "Mr. Moseby",
           "accept": [
-            "the tipton",
-            "the tipton hotel",
-            "tipton",
-            "tipton hotel"
+            "mr moseby",
+            "mr. moseby",
+            "moseby",
+            "marion moseby"
           ],
           "choices": [
-            "The Tipton",
-            "The Ritz",
-            "The Plaza",
-            "The Grand Floridian"
+            "Mr. Moseby",
+            "Mr. Corelli",
+            "Mr. Digg",
+            "Mr. Petrakis"
           ],
-          "reveal": "[laughs] Mr. Moseby would like you to stop running in the lobby.",
+          "reveal": "[gasps] Zack! Cody! Somebody get the man a vacation.",
           "dailyDouble": false
         },
         {
@@ -429,20 +429,21 @@
         },
         {
           "value": 800,
-          "clue": "Disney California Adventure opened next to Disneyland in this year.",
-          "answer": "2001",
+          "clue": "Disney California Adventure opened in 2001 on land that had been this for Disneyland guests since 1955.",
+          "answer": "The parking lot",
           "accept": [
-            "2001",
-            "two thousand and one",
-            "two thousand one"
+            "parking lot",
+            "the parking lot",
+            "disneyland parking lot",
+            "a parking lot"
           ],
           "choices": [
-            "2001",
-            "1998",
-            "2003",
-            "2005"
+            "The parking lot",
+            "A golf course",
+            "An orange grove",
+            "The Disneyland Hotel"
           ],
-          "reveal": "[laughs] It opened in February and has been rebuilt quite a bit since.",
+          "reveal": "[honks] They paved paradise and then un-paved it.",
           "dailyDouble": false
         },
         {
@@ -529,20 +530,20 @@
         },
         {
           "value": 800,
-          "clue": "The curse on Barbossa's crew comes from this civilization's gold.",
-          "answer": "Aztec",
+          "clue": "After Jack and Elizabeth are marooned, her rum-fueled signal fire brings Commodore Norrington to the rescue aboard this Royal Navy flagship.",
+          "answer": "HMS Dauntless",
           "accept": [
-            "aztec",
-            "aztec gold",
-            "aztecs"
+            "hms dauntless",
+            "the dauntless",
+            "dauntless"
           ],
           "choices": [
-            "Aztec",
-            "Inca",
-            "Maya",
-            "Spanish"
+            "HMS Dauntless",
+            "HMS Interceptor",
+            "HMS Endeavour",
+            "HMS Victory"
           ],
-          "reveal": "[whispers] Take one coin and you're cursed. In the moonlight, the crew are skeletons.",
+          "reveal": "[groans] Why is the rum gone? Because it's a signal fire, Jack.",
           "dailyDouble": false
         },
         {

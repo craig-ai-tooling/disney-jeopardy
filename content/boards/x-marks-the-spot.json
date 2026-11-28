@@ -82,22 +82,21 @@
         },
         {
           "value": 800,
-          "clue": "Jack's magical compass doesn't point north; instead it points to this",
-          "answer": "What you want most",
+          "clue": "In The Curse of the Black Pearl, this superstitious old sailor finds Jack a crew in Tortuga and becomes his loyal first mate.",
+          "answer": "Joshamee Gibbs",
           "accept": [
-            "what you want most",
-            "the thing you want most",
-            "what you want",
-            "what you desire most",
-            "your heart's desire"
+            "joshamee gibbs",
+            "gibbs",
+            "mr gibbs",
+            "mr. gibbs"
           ],
           "choices": [
-            "What you want most",
-            "The nearest treasure",
-            "The way home",
-            "The closest ship"
+            "Joshamee Gibbs",
+            "Pintel",
+            "Ragetti",
+            "Cotton"
           ],
-          "reveal": "[sighs] If only mine pointed to the nearest churro stand.",
+          "reveal": "[arr] Bad luck to have a woman aboard, he says. Then Elizabeth saves everyone.",
           "dailyDouble": false
         },
         {
@@ -448,18 +447,20 @@
         },
         {
           "value": 1000,
-          "clue": "Magic Kingdom's Big Thunder Mountain Railroad races through this flooded old mining town",
-          "answer": "Tumbleweed",
+          "clue": "On Disneyland's Pirates of the Caribbean, the treasure hunt begins as your boat drifts past diners at this candlelit bayou restaurant.",
+          "answer": "Blue Bayou",
           "accept": [
-            "tumbleweed"
+            "blue bayou",
+            "the blue bayou",
+            "blue bayou restaurant"
           ],
           "choices": [
-            "Tumbleweed",
-            "Rainbow Ridge",
-            "Thunder Mesa",
-            "Frontierland Junction"
+            "Blue Bayou",
+            "Café Orleans",
+            "Royal Street Veranda",
+            "Tiana's Palace"
           ],
-          "reveal": "[laughs] Their rainmaker did his job a little TOO well.",
+          "reveal": "[crickets chirp] Monte Cristo sandwich, then a waterfall drop. Classic.",
           "dailyDouble": false
         }
       ]
