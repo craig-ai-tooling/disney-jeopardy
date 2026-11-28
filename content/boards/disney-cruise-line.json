@@ -41,12 +41,12 @@
             "The Flying Dutchman",
             "The Queen Anne's Revenge"
           ],
-          "reveal": "[laughs] The correct answer is the Jolly Roger! Tick-tock, Captain. Mind the crocodile.",
+          "reveal": "[laughs] Captain Hook's Jolly Roger can even fly with a little pixie dust. Tick-tock, Captain. Mind the crocodile.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Captain Jack Sparrow's beloved ship, with its famous black sails, is called this.",
+          "clue": "Name this pirate ship.",
           "answer": "The Black Pearl",
           "accept": [
             "black pearl",
@@ -58,11 +58,38 @@
             "The Interceptor",
             "The Dauntless"
           ],
-          "reveal": "The correct answer is the Black Pearl! [excited] Fastest ship in the Caribbean, as Jack will remind you. Savvy?",
-          "dailyDouble": false
+          "reveal": "[excited] Black sails, bad attitude: the Black Pearl, fastest ship in the Caribbean, as Jack will remind you. Savvy?",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/disney-cruise-line--movie-ships-ahoy-400.jpg",
+            "source": {
+              "url": "https://pirates.fandom.com/wiki/File:Black_Pearl_17.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 600,
+          "clue": "In Pirates of the Caribbean, Davy Jones commands this cursed ship that can sail beneath the waves.",
+          "answer": "The Flying Dutchman",
+          "accept": [
+            "flying dutchman",
+            "the flying dutchman"
+          ],
+          "choices": [
+            "The Flying Dutchman",
+            "The Black Pearl",
+            "The Silent Mary",
+            "The Queen Anne's Revenge"
+          ],
+          "reveal": "[whispers] Davy Jones and the Flying Dutchman: part of the ship, part of the crew. Brrr.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "In Treasure Planet, Jim Hawkins ships out on this solar-sailing vessel commanded by Captain Amelia.",
           "answer": "The RLS Legacy",
           "accept": [
@@ -77,24 +104,7 @@
             "The Nautilus",
             "The Montressor"
           ],
-          "reveal": "[gasps] The correct answer is the RLS Legacy! RLS for Robert Louis Stevenson, who wrote Treasure Island. Nice touch, Disney.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "In Pirates of the Caribbean, Davy Jones commands this cursed ship that can sail beneath the waves.",
-          "answer": "The Flying Dutchman",
-          "accept": [
-            "flying dutchman",
-            "the flying dutchman"
-          ],
-          "choices": [
-            "The Flying Dutchman",
-            "The Black Pearl",
-            "The Silent Mary",
-            "The Queen Anne's Revenge"
-          ],
-          "reveal": "The correct answer is the Flying Dutchman! [whispers] Part of the ship, part of the crew. Brrr.",
+          "reveal": "[gasps] RLS Legacy stands for Robert Louis Stevenson, who wrote Treasure Island. Nice touch, Disney.",
           "dailyDouble": false
         },
         {
@@ -111,7 +121,7 @@
             "The Odysseus",
             "The Leviathan"
           ],
-          "reveal": "[impressed] The correct answer is the Ulysses! It doesn't last long against the Leviathan, but what a ride. True Disney nerd points!",
+          "reveal": "[impressed] The Ulysses doesn't last long against the Leviathan, but what a ride. True Disney nerd points!",
           "dailyDouble": false
         }
       ]
@@ -142,7 +152,7 @@
             "Disney Fantasy",
             "Disney Magic"
           ],
-          "reveal": "[excited] The correct answer is the Disney Wish! When you wish upon a star, apparently you get a cruise ship.",
+          "reveal": "[excited] When you wish upon a star, apparently you get a cruise ship. The Disney Wish set sail in 2022.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -169,7 +179,7 @@
             "Disney Wonder",
             "Disney Treasure"
           ],
-          "reveal": "The correct answer is the Disney Dream! [chuckles] It launched in 2011 and brought the AquaDuck water coaster with it.",
+          "reveal": "[chuckles] The Disney Dream launched in 2011 and brought the AquaDuck water coaster with it.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -183,33 +193,7 @@
         },
         {
           "value": 600,
-          "clue": "The Disney Wonder sits at Prince George Wharf in this capital city, a classic Bahamas port of call.",
-          "answer": "Nassau",
-          "accept": [
-            "nassau",
-            "nassau bahamas"
-          ],
-          "choices": [
-            "Nassau",
-            "Freeport",
-            "Kingston",
-            "Havana"
-          ],
-          "reveal": "The correct answer is Nassau! [laughs] Capital of the Bahamas and a regular stop for Disney ships since the very beginning.",
-          "dailyDouble": false,
-          "media": {
-            "type": "image",
-            "file": "media/disney-cruise-line--ship-spotting-600.jpg",
-            "source": {
-              "url": "https://commons.wikimedia.org/wiki/File:Prince_George_Wharf_in_Nassau_Harbor_(Disney_Wonder).jpg",
-              "license": "CC BY-SA 3.0",
-              "author": "TampAGS, for AGS Media"
-            }
-          }
-        },
-        {
-          "value": 800,
-          "clue": "During a season Down Under, the Disney Wonder is about to pass under this famous steel arch.",
+          "clue": "Which landmark is the Disney Wonder about to sail under?",
           "answer": "The Sydney Harbour Bridge",
           "accept": [
             "sydney harbour bridge",
@@ -224,15 +208,43 @@
             "Tower Bridge",
             "The Brooklyn Bridge"
           ],
-          "reveal": "[gasps] The correct answer is the Sydney Harbour Bridge! The Wonder brought Mickey's cruises to Australia and New Zealand. G'day, mate!",
+          "reveal": "[gasps] G'day, mate! The Sydney Harbour Bridge welcomed the Disney Wonder when Mickey's cruises sailed Down Under.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/disney-cruise-line--ship-spotting-600.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Disney_Wonder_About_to_Pass_Under_the_Sydney_Harbour_Bridge_on_Arrival.jpg",
+              "license": "CC0",
+              "author": "Dannymobs"
+            }
+          },
+          "format": "picture"
+        },
+        {
+          "value": 800,
+          "clue": "Most Disney ships have a celebrity godmother, but the Disney Wonder's is this tiny pixie-dust-sprinkling fairy.",
+          "answer": "Tinker Bell",
+          "accept": [
+            "tinker bell",
+            "tinkerbell",
+            "tink"
+          ],
+          "choices": [
+            "Tinker Bell",
+            "Mary Poppins",
+            "The Fairy Godmother",
+            "Minnie Mouse"
+          ],
+          "reveal": "[cheerful] Tinker Bell christened the Wonder with a sprinkle of pixie dust. Mariah Carey got the Fantasy.",
           "dailyDouble": false,
           "media": {
             "type": "image",
             "file": "media/disney-cruise-line--ship-spotting-800.jpg",
             "source": {
-              "url": "https://commons.wikimedia.org/wiki/File:Disney_Wonder_About_to_Pass_Under_the_Sydney_Harbour_Bridge_on_Arrival.jpg",
-              "license": "CC0",
-              "author": "Dannymobs"
+              "url": "https://commons.wikimedia.org/wiki/File:Prince_George_Wharf_in_Nassau_Harbor_(Disney_Wonder).jpg",
+              "license": "CC BY-SA 3.0",
+              "author": "TampAGS, for AGS Media"
             }
           }
         },
@@ -249,7 +261,7 @@
             "Tokyo",
             "Macau"
           ],
-          "reveal": "[excited] The correct answer is Singapore! Disney Adventure is homeported there, making it the line's first ship based in Asia. True sea-dog points!",
+          "reveal": "[excited] Disney Adventure is homeported in Singapore, the line's first ship based in Asia. True sea-dog points!",
           "dailyDouble": true,
           "media": {
             "type": "image",
@@ -288,7 +300,7 @@
             "Someday My Prince Will Come",
             "It's a Small World"
           ],
-          "reveal": "[excited] The correct answer is When You Wish Upon a Star! [laughs] Easily the most charming horn on the ocean.",
+          "reveal": "[laughs] Every Disney ship honks When You Wish Upon a Star. Easily the most charming horn on the ocean.",
           "dailyDouble": false
         },
         {
@@ -307,7 +319,7 @@
             "Villains Night",
             "Luau Night"
           ],
-          "reveal": "The correct answer is Pirate Night! [whispers] Yo ho. Disney was the first cruise line to set off fireworks at sea.",
+          "reveal": "[whispers] Yo ho. Disney was the first cruise line to set off fireworks at sea, and Pirate Night is where they go off.",
           "dailyDouble": false
         },
         {
@@ -325,7 +337,7 @@
             "The Mouseketeer Club",
             "The Kids Cove"
           ],
-          "reveal": "The correct answer is the Oceaneer Club! [chuckles] Parents, enjoy your quiet dinner. The kids won't want to leave.",
+          "reveal": "[chuckles] Parents, enjoy your quiet dinner. Once the kids find the Oceaneer Club, they won't want to leave.",
           "dailyDouble": false
         },
         {
@@ -344,7 +356,7 @@
             "Enchanted Garden",
             "Royal Palace"
           ],
-          "reveal": "[gasps] The correct answer is Animator's Palate! It opened on the Disney Magic in 1998, and now it's on every ship. The room literally comes to life.",
+          "reveal": "[gasps] Animator's Palate opened on the Disney Magic in 1998, and the room literally comes to life while you eat.",
           "dailyDouble": false
         },
         {
@@ -363,7 +375,7 @@
             "A wave runner",
             "A shell holder"
           ],
-          "reveal": "[impressed] The correct answer is a fish extender! Named for the little fish decorations outside each cabin, it's a fan tradition, not an official Disney program. True cruiser points!",
+          "reveal": "[impressed] The fish extender is named for the little fish outside each cabin. A fan tradition, not an official Disney program. True cruiser points!",
           "dailyDouble": false
         }
       ]
@@ -393,27 +405,11 @@
             "Bermuda",
             "Puerto Rico"
           ],
-          "reveal": "[excited] The correct answer is the Bahamas! Castaway Cay has welcomed Disney ships since 1998.",
+          "reveal": "[excited] Castaway Cay has welcomed Disney ships to the Bahamas since 1998.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "In 2024, Disney opened its second Bahamas destination, Lookout Cay at Lighthouse Point, on this long, skinny island.",
-          "answer": "Eleuthera",
-          "accept": [
-            "eleuthera"
-          ],
-          "choices": [
-            "Eleuthera",
-            "Andros",
-            "Bimini",
-            "Exuma"
-          ],
-          "reveal": "The correct answer is Eleuthera! [chuckles] Pink-sand beaches and a cultural focus on Bahamian art and history.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
           "clue": "Grown-ups escape the kids at this adults-only beach on Castaway Cay.",
           "answer": "Serenity Bay",
           "accept": [
@@ -425,7 +421,23 @@
             "Paradise Point",
             "Tranquility Beach"
           ],
-          "reveal": "The correct answer is Serenity Bay! [whispers] Shhh. It's for the adults. Ages 18 and up only.",
+          "reveal": "[whispers] Shhh. Serenity Bay is for the grown-ups. Ages 18 and up only.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "In 2024, Disney opened its second Bahamas destination, Lookout Cay at Lighthouse Point, on this long, skinny island.",
+          "answer": "Eleuthera",
+          "accept": [
+            "eleuthera"
+          ],
+          "choices": [
+            "Eleuthera",
+            "Andros",
+            "Bimini",
+            "Exuma"
+          ],
+          "reveal": "[chuckles] Eleuthera brings pink-sand beaches and a focus on Bahamian art and history to Lookout Cay.",
           "dailyDouble": false
         },
         {
@@ -442,7 +454,7 @@
             "Bella Cay",
             "Rosa Cay"
           ],
-          "reveal": "[gasps] The correct answer is Gorda Cay! Disney rebranded it as Castaway Cay. Locals still remember the old name.",
+          "reveal": "[gasps] Gorda Cay got a Disney makeover and a new name. Locals still remember the old one.",
           "dailyDouble": false
         },
         {
@@ -458,7 +470,7 @@
             "Seagull Splash",
             "Tortoise Tumble"
           ],
-          "reveal": "[laughs] The correct answer is Pelican Plunge! It floats right out in the lagoon. Swim out, slide down, repeat until dinner.",
+          "reveal": "[laughs] Swim out to Pelican Plunge, slide down, repeat until dinner.",
           "dailyDouble": false
         }
       ]
@@ -488,7 +500,7 @@
             "Cinderella",
             "Belle"
           ],
-          "reveal": "[excited] The correct answer is Ariel! Fitting for a ship. [laughs] She finally got her legs AND a cruise.",
+          "reveal": "[laughs] Ariel finally got her legs AND a cruise. Very fitting for the Disney Wonder.",
           "dailyDouble": false
         },
         {
@@ -506,7 +518,7 @@
             "Scrooge McDuck",
             "Daffy Duck"
           ],
-          "reveal": "The correct answer is Donald Duck! [chuckles] Admiral Donald. Don't ask him about the time he steered.",
+          "reveal": "[chuckles] Admiral Donald Duck rules the Dream's atrium. Don't ask him about the time he steered.",
           "dailyDouble": false
         },
         {
@@ -524,7 +536,7 @@
             "Clarabelle Cow",
             "Marie"
           ],
-          "reveal": "The correct answer is Minnie Mouse! [laughs] Mademoiselle Minnie, very art nouveau, very chic.",
+          "reveal": "[laughs] Mademoiselle Minnie Mouse: very art nouveau, very chic.",
           "dailyDouble": false
         },
         {
@@ -541,12 +553,12 @@
             "Ariel and Eric",
             "Rapunzel and Flynn"
           ],
-          "reveal": "[gasps] The correct answer is Aladdin and Jasmine! The Treasure's theme is exotic adventure, so a carpet ride fits perfectly.",
+          "reveal": "[gasps] The Treasure's theme is adventure, so Aladdin and Jasmine on a carpet ride fits perfectly.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "On the stern of the Disney Magic, this goofy character dangles from a rope, painting the ship.",
+          "clue": "On the stern of the Disney Magic, this character dangles from a bosun's chair, touching up the paint.",
           "answer": "Goofy",
           "accept": [
             "goofy"
@@ -554,10 +566,10 @@
           "choices": [
             "Goofy",
             "Donald Duck",
-            "Pluto",
-            "Chip and Dale"
+            "Mickey Mouse",
+            "Pluto"
           ],
-          "reveal": "[laughs] The correct answer is Goofy! Hanging off the back of the ship with a paint bucket. Gawrsh! True Disney nerd points!",
+          "reveal": "[laughs] Goofy has been hanging off the back of the Disney Magic with a paint bucket since 1998. Gawrsh! True Disney nerd points!",
           "dailyDouble": false
         }
       ]

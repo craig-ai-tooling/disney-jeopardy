@@ -43,7 +43,7 @@
             "Mirage",
             "Voyd"
           ],
-          "reveal": "The correct answer is Elastigirl! Also known as Helen Parr, super mom. [sarcastic] She can stretch across a room, which is exactly how far my mom could reach in the car.",
+          "reveal": "[sarcastic] Elastigirl can stretch across a room, which is exactly how far my mom could reach in the car.",
           "dailyDouble": false
         },
         {
@@ -61,12 +61,12 @@
             "Flash",
             "Tony"
           ],
-          "reveal": "The correct answer is Dash! He's so fast he can run on water. [laughs] Also very fast at escaping homework.",
+          "reveal": "[laughs] Dash is so fast he can run on water. Also very fast at escaping homework.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "The Parrs' baby turns out to have a whole bunch of powers, including turning into a fiery little monster.",
+          "clue": "Name this character.",
           "answer": "Jack-Jack",
           "accept": [
             "jack-jack",
@@ -80,12 +80,22 @@
             "Syndrome",
             "Dicker"
           ],
-          "reveal": "The correct answer is Jack-Jack! He even fought a raccoon. Every parent knows the feeling of a baby with too many powers.",
-          "dailyDouble": false
+          "reveal": "[gasps] Jack-Jack in full monster mode! Every parent knows the feeling of a baby with too many powers.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/family-matters--supers-family-dinner-600.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Monster_Jack_Jack_Incredibles_2.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
+          }
         },
         {
           "value": 800,
-          "clue": "This tiny fashion designer to the supers insists: No capes!",
+          "clue": "Name this character.",
           "answer": "Edna Mode",
           "accept": [
             "edna mode",
@@ -98,8 +108,18 @@
             "Mirage",
             "Rick Dicker"
           ],
-          "reveal": "[dramatic pause] The correct answer is Edna Mode! Darling, she does not do capes. [whispers] But she did babysit Jack-Jack in Incredibles 2, and loved every minute of it.",
-          "dailyDouble": false
+          "reveal": "[dramatic pause] Darling, Edna Mode does not do capes. But she did babysit Jack-Jack, and loved every minute.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/family-matters--supers-family-dinner-800.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Edna_Mode_promo.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
+          }
         },
         {
           "value": 1000,
@@ -115,7 +135,7 @@
             "Andrew Stanton",
             "John Lasseter"
           ],
-          "reveal": "[gasps] The correct answer is Brad Bird! His scratch voice was so good that Lily Tomlin reportedly told him to just do it himself. [laughs] True Pixar nerds, take a bow.",
+          "reveal": "[gasps] Brad Bird's scratch voice was so good, Lily Tomlin reportedly told him to just do it himself. Pixar nerds, take a bow.",
           "dailyDouble": false
         }
       ]
@@ -145,7 +165,7 @@
             "Kristoff",
             "Iduna"
           ],
-          "reveal": "[cheerful] The correct answer is Anna! Do you want to build a snowman? Okay, bye. Classic little sister move, knocking on the door forty times.",
+          "reveal": "[cheerful] Anna! Do you want to build a snowman? Okay, bye. Classic little sister move, knocking on the door forty times.",
           "dailyDouble": false
         },
         {
@@ -162,7 +182,7 @@
             "Rafiki",
             "Shenzi"
           ],
-          "reveal": "[chuckles] The correct answer is Scar! Life's not fair, is it? Proof that some sibling rivalries really get out of hand.",
+          "reveal": "[chuckles] Scar! Life's not fair, is it? Proof that some sibling rivalries really get out of hand.",
           "dailyDouble": false
         },
         {
@@ -178,7 +198,7 @@
             "Sitka",
             "Koda"
           ],
-          "reveal": "[playfully] The correct answer is Kenai! Big brothers Sitka and Denahi round out the trio, and Koda is the chatty cub who tags along. Plus the moose. [mischievously] Eh, the moose.",
+          "reveal": "[mischievously] Kenai's big brothers are Sitka and Denahi, and Koda tags along. Plus the moose. Eh, the moose.",
           "dailyDouble": false
         },
         {
@@ -195,7 +215,7 @@
             "Lady Tremaine",
             "Gisele"
           ],
-          "reveal": "[impressed] The correct answer is Anastasia! Drizella sings while Anastasia plays the flute, and nobody's ears survive. Those dark curls belong to Drizella.",
+          "reveal": "[impressed] Drizella sings while Anastasia plays the flute, and nobody's ears survive.",
           "dailyDouble": false
         },
         {
@@ -211,7 +231,7 @@
             "Swiftfoot",
             "Stonebrook"
           ],
-          "reveal": "[whispers] The correct answer is Lightfoot! Tom Holland and Chris Pratt voiced the elf brothers, and their dad was a pair of walking pants. [sarcastic] Family is complicated.",
+          "reveal": "[sarcastic] Lightfoot! Tom Holland and Chris Pratt voiced the elf brothers, and their dad was a pair of walking pants. Family is complicated.",
           "dailyDouble": false
         }
       ]
@@ -241,7 +261,7 @@
             "Queen Elinor",
             "The Evil Queen"
           ],
-          "reveal": "[excited] The correct answer is Mother Gothel! Rapunzel's not-actually-mom from Tangled. [laughs] Spoiler alert: mother did not, in fact, know best.",
+          "reveal": "[laughs] Spoiler alert: Mother Gothel did not, in fact, know best.",
           "quote": "Mother knows best.",
           "dailyDouble": false
         },
@@ -258,7 +278,7 @@
             "King Triton",
             "Rafiki"
           ],
-          "reveal": "[excited] The correct answer is Mufasa! He said it from the stars. Remember who you are. Also remember to wear sunscreen, that's from my dad.",
+          "reveal": "[excited] Mufasa said it from the stars. Also remember to wear sunscreen; that one's from my dad.",
           "quote": "Remember who you are.",
           "dailyDouble": false
         },
@@ -278,7 +298,7 @@
             "Mama Imelda",
             "Gramma Tala"
           ],
-          "reveal": "[excited] The correct answer is Abuelita from Coco! Her name is Elena, and her chancla is legendary. [whispers] Mama Imelda banned music first, but Abuelita enforces it.",
+          "reveal": "[whispers] Abuelita's name is Elena, and her chancla is legendary. Mama Imelda banned music first, but Abuelita enforces it.",
           "quote": "No music!",
           "dailyDouble": false
         },
@@ -296,7 +316,7 @@
             "Chief Tui",
             "Fa Zhou"
           ],
-          "reveal": "The correct answer is King Triton! Right before he trashed Ariel's grotto. Reasonable merman? [laughs] Ask the statue of Prince Eric.",
+          "reveal": "[laughs] Right before Triton trashed Ariel's grotto. Reasonable merman? Ask the statue of Prince Eric.",
           "quote": "I consider myself a reasonable merman.",
           "dailyDouble": false
         },
@@ -314,7 +334,7 @@
             "Sarabi",
             "Helen Parr"
           ],
-          "reveal": "[impressed] The correct answer is Queen Elinor! Merida's mum in Brave, right before Merida plops her bow down anyway. Moms, keep fighting the good fight.",
+          "reveal": "[impressed] Merida plopped her bow down anyway. Moms, keep fighting the good fight, Queen Elinor.",
           "quote": "Merida, a princess does not place her weapons on the table.",
           "dailyDouble": false
         }
@@ -345,7 +365,7 @@
             "Disneyland",
             "Disney's Hollywood Studios"
           ],
-          "reveal": "The correct answer is Magic Kingdom! Disneyland has Sleeping Beauty Castle. [chuckles] Get the castles mixed up at a family dinner and see what happens.",
+          "reveal": "[chuckles] Magic Kingdom! Disneyland has Sleeping Beauty Castle. Mix up the castles at a family dinner and see what happens.",
           "dailyDouble": false
         },
         {
@@ -363,7 +383,7 @@
             "Single Rider",
             "Virtual Queue"
           ],
-          "reveal": "The correct answer is Rider Switch! Parents everywhere, rejoice. [mischievously] You can both ride Space Mountain and still have someone holding the stroller.",
+          "reveal": "[mischievously] Rider Switch: you both ride Space Mountain and someone still holds the stroller.",
           "dailyDouble": false
         },
         {
@@ -379,7 +399,7 @@
             "Fantasyland",
             "Liberty Square"
           ],
-          "reveal": "The correct answer is Adventureland! The tree is not real, but the climb up those stairs absolutely is. Your legs will remember this family vacation.",
+          "reveal": "[laughs] Adventureland! The tree is not real, but the climb up those stairs absolutely is. Your legs will remember this family vacation.",
           "dailyDouble": false
         },
         {
@@ -395,7 +415,7 @@
             "Walt",
             "Fred"
           ],
-          "reveal": "[dramatic pause] The correct answer is John! He's joined by his wife Sarah and the family dog Rover. [sarcastic] There's a great big beautiful tomorrow, and John is always excited about it.",
+          "reveal": "[sarcastic] John's joined by Sarah and Rover the dog. There's a great big beautiful tomorrow, and John is always excited about it.",
           "dailyDouble": false
         },
         {
@@ -412,7 +432,7 @@
             "Elysian Park",
             "MacArthur Park"
           ],
-          "reveal": "[gasps] The correct answer is Griffith Park! Walt sat on a bench watching Diane and Sharon ride the carousel. That bench is now at Disneyland. [laughs] Dads really do dream big.",
+          "reveal": "[gasps] Griffith Park! Walt sat on a bench watching Diane and Sharon ride the carousel. That bench is now at Disneyland.",
           "dailyDouble": true
         }
       ]
@@ -441,7 +461,7 @@
             "Crush",
             "Bruce"
           ],
-          "reveal": "[cheerful] The correct answer is Marlin! An overprotective dad who crossed the entire ocean. I can't even get my dad to cross the parking lot.",
+          "reveal": "[cheerful] Marlin crossed the entire ocean. I can't even get my dad to cross the parking lot.",
           "dailyDouble": false
         },
         {
@@ -457,7 +477,7 @@
             "Lumiere",
             "Philippe"
           ],
-          "reveal": "[chuckles] The correct answer is Maurice! Philippe is the horse. [whispers] Gaston is not anyone's dad, but he does use antlers in all of his decorating.",
+          "reveal": "[whispers] Maurice! Philippe is the horse. Gaston is nobody's dad, but he does use antlers in all of his decorating.",
           "dailyDouble": false
         },
         {
@@ -474,7 +494,7 @@
             "Maui",
             "Chief Bogo"
           ],
-          "reveal": "[playfully] The correct answer is Chief Tui! He sings Where You Are. Spoiler, Moana goes beyond the reef anyway. [laughs] Kids never listen.",
+          "reveal": "[laughs] Chief Tui! He sings Where You Are, and Moana goes beyond the reef anyway. Kids never listen.",
           "dailyDouble": false
         },
         {
@@ -490,24 +510,24 @@
             "Ray",
             "Eli"
           ],
-          "reveal": "[impressed] The correct answer is James! Voiced by Terrence Howard. His gumbo inspired Tiana's Palace. Eli is Charlotte's dad, Big Daddy La Bouff.",
+          "reveal": "[impressed] James! Terrence Howard voiced him, and his gumbo inspired Tiana's Palace. Eli is Charlotte's dad, Big Daddy La Bouff.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Mulan's father, whose place she takes in the army.",
-          "answer": "Fa Zhou",
+          "clue": "In TRON: Legacy, Sam goes into the Grid hunting for this missing dad, played by Jeff Bridges.",
+          "answer": "Kevin Flynn",
           "accept": [
-            "fa zhou",
-            "zhou"
+            "kevin flynn",
+            "flynn"
           ],
           "choices": [
-            "Fa Zhou",
-            "Fa Li",
-            "Li Shang",
-            "Chi Fu"
+            "Kevin Flynn",
+            "Alan Bradley",
+            "Ed Dillinger",
+            "Clu"
           ],
-          "reveal": "[whispers] The correct answer is Fa Zhou! Fa Li is her mom. Mulan took his armor and his sword, and he was proud of her anyway. [chuckles] Best dad ever.",
+          "reveal": "[excited] Kevin Flynn! Stuck in the Grid for twenty years. That's one long business trip, dad.",
           "dailyDouble": false
         }
       ]

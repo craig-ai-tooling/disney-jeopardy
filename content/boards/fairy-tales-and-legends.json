@@ -42,7 +42,7 @@
             "A lily",
             "A daisy"
           ],
-          "reveal": "The correct answer is the enchanted rose! [mischievously] Kept under a glass jar in the West Wing. You know, the wing Belle was told never to enter. So naturally she did.",
+          "reveal": "[mischievously] The rose sat under glass in the West Wing, the one wing Belle was told never to enter. So naturally she did.",
           "dailyDouble": false
         },
         {
@@ -59,7 +59,7 @@
             "Chip",
             "Babette"
           ],
-          "reveal": "The correct answer is Lumiere! [chuckles] Cogsworth is the stressed out clock, and Chip is the adorable teacup. Lumiere just wants to throw a dinner party.",
+          "reveal": "[chuckles] Cogsworth frets, Chip giggles, and Lumiere just wants to throw a dinner party.",
           "dailyDouble": false
         },
         {
@@ -75,7 +75,7 @@
             "LeFou",
             "Monsieur D'Arque"
           ],
-          "reveal": "The correct answer is Maurice! [laughs] His wood chopping machine is a marvel of engineering, as long as you're standing very far away.",
+          "reveal": "[laughs] Maurice's wood-chopping machine is a marvel of engineering, as long as you stand very far away.",
           "dailyDouble": false
         },
         {
@@ -93,7 +93,7 @@
             "Samson",
             "Khan"
           ],
-          "reveal": "The correct answer is... Philippe! Maximus is Tangled, Samson is Aurora's prince's horse, and Khan is Mulan's. Disney has a horse for everybody.",
+          "reveal": "[chuckles] Philippe! Maximus is Tangled, Samson is Prince Phillip's, and Khan is Mulan's. Disney has a horse for everybody.",
           "dailyDouble": false
         },
         {
@@ -110,7 +110,7 @@
             "Best Animated Feature",
             "Best Original Screenplay"
           ],
-          "reveal": "The correct answer is Best Picture! [excited] The Best Animated Feature category didn't even exist until 2002. Up and Toy Story 3 later earned Best Picture nominations too.",
+          "reveal": "[excited] The Best Animated Feature Oscar didn't even exist until 2002. Up and Toy Story 3 later got Best Picture nods too.",
           "dailyDouble": false
         }
       ]
@@ -139,7 +139,7 @@
             "Aurora",
             "Rapunzel"
           ],
-          "reveal": "The correct answer is Cinderella! [chuckles] And the slipper fit perfectly, which still makes me wonder how no one else in the kingdom had her shoe size.",
+          "reveal": "[chuckles] Nobody else in the kingdom had Cinderella's shoe size? Suspicious.",
           "dailyDouble": false
         },
         {
@@ -156,7 +156,7 @@
             "A lion",
             "A bear"
           ],
-          "reveal": "The correct answer is a fox! [laughs] Little John is a bear, Prince John is a thumb sucking lion, and the Sheriff of Nottingham is a wolf. Oo de lally.",
+          "reveal": "[laughs] A fox! Little John is a bear, Prince John is a thumb-sucking lion, and the Sheriff is a wolf. Oo-de-lally.",
           "dailyDouble": false
         },
         {
@@ -175,7 +175,7 @@
             "Charles Perrault",
             "Aesop"
           ],
-          "reveal": "The correct answer is Hans Christian Andersen! [whispers] His original ending is much sadder. Disney gave Ariel the happily ever after.",
+          "reveal": "[whispers] Andersen's original ending is much sadder. Disney gave Ariel the happily ever after.",
           "dailyDouble": false
         },
         {
@@ -192,25 +192,26 @@
             "The Little Match Girl",
             "The Princess and the Pea"
           ],
-          "reveal": "The correct answer is... [chuckles] The Snow Queen! Disney tried to adapt it for decades before Elsa finally let it go. The Ice Maiden is also an Andersen tale, so nice try if you went there.",
+          "reveal": "[chuckles] Disney tried to adapt The Snow Queen for decades before Elsa finally let it go.",
           "dailyDouble": true
         },
         {
           "value": 1000,
-          "clue": "In 1949, Disney animated this Washington Irving legend, where Ichabod Crane is chased by the Headless Horseman.",
-          "answer": "The Legend of Sleepy Hollow",
+          "clue": "Sleeping Beauty's 1959 score adapts this composer's ballet, which also gave the princess the name Aurora.",
+          "answer": "Pyotr Ilyich Tchaikovsky",
           "accept": [
-            "sleepy hollow",
-            "the legend of sleepy hollow",
-            "legend of sleepy hollow"
+            "tchaikovsky",
+            "pyotr ilyich tchaikovsky",
+            "peter tchaikovsky",
+            "pyotr tchaikovsky"
           ],
           "choices": [
-            "The Legend of Sleepy Hollow",
-            "Rip Van Winkle",
-            "The Devil and Tom Walker",
-            "The Headless Hessian"
+            "Pyotr Ilyich Tchaikovsky",
+            "Sergei Prokofiev",
+            "Igor Stravinsky",
+            "Sergei Rachmaninoff"
           ],
-          "reveal": "The correct answer is The Legend of Sleepy Hollow! [excited] It's half of The Adventures of Ichabod and Mr. Toad, narrated by Bing Crosby. The pumpkin scene still haunts me.",
+          "reveal": "[excited] Once Upon a Dream is Tchaikovsky's waltz with lyrics. I know you, I walked with you once upon a ballet.",
           "dailyDouble": false
         }
       ]
@@ -241,7 +242,7 @@
             "Cinderella",
             "Tangled"
           ],
-          "reveal": "The correct answer is Snow White and the Seven Dwarfs! [excited] 1937, Disney's first animated feature. Heigh ho, heigh ho, it's on to the next clue we go.",
+          "reveal": "[excited] Snow White and the Seven Dwarfs! 1937, Disney's first animated feature. Heigh-ho, heigh-ho, on to the next clue we go.",
           "dailyDouble": false
         },
         {
@@ -258,7 +259,7 @@
             "Enchanted",
             "Tangled"
           ],
-          "reveal": "The correct answer is... The Princess and the Frog! Tiana, a trumpet playing alligator, and a firefly in love with a star. Almost there, folks.",
+          "reveal": "[laughs] The Princess and the Frog! Tiana, a trumpet-playing alligator, and a firefly in love with a star. Almost there, folks.",
           "dailyDouble": false
         },
         {
@@ -274,7 +275,7 @@
             "Mulan",
             "Pocahontas"
           ],
-          "reveal": "The correct answer is Brave! [laughs] Merida's mom eats a spell cake and turns into a bear. Lesson learned: never trust a cake from a witch's cottage.",
+          "reveal": "[laughs] Brave! Merida's mom eats a spell cake and turns into a bear. Lesson learned: never trust a witch's bakery.",
           "dailyDouble": false
         },
         {
@@ -291,7 +292,7 @@
             "Pete's Dragon",
             "Moana"
           ],
-          "reveal": "The correct answer is... Raya and the Last Dragon! Sisu the water dragon is the legend everyone in Kumandra believed in. Trust is the real magic.",
+          "reveal": "[excited] Raya and the Last Dragon! Sisu the water dragon is the legend everyone in Kumandra believed in. Trust is the real magic.",
           "dailyDouble": false
         },
         {
@@ -307,7 +308,7 @@
             "Johnny Appleseed",
             "John Henry"
           ],
-          "reveal": "The correct answer is Paul Bunyan! [gasps] Babe the Blue Ox is the big blue giveaway. All four choices are American tall tales Disney animated, so that was a true nerd clue.",
+          "reveal": "[gasps] Paul Bunyan! Babe the Blue Ox is the big blue giveaway. All four choices are tall tales Disney animated, so that was a true nerd clue.",
           "dailyDouble": false
         }
       ]
@@ -325,7 +326,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This princess's castle stands at the heart of the original Disneyland in California.",
+          "clue": "Name this castle.",
           "answer": "Sleeping Beauty Castle",
           "accept": [
             "sleeping beauty castle",
@@ -339,8 +340,18 @@
             "Beast's Castle",
             "Snow White's Castle"
           ],
-          "reveal": "The correct answer is Sleeping Beauty Castle! [whispers] It's surprisingly small, about 77 feet tall, thanks to forced perspective that makes it look much bigger.",
-          "dailyDouble": false
+          "reveal": "[whispers] Sleeping Beauty Castle! It's only about 77 feet tall. Forced perspective makes it look much bigger.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/fairy-tales-and-legends--castle-quest-200.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle_2019.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "CrispyCream27"
+            }
+          }
         },
         {
           "value": 400,
@@ -357,7 +368,7 @@
             "Akershus Royal Banquet Hall",
             "The Crystal Palace"
           ],
-          "reveal": "The correct answer is... Cinderella's Royal Table! Dinner with a view of the whole Magic Kingdom. Glass slippers not included.",
+          "reveal": "[chuckles] Cinderella's Royal Table! Dinner with a view of the whole Magic Kingdom. Glass slippers not included.",
           "dailyDouble": false
         },
         {
@@ -375,12 +386,12 @@
             "A giant",
             "A troll"
           ],
-          "reveal": "The correct answer is a dragon! [dramatic pause] La Tanière du Dragon, the Dragon's Lair. It sleeps chained in a dark cave, snoring and occasionally waking up to roar at you.",
+          "reveal": "[dramatic pause] La Tanière du Dragon. It sleeps chained in a dark cave, snoring, then wakes up to roar at you.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Shanghai Disneyland's castle, the biggest Disney castle ever built, has this name.",
+          "clue": "Name this castle.",
           "answer": "Enchanted Storybook Castle",
           "accept": [
             "enchanted storybook castle",
@@ -392,8 +403,18 @@
             "Castle of Dreams",
             "Royal Storybook Palace"
           ],
-          "reveal": "The correct answer is... Enchanted Storybook Castle! It honors all the princesses instead of just one. Castle of Magical Dreams is over in Hong Kong.",
-          "dailyDouble": false
+          "reveal": "[excited] Shanghai's Enchanted Storybook Castle honors all the princesses, not just one.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/fairy-tales-and-legends--castle-quest-800.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Enchanted_Storybook_Castle.jpg",
+              "license": "CC BY 2.0",
+              "author": "Jeremy Thompson"
+            }
+          }
         },
         {
           "value": 1000,
@@ -411,7 +432,7 @@
             "150 feet",
             "199 feet"
           ],
-          "reveal": "The correct answer is 189 feet! [chuckles] Measured from the bottom of the moat. Any taller and federal rules would have required a blinking light on top. Very unmagical.",
+          "reveal": "[chuckles] 189 feet! Measured from the moat. Any taller and federal rules would require a blinking light on top. Very unmagical.",
           "dailyDouble": false
         }
       ]
@@ -440,7 +461,7 @@
             "Yzma",
             "Mother Gothel"
           ],
-          "reveal": "The correct answer is Ursula! [laughs] Poor unfortunate souls, all of us who got this wrong. Wait, nobody got this wrong.",
+          "reveal": "[laughs] Ursula! Poor unfortunate souls, all of us who got this wrong. Wait, nobody got this wrong.",
           "dailyDouble": false
         },
         {
@@ -462,7 +483,7 @@
             "Lady Tremaine",
             "Mother Gothel"
           ],
-          "reveal": "The correct answer is the Evil Queen from Snow White! [sarcastic] She takes the answer very personally. Honestly, ask a mirror a question, get an honest answer.",
+          "reveal": "[sarcastic] Ask a mirror a question, get an honest answer. The Evil Queen took it very personally.",
           "dailyDouble": false
         },
         {
@@ -479,7 +500,7 @@
             "Anastasia",
             "Madame Medusa"
           ],
-          "reveal": "The correct answer is Lady Tremaine! [mischievously] Drizella and Anastasia are the stepsisters. And Lucifer the cat is the true villain, if you ask me.",
+          "reveal": "[mischievously] Lady Tremaine! Drizella and Anastasia are the stepsisters. And Lucifer the cat is the true villain, if you ask me.",
           "dailyDouble": false
         },
         {
@@ -495,7 +516,7 @@
             "Lucifer",
             "Flotsam"
           ],
-          "reveal": "The correct answer is Diablo! [chuckles] He finally tracked her down after Maleficent's goons spent sixteen years searching for a baby. Diablo is the only competent henchman in the film.",
+          "reveal": "[chuckles] Maleficent's goons spent sixteen years looking for a baby. Diablo is the only competent henchman in the film.",
           "dailyDouble": false
         },
         {
@@ -512,7 +533,7 @@
             "Lucille La Verne",
             "Verna Felton"
           ],
-          "reveal": "The correct answer is... Eleanor Audley! Pat Carroll voiced Ursula, Lucille La Verne the Evil Queen, and Verna Felton the Fairy Godmother. A true villain voice LEGEND.",
+          "reveal": "[excited] Pat Carroll voiced Ursula, Lucille La Verne the Evil Queen. Eleanor Audley is a true villain-voice legend.",
           "dailyDouble": false
         }
       ]

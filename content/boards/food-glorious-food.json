@@ -39,7 +39,7 @@
             "Hamster",
             "Squirrel"
           ],
-          "reveal": "The correct answer is a rat! [sarcastic] Not a mouse. Mickey would like you to know there's a difference.",
+          "reveal": "[sarcastic] Rat! Not a mouse! Mickey would like you to know there's a difference.",
           "dailyDouble": false
         },
         {
@@ -57,7 +57,7 @@
             "Linguini",
             "Ego"
           ],
-          "reveal": "The correct answer is Auguste Gusteau! He believed anyone can cook. He just didn't specify anyone could be a rodent.",
+          "reveal": "[chuckles] Gusteau believed anyone can cook. He just didn't specify anyone could be a rodent.",
           "dailyDouble": false
         },
         {
@@ -74,7 +74,7 @@
             "Horst",
             "Lalo"
           ],
-          "reveal": "The correct answer is Anton Ego! [laughs] His office is shaped like a coffin and his typewriter like a skull. Fun guy at parties.",
+          "reveal": "[laughs] Ego's office is shaped like a coffin and his typewriter like a skull. Fun guy at parties.",
           "dailyDouble": false
         },
         {
@@ -90,7 +90,7 @@
             "Git",
             "Remy Jr."
           ],
-          "reveal": "The correct answer is Emile! Django is their dad. Emile will eat garbage happily, while Remy only wants the finest cheese. Every family has one.",
+          "reveal": "[laughs] Django is their dad. Emile happily eats garbage while Remy only wants the finest cheese. Every family has one.",
           "dailyDouble": false
         },
         {
@@ -107,7 +107,7 @@
             "Wolfgang Puck",
             "Julia Child"
           ],
-          "reveal": "[excited] The correct answer is Thomas Keller! His version is called confit byaldi, thin layered slices of vegetables. Fancy!",
+          "reveal": "[excited] Thomas Keller's version is called confit byaldi: thin layered slices of vegetables. Fancy!",
           "dailyDouble": false
         }
       ]
@@ -138,7 +138,7 @@
             "Peach",
             "Plum"
           ],
-          "reveal": "The correct answer is an apple! [whispers] One bite and she's out. Moral of the story: never take snacks from strangers.",
+          "reveal": "[whispers] Apple! One bite and she's out. Moral of the story: never take snacks from strangers.",
           "dailyDouble": false
         },
         {
@@ -158,7 +158,7 @@
             "Fish",
             "Nuts"
           ],
-          "reveal": "The correct answer is bugs! [laughs] Slimy, yet satisfying. Some of them even taste like chicken, supposedly.",
+          "reveal": "[laughs] Bugs! Slimy, yet satisfying. Some of them even taste like chicken, supposedly.",
           "dailyDouble": false
         },
         {
@@ -175,7 +175,7 @@
             "Crepes",
             "Macarons"
           ],
-          "reveal": "The correct answer is beignets! Charlotte calls them man-catching beignets. Results may vary.",
+          "reveal": "[chuckles] Charlotte calls them man-catching beignets. Results may vary.",
           "dailyDouble": false
         },
         {
@@ -194,23 +194,23 @@
             "Three dozen",
             "Six dozen"
           ],
-          "reveal": "[excited] The correct answer is five dozen! As a lad it was only four dozen. That's sixty eggs a day, which explains a lot about Gaston.",
+          "reveal": "[excited] As a lad it was only four dozen. That's sixty eggs a day, which explains a lot about Gaston.",
           "dailyDouble": true
         },
         {
           "value": 1000,
-          "clue": "In The Little Mermaid, this song is sung by Chef Louis as he chases Sebastian around the kitchen.",
-          "answer": "Les Poissons",
+          "clue": "In Lady and the Tramp, this restaurant owner serves the famous spaghetti dinner while his cook Joe plays accordion.",
+          "answer": "Tony",
           "accept": [
-            "les poissons"
+            "tony"
           ],
           "choices": [
-            "Les Poissons",
-            "Le Festin",
-            "Be Our Guest",
-            "Kiss the Girl"
+            "Tony",
+            "Luigi",
+            "Mario",
+            "Giuseppe"
           ],
-          "reveal": "The correct answer is Les Poissons! [laughs] Hee hee hee, haw haw haw. Sebastian has never run faster in his life.",
+          "reveal": "[sighs] Tony serenades them with Bella Notte, and one meatball changes everything.",
           "dailyDouble": false
         }
       ]
@@ -241,7 +241,7 @@
             "Brother Bear",
             "The Country Bears"
           ],
-          "reveal": "The correct answer is Winnie the Pooh! Think, think, think about honey.",
+          "reveal": "[chuckles] Think, think, think about honey. Pooh always does.",
           "dailyDouble": false
         },
         {
@@ -257,7 +257,7 @@
             "Oliver and Company",
             "Bolt"
           ],
-          "reveal": "The correct answer is Lady and the Tramp! [sighs] One strand of spaghetti, one romantic meatball, and a whole lot of Bella Notte.",
+          "reveal": "[sighs] Lady and the Tramp! One strand of spaghetti, one romantic meatball, and a whole lot of Bella Notte.",
           "dailyDouble": false
         },
         {
@@ -274,7 +274,7 @@
             "Mary Poppins",
             "Pinocchio"
           ],
-          "reveal": "The correct answer is Alice in Wonderland! The Mad Hatter's tea party, where it is always six o'clock and always tea time.",
+          "reveal": "[laughs] Alice in Wonderland! The Mad Hatter's tea party, where it's always six o'clock and always tea time.",
           "dailyDouble": false
         },
         {
@@ -292,7 +292,7 @@
             "Inside Out",
             "Big Hero 6"
           ],
-          "reveal": "The correct answer is Wreck-It Ralph! Vanellope von Schweetz races in Sugar Rush, a game made entirely of sweets.",
+          "reveal": "[excited] Wreck-It Ralph! Vanellope von Schweetz races in Sugar Rush, a game made entirely of sweets.",
           "dailyDouble": false
         },
         {
@@ -308,7 +308,7 @@
             "Lava",
             "Kitbull"
           ],
-          "reveal": "The correct answer is Bao! [chuckles] It won the Oscar for best animated short. Bring tissues, and maybe some dumplings.",
+          "reveal": "[chuckles] Bao won the Oscar for best animated short. Bring tissues, and maybe some dumplings.",
           "dailyDouble": false
         }
       ]
@@ -326,7 +326,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The classic chocolate-dipped Disney Parks ice cream bar is shaped like the head of this famous character.",
+          "clue": "These bars are shaped like whose head?",
           "answer": "Mickey Mouse",
           "accept": [
             "mickey mouse",
@@ -338,7 +338,7 @@
             "Goofy",
             "Pluto"
           ],
-          "reveal": "The correct answer is Mickey Mouse! [whispers] Pro tip: eat the ears first, before the Florida sun does.",
+          "reveal": "[whispers] Mickey Mouse! Pro tip: eat the ears first, before the Florida sun does.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -348,11 +348,12 @@
               "license": "CC BY 2.0",
               "author": "rickpilot_2000"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This pineapple soft-serve, sold near the Enchanted Tiki Room, is a legendary park treat.",
+          "clue": "Name this park treat.",
           "answer": "Dole Whip",
           "accept": [
             "dole whip",
@@ -365,7 +366,7 @@
             "Frozen Lemonade",
             "Shave Ice"
           ],
-          "reveal": "The correct answer is Dole Whip! [laughs] Cold, sweet and pineapple-y. The birds in the Tiki Room sing about it. Okay, not really.",
+          "reveal": "[laughs] Dole Whip! Cold, sweet and pineapple-y. The Tiki Room birds sing about it. Okay, not really.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -375,7 +376,8 @@
               "license": "CC BY-SA 4.0",
               "author": "Patrick Pelletier"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -392,7 +394,7 @@
             "Chicken wing",
             "Pretzel"
           ],
-          "reveal": "The correct answer is the turkey leg! [chuckles] It's so big you could share it, but nobody ever does.",
+          "reveal": "[chuckles] The turkey leg is so big you could share it, but nobody ever does.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -402,7 +404,7 @@
         },
         {
           "value": 800,
-          "clue": "The Grey Stuff, praised in Be Our Guest, can be tasted at this Magic Kingdom restaurant inside the Beast's castle.",
+          "clue": "Name this Magic Kingdom restaurant.",
           "answer": "Be Our Guest Restaurant",
           "accept": [
             "be our guest restaurant",
@@ -414,7 +416,7 @@
             "Gaston's Tavern",
             "Pinocchio Village Haus"
           ],
-          "reveal": "The correct answer is Be Our Guest Restaurant! [sings] Try the grey stuff. It's delicious. Don't believe me? Ask the dishes.",
+          "reveal": "[sings] Try the grey stuff, it's delicious! Don't believe me? Ask the dishes at Be Our Guest.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -424,7 +426,8 @@
               "license": "CC BY-SA 2.0",
               "author": "Josh Hallett from Winter Haven, FL, USA"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -440,7 +443,7 @@
             "Tiana's Palace",
             "Royal Street Veranda"
           ],
-          "reveal": "The correct answer is the Mint Julep Bar! The juleps are bright green and alcohol-free. Powdered sugar on your shirt is included.",
+          "reveal": "[chuckles] Mint Julep Bar! The juleps are bright green and alcohol-free. Powdered sugar on your shirt is included.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -474,7 +477,7 @@
             "Olaf Waffle",
             "Kristoff Stroganoff"
           ],
-          "reveal": "The correct answer is Elsa Salsa! [laughs] It's chilled, of course. Let it go, let it dip.",
+          "reveal": "[laughs] Elsa Salsa! It's chilled, of course. Let it go, let it dip.",
           "dailyDouble": false
         },
         {
@@ -491,7 +494,7 @@
             "Iago Mango",
             "Abu Stew"
           ],
-          "reveal": "The correct answer is Jafar Candy Bar! [mischievously] Sweet on the outside, evil on the inside.",
+          "reveal": "[mischievously] Jafar Candy Bar! Sweet on the outside, evil on the inside.",
           "dailyDouble": false
         },
         {
@@ -507,7 +510,7 @@
             "Kaa Panna Cotta",
             "Shere Khan Flan"
           ],
-          "reveal": "The correct answer is Baloo Fondue! The bare necessities: bread, cheese and a long fork.",
+          "reveal": "[chuckles] Baloo Fondue! The bare necessities: bread, cheese and a long fork.",
           "dailyDouble": false
         },
         {
@@ -525,7 +528,7 @@
             "Chip Dip",
             "Mrs. Potts Tater Tots"
           ],
-          "reveal": "The correct answer is Lumiere Eclair! [excited] He'd flambé it himself. Ooh la la.",
+          "reveal": "[excited] Lumiere Eclair! He'd flambé it himself. Ooh la la.",
           "dailyDouble": false
         },
         {
@@ -542,7 +545,7 @@
             "Drizella Mozzarella",
             "Anastasia Fajita"
           ],
-          "reveal": "The correct answer is Gus Gus Couscous! [chuckles] A mouse who loves grains, served with a grain. Gus Gus would eat the whole bowl.",
+          "reveal": "[chuckles] Gus Gus Couscous! A mouse who loves grains, served with a grain. Gus Gus would eat the whole bowl.",
           "dailyDouble": false
         }
       ]

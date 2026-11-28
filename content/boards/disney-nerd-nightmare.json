@@ -28,39 +28,38 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Pixar's Toy Story, the first feature film made entirely with computer animation, came out in this year.",
-          "answer": "1995",
+          "clue": "Released in 1995, Toy Story was the first feature made entirely with computer animation. Name its director.",
+          "answer": "John Lasseter",
           "accept": [
-            "1995",
-            "nineteen ninety five",
-            "nineteen ninety-five"
+            "john lasseter",
+            "lasseter"
           ],
           "choices": [
-            "1995",
-            "1993",
-            "1997",
-            "1999"
+            "John Lasseter",
+            "Andrew Stanton",
+            "Pete Docter",
+            "Lee Unkrich"
           ],
-          "reveal": "The correct answer is 1995! [excited] Released in November, and animation was never the same again.",
+          "reveal": "[excited] John Lasseter! To infinity and beyond! Andrew Stanton and Pete Docter were writers on it too.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Walt Disney voiced Mickey Mouse until 1947, when this Disney sound-effects man took over the role.",
-          "answer": "Jimmy MacDonald",
+          "clue": "This 1961 film was the first Disney feature to use the Xerox process, copying drawings straight onto cels.",
+          "answer": "One Hundred and One Dalmatians",
           "accept": [
-            "jimmy macdonald",
-            "james macdonald",
-            "jim macdonald",
-            "macdonald"
+            "one hundred and one dalmatians",
+            "101 dalmatians",
+            "101 dalmations",
+            "one hundred one dalmatians"
           ],
           "choices": [
-            "Jimmy MacDonald",
-            "Wayne Allwine",
-            "Clarence Nash",
-            "Bret Iwan"
+            "One Hundred and One Dalmatians",
+            "Sleeping Beauty",
+            "The Sword in the Stone",
+            "Lady and the Tramp"
           ],
-          "reveal": "The correct answer is Jimmy MacDonald! He voiced Mickey for about thirty years, then passed the ears to Wayne Allwine.",
+          "reveal": "[excited] Xerox made all those spots possible in 101 Dalmatians, and gave the film its sketchy look.",
           "dailyDouble": false
         },
         {
@@ -77,26 +76,26 @@
             "Ollie Johnston",
             "Milt Kahl"
           ],
-          "reveal": "The correct answer is Ward Kimball! [laughs] Animator, trombonist and train fan. A locomotive at Disneyland is named after him.",
+          "reveal": "[laughs] Ward Kimball: animator, trombonist and train fan. A Disneyland locomotive is named after him.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "This 1961 film was the first Disney feature to use the Xerox process, copying drawings straight onto cels.",
-          "answer": "One Hundred and One Dalmatians",
+          "clue": "Walt Disney voiced Mickey Mouse until 1947, when this Disney sound-effects man took over the role.",
+          "answer": "Jimmy MacDonald",
           "accept": [
-            "one hundred and one dalmatians",
-            "101 dalmatians",
-            "101 dalmations",
-            "one hundred one dalmatians"
+            "jimmy macdonald",
+            "james macdonald",
+            "jim macdonald",
+            "macdonald"
           ],
           "choices": [
-            "One Hundred and One Dalmatians",
-            "Sleeping Beauty",
-            "The Sword in the Stone",
-            "Lady and the Tramp"
+            "Jimmy MacDonald",
+            "Wayne Allwine",
+            "Clarence Nash",
+            "Bret Iwan"
           ],
-          "reveal": "The correct answer is One Hundred and One Dalmatians! Xerox made drawing all those spots possible, and gave the film its sketchy look.",
+          "reveal": "[chuckles] Jimmy MacDonald voiced Mickey for about thirty years, then passed the ears to Wayne Allwine.",
           "dailyDouble": false
         },
         {
@@ -113,7 +112,7 @@
             "Beauty and the Beast",
             "DuckTales the Movie"
           ],
-          "reveal": "The correct answer is The Rescuers Down Under! [gasps] It was the first feature finished fully digitally. The Little Mermaid used CAPS for just its final rainbow scene.",
+          "reveal": "[gasps] The Rescuers Down Under was the first feature finished fully digitally. The Little Mermaid only used CAPS for its final rainbow scene.",
           "dailyDouble": false
         }
       ]
@@ -144,7 +143,7 @@
             "Carthay Circle Lounge",
             "Oga's Cantina"
           ],
-          "reveal": "The correct answer is Club 33! [whispers] Look for a small door with a number plate. And bring a very big wallet.",
+          "reveal": "[whispers] Club 33! Look for a small door with a 33 on the plate. And bring a very big wallet.",
           "dailyDouble": false
         },
         {
@@ -164,28 +163,11 @@
             "The Emporium",
             "The Main Street Cinema"
           ],
-          "reveal": "The correct answer is the Fire Station! The lamp in the window is kept lit to honor Walt.",
+          "reveal": "[sighs] The lamp in the Fire Station window is kept lit to honor Walt.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Walt planned a second private apartment above this New Orleans Square attraction. It later became the Disneyland Dream Suite.",
-          "answer": "Pirates of the Caribbean",
-          "accept": [
-            "pirates of the caribbean",
-            "pirates"
-          ],
-          "choices": [
-            "Pirates of the Caribbean",
-            "Haunted Mansion",
-            "Blue Bayou",
-            "Jungle Cruise"
-          ],
-          "reveal": "The correct answer is Pirates of the Caribbean! [sighs] Walt never got to live there. Today it's a very fancy suite above the pirates.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Magic Kingdom's network of service tunnels has a nickname that joins utility and corridors.",
           "answer": "Utilidors",
           "accept": [
@@ -199,7 +181,24 @@
             "Backstage Burrows",
             "Cast Corridors"
           ],
-          "reveal": "The correct answer is the Utilidors! [chuckles] They're actually at ground level. The park was built on top of them, like a second floor.",
+          "reveal": "[chuckles] The Utilidors are actually at ground level. Magic Kingdom was built on top of them, like a second floor.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Walt planned a second private apartment above this New Orleans Square attraction. It later became the Disneyland Dream Suite.",
+          "answer": "Pirates of the Caribbean",
+          "accept": [
+            "pirates of the caribbean",
+            "pirates"
+          ],
+          "choices": [
+            "Pirates of the Caribbean",
+            "Haunted Mansion",
+            "Blue Bayou",
+            "Jungle Cruise"
+          ],
+          "reveal": "[sighs] Walt never got to live above Pirates of the Caribbean. Today it's a very fancy suite above the pirates.",
           "dailyDouble": false
         },
         {
@@ -219,7 +218,7 @@
             "A dartboard",
             "A foosball table"
           ],
-          "reveal": "The correct answer is a basketball hoop! [laughs] A small half court, way up inside the mountain. Nothing but net.",
+          "reveal": "[laughs] A basketball hoop! A tiny half court, way up inside the Matterhorn. Nothing but net.",
           "dailyDouble": false
         }
       ]
@@ -251,7 +250,7 @@
             "Pinocchio's Daring Journey",
             "Autopia"
           ],
-          "reveal": "The correct answer is Mr. Toad's Wild Ride! [laughs] A ride that ends with you in, well, a very warm place. Classic.",
+          "reveal": "[laughs] Mr. Toad's Wild Ride ends with you in, well, a very warm place. Classic.",
           "media": {
             "type": "image",
             "file": "media/disney-nerd-nightmare--extinct-attractions-zoom-200.jpg",
@@ -265,7 +264,7 @@
         },
         {
           "value": 400,
-          "clue": "This EPCOT dark ride from 1983 to 1999 showed off future homes in the desert, under the sea and in space.",
+          "clue": "Name this extinct EPCOT attraction.",
           "answer": "Horizons",
           "accept": [
             "horizons"
@@ -276,7 +275,7 @@
             "Journey into Imagination",
             "Universe of Energy"
           ],
-          "reveal": "The correct answer is Horizons! [sighs] Riders got to pick their own ending. Fans still miss it.",
+          "reveal": "[sighs] Horizons let riders pick their own ending. Fans still miss it.",
           "media": {
             "type": "image",
             "file": "media/disney-nerd-nightmare--extinct-attractions-zoom-400.jpg",
@@ -286,11 +285,12 @@
               "author": "Sam Howzit"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Magic Kingdom's lagoon was home to this submarine ride until 1994.",
+          "clue": "Name this extinct Magic Kingdom attraction.",
           "answer": "20,000 Leagues Under the Sea: Submarine Voyage",
           "accept": [
             "20,000 leagues under the sea: submarine voyage",
@@ -307,7 +307,7 @@
             "The Seas with Nemo & Friends",
             "Discovery Island"
           ],
-          "reveal": "The correct answer is 20,000 Leagues Under the Sea! The subs didn't actually dive. They just sank a little and slid along a track.",
+          "reveal": "[chuckles] Those 20,000 Leagues subs never actually dived. They just sank a little and slid along a track.",
           "media": {
             "type": "image",
             "file": "media/disney-nerd-nightmare--extinct-attractions-zoom-600.jpg",
@@ -317,7 +317,8 @@
               "author": "Alex Reinhart"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -334,7 +335,7 @@
             "Rocket to the Moon",
             "Mission to Mars"
           ],
-          "reveal": "The correct answer is Adventure Thru Inner Space! [gasps] Blue pod vehicles called Atomobiles went through a giant microscope. Star Tours took its spot.",
+          "reveal": "[gasps] Atomobiles rode through a giant microscope on Adventure Thru Inner Space. Star Tours took its spot.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, no people, no characters, no logos, no text or lettering. Extreme close-up of a giant silver laboratory microscope with blue capsule-shaped ride vehicles disappearing into its lens, swirling giant snowflake crystals and glowing molecules.",
@@ -355,7 +356,7 @@
             "Mission: SPACE",
             "Star Tours"
           ],
-          "reveal": "The correct answer is Body Wars! [laughs] A shrinking mission inside the human body. Also known as the bumpiest ride at EPCOT.",
+          "reveal": "[laughs] Body Wars: a shrinking mission inside the human body, and the bumpiest ride at EPCOT.",
           "media": {
             "type": "image",
             "file": "media/disney-nerd-nightmare--extinct-attractions-zoom-1000.jpg",
@@ -396,7 +397,7 @@
             "150 feet",
             "250 feet"
           ],
-          "reveal": "The correct answer is 189 feet! Tricks of forced perspective make it look even taller.",
+          "reveal": "[excited] Forced perspective makes all 189 feet of Cinderella Castle look even taller.",
           "dailyDouble": false
         },
         {
@@ -416,7 +417,7 @@
             "100 feet",
             "189 feet"
           ],
-          "reveal": "The correct answer is 77 feet! [chuckles] Walt wanted a friendly castle, not a scary fortress.",
+          "reveal": "[chuckles] Walt wanted a friendly castle, not a scary fortress, so 77 feet was plenty.",
           "dailyDouble": false
         },
         {
@@ -435,25 +436,25 @@
             "220 feet",
             "250 feet"
           ],
-          "reveal": "The correct answer is 199 feet! [laughs] One more foot and it would need blinking red warning lights on top.",
+          "reveal": "[laughs] At 199 feet, one more foot and the Tower of Terror would need blinking red lights on top.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Tokyo Disneyland, the first Disney park outside the United States, opened in this year.",
-          "answer": "1983",
+          "clue": "Tokyo Disneyland opened in 1983, but Disney doesn't own it. This Japanese company does, and licenses the name.",
+          "answer": "Oriental Land Company",
           "accept": [
-            "1983",
-            "nineteen eighty three",
-            "nineteen eighty-three"
+            "oriental land company",
+            "oriental land",
+            "oriental land co"
           ],
           "choices": [
-            "1983",
-            "1979",
-            "1987",
-            "1992"
+            "Oriental Land Company",
+            "Keisei Electric Railway",
+            "Mitsui Fudosan",
+            "Sanrio"
           ],
-          "reveal": "The correct answer is 1983! It opened on April 15th, just a few months after EPCOT Center.",
+          "reveal": "[impressed] Disney collects royalties while Oriental Land runs the whole show. Smart deal.",
           "dailyDouble": false
         },
         {
@@ -475,7 +476,7 @@
             "Fred Gurley",
             "Ernest S. Marsh"
           ],
-          "reveal": "The correct answer is the C. K. Holliday! [excited] Named for Cyrus K. Holliday. The Santa Fe Railway sponsored the railroad when the park opened.",
+          "reveal": "[excited] Cyrus K. Holliday's Santa Fe Railway sponsored the Disneyland Railroad on opening day.",
           "dailyDouble": true
         }
       ]
@@ -507,7 +508,7 @@
             "Jimmy MacDonald",
             "Tony Anselmo"
           ],
-          "reveal": "The correct answer is Clarence Nash! [laughs] Nickname: Ducky. Of course.",
+          "reveal": "[laughs] Clarence Nash's nickname was Ducky. Of course it was.",
           "dailyDouble": false
         },
         {
@@ -524,7 +525,7 @@
             "Sterling Holloway",
             "Clarence Nash"
           ],
-          "reveal": "The correct answer is Pinto Colvig! He also voiced the dwarfs Grumpy and Sleepy. Gawrsh!",
+          "reveal": "[chuckles] Pinto Colvig also voiced Grumpy and Sleepy. Gawrsh!",
           "dailyDouble": false
         },
         {
@@ -541,7 +542,7 @@
             "Paul Winchell",
             "Ed Wynn"
           ],
-          "reveal": "The correct answer is Sterling Holloway! [chuckles] He was also the stork in Dumbo. What a voice.",
+          "reveal": "[chuckles] Sterling Holloway was also the stork in Dumbo. What a voice.",
           "dailyDouble": false
         },
         {
@@ -558,7 +559,7 @@
             "Sterling Holloway",
             "Pete Renaday"
           ],
-          "reveal": "The correct answer is Thurl Ravenscroft! [laughs] He's the singing bust with the broken nose. Grrreat!",
+          "reveal": "[laughs] Thurl Ravenscroft is the singing bust with the broken nose. Grrreat!",
           "dailyDouble": false
         },
         {
@@ -575,7 +576,7 @@
             "Corey Burton",
             "Vincent Price"
           ],
-          "reveal": "The correct answer is Paul Frees! [whispers] Welcome, foolish mortals. He's also the auctioneer in Pirates of the Caribbean.",
+          "reveal": "[whispers] Welcome, foolish mortals. Paul Frees is also the auctioneer in Pirates of the Caribbean.",
           "dailyDouble": false
         }
       ]

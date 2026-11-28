@@ -40,11 +40,27 @@
             "A.I.M.",
             "S.H.I.E.L.D."
           ],
-          "reveal": "[excited] The correct answer is the TVA! Paperwork, but make it cosmic.",
+          "reveal": "[excited] The TVA: paperwork, but make it cosmic.",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "The TVA's chirpy cartoon clock mascot goes by this name.",
+          "answer": "Miss Minutes",
+          "accept": [
+            "miss minutes"
+          ],
+          "choices": [
+            "Miss Minutes",
+            "Mister Tick",
+            "Tock",
+            "Clockwise Kate"
+          ],
+          "reveal": "[excited] Miss Minutes: sweet as pie, sneaky as a fox.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "This rebellious female Loki variant, who spent her life running from the TVA, goes by this name.",
           "answer": "Sylvie",
           "accept": [
@@ -57,23 +73,7 @@
             "Lady Sif",
             "Hela"
           ],
-          "reveal": "The correct answer is Sylvie! [chuckles] Loki's toughest critic: himself.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "The TVA's chirpy cartoon clock mascot goes by this name.",
-          "answer": "Miss Minutes",
-          "accept": [
-            "miss minutes"
-          ],
-          "choices": [
-            "Miss Minutes",
-            "Mister Tick",
-            "Tock",
-            "Clockwise Kate"
-          ],
-          "reveal": "[excited] The correct answer is Miss Minutes! Sweet as pie, sneaky as a fox.",
+          "reveal": "[chuckles] Sylvie proves Loki's toughest critic is... himself.",
           "dailyDouble": false
         },
         {
@@ -90,7 +90,7 @@
             "The Darkforce Dimension",
             "The Sacred Timeline"
           ],
-          "reveal": "The correct answer is the Void! [dramatically] Home of a very hungry cloud.",
+          "reveal": "[dramatically] The Void, home of a very hungry cloud named Alioth.",
           "dailyDouble": false
         },
         {
@@ -107,7 +107,7 @@
             "Waits",
             "Watches"
           ],
-          "reveal": "[dramatically] The correct answer is He Who Remains! And he had a lot of snacks.",
+          "reveal": "[dramatically] He Who Remains had a castle at the end of time. And a lot of snacks.",
           "dailyDouble": false
         }
       ]
@@ -139,7 +139,7 @@
             "Game shows",
             "Westerns"
           ],
-          "reveal": "[excited] The correct answer is sitcoms! From black and white to modern mockumentary.",
+          "reveal": "[excited] From black-and-white sitcoms all the way to modern mockumentary. Stay tuned!",
           "dailyDouble": false
         },
         {
@@ -156,7 +156,7 @@
             "Lilia Calderu",
             "Nico Minoru"
           ],
-          "reveal": "The correct answer is Agatha Harkness! [sings] It was Agatha all along!",
+          "reveal": "[sings] It was Agatha Harkness all along!",
           "dailyDouble": false
         },
         {
@@ -172,7 +172,7 @@
             "Maplewood",
             "Riverdale"
           ],
-          "reveal": "[excited] The correct answer is Westview! Lovely schools, mysterious hex.",
+          "reveal": "[excited] Westview, New Jersey: lovely schools, mysterious hex.",
           "dailyDouble": false
         },
         {
@@ -189,7 +189,7 @@
             "Teddy and Eli",
             "Max and Lucas"
           ],
-          "reveal": "The correct answer is Billy and Tommy! [warmly] They grow up fast. Really fast.",
+          "reveal": "[warmly] Billy and Tommy grow up fast. REALLY fast.",
           "dailyDouble": false
         },
         {
@@ -208,7 +208,7 @@
             "The Hag's Highway",
             "The Coven Trail"
           ],
-          "reveal": "[excited] The correct answer is the Witches' Road! Down, down, down the road.",
+          "reveal": "[excited] Down, down, down the Witches' Road. Mind the trials.",
           "dailyDouble": false
         }
       ]
@@ -239,7 +239,7 @@
             "Hawkeye",
             "Secret Invasion"
           ],
-          "reveal": "[excited] The correct answer is The Falcon and the Winter Soldier! Couples therapy for super soldiers.",
+          "reveal": "[excited] The Falcon and the Winter Soldier: couples therapy for super soldiers.",
           "dailyDouble": false
         },
         {
@@ -256,7 +256,7 @@
             "Spider-Girl",
             "Squirrel Girl"
           ],
-          "reveal": "The correct answer is Ms. Marvel! [excited] A fan who became a hero. Chet relates.",
+          "reveal": "[excited] Ms. Marvel is a fan who became a hero. Chet relates.",
           "dailyDouble": false
         },
         {
@@ -274,7 +274,7 @@
             "Valkyrie",
             "Thundra"
           ],
-          "reveal": "[excited] The correct answer is She-Hulk! Attorney at law, and she breaks the fourth wall.",
+          "reveal": "[excited] She-Hulk: attorney at law, and she breaks the fourth wall.",
           "dailyDouble": false
         },
         {
@@ -290,26 +290,25 @@
             "Dark Reign",
             "Civil War"
           ],
-          "reveal": "The correct answer is Secret Invasion! [whispers] Trust no one. Not even the host.",
+          "reveal": "[whispers] Secret Invasion says trust no one. Not even the host.",
           "dailyDouble": true
         },
         {
           "value": 1000,
-          "clue": "The animated What If...? is narrated by this cosmic observer.",
-          "answer": "The Watcher",
+          "clue": "Jeffrey Wright narrates What If...? as the Watcher. In its first episode, this agent becomes the first Avenger instead of Steve Rogers.",
+          "answer": "Peggy Carter",
           "accept": [
-            "the watcher",
-            "watcher",
-            "uatu",
-            "uatu the watcher"
+            "peggy carter",
+            "captain carter",
+            "agent carter"
           ],
           "choices": [
-            "The Watcher",
-            "The Collector",
-            "The Grandmaster",
-            "The Living Tribunal"
+            "Peggy Carter",
+            "Sharon Carter",
+            "Maria Hill",
+            "Natasha Romanoff"
           ],
-          "reveal": "[dramatically] The correct answer is the Watcher! He watches. He does not interfere. Usually.",
+          "reveal": "[excited] Captain Carter, shield and all! Hayley Atwell voiced her, of course.",
           "dailyDouble": false
         }
       ]
@@ -327,7 +326,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This retro scene would fit right into which Disney+ series about two superpowered newlyweds?",
+          "clue": "Name this Disney+ series from one frame.",
           "answer": "WandaVision",
           "accept": [
             "wandavision",
@@ -340,7 +339,7 @@
             "Hawkeye",
             "Echo"
           ],
-          "reveal": "[excited] The correct answer is WandaVision! Please stay tuned. You have no choice.",
+          "reveal": "[excited] WandaVision! Please stay tuned. You have no choice.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -350,7 +349,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -369,7 +369,7 @@
             "A spiral",
             "A loom"
           ],
-          "reveal": "The correct answer is a tree! [warmly] Yggdrasil, the great world tree. Loki finally found his throne.",
+          "reveal": "[warmly] Yggdrasil, the great world tree. Loki finally found his throne.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -379,7 +379,7 @@
         },
         {
           "value": 600,
-          "clue": "This snowy holiday scene sets the mood for which archery series?",
+          "clue": "Name this Disney+ series from one frame.",
           "answer": "Hawkeye",
           "accept": [
             "hawkeye"
@@ -390,7 +390,7 @@
             "Ironheart",
             "Daredevil: Born Again"
           ],
-          "reveal": "[excited] The correct answer is Hawkeye! Arrows, carolers and a very good dog.",
+          "reveal": "[excited] Hawkeye: arrows, carolers and a very good pizza dog.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -400,7 +400,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
@@ -419,7 +420,7 @@
             "A necklace",
             "A crown"
           ],
-          "reveal": "The correct answer is a bangle! [excited] Grandma always said accessorize.",
+          "reveal": "[excited] Grandma's bangle. She always said accessorize.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -445,7 +446,7 @@
             "Bast",
             "Hathor"
           ],
-          "reveal": "[laughs] The correct answer is Taweret! The cheeriest guide to the underworld you'll ever meet.",
+          "reveal": "[laughs] Taweret is the cheeriest guide to the underworld you'll ever meet.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -468,22 +469,41 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disney+ launched in this year, more than a year before WandaVision premiered.",
-          "answer": "2019",
+          "clue": "When Disney+ launched in 2019, its home screen had five brand tiles: Disney, Pixar, Marvel, Star Wars, and this one.",
+          "answer": "National Geographic",
           "accept": [
-            "2019"
+            "national geographic",
+            "nat geo",
+            "natgeo"
           ],
           "choices": [
-            "2019",
-            "2017",
-            "2020",
-            "2021"
+            "National Geographic",
+            "ESPN",
+            "ABC",
+            "Hulu"
           ],
-          "reveal": "[excited] The correct answer is 2019! Chet has been binge-watching ever since.",
+          "reveal": "[chuckles] National Geographic! That famous yellow rectangle, right next to the Avengers.",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "Daredevil: Born Again returns Matt Murdock to this Manhattan neighborhood.",
+          "answer": "Hell's Kitchen",
+          "accept": [
+            "hell's kitchen",
+            "hells kitchen"
+          ],
+          "choices": [
+            "Hell's Kitchen",
+            "Harlem",
+            "Chinatown",
+            "Lower East Side"
+          ],
+          "reveal": "[dramatically] Hell's Kitchen: the devil is back in his neighborhood.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "The catchy song Agatha All Along comes from this married songwriting duo, also behind Let It Go.",
           "answer": "Kristen Anderson-Lopez and Robert Lopez",
           "accept": [
@@ -499,45 +519,11 @@
             "Benj Pasek and Justin Paul",
             "The Sherman Brothers"
           ],
-          "reveal": "The correct answer is the Lopezes! [sings] Earworm alert.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "In Echo, Maya Lopez reconnects with her family and roots in this Native American nation.",
-          "answer": "Choctaw",
-          "accept": [
-            "choctaw",
-            "choctaw nation"
-          ],
-          "choices": [
-            "Choctaw",
-            "Cherokee",
-            "Navajo",
-            "Lakota"
-          ],
-          "reveal": "[excited] The correct answer is the Choctaw Nation! Her family hometown is Tamaha, Oklahoma.",
+          "reveal": "[sings] The Lopezes strike again. Earworm alert.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Daredevil: Born Again returns Matt Murdock to this Manhattan neighborhood.",
-          "answer": "Hell's Kitchen",
-          "accept": [
-            "hell's kitchen",
-            "hells kitchen"
-          ],
-          "choices": [
-            "Hell's Kitchen",
-            "Harlem",
-            "Chinatown",
-            "Lower East Side"
-          ],
-          "reveal": "The correct answer is Hell's Kitchen! [dramatically] The devil is back in his neighborhood.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "In X-Men '97, the card-throwing Gambit has this real first name.",
           "answer": "Remy",
           "accept": [
@@ -550,7 +536,24 @@
             "Kurt",
             "Scott"
           ],
-          "reveal": "[excited] The correct answer is Remy! Remy LeBeau, charmer of the bayou.",
+          "reveal": "[excited] Remy LeBeau, charmer of the bayou.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "In Echo, Maya Lopez reconnects with her family and roots in this Native American nation.",
+          "answer": "Choctaw",
+          "accept": [
+            "choctaw",
+            "choctaw nation"
+          ],
+          "choices": [
+            "Choctaw",
+            "Cherokee",
+            "Navajo",
+            "Lakota"
+          ],
+          "reveal": "[excited] Maya Lopez's Choctaw family hometown is Tamaha, Oklahoma.",
           "dailyDouble": false
         }
       ]

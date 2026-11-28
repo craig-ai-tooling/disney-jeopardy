@@ -27,7 +27,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Hercules' winged horse friend.",
+          "clue": "Name this character.",
           "answer": "Pegasus",
           "accept": [
             "pegasus"
@@ -38,8 +38,18 @@
             "Pain",
             "Panic"
           ],
-          "reveal": "The correct answer is Pegasus! [laughs] Zeus made him out of clouds. Pretty fluffy for a stallion.",
-          "dailyDouble": false
+          "reveal": "[laughs] Zeus made Pegasus out of clouds. Pretty fluffy for a stallion.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/game-day--zero-to-hero-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Hercules_Pegasus_excited.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 400,
@@ -55,12 +65,12 @@
             "Chiron",
             "Hermes"
           ],
-          "reveal": "The correct answer is Phil, short for Philoctetes! [sighs] Rule number 95, kid: concentrate.",
+          "reveal": "[sighs] Rule number 95, kid: concentrate. Phil is short for Philoctetes.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Hercules' fiery-haired villain, lord of the underworld.",
+          "clue": "Name this character.",
           "answer": "Hades",
           "accept": [
             "hades"
@@ -71,8 +81,18 @@
             "Ares",
             "Pain"
           ],
-          "reveal": "The correct answer is Hades! [chuckles] His hair literally turns red when he's angry. Relatable, honestly.",
-          "dailyDouble": false
+          "reveal": "[chuckles] Hades's hair literally turns red when he's angry. Relatable, honestly.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/game-day--zero-to-hero-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Disney's_Hercules_-_Hades_-_The_Fates_Are_Here_and_You_Didn't_Tell_Me_-_Closeup.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 800,
@@ -88,7 +108,7 @@
             "Seven",
             "Nine"
           ],
-          "reveal": "The correct answer is five! [excited] Greek mythology has NINE Muses, but Disney trimmed the choir down to five. Honey, you mean HUNK-ules!",
+          "reveal": "[excited] Mythology has NINE Muses, but Disney trimmed the choir to five. Honey, you mean HUNK-ules!",
           "dailyDouble": false
         },
         {
@@ -106,7 +126,7 @@
             "James Woods",
             "Bobcat Goldthwait"
           ],
-          "reveal": "[impressed] The correct answer is Danny DeVito! Rip Torn voiced Zeus, James Woods was Hades, and Bobcat Goldthwait was Pain. Nerd trophy for you.",
+          "reveal": "[impressed] Rip Torn voiced Zeus, James Woods was Hades, and Bobcat Goldthwait was Pain. Danny DeVito gets the nerd trophy.",
           "dailyDouble": false
         }
       ]
@@ -136,7 +156,7 @@
             "The Monster Bowl",
             "The Fright Fest"
           ],
-          "reveal": "The correct answer is the Scare Games! [laughs] Oozma Kappa: proof that the nerds can win the tournament.",
+          "reveal": "[laughs] The Scare Games! Oozma Kappa: proof that the nerds can win the tournament.",
           "dailyDouble": false
         },
         {
@@ -153,7 +173,7 @@
             "Slap Shot",
             "Cool Runnings"
           ],
-          "reveal": "The correct answer is The Mighty Ducks! [excited] Quack, quack, QUACK! The movie even inspired a real NHL team.",
+          "reveal": "[excited] The Mighty Ducks! Quack, quack, QUACK! The movie even inspired a real NHL team.",
           "dailyDouble": false
         },
         {
@@ -169,24 +189,24 @@
             "Glory Road",
             "Miracle"
           ],
-          "reveal": "The correct answer is Cool Runnings! [chuckles] Feel the rhythm, feel the rhyme, get on up, it's bobsled time!",
+          "reveal": "[chuckles] Cool Runnings! Feel the rhythm, feel the rhyme, get on up, it's bobsled time!",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Denzel Washington coaches a newly integrated high school football team in this 2000 Disney film.",
-          "answer": "Remember the Titans",
+          "clue": "In 2000's Remember the Titans, Denzel Washington's coach takes the team to preseason camp at this Pennsylvania college.",
+          "answer": "Gettysburg College",
           "accept": [
-            "remember the titans",
-            "titans"
+            "gettysburg college",
+            "gettysburg"
           ],
           "choices": [
-            "Remember the Titans",
-            "Glory Road",
-            "The Rookie",
-            "Invincible"
+            "Gettysburg College",
+            "Penn State",
+            "Villanova",
+            "Bucknell"
           ],
-          "reveal": "The correct answer is Remember the Titans! [excited] Left side, strong side! Based on the real 1971 T.C. Williams High School team.",
+          "reveal": "[excited] Left side, strong side! That early-morning run through the Gettysburg battlefield is a classic.",
           "dailyDouble": true
         },
         {
@@ -202,7 +222,7 @@
             "Invincible",
             "The Game Plan"
           ],
-          "reveal": "[gasps] The correct answer is Miracle! Do you believe in miracles? YES! Brooks's real team beat the Soviets at Lake Placid.",
+          "reveal": "[gasps] Miracle! Do you believe in miracles? YES! Herb Brooks's real team beat the Soviets at Lake Placid.",
           "dailyDouble": false
         }
       ]
@@ -232,7 +252,7 @@
             "Donald Duck",
             "Goofy"
           ],
-          "reveal": "The correct answer is Mickey Mouse! [cheerful] The big cheese himself, and the original team captain.",
+          "reveal": "[cheerful] Mickey Mouse! The big cheese himself, and the original team captain.",
           "palette": [
             "#D7262E",
             "#000000",
@@ -255,7 +275,7 @@
             "Cinderella",
             "Aurora"
           ],
-          "reveal": "The correct answer is Snow White! [laughs] Seven dwarfs is basically a full starting lineup with a sub.",
+          "reveal": "[laughs] Snow White! Seven dwarfs is basically a full starting lineup with a sub.",
           "palette": [
             "#1F4E9E",
             "#F7D547",
@@ -277,7 +297,7 @@
             "Rex",
             "Green Army Men"
           ],
-          "reveal": "The correct answer is Buzz Lightyear! [chuckles] Those wings pop out, but please don't try to fly off the bleachers.",
+          "reveal": "[chuckles] Buzz Lightyear! Those wings pop out, but please don't try to fly off the bleachers.",
           "palette": [
             "#FFFFFF",
             "#7CC242",
@@ -298,7 +318,7 @@
             "The Evil Queen",
             "Yzma"
           ],
-          "reveal": "The correct answer is Maleficent! [mischievously] Imagine her at a tailgate. She would curse every hot dog.",
+          "reveal": "[mischievously] Imagine Maleficent at a tailgate. She would curse every hot dog.",
           "palette": [
             "#111111",
             "#5B2C83",
@@ -319,7 +339,7 @@
             "Jiminy Cricket",
             "Peter Pan"
           ],
-          "reveal": "The correct answer is Pinocchio! [laughs] If he said he was the team MVP, we would all know by his nose.",
+          "reveal": "[laughs] If Pinocchio said he was the team MVP, we would all know by his nose.",
           "palette": [
             "#F2C230",
             "#D32F2F",
@@ -356,7 +376,7 @@
             "Fairways Miniature Golf",
             "Polar Putt"
           ],
-          "reveal": "The correct answer is Winter Summerland! [cheerful] Snowy holes in the Florida heat. Even the elves need a vacation.",
+          "reveal": "[cheerful] Winter Summerland! Snowy holes in the Florida heat. Even the elves need a vacation.",
           "dailyDouble": false
         },
         {
@@ -375,7 +395,7 @@
             "Champion Stadium",
             "Disney's Athletic Club"
           ],
-          "reveal": "The correct answer is ESPN Wide World of Sports! [excited] It opened in 1997 as Disney's Wide World of Sports and got the ESPN name in 2010.",
+          "reveal": "[excited] It opened in 1997 as Disney's Wide World of Sports and got the ESPN name in 2010.",
           "dailyDouble": false
         },
         {
@@ -393,7 +413,7 @@
             "Donald",
             "Mickey"
           ],
-          "reveal": "The correct answer is Goofy! [laughs] Goofy's Race and a Half Challenge. Dopey gets the four-race challenge, because of course he does.",
+          "reveal": "[laughs] Goofy's Race and a Half. Dopey gets the four-race challenge, because of course he does.",
           "dailyDouble": false
         },
         {
@@ -409,7 +429,7 @@
             "Humunga Kowabunga",
             "Crush 'n' Gusher"
           ],
-          "reveal": "The correct answer is Summit Plummet! [gasps] Twelve stories, straight down. [whispers] Your swimsuit may not make it.",
+          "reveal": "[gasps] Summit Plummet: twelve stories, straight down. Your swimsuit may not make it.",
           "dailyDouble": false
         },
         {
@@ -428,7 +448,7 @@
             "Mount Splashmore",
             "Mount Slushmore"
           ],
-          "reveal": "The correct answer is Mount Gushmore! [chuckles] Typhoon Lagoon has Mount Mayday, but Gushmore gets the best pun. Take a bow, nerd.",
+          "reveal": "[chuckles] Typhoon Lagoon has Mount Mayday, but Gushmore gets the best pun. Take a bow, nerd.",
           "dailyDouble": false
         }
       ]
@@ -457,7 +477,7 @@
             "Fix-It Felix Jr.",
             "Slaughter Race"
           ],
-          "reveal": "The correct answer is Sugar Rush! [laughs] Racing karts made of cookies. Pit stops have never been so delicious.",
+          "reveal": "[laughs] Sugar Rush! Racing karts made of cookies. Pit stops have never been so delicious.",
           "dailyDouble": false
         },
         {
@@ -474,7 +494,7 @@
             "Storks",
             "Ostriches"
           ],
-          "reveal": "The correct answer is flamingos! [sarcastic] And she still has to win. Off with your head if you don't let her.",
+          "reveal": "[sarcastic] Flamingos! And she still has to win. Off with your head if you don't let her.",
           "dailyDouble": false
         },
         {
@@ -491,7 +511,7 @@
             "Figure skating",
             "Basketball"
           ],
-          "reveal": "The correct answer is hockey! [excited] Hockey Island is one of her core memory islands. Goofball Island is mine.",
+          "reveal": "[excited] Hockey Island is one of Riley's core memory islands. Goofball Island is mine.",
           "dailyDouble": false
         },
         {
@@ -508,7 +528,7 @@
             "Dead Man's Dice",
             "Shut the Box"
           ],
-          "reveal": "The correct answer is Liar's Dice! [chuckles] Pro tip: never gamble against a guy with a squid for a face.",
+          "reveal": "[chuckles] Liar's Dice! Pro tip: never gamble against a guy with a squid for a face.",
           "dailyDouble": false
         },
         {
@@ -524,7 +544,7 @@
             "Digicorp",
             "GridCorp"
           ],
-          "reveal": "[impressed] The correct answer is ENCOM! Flynn's Arcade is the arcade he runs on the side. End of line, nerd.",
+          "reveal": "[impressed] Flynn's Arcade is just his side gig. ENCOM is where the trouble starts. End of line.",
           "dailyDouble": false
         }
       ]

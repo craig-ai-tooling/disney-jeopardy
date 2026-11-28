@@ -39,7 +39,7 @@
             "Mace Windu",
             "Qui-Gon Jinn"
           ],
-          "reveal": "[excited] The correct answer is Yoda! Nine hundred years old, he is. And still beats everyone at hide and seek.",
+          "reveal": "[excited] Nine hundred years old, Yoda is. And still beats everyone at hide and seek.",
           "dailyDouble": false
         },
         {
@@ -57,7 +57,7 @@
             "Kyber",
             "Durasteel"
           ],
-          "reveal": "The correct answer is carbonite. Leia asks if he's alive. Lando says he's in perfect hibernation. [laughs] Worst nap ever.",
+          "reveal": "[laughs] Carbonite! Lando says he's in perfect hibernation. Worst nap ever.",
           "dailyDouble": false
         },
         {
@@ -78,7 +78,7 @@
             "BB-8",
             "K-2SO"
           ],
-          "reveal": "The correct answer is R2-D2! Help me, Obi-Wan Kenobi, you're my only hope. And that hologram started a whole galaxy of adventures.",
+          "reveal": "[excited] R2-D2! Help me, Obi-Wan Kenobi! That one hologram started a whole galaxy of adventures.",
           "dailyDouble": false
         },
         {
@@ -95,7 +95,7 @@
             "Red Leader",
             "Rogue One"
           ],
-          "reveal": "[gasps] The correct answer is Red Five! Red Five, standing by. Use the Force, Luke... and turn off that targeting computer.",
+          "reveal": "[gasps] Red Five, standing by. Use the Force, Luke, and turn off that targeting computer.",
           "dailyDouble": true
         },
         {
@@ -115,7 +115,7 @@
             "Kessel Run",
             "Hutt Flats Derby"
           ],
-          "reveal": "The correct answer is the Boonta Eve Classic! Now THIS is podracing. [laughs] Sebulba is still mad about it.",
+          "reveal": "[laughs] Now THIS is podracing. Sebulba is still mad about the Boonta Eve Classic.",
           "dailyDouble": false
         }
       ]
@@ -148,7 +148,7 @@
             "BB-8",
             "IG-11"
           ],
-          "reveal": "[excited] The correct answer is C-3PO! We're doomed, he says, every single movie. And yet, somehow, he always makes it.",
+          "reveal": "[excited] We're doomed, says C-3PO, every single movie. And yet he always makes it.",
           "dailyDouble": false
         },
         {
@@ -167,7 +167,7 @@
             "R5-D4",
             "Chopper"
           ],
-          "reveal": "The correct answer is BB-8! [laughs] He gave a thumbs up with a lighter. Best droid moment ever.",
+          "reveal": "[laughs] BB-8 gave a thumbs up with a lighter. Best droid moment ever.",
           "dailyDouble": false
         },
         {
@@ -184,7 +184,7 @@
             "Jawas",
             "Convor"
           ],
-          "reveal": "The correct answer is porgs! They were added partly because the real island was full of puffins. [chuckles] Chewie felt very guilty about that roast.",
+          "reveal": "[chuckles] Porgs were added partly because the real island was full of puffins. Chewie felt very guilty about that roast.",
           "dailyDouble": false
         },
         {
@@ -202,25 +202,23 @@
             "Sarlacc",
             "Krayt dragon"
           ],
-          "reveal": "The correct answer is the rancor! [gasps] Luke drops the gate on it, and its keeper cries real tears. Poor guy.",
+          "reveal": "[gasps] Luke drops the gate on the rancor. Somebody's going to be very sad about that.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "In the Great Pit of Carkoon, Boba Fett tumbles into the mouth of this many-tentacled creature.",
-          "answer": "Sarlacc",
+          "clue": "After Luke defeats the rancor beneath Jabba's palace, its heartbroken keeper weeps. Name him.",
+          "answer": "Malakili",
           "accept": [
-            "sarlacc",
-            "sarlacc pit",
-            "the sarlacc"
+            "malakili"
           ],
           "choices": [
-            "Sarlacc",
-            "Exogorth",
-            "Rathtar",
-            "Dianoga"
+            "Malakili",
+            "Bib Fortuna",
+            "Ree-Yees",
+            "Salacious Crumb"
           ],
-          "reveal": "The correct answer is the sarlacc! It digests you for a thousand years. [laughs] Spoiler, Boba escapes anyway.",
+          "reveal": "[sighs] Malakili cried real tears for his rancor. Even monsters have someone who loves them.",
           "dailyDouble": false
         }
       ]
@@ -252,7 +250,7 @@
             "Electrostaff",
             "Vibroblade"
           ],
-          "reveal": "[excited] The correct answer is a lightsaber! An elegant weapon, for a more civilized age. Vwoom.",
+          "reveal": "[excited] Lightsaber! An elegant weapon, for a more civilized age. Vwoom.",
           "media": {
             "type": "image",
             "file": "media/galaxy-far-far-away--galactic-close-ups-200.jpg",
@@ -266,7 +264,7 @@
         },
         {
           "value": 400,
-          "clue": "We're zooming in on a famous planet. Name it.",
+          "clue": "Name this planet.",
           "answer": "Tatooine",
           "accept": [
             "tatooine",
@@ -278,7 +276,7 @@
             "Geonosis",
             "Jedha"
           ],
-          "reveal": "The correct answer is Tatooine! Two suns, endless sand, and Luke staring at that sunset like a teenager with big dreams.",
+          "reveal": "[sighs] Tatooine! Two suns, endless sand, and Luke staring at that sunset like a teenager with big dreams.",
           "media": {
             "type": "image",
             "file": "media/galaxy-far-far-away--galactic-close-ups-400.jpg",
@@ -288,11 +286,12 @@
               "author": "Lucasfilm"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Zooming in on a frozen world. Name this planet.",
+          "clue": "Name this planet.",
           "answer": "Hoth",
           "accept": [
             "hoth",
@@ -304,7 +303,7 @@
             "Starkiller Base",
             "Crait"
           ],
-          "reveal": "The correct answer is Hoth! [chuckles] The Rebels picked the coldest planet in the galaxy for a secret base. Bring a tauntaun.",
+          "reveal": "[chuckles] Hoth! The Rebels picked the coldest planet in the galaxy for a secret base. Bring a tauntaun.",
           "media": {
             "type": "image",
             "file": "media/galaxy-far-far-away--galactic-close-ups-600.jpg",
@@ -314,11 +313,12 @@
               "author": "Lucasfilm"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Zooming in on a forest moon. Where are we?",
+          "clue": "Name this forest moon.",
           "answer": "Endor",
           "accept": [
             "endor",
@@ -331,7 +331,7 @@
             "Yavin 4",
             "Felucia"
           ],
-          "reveal": "The correct answer is the forest moon of Endor! Those treetop villages belong to the Ewoks. Yub nub!",
+          "reveal": "[laughs] Endor! Those treetop villages belong to the Ewoks. Yub nub!",
           "media": {
             "type": "image",
             "file": "media/galaxy-far-far-away--galactic-close-ups-800.jpg",
@@ -341,7 +341,8 @@
               "author": "Lucasfilm"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -358,7 +359,7 @@
             "Coaxium",
             "Aurodium"
           ],
-          "reveal": "The correct answer is kyber crystals! They power lightsabers, and the Death Star too. [whispers] Very rare. Very shiny.",
+          "reveal": "[whispers] Kyber crystals power lightsabers, and the Death Star too. Very rare. Very shiny.",
           "media": {
             "type": "image",
             "file": "media/galaxy-far-far-away--galactic-close-ups-1000.jpg",
@@ -385,7 +386,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In this Galaxy's Edge attraction, guests are captured by the First Order aboard a Star Destroyer and must escape. Name it.",
+          "clue": "Name this Galaxy's Edge attraction.",
           "answer": "Star Wars: Rise of the Resistance",
           "accept": [
             "star wars: rise of the resistance",
@@ -399,7 +400,7 @@
             "Star Tours",
             "Hyperspace Mountain"
           ],
-          "reveal": "The correct answer is Rise of the Resistance! [gasps] That hangar is lined with dozens of stormtroopers. Real ones? Well, sort of.",
+          "reveal": "[gasps] Rise of the Resistance lines that hangar with dozens of stormtroopers. Real ones? Well, sort of.",
           "media": {
             "type": "image",
             "file": "media/galaxy-far-far-away--batuu-bound-200.jpg",
@@ -409,7 +410,8 @@
               "author": "Ryan Dickey"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -426,7 +428,7 @@
             "Rise of the Resistance",
             "Smugglers Run"
           ],
-          "reveal": "The correct answer is Star Tours! It opened in 1987, and today's version, The Adventures Continue, sends you somewhere different nearly every ride.",
+          "reveal": "[excited] Today's Star Tours sends you somewhere different nearly every ride.",
           "media": {
             "type": "image",
             "file": "media/galaxy-far-far-away--batuu-bound-400.jpg",
@@ -454,7 +456,7 @@
             "Ronto Roasters",
             "Kat Saka's Kettle"
           ],
-          "reveal": "The correct answer is Oga's Cantina! [laughs] Run by a crime boss, but somehow the reservations still fill up fast.",
+          "reveal": "[laughs] Oga's Cantina is run by a crime boss, but somehow the reservations still fill up fast.",
           "media": {
             "type": "image",
             "file": "media/galaxy-far-far-away--batuu-bound-600.jpg",
@@ -482,7 +484,7 @@
             "Magic Kingdom",
             "Disney's Animal Kingdom"
           ],
-          "reveal": "The correct answer is Disney's Hollywood Studios! The Florida version opened on August 29, 2019. Same Batuu, more humidity.",
+          "reveal": "[chuckles] Disney's Hollywood Studios! The Florida version opened August 29, 2019. Same Batuu, more humidity.",
           "media": {
             "type": "image",
             "file": "media/galaxy-far-far-away--batuu-bound-800.jpg",
@@ -508,7 +510,7 @@
             "The Valiant",
             "The Corellian Dawn"
           ],
-          "reveal": "The correct answer is the Halcyon! It ran from March 2022 to September 2023. [sighs] A very short voyage for a very expensive ticket.",
+          "reveal": "[sighs] The Halcyon ran from March 2022 to September 2023. A very short voyage for a very expensive ticket.",
           "media": {
             "type": "image",
             "file": "media/galaxy-far-far-away--batuu-bound-1000.jpg",
@@ -548,7 +550,7 @@
             "Path",
             "Rule"
           ],
-          "reveal": "[excited] The correct answer is the Way! This is the way. I have spoken.",
+          "reveal": "[excited] This is the way. I have spoken.",
           "dailyDouble": false
         },
         {
@@ -566,7 +568,7 @@
             "Galen Erso",
             "Saw Gerrera"
           ],
-          "reveal": "The correct answer is Cassian Andor! His show earned huge praise for its grown-up spy-thriller vibe.",
+          "reveal": "[chuckles] Cassian Andor's show earned huge praise for its grown-up spy-thriller vibe.",
           "dailyDouble": false
         },
         {
@@ -584,26 +586,23 @@
             "The Executor",
             "The Eclipse"
           ],
-          "reveal": "The correct answer is the Death Star! Rogue One ends minutes before A New Hope begins. [gasps] And that Vader hallway scene!",
+          "reveal": "[gasps] The Death Star! Rogue One ends minutes before A New Hope begins. And that Vader hallway scene!",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Before her own series, Ahsoka Tano served Anakin Skywalker as this rank of Jedi apprentice.",
-          "answer": "Padawan",
+          "clue": "Ahsoka Tano called her Jedi Master Skyguy. Anakin's nickname for her was this.",
+          "answer": "Snips",
           "accept": [
-            "padawan",
-            "a padawan",
-            "apprentice",
-            "padawan learner"
+            "snips"
           ],
           "choices": [
-            "Padawan",
-            "Youngling",
-            "Initiate",
-            "Knight"
+            "Snips",
+            "Snippy",
+            "Shorty",
+            "Little One"
           ],
-          "reveal": "The correct answer is Padawan! Anakin called her Snips. She called him Skyguy. [laughs] Adorable.",
+          "reveal": "[laughs] Snips and Skyguy. The cutest Jedi nicknames in the galaxy.",
           "dailyDouble": false
         },
         {
@@ -621,7 +620,7 @@
             "Phrik",
             "Durasteel"
           ],
-          "reveal": "The correct answer is beskar! It can even shrug off a lightsaber hit. [chuckles] Worth every bounty.",
+          "reveal": "[chuckles] Beskar can even shrug off a lightsaber hit. Worth every bounty.",
           "dailyDouble": false
         }
       ]

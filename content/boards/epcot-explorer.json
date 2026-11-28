@@ -39,11 +39,45 @@
             "Drax",
             "Yondu"
           ],
-          "reveal": "The correct answer is Groot! [laughs] Three words, endless emotional range. Honestly, more than most of us manage on a Monday.",
+          "reveal": "[laughs] I am Groot! Three words, endless emotional range. More than most of us manage on a Monday.",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "Peter Quill really wants everyone to call him by this legendary outlaw name.",
+          "answer": "Star-Lord",
+          "accept": [
+            "star-lord",
+            "star lord",
+            "starlord"
+          ],
+          "choices": [
+            "Star-Lord",
+            "Space Cowboy",
+            "Rocket Man",
+            "Captain Quill"
+          ],
+          "reveal": "[laughs] Nobody calls him Star-Lord at first. Legendary outlaw, zero name recognition.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "Gamora, the deadliest woman in the galaxy, is the adopted daughter of this purple Mad Titan.",
+          "answer": "Thanos",
+          "accept": [
+            "thanos"
+          ],
+          "choices": [
+            "Thanos",
+            "Ronan",
+            "Ego",
+            "Yondu"
+          ],
+          "reveal": "[sighs] Thanos: worst dad in the galaxy. Even worse than Yondu, and Yondu threatened to eat people.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "Peter Quill's beloved cassette tape of 1970s hits is labeled with this two-word name, Vol. 1.",
           "answer": "Awesome Mix",
           "accept": [
@@ -58,41 +92,7 @@
             "Cosmic Jams",
             "Star Hits"
           ],
-          "reveal": "The correct answer is Awesome Mix! [chuckles] Cosmic Rewind at EPCOT even plays a random song from the mix on every ride.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Peter Quill really wants everyone to call him by this legendary outlaw name.",
-          "answer": "Star-Lord",
-          "accept": [
-            "star-lord",
-            "star lord",
-            "starlord"
-          ],
-          "choices": [
-            "Star-Lord",
-            "Space Cowboy",
-            "Rocket Man",
-            "Captain Quill"
-          ],
-          "reveal": "The correct answer is Star-Lord! [laughs] Nobody calls him that at first. Legendary outlaw, zero name recognition.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Gamora, the deadliest woman in the galaxy, is the adopted daughter of this purple Mad Titan.",
-          "answer": "Thanos",
-          "accept": [
-            "thanos"
-          ],
-          "choices": [
-            "Thanos",
-            "Ronan",
-            "Ego",
-            "Yondu"
-          ],
-          "reveal": "The correct answer is Thanos! [sighs] Worst dad of the galaxy. Even worse than Yondu, and Yondu threatened to eat people.",
+          "reveal": "[chuckles] Cosmic Rewind even plays a random song from the Awesome Mix on every ride.",
           "dailyDouble": false
         },
         {
@@ -108,7 +108,7 @@
             "The Jackson 5",
             "10cc"
           ],
-          "reveal": "The correct answer is Redbone! [excited] Blue Swede's 'Hooked on a Feeling' is the other famous tune, so don't feel bad if you got hooked.",
+          "reveal": "[excited] Redbone opens the movie, and Blue Swede's Hooked on a Feeling is the other famous tune. Don't feel bad if you got hooked.",
           "dailyDouble": false
         }
       ]
@@ -141,7 +141,7 @@
             "Test Track",
             "Spaceship Earth"
           ],
-          "reveal": "The correct answer is Soarin'! [whispers] Take a deep breath over the orange groves. Yes, they really pipe in the smell.",
+          "reveal": "[whispers] Take a deep breath over the orange groves on Soarin'. Yes, they really pipe in the smell.",
           "dailyDouble": false
         },
         {
@@ -157,7 +157,7 @@
             "Mission: SPACE",
             "Tomorrowland Speedway"
           ],
-          "reveal": "The correct answer is Test Track! [excited] Its 2025 version is packed with tributes to the old World of Motion ride. Vroom vroom, nostalgia!",
+          "reveal": "[excited] The 2025 Test Track is packed with tributes to the old World of Motion ride. Vroom vroom, nostalgia!",
           "dailyDouble": false
         },
         {
@@ -176,7 +176,7 @@
             "TRON Lightcycle / Run",
             "Rock 'n' Roller Coaster"
           ],
-          "reveal": "The correct answer is Guardians of the Galaxy: Cosmic Rewind! [laughs] The cars spin to face the action, so you never miss a single scream.",
+          "reveal": "[laughs] Cosmic Rewind's cars spin to face the action, so you never miss a single scream.",
           "dailyDouble": false
         },
         {
@@ -193,7 +193,7 @@
             "The Seas with Nemo & Friends",
             "Squirt's Surf School"
           ],
-          "reveal": "The correct answer is Turtle Talk with Crush! [chuckles] It opened in 2004, and he's been answering 'do you know Nemo' questions ever since. Totally, dude.",
+          "reveal": "[chuckles] Crush has been answering do-you-know-Nemo questions at Turtle Talk since 2004. Totally, dude.",
           "dailyDouble": false
         },
         {
@@ -210,7 +210,7 @@
             "Behind the Seeds",
             "Kitchen Kabaret"
           ],
-          "reveal": "The correct answer is Living with the Land! [gasps] Over 32,000 tomatoes in about 16 months. That's a LOT of salsa. It opened in 1982 as Listen to the Land.",
+          "reveal": "[gasps] Over 32,000 tomatoes in about 16 months on Living with the Land. That's a LOT of salsa.",
           "dailyDouble": false
         }
       ]
@@ -241,7 +241,7 @@
             "The Land",
             "Imagination!"
           ],
-          "reveal": "The correct answer is Spaceship Earth! [excited] The 'golf ball' is covered in 11,324 shiny facets, and rain drains through it into the lagoon.",
+          "reveal": "[excited] Spaceship Earth's skin has 11,324 shiny facets, and rain drains through it into the lagoon.",
           "media": {
             "type": "image",
             "file": "media/epcot-explorer--epcot-up-close-200.jpg",
@@ -251,11 +251,12 @@
               "author": "Katie Rommel-Esham (contact via bdesham)"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Name this EPCOT pavilion, home of a certain purple dragon.",
+          "clue": "Name this EPCOT pavilion.",
           "answer": "Imagination!",
           "accept": [
             "imagination!",
@@ -269,7 +270,7 @@
             "Mission: SPACE",
             "Wonders of Life"
           ],
-          "reveal": "The correct answer is the Imagination! pavilion! [chuckles] Those glass pyramids house Figment. One little spark, one giant pyramid.",
+          "reveal": "[chuckles] Those glass pyramids house Figment at Imagination! One little spark, one giant pyramid.",
           "media": {
             "type": "image",
             "file": "media/epcot-explorer--epcot-up-close-400.jpg",
@@ -279,7 +280,8 @@
               "author": "Benjamin D. Esham (bdesham)"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
@@ -296,7 +298,7 @@
             "Wonders of Life",
             "Imagination!"
           ],
-          "reveal": "The correct answer is The Land! [laughs] Fun fact: the giant skylight roof lets real sunlight reach the plants growing inside.",
+          "reveal": "[laughs] The Land's giant skylight roof lets real sunlight reach the plants growing inside.",
           "media": {
             "type": "image",
             "file": "media/epcot-explorer--epcot-up-close-600.jpg",
@@ -310,7 +312,7 @@
         },
         {
           "value": 800,
-          "clue": "Name this EPCOT attraction, where you can choose an Orange or a Green training mission.",
+          "clue": "Name this EPCOT attraction.",
           "answer": "Mission: SPACE",
           "accept": [
             "mission: space",
@@ -322,7 +324,7 @@
             "Test Track",
             "Spaceship Earth"
           ],
-          "reveal": "The correct answer is Mission: SPACE! [whispers] Orange spins you in a centrifuge. Green doesn't. Choose wisely.",
+          "reveal": "[whispers] On Mission: SPACE, Orange spins you in a centrifuge. Green doesn't. Choose wisely.",
           "media": {
             "type": "image",
             "file": "media/epcot-explorer--epcot-up-close-800.jpg",
@@ -332,7 +334,8 @@
               "author": "Jedi94"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -348,7 +351,7 @@
             "Horizons",
             "CommuniCore"
           ],
-          "reveal": "The correct answer is Wonders of Life! [sighs] It was home to Body Wars and Cranium Command. Later it hosted festival events. RIP, little dome.",
+          "reveal": "[sighs] Wonders of Life was home to Body Wars and Cranium Command. RIP, little dome.",
           "media": {
             "type": "image",
             "file": "media/epcot-explorer--epcot-up-close-1000.jpg",
@@ -390,7 +393,7 @@
             "Festival of the Arts",
             "Festival of the Holidays"
           ],
-          "reveal": "The correct answer is the Flower and Garden Festival! [laughs] Mickey made out of shrubs. Peak horticulture.",
+          "reveal": "[laughs] Mickey made out of shrubs at Flower and Garden. Peak horticulture.",
           "dailyDouble": false
         },
         {
@@ -410,7 +413,7 @@
             "Flower & Garden Festival",
             "Festival of the Holidays"
           ],
-          "reveal": "The correct answer is the Food and Wine Festival! [excited] My strategy: one of everything. My doctor's strategy: please don't.",
+          "reveal": "[excited] My Food and Wine strategy: one of everything. My doctor's strategy: please don't.",
           "dailyDouble": false
         },
         {
@@ -428,23 +431,26 @@
             "Festival of the Holidays",
             "Flower & Garden Festival"
           ],
-          "reveal": "The correct answer is the Festival of the Arts! [chuckles] It's the only time eating a painting is encouraged.",
+          "reveal": "[chuckles] Festival of the Arts is the only time eating a painting is encouraged.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "EPCOT's International Food & Wine Festival was first held in this year.",
-          "answer": "1996",
+          "clue": "At the Festival of the Holidays, the Candlelight Processional pairs a celebrity narrator and choir with an orchestra of this many pieces.",
+          "answer": "Fifty",
           "accept": [
-            "1996"
+            "fifty",
+            "50",
+            "fifty piece",
+            "50 piece"
           ],
           "choices": [
-            "1996",
-            "1982",
-            "2001",
-            "1989"
+            "Fifty",
+            "Twenty",
+            "Thirty-five",
+            "Seventy-five"
           ],
-          "reveal": "The correct answer is 1996! [laughs] The first one ran for about a month that fall. Now it's a months-long snack marathon.",
+          "reveal": "[cheerful] A fifty-piece orchestra, a giant choir, and goosebumps for everyone.",
           "dailyDouble": false
         },
         {
@@ -461,7 +467,7 @@
             "Sinterklaas",
             "Babushka"
           ],
-          "reveal": "The correct answer is La Befana! [whispers] She sweeps the floors on her way out, too. Santa could never.",
+          "reveal": "[whispers] La Befana sweeps the floors on her way out, too. Santa could never.",
           "dailyDouble": true
         }
       ]
@@ -490,7 +496,7 @@
             "Squirt",
             "Marlin"
           ],
-          "reveal": "The correct answer is Nemo! [laughs] Spoiler alert: he's found. Again. Every few minutes, actually.",
+          "reveal": "[laughs] Spoiler alert: Nemo is found. Again. Every few minutes, actually.",
           "dailyDouble": false
         },
         {
@@ -507,27 +513,11 @@
             "12",
             "14"
           ],
-          "reveal": "The correct answer is 11! [excited] From Mexico to Canada, that's about 1.2 miles of walking. Wear the comfy shoes.",
+          "reveal": "[excited] Eleven pavilions, from Mexico to Canada. That's about 1.2 miles of walking. Wear the comfy shoes.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "At Club Cool, guests sample free sodas from around the world, including this famously bitter one from Italy.",
-          "answer": "Beverly",
-          "accept": [
-            "beverly"
-          ],
-          "choices": [
-            "Beverly",
-            "Inca Kola",
-            "Vegitabeta",
-            "Smart Watermelon"
-          ],
-          "reveal": "The correct answer is Beverly! [laughs] It's the only drink that has survived every Club Cool lineup, mostly so people can prank their friends.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Since 2021, EPCOT's four neighborhoods are World Celebration, World Discovery, World Nature and this one.",
           "answer": "World Showcase",
           "accept": [
@@ -539,7 +529,23 @@
             "Future World",
             "World Traveler"
           ],
-          "reveal": "The correct answer is World Showcase! [chuckles] Future World was split into three neighborhoods, but the countries kept their classic name.",
+          "reveal": "[chuckles] Future World was split into three neighborhoods, but World Showcase kept its classic name.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "At Club Cool, guests sample free sodas from around the world, including this famously bitter one from Italy.",
+          "answer": "Beverly",
+          "accept": [
+            "beverly"
+          ],
+          "choices": [
+            "Beverly",
+            "Inca Kola",
+            "Vegitabeta",
+            "Smart Watermelon"
+          ],
+          "reveal": "[laughs] Beverly survives every Club Cool lineup, mostly so people can prank their friends.",
           "dailyDouble": false
         },
         {
@@ -556,7 +562,7 @@
             "9,876",
             "12,000"
           ],
-          "reveal": "The correct answer is 11,324! [gasps] Math says it should be 11,520, but supports and doors steal a few triangles. Spaceship Earth is not great at sharing.",
+          "reveal": "[gasps] 11,324! Math says 11,520 triangles, but supports and doors steal a few. Spaceship Earth is not great at sharing.",
           "dailyDouble": false
         }
       ]
