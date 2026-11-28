@@ -44,7 +44,7 @@
             "She can fly",
             "She can turn invisible"
           ],
-          "reveal": "[excited] The correct answer is she can see the future! An oracle pig. Honestly, that's the most useful pet in Disney history.",
+          "reveal": "[oinks] She can see the future! Hen Wen, the world's most important pig.",
           "dailyDouble": false
         },
         {
@@ -60,7 +60,7 @@
             "Fflewddur Fflam",
             "Creeper"
           ],
-          "reveal": "[laughs] The correct answer is Gurgi! Munchings and crunchings, everybody.",
+          "reveal": "[whimpers] Gurgi! Oh, his poor tender head.",
           "dailyDouble": false
         },
         {
@@ -77,7 +77,7 @@
             "The Lich King",
             "Creeper"
           ],
-          "reveal": "[gasps] The correct answer is the Horned King! He's still one of the scariest things Disney ever put on screen.",
+          "reveal": "[ominous] The Horned King! Spooky enough to scare a whole generation.",
           "dailyDouble": false
         },
         {
@@ -94,7 +94,7 @@
             "PG-13",
             "R"
           ],
-          "reveal": "The correct answer is PG! [chuckles] Disney even trimmed some of the scariest scenes before release.",
+          "reveal": "[gasps] PG! The Black Cauldron was too scary for a G.",
           "dailyDouble": false
         },
         {
@@ -111,7 +111,7 @@
             "T.H. White",
             "Susan Cooper"
           ],
-          "reveal": "[excited] The correct answer is Lloyd Alexander! His books drew on Welsh mythology. Total Disney nerd points for you.",
+          "reveal": "[impressed] Lloyd Alexander! Five books of Prydain adventure.",
           "dailyDouble": false
         }
       ]
@@ -142,7 +142,7 @@
             "Vinny Santorini",
             "Gaetan Moliere"
           ],
-          "reveal": "The correct answer is Milo Thatch! [chuckles] A museum nerd saves the day. Love to see it.",
+          "reveal": "[excited] Milo Thatch! A linguist on a submarine. Who knew?",
           "dailyDouble": false
         },
         {
@@ -159,7 +159,7 @@
             "The Behemoth",
             "The Colossus"
           ],
-          "reveal": "[gasps] The correct answer is the Leviathan! Biggest seafood platter ever.",
+          "reveal": "[ominous] The Leviathan! The world's scariest lobster.",
           "dailyDouble": false
         },
         {
@@ -176,7 +176,7 @@
             "The Odyssey",
             "The Poseidon"
           ],
-          "reveal": "[excited] The correct answer is the Ulysses! It doesn't make it home. Spoiler. Sorry.",
+          "reveal": "[sub sonar] The Ulysses! Named for the ultimate long-haul traveler.",
           "dailyDouble": false
         },
         {
@@ -192,7 +192,7 @@
             "The Shadow",
             "Swamp Thing"
           ],
-          "reveal": "[excited] The correct answer is Hellboy! That's why Atlantis looks so cool. Strong lines, strong shadows.",
+          "reveal": "[impressed] Hellboy! Mike Mignola gave Atlantis those sharp angles.",
           "dailyDouble": true
         },
         {
@@ -209,7 +209,7 @@
             "Romulan",
             "Na'vi"
           ],
-          "reveal": "[laughs] The correct answer is Klingon! He speaks two made-up languages. I barely speak one real one.",
+          "reveal": "[laughs] Klingon! Marc Okrand speaks fluent fictional.",
           "dailyDouble": false
         }
       ]
@@ -238,7 +238,7 @@
             "Robinson Crusoe",
             "Peter Pan"
           ],
-          "reveal": "[excited] The correct answer is Treasure Island! Same pirates, way more lasers.",
+          "reveal": "[pirate voice] Treasure Island! Now in space. Arr.",
           "dailyDouble": false
         },
         {
@@ -254,7 +254,7 @@
             "Flubber",
             "Experiment 625"
           ],
-          "reveal": "[laughs] The correct answer is Morph! Best pet in space. He even does impressions.",
+          "reveal": "[giggles] Morph! The cutest blob in the galaxy.",
           "dailyDouble": false
         },
         {
@@ -272,7 +272,7 @@
             "Scroop",
             "Billy Bones"
           ],
-          "reveal": "The correct answer is John Silver! [sighs] Is he a villain? Is he a dad? He's both. It's complicated.",
+          "reveal": "[gruff] John Silver! Cyborg cook with a heart of gold.",
           "dailyDouble": false
         },
         {
@@ -291,24 +291,26 @@
             "R.O.B.",
             "D.A.V.E."
           ],
-          "reveal": "[laughs] The correct answer is B.E.N.! Bio-Electronic Navigator. He forgot most things, but not how to talk.",
+          "reveal": "[robot voice] B.E.N.! Bio-Electronic Navigator, missing one memory chip.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Emma Thompson voices the cat-like commander of the RLS Legacy. Name her.",
-          "answer": "Captain Amelia",
+          "clue": "In Treasure Planet, Jim's mother Sarah runs this inn on the planet Montressor.",
+          "answer": "The Benbow Inn",
           "accept": [
-            "amelia",
-            "captain amelia"
+            "benbow inn",
+            "the benbow inn",
+            "admiral benbow inn",
+            "benbow"
           ],
           "choices": [
-            "Captain Amelia",
-            "Captain Doppler",
-            "Captain Flint",
-            "Admiral Arrow"
+            "The Benbow Inn",
+            "The Admiral's Rest",
+            "The Spyglass Inn",
+            "The Crescentia Inn"
           ],
-          "reveal": "[excited] The correct answer is Captain Amelia! A captain with whiskers and a very sharp tongue.",
+          "reveal": "[sighs] The Benbow Inn! A nod to Stevenson's Admiral Benbow, before Billy Bones crashed it.",
           "dailyDouble": false
         }
       ]
@@ -338,7 +340,7 @@
             "A goat",
             "A sheep"
           ],
-          "reveal": "[laughs] The correct answer is a llama! Llama face. Mmm, nope.",
+          "reveal": "[laughs] A llama! That's not poison. That's extract of llama.",
           "dailyDouble": false
         },
         {
@@ -354,7 +356,7 @@
             "Madame Medusa",
             "Ursula"
           ],
-          "reveal": "[excited] The correct answer is Yzma! Scary beyond all reason.",
+          "reveal": "[evil laugh] Yzma! Scary beyond all reason.",
           "dailyDouble": false
         },
         {
@@ -370,7 +372,7 @@
             "Bucky",
             "Chicha"
           ],
-          "reveal": "The correct answer is Pacha! [chuckles] He's the nicest guy in any Disney movie. Fight me.",
+          "reveal": "[jolly] Pacha! John Goodman, best villager ever.",
           "dailyDouble": false
         },
         {
@@ -386,7 +388,7 @@
             "Kuzcopolis",
             "Llamatopia"
           ],
-          "reveal": "[laughs] The correct answer is Kuzcotopia! A waterslide. He was going to destroy a whole village for a waterslide.",
+          "reveal": "[splash] Kuzcotopia! Waterslide not included.",
           "dailyDouble": false
         },
         {
@@ -403,7 +405,7 @@
             "Kingdom of the Llamas",
             "Sun King"
           ],
-          "reveal": "[gasps] The correct answer is Kingdom of the Sun! The whole messy remake is in the documentary The Sweatbox. True nerd points.",
+          "reveal": "[impressed] Kingdom of the Sun! The epic that turned into a comedy.",
           "dailyDouble": false
         }
       ]
@@ -432,7 +434,7 @@
             "Meet the Robinsons",
             "Oliver & Company"
           ],
-          "reveal": "[excited] The correct answer is Bolt! That's Rhino the hamster's ball. He's awesome. He knows he's awesome.",
+          "reveal": "[barks] Bolt! Rhino in a ball, best sidekick ever.",
           "media": {
             "type": "image",
             "prompt": "A clear plastic hamster ball rolling down an empty desert highway at sunset, tumbleweeds and a road sign without text Original illustration, 16:9, rich saturated colors, cinematic lighting, no people, no characters, no text, no logos.",
@@ -453,7 +455,7 @@
             "Home on the Range",
             "Meet the Robinsons"
           ],
-          "reveal": "[laughs] The correct answer is Chicken Little! The sky is falling. Well, a small piece of it.",
+          "reveal": "[panicked] Chicken Little! The sky really is falling.",
           "media": {
             "type": "image",
             "prompt": "A glowing blue hexagonal panel painted like the daytime sky lying in the grass of a small-town school yard, an old bell tower nearby Original illustration, 16:9, rich saturated colors, cinematic lighting, no people, no characters, no text, no logos.",
@@ -474,7 +476,7 @@
             "The Great Mouse Detective",
             "Big Hero 6"
           ],
-          "reveal": "[gasps] The correct answer is Meet the Robinsons! Doris the evil hat. Keep moving forward.",
+          "reveal": "[ominous] Meet the Robinsons! Keep moving forward, bowler hat.",
           "media": {
             "type": "image",
             "file": "media/deep-cut-animation--overlooked-objects-600.jpg",
@@ -500,7 +502,7 @@
             "Brother Bear",
             "Atlantis: The Lost Empire"
           ],
-          "reveal": "[excited] The correct answer is The Rescuers Down Under! It was Disney's first animated sequel in theaters.",
+          "reveal": "[eagle cry] The Rescuers Down Under! Marahute's feather in the outback.",
           "media": {
             "type": "image",
             "prompt": "A giant golden eagle feather resting beside a rusty metal trap on red outback rock, Uluru-like cliffs and a huge blue sky Original illustration, 16:9, rich saturated colors, cinematic lighting, no people, no characters, no text, no logos.",
@@ -522,7 +524,7 @@
             "Bolt",
             "The Aristocats"
           ],
-          "reveal": "[excited] The correct answer is Oliver & Company! A kitten, a gang of dogs, and Billy Joel. Why should I worry?",
+          "reveal": "[sings] Oliver and Company! Why should I worry?",
           "media": {
             "type": "image",
             "prompt": "A street hot dog cart under a rainy New York City streetlight with a wet cobblestone road and an old rundown houseboat at the docks Original illustration, 16:9, rich saturated colors, cinematic lighting, no people, no characters, no text, no logos.",

@@ -39,7 +39,7 @@
             "Bullseye",
             "Stinky Pete"
           ],
-          "reveal": "[cheerful] The correct answer is Woody! There's a snake in his boot, and a friend in his heart. Awww.",
+          "reveal": "[cowboy voice] There's a snake in my boot! [laughs] Woody, Andy's number-one toy.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Rex",
             "Hamm"
           ],
-          "reveal": "The correct answer is Buzz Lightyear! [laughs] He's not flying, he's falling WITH STYLE.",
+          "reveal": "[excited] To infinity and beyond! Buzz Lightyear, space ranger and part-time flyer.",
           "dailyDouble": false
         },
         {
@@ -73,7 +73,7 @@
             "Bonnie",
             "Al"
           ],
-          "reveal": "The correct answer is Andy! [chuckles] Writing your name on your friends is a big commitment. Please don't try that at school.",
+          "reveal": "[softly] Andy! He wrote his name on their boots. That's how you know it's real friendship.",
           "dailyDouble": false
         },
         {
@@ -90,7 +90,7 @@
             "Alan Menken",
             "Elton John"
           ],
-          "reveal": "The correct answer is Randy Newman! [excited] He finally won his first Oscar for a Pixar song, If I Didn't Have You, from Monsters, Inc.",
+          "reveal": "[singing] You've got a friend in me! [laughs] Randy Newman wrote it, and now it's stuck in your head.",
           "dailyDouble": false
         },
         {
@@ -106,7 +106,7 @@
             "Woolly",
             "Baa"
           ],
-          "reveal": "[gasps] The correct answer is Gruff! Billy, Goat, and Gruff, a fairy tale joke hiding in plain sight. Give yourself a gold star, nerd.",
+          "reveal": "[laughs] Gruff! Billy, Goat and Gruff. Bo Peep's sheep have a sense of humor.",
           "dailyDouble": false
         }
       ]
@@ -124,7 +124,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Ariel's yellow and blue best fish friend.",
+          "clue": "Name this sidekick",
           "answer": "Flounder",
           "accept": [
             "flounder"
@@ -135,8 +135,18 @@
             "Scuttle",
             "Nemo"
           ],
-          "reveal": "The correct answer is Flounder! [laughs] Ariel calls him a guppy, which is honestly a little rude.",
-          "dailyDouble": false
+          "reveal": "[laughs] Flounder! Ariel's yellow-and-blue buddy. He's not a guppy!",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/best-friends--sidekick-squad-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:The-little-mermaid-flounder.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Animation Studios"
+            }
+          }
         },
         {
           "value": 400,
@@ -151,12 +161,12 @@
             "Rafiki",
             "Ed"
           ],
-          "reveal": "The correct answer is Timon! Hakuna Matata, it means no worries for the rest of your days. [chuckles] Unless you're on this board.",
+          "reveal": "[singing] Hakuna matata! [laughs] Timon, the meerkat with a no-worries philosophy.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Mulan's tiny dragon buddy, voiced by Eddie Murphy.",
+          "clue": "Name this sidekick",
           "answer": "Mushu",
           "accept": [
             "mushu"
@@ -167,8 +177,18 @@
             "Khan",
             "Chi Fu"
           ],
-          "reveal": "The correct answer is Mushu! [sarcastic] He's not a lizard, he's a DRAGON. Please, get it right.",
-          "dailyDouble": false
+          "reveal": "[laughs] Mushu! A pocket-sized dragon with a giant-sized mouth.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/best-friends--sidekick-squad-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Mulan_-_Mushu_is_ready_for_launch.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Animation Studios"
+            }
+          }
         },
         {
           "value": 800,
@@ -184,12 +204,12 @@
             "Juju",
             "Lawrence"
           ],
-          "reveal": "[sighs] The correct answer is Ray! Spoiler, his Evangeline is the Evening Star, and he ends up right next to her. Pass the tissues.",
+          "reveal": "[softly] Ray! The firefly who loved a star named Evangeline. Sniff.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "In Pocahontas, this is the name of the tiny hummingbird pal.",
+          "clue": "Name this tiny sidekick",
           "answer": "Flit",
           "accept": [
             "flit"
@@ -200,8 +220,18 @@
             "Percy",
             "Nakoma"
           ],
-          "reveal": "The correct answer is Flit! [impressed] Meeko the raccoon steals the snacks, but Flit steals the show. True nerd points for you.",
-          "dailyDouble": false
+          "reveal": "[impressed] Flit! A tiny hummingbird with a big attitude. Pocahontas's flying friend.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/best-friends--sidekick-squad-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Flit.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Animation Studios"
+            }
+          }
         }
       ]
     },
@@ -229,7 +259,7 @@
             "Luca",
             "Inside Out"
           ],
-          "reveal": "The correct answer is Up! [excited] The grape soda bottle cap, the Ellie Badge, is the best friendship award ever made.",
+          "reveal": "[excited] Up! Carl and Russell. Grumpy old man, eager Wilderness Explorer, one flying house.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of a weathered orange grape-soda bottle cap pinned like a badge onto a khaki scout sash covered in merit patches, a bunch of colorful helium balloons blurred in the background, golden late-afternoon light. Original illustration, cinematic lighting, no people, no characters, no text, no logos.",
@@ -252,7 +282,7 @@
             "Brother Bear",
             "Surf's Up"
           ],
-          "reveal": "The correct answer is Lilo and Stitch! [chuckles] Peanut butter sandwiches for the fish, of course. Ohana means nobody gets left behind.",
+          "reveal": "[softly] Lilo & Stitch! Ohana means family. Family means nobody gets left behind.",
           "media": {
             "type": "image",
             "prompt": "A Hawaiian beach at sunset, a small ukulele leaning on a surfboard in the sand, a peanut butter sandwich on a paper plate next to a tide pool, a little red wagon, warm pink and orange sky. Original illustration, cinematic lighting, no people, no characters, no text, no logos.",
@@ -274,7 +304,7 @@
             "Bolt",
             "Big Hero 6"
           ],
-          "reveal": "The correct answer is Zootopia! [laughs] It's called a hustle, sweetheart. That carrot pen recorder deserves its own award.",
+          "reveal": "[laughs] Zootopia! A bunny cop and a fox hustler. Total opposites. Total friends.",
           "media": {
             "type": "image",
             "file": "media/best-friends--friendship-zoom-600.jpg",
@@ -299,7 +329,7 @@
             "Onward",
             "Elemental"
           ],
-          "reveal": "The correct answer is Luca! [excited] Silenzio, Bruno! A homemade scooter is the ultimate symbol of best-friend teamwork.",
+          "reveal": "[cheering] Luca! Two sea monster pals who just want a Vespa. Silenzio, Bruno!",
           "media": {
             "type": "image",
             "prompt": "A rickety homemade scooter built from scrap wood, rope, and old wheels perched on a sunny Italian seaside cliff, a colorful fishing village and turquoise sea below, a poster-free stone wall, summer haze. Original illustration, cinematic lighting, no people, no characters, no text, no logos.",
@@ -322,7 +352,7 @@
             "Robin Hood",
             "Bambi"
           ],
-          "reveal": "[sighs] The correct answer is The Fox and the Hound! Tod and Copper, friends forever, no matter what. Somebody hand me a hanky.",
+          "reveal": "[sniffles] The Fox and the Hound! Tod and Copper. Best friends forever, no matter what.",
           "media": {
             "type": "image",
             "prompt": "A rustic wooden farm fence at the edge of an autumn forest, a worn leather hound's collar hanging on a post, a fox den tucked under tree roots nearby, morning mist and falling orange leaves. Original illustration, cinematic lighting, no people, no characters, no text, no logos.",
@@ -358,7 +388,7 @@
             "Pluto",
             "Chip"
           ],
-          "reveal": "The correct answer is Goofy! [laughs] Gawrsh! He's billed as the Great Goofini, a daredevil stunt pilot. Brave? Yes. Skilled? Debatable.",
+          "reveal": "[laughs] Goofy! His Barnstormer is a kid coaster. Gawrsh!",
           "dailyDouble": false
         },
         {
@@ -376,7 +406,7 @@
             "Monsters, Inc. Ride and Go Seek",
             "Stitch's Great Escape"
           ],
-          "reveal": "The correct answer is Monsters, Inc. Laugh Floor! [chuckles] You can text in your own jokes. Please, send better ones than mine.",
+          "reveal": "[chuckles] Monsters, Inc. Laugh Floor! Your laughs power Monstropolis. So laugh harder!",
           "dailyDouble": false
         },
         {
@@ -394,7 +424,7 @@
             "Mickey and Minnie",
             "Donald and Daisy"
           ],
-          "reveal": "The correct answer is Chip 'n' Dale! [excited] Their GADGETcoaster was built by inventor mouse Gadget Hackwrench out of, yes, giant acorns.",
+          "reveal": "[excited] Chip 'n' Dale! Two chipmunks, one Gadget coaster. Nuts!",
           "dailyDouble": false
         },
         {
@@ -412,7 +442,7 @@
             "Mickey's Toontown Trolley",
             "The Great Movie Ride"
           ],
-          "reveal": "The correct answer is Mickey and Minnie's Runaway Railway! [laughs] Goofy is the engineer, which explains a LOT about the driving.",
+          "reveal": "[cheering] Mickey & Minnie's Runaway Railway! Goofy's driving. Hold on tight.",
           "dailyDouble": false
         },
         {
@@ -430,7 +460,7 @@
             "Friends",
             "Pals"
           ],
-          "reveal": "[whispers] The correct answer is Partners. Sculpted by legendary Imagineer Blaine Gibson. [excited] Okay, you can stop pretending you knew that.",
+          "reveal": "[softly] Partners! Walt and Mickey, hand in hand at the heart of the park.",
           "dailyDouble": true
         }
       ]
@@ -459,7 +489,7 @@
             "Max",
             "Butch"
           ],
-          "reveal": "The correct answer is Pluto! [laughs] Goofy is a dog who talks and wears pants. Pluto is a dog who does not. Don't ask.",
+          "reveal": "[laughs] Pluto! Mickey's loyal pup. He doesn't talk, but he's a very good listener.",
           "dailyDouble": false
         },
         {
@@ -475,7 +505,7 @@
             "Eeyore",
             "Rabbit"
           ],
-          "reveal": "The correct answer is Piglet! Oh d-d-dear. [cheerful] Pooh says it's never too small to be a big friend.",
+          "reveal": "[softly] Piglet! Small, nervous and very brave when it counts. Oh d-d-dear.",
           "dailyDouble": false
         },
         {
@@ -491,7 +521,7 @@
             "Marshmallow",
             "Bruni"
           ],
-          "reveal": "The correct answer is Sven! [chuckles] Kristoff does all of Sven's talking for him, which is the most best friend thing ever.",
+          "reveal": "[laughs] Sven! Reindeers are better than people. Kristoff says so.",
           "dailyDouble": false
         },
         {
@@ -509,7 +539,7 @@
             "Bunsen and Beaker",
             "Bert and Ernie"
           ],
-          "reveal": "The correct answer is Statler and Waldorf! [sarcastic] Oh, they would LOVE my jokes tonight. Doh ho ho ho!",
+          "reveal": "[chuckles] Statler and Waldorf! Heckling the Muppets from the balcony since 1976. Doh-ho-ho!",
           "dailyDouble": false
         },
         {
@@ -527,7 +557,7 @@
             "International Mouse Patrol",
             "Mice Aid Society"
           ],
-          "reveal": "[impressed] The correct answer is the Rescue Aid Society! Headquartered in the basement of the United Nations. Best friends AND international spies.",
+          "reveal": "[impressed] The Rescue Aid Society! Mice saving the day, headquartered in the U.N. building.",
           "dailyDouble": false
         }
       ]

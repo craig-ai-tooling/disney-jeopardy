@@ -38,7 +38,7 @@
             "Aladdin",
             "The Little Mermaid"
           ],
-          "reveal": "The correct answer is Beauty and the Beast! [excited] It ran for more than thirteen years. Be our guest, indeed.",
+          "reveal": "[sings] Beauty and the Beast! Tale as old as time, and Disney's first Broadway bow.",
           "dailyDouble": false
         },
         {
@@ -55,28 +55,28 @@
             "Aladdin",
             "Frozen"
           ],
-          "reveal": "The correct answer is The Lion King! [gasps] It opened in 1997 and has earned BILLIONS. Hakuna matata, no money worries.",
+          "reveal": "[roars] The Lion King! Giant giraffes on stilts and box-office records for days.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "This 2014 Disney musical stops the show with a huge tap-dancing Friend Like Me.",
-          "answer": "Aladdin",
+          "clue": "James Monroe Iglehart won a 2014 Tony as Aladdin's Genie, stopping the show nightly with this number.",
+          "answer": "Friend Like Me",
           "accept": [
-            "aladdin"
+            "friend like me"
           ],
           "choices": [
-            "Aladdin",
-            "Newsies",
-            "Mary Poppins",
-            "Tarzan"
+            "Friend Like Me",
+            "Prince Ali",
+            "Arabian Nights",
+            "Proud of Your Boy"
           ],
-          "reveal": "The correct answer is Aladdin! [laughs] The Genie number gets a standing ovation in the middle of Act One. The actor needs a nap after.",
+          "reveal": "[sings] Friend Like Me! A ten-minute tap-dancing, Tony-winning party.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "The Lion King's director made history in 1998 as the first woman to win the Tony for directing a musical.",
+          "clue": "Name The Lion King's Tony-winning director",
           "answer": "Julie Taymor",
           "accept": [
             "julie taymor",
@@ -88,8 +88,18 @@
             "Kathleen Marshall",
             "Diane Paulus"
           ],
-          "reveal": "The correct answer is Julie Taymor! She also designed many of the masks and puppets. [excited] Talk about multitasking.",
-          "dailyDouble": false
+          "reveal": "[impressed] Julie Taymor! Puppets, masks and a Tony for the history books.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/broadway-bound--great-white-way-800.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Julie_Taymor_2011.jpg",
+              "license": "CC BY-SA 2.0",
+              "author": "Joella Marano at https://www.flickr.com/photos/ellasportfolio"
+            }
+          }
         },
         {
           "value": 1000,
@@ -107,7 +117,7 @@
             "Lunt-Fontanne Theatre",
             "St. James Theatre"
           ],
-          "reveal": "The correct answer is the New Amsterdam Theatre! [whispers] The Lion King later moved to the Minskoff in 2006. Tricky, tricky.",
+          "reveal": "[gasps] The New Amsterdam! Disney restored it on 42nd Street, and the Lion King moved right in.",
           "dailyDouble": true
         }
       ]
@@ -136,7 +146,7 @@
             "Moana",
             "Encanto"
           ],
-          "reveal": "The correct answer is Frozen! [excited] Her dress transforms right on stage in the blink of an eye. Theater magic!",
+          "reveal": "[sings] Frozen! Let It Go, then intermission. Grab a snack.",
           "dailyDouble": false
         },
         {
@@ -153,12 +163,12 @@
             "Annie",
             "Pete's Dragon"
           ],
-          "reveal": "The correct answer is Newsies! [laughs] The movie flopped, then kids wore out the VHS tapes. Now everybody wants to seize the day.",
+          "reveal": "[cheering] Newsies! Extra, extra! Young Christian Bale could dance!",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Tarzan's 2006 Broadway musical featured songs by this rock star, who also wrote the film's songs.",
+          "clue": "Name this Tarzan songwriter",
           "answer": "Phil Collins",
           "accept": [
             "phil collins",
@@ -170,8 +180,18 @@
             "Sting",
             "Peter Gabriel"
           ],
-          "reveal": "The correct answer is Phil Collins! [chuckles] You'll Be in My Heart. And now you'll be humming it all night.",
-          "dailyDouble": false
+          "reveal": "[drums] Phil Collins! You'll be in my heart, and on Broadway too.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/broadway-bound--screen-to-stage-600.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Phil_Collins_-_Royal_Albert_Hall_-_Wednesday_7th_June_2017_PhilCollinsRAH070617-3_(35215802836)_(cropped).jpg",
+              "license": "CC BY 2.0",
+              "author": "Raph_PH"
+            }
+          }
         },
         {
           "value": 800,
@@ -191,7 +211,7 @@
             "Skateboards",
             "Stilts"
           ],
-          "reveal": "The correct answer is Heelys! [laughs] Sneakers with a wheel in the heel. Ariel's tail had a secret set of wheels.",
+          "reveal": "[laughs] Heelys! The merfolk rolled. Very fishy, very fast.",
           "dailyDouble": false
         },
         {
@@ -209,7 +229,7 @@
             "Thomas Schumacher",
             "Harold Prince"
           ],
-          "reveal": "The correct answer is Cameron Mackintosh! [excited] The man behind Les Miserables and Cats. And in the stage show, Mary flies right over the audience.",
+          "reveal": "[British accent] Cameron Mackintosh! Practically perfect producing partner.",
           "dailyDouble": false
         }
       ]
@@ -239,7 +259,7 @@
             "Tarzan",
             "Aida"
           ],
-          "reveal": "The correct answer is The Little Mermaid! [excited] Under the sea, on a stage, with no actual water. Darling, it's better... down where it's dry.",
+          "reveal": "[bubbles] The Little Mermaid! Under the sea, under the stage lights.",
           "media": {
             "type": "image",
             "prompt": "A stage set of an underwater kingdom with a giant scallop-shell throne, glowing jellyfish lanterns floating on wires and a rocky grotto shelf full of human trinkets like a fork and a pipe, original artwork, no people, no characters, no text, no logos",
@@ -260,7 +280,7 @@
             "Beauty and the Beast",
             "Aladdin"
           ],
-          "reveal": "The correct answer is Mary Poppins! [chuckles] Chimneys, rooftops, and a nanny who flies over the audience. Step in time!",
+          "reveal": "[sings] Mary Poppins! A spoonful of scenery helps the musical go down.",
           "media": {
             "type": "image",
             "prompt": "A stage set of Victorian London rooftops at dusk with rows of smoking chimneys, chimney sweep brooms leaning on a ledge and a black umbrella hanging from the theater rigging, original artwork, no people, no characters, no text, no logos",
@@ -283,7 +303,7 @@
             "Aida",
             "Tarzan"
           ],
-          "reveal": "The correct answer is The Hunchback of Notre Dame! [whispers] The stage version features a full choir right on stage. Sanctuary!",
+          "reveal": "[bells ring] The Hunchback of Notre Dame! Sanctuary! And a gorgeous set.",
           "media": {
             "type": "image",
             "prompt": "A stage set of a Gothic cathedral bell tower with enormous bronze bells hanging from wooden beams, stained-glass rose window glowing behind, a choir loft in shadow and a tiny carved wooden village on a table, original artwork, no people, no characters, no text, no logos",
@@ -304,7 +324,7 @@
             "Frozen",
             "The Little Mermaid"
           ],
-          "reveal": "The correct answer is Tarzan! [excited] The actors swung on ropes right over the audience. Front-row seats came with a breeze.",
+          "reveal": "[jungle yell] Tarzan! Ahh-ee-ahh! Swinging from the rafters.",
           "media": {
             "type": "image",
             "prompt": "A vertical stage jungle with green fabric vines and ropes hanging from the ceiling high above the audience, a giant canopy of leaves and a treehouse built into the proscenium, original artwork, no people, no characters, no text, no logos",
@@ -327,7 +347,7 @@
             "Tarzan",
             "Mary Poppins"
           ],
-          "reveal": "The correct answer is Aida! [gasps] Disney's 2000 Broadway musical with songs by Elton John and Tim Rice. It won four Tony Awards, and it's not based on a cartoon at all.",
+          "reveal": "[impressed] Aida! Elton John, Tim Rice, and Egyptian drama.",
           "media": {
             "type": "image",
             "prompt": "A stage set of an ancient Egyptian palace on the Nile at sunset, towering painted columns, a golden barge on blue silk water and a modern museum display case glowing at the edge of the stage, original artwork, no people, no characters, no text, no logos",
@@ -363,7 +383,7 @@
             "Magic Kingdom",
             "Disney's Hollywood Studios"
           ],
-          "reveal": "The correct answer is Disney's Animal Kingdom! [excited] Stilt walkers, tumbling monkeys and giant floats. It's been roaring since 1998.",
+          "reveal": "[roars] Animal Kingdom! Festival of the Lion King is pure party.",
           "dailyDouble": false
         },
         {
@@ -379,7 +399,7 @@
             "Dumbo",
             "Steamboat Willie"
           ],
-          "reveal": "The correct answer is Fantasia! [laughs] Mickey borrowed it from the sorcerer Yen Sid. Spoiler, it did not go well the first time.",
+          "reveal": "[magical] Fantasia! Mickey's sorcerer hat is the star of Fantasmic.",
           "dailyDouble": false
         },
         {
@@ -397,7 +417,7 @@
             "Hyperion Theater",
             "Sunset Showcase"
           ],
-          "reveal": "The correct answer is Hollywood Hills Amphitheater! [chuckles] Room for thousands of guests. Get there early, because it fills up FAST.",
+          "reveal": "[laughs] Hollywood Hills Amphitheater! Bring a poncho for the front rows.",
           "dailyDouble": false
         },
         {
@@ -414,24 +434,24 @@
             "Hyperion Theater",
             "Animation Courtyard"
           ],
-          "reveal": "The correct answer is Theater of the Stars! [excited] Be Our Guest with dancing plates, live, under the Florida sun. Bravo!",
+          "reveal": "[sings] Theater of the Stars! Tale as old as time, right on Sunset Boulevard.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Disney California Adventure's Hyperion Theater is named after the street of Walt's studio, where this first full-length animated feature was made.",
-          "answer": "Snow White and the Seven Dwarfs",
+          "clue": "At Disneyland, Fantasmic is staged on the far shore of the Rivers of America, on this island.",
+          "answer": "Tom Sawyer Island",
           "accept": [
-            "snow white and the seven dwarfs",
-            "snow white"
+            "tom sawyer island",
+            "pirate's lair on tom sawyer island"
           ],
           "choices": [
-            "Snow White and the Seven Dwarfs",
-            "Pinocchio",
-            "Fantasia",
-            "Bambi"
+            "Tom Sawyer Island",
+            "Discovery Island",
+            "Big Thunder Island",
+            "Treasure Island"
           ],
-          "reveal": "The correct answer is Snow White and the Seven Dwarfs! [whispers] Made on Hyperion Avenue in Los Angeles, released in 1937. Heigh-ho!",
+          "reveal": "[gasps] Tom Sawyer Island! Dragons, pirates and water screens, all on the riverbank.",
           "dailyDouble": false
         }
       ]
@@ -460,7 +480,7 @@
             "Place",
             "Craze"
           ],
-          "reveal": "The correct answer is phrase! [laughs] Hakuna matata, ain't no passing craze. Okay, okay, I'll stop.",
+          "reveal": "[sings] Phrase! Hakuna matata, no worries.",
           "dailyDouble": false
         },
         {
@@ -477,28 +497,11 @@
             "Kitchen",
             "Talent"
           ],
-          "reveal": "The correct answer is service! [excited] Tie your napkin round your neck, cherie. Dinner is served.",
+          "reveal": "[laughs] Service! Put our service to the test. Lumière insists.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Finish the lyric: Wish I could be part of that...",
-          "answer": "World",
-          "accept": [
-            "world",
-            "that world"
-          ],
-          "choices": [
-            "World",
-            "Sea",
-            "Life",
-            "Crowd"
-          ],
-          "reveal": "The correct answer is world! [sighs] Ariel collecting forks and dreaming big. On Broadway she gets a whole new set of songs, too.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Finish the lyric: I can show you the world, shining, shimmering...",
           "answer": "Splendid",
           "accept": [
@@ -510,23 +513,40 @@
             "Glittering",
             "Wonderful"
           ],
-          "reveal": "The correct answer is splendid! [chuckles] Tell me, princess, now when did you last let your heart decide? Romance on a rug.",
+          "reveal": "[sings] Splendid! Shining, shimmering, splendid. Hold on to the carpet!",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Finish the lyric: Oh, I come from a land, from a faraway place, where the caravan camels...",
+          "answer": "Roam",
+          "accept": [
+            "roam"
+          ],
+          "choices": [
+            "Roam",
+            "Rest",
+            "Run",
+            "Ride"
+          ],
+          "reveal": "[sings] Roam! Arabian nights, like Arabian days.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Finish the lyric: He lives in you, he lives in me, he watches over everything we...",
-          "answer": "See",
+          "clue": "Finish the lyric: From the day we arrive on the planet and, blinking, step into the...",
+          "answer": "Sun",
           "accept": [
-            "see"
+            "sun",
+            "the sun"
           ],
           "choices": [
-            "See",
-            "Be",
-            "Need",
-            "Dream"
+            "Sun",
+            "Light",
+            "World",
+            "Day"
           ],
-          "reveal": "The correct answer is see! [excited] He Lives in You is a showstopper in The Lion King on Broadway. Shivers!",
+          "reveal": "[belts] Sun! The Circle of Life starts with a sunrise. Nants ingonyama!",
           "dailyDouble": false
         }
       ]

@@ -440,19 +440,21 @@
         },
         {
           "value": 800,
-          "clue": "Because of an old theme park deal, many Marvel heroes appear at a rival resort in this state instead of at Walt Disney World.",
-          "answer": "Florida",
+          "clue": "Marvel heroes can't appear at Walt Disney World because this rival Orlando resort already has Marvel Super Hero Island.",
+          "answer": "Universal Orlando",
           "accept": [
-            "florida",
-            "orlando"
+            "universal orlando",
+            "universal",
+            "universal studios",
+            "islands of adventure"
           ],
           "choices": [
-            "Florida",
-            "California",
-            "Texas",
-            "Georgia"
+            "Universal Orlando",
+            "SeaWorld Orlando",
+            "Busch Gardens",
+            "Six Flags"
           ],
-          "reveal": "[chuckles] Florida! An old deal keeps lots of Marvel heroes at a neighbor down the road from Walt Disney World.",
+          "reveal": "[laughs] Universal Orlando! An old deal keeps those heroes up the road.",
           "dailyDouble": false
         },
         {

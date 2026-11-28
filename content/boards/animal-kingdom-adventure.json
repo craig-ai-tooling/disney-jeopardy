@@ -189,18 +189,20 @@
         },
         {
           "value": 800,
-          "clue": "Pandora, The World of Avatar, opened at Animal Kingdom in this year.",
-          "answer": "2017",
+          "clue": "Pandora's quick-service restaurant, serving bowls under Na'vi-style ceilings, is called Satu'li this.",
+          "answer": "Canteen",
           "accept": [
-            "2017"
+            "satu'li canteen",
+            "satuli canteen",
+            "canteen"
           ],
           "choices": [
-            "2017",
-            "2009",
-            "2013",
-            "2020"
+            "Canteen",
+            "Cantina",
+            "Kitchen",
+            "Commissary"
           ],
-          "reveal": "[cheering] 2017! Pandora opened that May, and folks have been staring up at floating rocks ever since.",
+          "reveal": "[cheering] Satu'li Canteen! Build-your-own bowls with a side of floating mountains.",
           "dailyDouble": false
         },
         {

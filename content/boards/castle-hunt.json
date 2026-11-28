@@ -42,7 +42,7 @@
             "Linderhof Palace",
             "Château de Chambord"
           ],
-          "reveal": "[excited] The correct answer is Neuschwanstein Castle! Ludwig started building it in 1869. [chuckles] He moved in before it was finished. Relatable.",
+          "reveal": "[impressed] Neuschwanstein! King Ludwig dreamed big, and Walt took notes.",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--storybook-castles-irl-200.jpg",
@@ -70,7 +70,7 @@
             "Château de Chambord",
             "Eltz Castle"
           ],
-          "reveal": "The correct answer is Mont-Saint-Michel! [gasps] At high tide the island is surrounded by water. Very convenient for floating lanterns.",
+          "reveal": "[gasps] Mont-Saint-Michel! A whole village spiraling up a rock. Hello, Corona.",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--storybook-castles-irl-400.jpg",
@@ -100,7 +100,7 @@
             "Castle of Coca",
             "Royal Palace of Madrid"
           ],
-          "reveal": "[excited] The correct answer is the Alcázar of Segovia! It sits high on a rocky ridge where two rivers meet. Pointy blue-gray turrets for days.",
+          "reveal": "[impressed] The Alcazar of Segovia! It looks like a stone ship sailing into Spain.",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--storybook-castles-irl-600.jpg",
@@ -128,7 +128,7 @@
             "Palace of Versailles",
             "Château d'Ussé"
           ],
-          "reveal": "The correct answer is the Château de Chambord! [laughs] Two staircases twist around each other, so people going up and down never meet. Perfect for avoiding a grumpy Beast.",
+          "reveal": "[laughs] Chambord! Two staircases twisting together, and nobody bumps into anybody.",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--storybook-castles-irl-800.jpg",
@@ -154,7 +154,7 @@
             "Edinburgh Castle",
             "Urquhart Castle"
           ],
-          "reveal": "[excited] The correct answer is Dunnottar Castle! It sits on a rocky headland near Stonehaven, with the North Sea crashing below. [whispers] Bring a windbreaker.",
+          "reveal": "[Scottish accent] Dunnottar! Clifftop ruins, crashing waves, very DunBroch.",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--storybook-castles-irl-1000.jpg",
@@ -181,7 +181,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This 189-foot castle has been the icon of Walt Disney World's Magic Kingdom since 1971. Name it.",
+          "clue": "Name this Disney park castle",
           "answer": "Cinderella Castle",
           "accept": [
             "cinderella castle",
@@ -194,7 +194,7 @@
             "Enchanted Storybook Castle",
             "Castle of Magical Dreams"
           ],
-          "reveal": "[excited] The correct answer is Cinderella Castle! Over 180 feet of turrets, and it's not made of stone at all. [laughs] Steel, concrete and fiberglass, baby!",
+          "reveal": "[cheering] Cinderella Castle! Florida's fairy-tale skyline since 1971.",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--five-parks-five-castles-200.jpg",
@@ -208,7 +208,7 @@
         },
         {
           "value": 400,
-          "clue": "Walt Disney's original castle opened with Disneyland in 1955 and is only about 77 feet tall. Name it.",
+          "clue": "Name this Disney park castle",
           "answer": "Sleeping Beauty Castle",
           "accept": [
             "sleeping beauty castle",
@@ -221,7 +221,7 @@
             "Snow White's Castle",
             "Castle of Magical Dreams"
           ],
-          "reveal": "The correct answer is Sleeping Beauty Castle! [chuckles] Small but mighty. Walt wanted a friendly castle, not a scary one.",
+          "reveal": "[softly] Sleeping Beauty Castle! The original, and surprisingly petite.",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--five-parks-five-castles-400.jpg",
@@ -235,7 +235,7 @@
         },
         {
           "value": 600,
-          "clue": "Reimagined in 2020, this Hong Kong Disneyland castle celebrates 13 Disney princesses and queens. Name it.",
+          "clue": "Name this Disney park castle",
           "answer": "Castle of Magical Dreams",
           "accept": [
             "castle of magical dreams",
@@ -247,7 +247,7 @@
             "Castle of Dreams",
             "Sleeping Beauty Castle"
           ],
-          "reveal": "[gasps] The correct answer is the Castle of Magical Dreams! Every tower and detail honors a different royal, from Snow White to Elsa.",
+          "reveal": "[impressed] The Castle of Magical Dreams! Thirteen princesses and queens, one big glow-up.",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--five-parks-five-castles-600.jpg",
@@ -261,7 +261,7 @@
         },
         {
           "value": 800,
-          "clue": "Opened in 2016, this is the tallest Disney park castle at roughly 197 feet, and it honors all the princesses. Name it.",
+          "clue": "Name this Disney park castle",
           "answer": "Enchanted Storybook Castle",
           "accept": [
             "enchanted storybook castle",
@@ -274,7 +274,7 @@
             "Cinderella Castle",
             "Château de la Belle au Bois Dormant"
           ],
-          "reveal": "[excited] The correct answer is Enchanted Storybook Castle at Shanghai Disneyland! It even has a boat ride that sails right through it. [laughs] Most castles only have a moat.",
+          "reveal": "[gasps] Enchanted Storybook Castle! Shanghai's giant. It's the tallest of them all.",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--five-parks-five-castles-800.jpg",
@@ -288,7 +288,7 @@
         },
         {
           "value": 1000,
-          "clue": "This near-twin of Florida's castle opened in 1983, the first Disney castle outside the United States. Name the park.",
+          "clue": "This castle stands in which Disney park?",
           "answer": "Tokyo Disneyland",
           "accept": [
             "tokyo",
@@ -302,7 +302,7 @@
             "Hong Kong Disneyland",
             "Shanghai Disneyland"
           ],
-          "reveal": "The correct answer is Tokyo Disneyland! [chuckles] Same name, Cinderella Castle, same look. But this one has its own tricks inside. True castle nerds know.",
+          "reveal": "[laughs] Tokyo Disneyland! Looks like Florida's twin, lives across the Pacific.",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--five-parks-five-castles-1000.jpg",
@@ -341,7 +341,7 @@
             "Cinderella",
             "Beauty and the Beast"
           ],
-          "reveal": "[excited] The correct answer is Snow White and the Seven Dwarfs! Mirror, mirror on the wall, who's the fairest of them all? [laughs] Not the Queen, apparently.",
+          "reveal": "[spooky] Snow White! Mirror, mirror, on the wall...",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--castle-keepsakes-200.jpg",
@@ -366,7 +366,7 @@
             "Raya and the Last Dragon",
             "Mulan"
           ],
-          "reveal": "The correct answer is Aladdin! [chuckles] Rajah is Jasmine's tiger, and he does not like suitors. Very good security system.",
+          "reveal": "[growls] Aladdin! Rajah guards that garden. And the princess.",
           "media": {
             "type": "image",
             "prompt": "A large striped tiger lying beside a tiled fountain in a lush Arabian palace garden with onion domes and arches, moonlight and lanterns Original illustration, cinematic lighting, no people, no characters, no text, no logos.",
@@ -389,7 +389,7 @@
             "The Road to El Dorado",
             "Hercules"
           ],
-          "reveal": "[laughs] The correct answer is The Emperor's New Groove! Pull the lever, Kronk! [chuckles] Wrong leverrrr!",
+          "reveal": "[laughs] The Emperor's New Groove! Pull the lever, Kronk! Wrong lever!",
           "media": {
             "type": "image",
             "prompt": "A golden throne room with Inca-style stone carvings, a single large lever sticking out of the floor beside a llama-shaped carved throne, a dark trapdoor in the floor Original illustration, cinematic lighting, no people, no characters, no text, no logos.",
@@ -410,7 +410,7 @@
             "Tangled",
             "The Black Cauldron"
           ],
-          "reveal": "The correct answer is Brave! [sighs] Merida slashed it in anger, and she has to mend the bond. Literally.",
+          "reveal": "[Scottish accent] Brave! Stitch that tapestry up, lass.",
           "media": {
             "type": "image",
             "file": "media/castle-hunt--castle-keepsakes-800.jpg",
@@ -436,7 +436,7 @@
             "The Fox and the Hound",
             "The Great Mouse Detective"
           ],
-          "reveal": "[whispers] The correct answer is The Black Cauldron! It was Disney's first animated film rated PG. [gasps] The Horned King gave everyone nightmares.",
+          "reveal": "[ominous] The Black Cauldron! The Horned King's darkest treasure.",
           "media": {
             "type": "image",
             "prompt": "A huge black iron cauldron glowing with eerie green light in a dark stone dungeon, skull-shaped carvings in the walls, smoke curling upward Original illustration, cinematic lighting, no people, no characters, no text, no logos.",
@@ -471,7 +471,7 @@
             "Chip",
             "Mrs. Potts"
           ],
-          "reveal": "[excited] The correct answer is Lumière! Be our guest! [laughs] He's very good with flames. Stay back, please.",
+          "reveal": "[French accent] Lumiere! Be our guest, and mind the candle wax.",
           "dailyDouble": false
         },
         {
@@ -488,7 +488,7 @@
             "Arendelle Peak",
             "Ice Mountain"
           ],
-          "reveal": "The correct answer is the North Mountain! [chuckles] Elsa let it go so hard, she built a palace in one song.",
+          "reveal": "[sings] The North Mountain! Elsa's built herself a whole palace up there.",
           "dailyDouble": false
         },
         {
@@ -505,7 +505,7 @@
             "Auradon",
             "DunBroch"
           ],
-          "reveal": "[excited] The correct answer is Corona! Every year on her birthday, they release lanterns hoping their lost princess will come home. [sighs] Get the tissues.",
+          "reveal": "[dreamy] Corona! Floating lanterns every year for the lost princess.",
           "dailyDouble": false
         },
         {
@@ -522,23 +522,24 @@
             "Sir Hiss",
             "King Richard"
           ],
-          "reveal": "The correct answer is Prince John! [laughs] He cries for his mommy whenever someone mentions it. Peter Ustinov voiced him.",
+          "reveal": "[laughs] Prince John! Mummy! Thumb in mouth, crown too big.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "King Triton rules this undersea kingdom in The Little Mermaid.",
-          "answer": "Atlantica",
+          "clue": "In Sleeping Beauty, King Stefan's old friend and Prince Phillip's father is this jolly king.",
+          "answer": "King Hubert",
           "accept": [
-            "atlantica"
+            "king hubert",
+            "hubert"
           ],
           "choices": [
-            "Atlantica",
-            "Atlantis",
-            "Coralia",
-            "Mer-Kingdom"
+            "King Hubert",
+            "King Stefan",
+            "King Fergus",
+            "King Triton"
           ],
-          "reveal": "[excited] The correct answer is Atlantica! Not Atlantis. That's a different movie. [chuckles] Same water, different zip code.",
+          "reveal": "[jolly] King Hubert! He had the wedding all planned before the kids even met.",
           "dailyDouble": false
         }
       ]
@@ -569,7 +570,7 @@
             "A sea serpent",
             "A troll"
           ],
-          "reveal": "[gasps] The correct answer is a dragon! La Tanière du Dragon is a dark cave under the castle with a huge animatronic dragon. [laughs] He snores!",
+          "reveal": "[roars] A dragon! Tiptoe past. She's a light sleeper.",
           "dailyDouble": false
         },
         {
@@ -587,7 +588,7 @@
             "Attic",
             "Loft"
           ],
-          "reveal": "[excited] The correct answer is the Cinderella Castle Suite! It was originally planned for Walt's family. [whispers] You can't book it. You have to be chosen.",
+          "reveal": "[gasps] The Cinderella Castle Suite! Lucky guests get the fanciest sleepover in Florida.",
           "dailyDouble": false
         },
         {
@@ -605,23 +606,24 @@
             "Banquet",
             "Hall"
           ],
-          "reveal": "The correct answer is Cinderella's Royal Table! [chuckles] Medieval dining with princesses and stained glass. Fancy!",
+          "reveal": "[laughs] Cinderella's Royal Table! Dinner in the castle. Glass slippers optional.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Sleeping Beauty Castle's drawbridge has been lowered only twice: in 1955, and in this year when Fantasyland reopened.",
-          "answer": "1983",
+          "clue": "Sleeping Beauty Castle's drawbridge has been lowered only twice: on opening day in 1955, and in 1983 to reopen this land.",
+          "answer": "Fantasyland",
           "accept": [
-            "1983"
+            "fantasyland",
+            "new fantasyland"
           ],
           "choices": [
-            "1983",
-            "1971",
-            "1995",
-            "2005"
+            "Fantasyland",
+            "Tomorrowland",
+            "Frontierland",
+            "Adventureland"
           ],
-          "reveal": "[excited] The correct answer is 1983! It came down for the New Fantasyland grand reopening. [chuckles] It's a working drawbridge, but it stays down.",
+          "reveal": "[cheering] Fantasyland! The drawbridge came down for its big 1983 makeover.",
           "dailyDouble": false
         },
         {
@@ -637,7 +639,7 @@
             "Vanishing point",
             "Ascending scale"
           ],
-          "reveal": "[gasps] The correct answer is forced perspective! It makes the castle look much taller than it is. [laughs] Imagineers are sneaky.",
+          "reveal": "[whispers] Forced perspective! Tiny bricks up high make the castle look sky-high.",
           "dailyDouble": false
         }
       ]

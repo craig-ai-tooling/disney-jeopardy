@@ -42,12 +42,12 @@
             "A peach",
             "A plum"
           ],
-          "reveal": "The correct answer is an apple. [chuckles] Lesson learned, kids: never take produce from a stranger with a cackle.",
+          "reveal": "[ominous] An apple! Just one bite. Classic mistake.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "This dwarf never says a single word in the film.",
+          "clue": "Name this dwarf",
           "answer": "Dopey",
           "accept": [
             "dopey"
@@ -58,8 +58,18 @@
             "Sneezy",
             "Doc"
           ],
-          "reveal": "The correct answer is Dopey! He doesn't talk, but he's got the best ears and the best dance moves in the cottage.",
-          "dailyDouble": false
+          "reveal": "[laughs] Dopey! Never says a word, steals every scene.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/decades-of-disney--whistle-while-you-work-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Dopey_image.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Productions"
+            }
+          }
         },
         {
           "value": 600,
@@ -76,7 +86,7 @@
             "A lock of her hair",
             "Her shoe"
           ],
-          "reveal": "The correct answer is her heart. The Huntsman swapped it for a pig's heart instead. [gasps] Dark stuff for 1937!",
+          "reveal": "[gasps] Her heart! Luckily the Huntsman brought a pig's instead.",
           "dailyDouble": false
         },
         {
@@ -94,7 +104,7 @@
             "With a Smile and a Song",
             "One Song"
           ],
-          "reveal": "The correct answer is I'm Wishing! The Prince answers with One Song. [laughs] Smooth move, your highness.",
+          "reveal": "[sings] I'm Wishing! And the Prince showed up right on cue.",
           "dailyDouble": false
         },
         {
@@ -111,16 +121,16 @@
             "Three",
             "Twelve"
           ],
-          "reveal": "The correct answer is seven! One for each dwarf. Shirley Temple handed it to Walt in 1939. The CUTEST trophy in Hollywood history.",
+          "reveal": "[laughs] Seven! One big Oscar and seven tiny ones. Hi-ho!",
           "dailyDouble": false
         }
       ]
     },
     {
       "id": "what-decade-is-it",
-      "title": "What Decade Is It?",
+      "title": "What Happened When?",
       "kind": "theme",
-      "intro": "[excited] Hop in the time machine! I'll name a big Disney milestone. You tell me the decade it happened in.",
+      "intro": "[excited] Hop in the time machine! I'll give you a year and a big Disney moment. You fill in the missing piece.",
       "art": {
         "prompt": "A wall of giant retro flip calendars and spinning clock faces from different eras, confetti-colored decade banners, a sepia-to-color gradient sweeping across the scene, 16:9 widescreen, vibrant cinematic lighting, original artwork, no text, no logos, no characters, no people",
         "file": "media/decades-of-disney--what-decade-is-it.jpg"
@@ -129,102 +139,86 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Mickey Mouse whistles his way into history in Steamboat Willie.",
-          "answer": "The 1920s",
+          "clue": "1928: Mickey Mouse whistles his way into history at the wheel in this cartoon.",
+          "answer": "Steamboat Willie",
           "accept": [
-            "1920s",
-            "the 1920s",
-            "20s",
-            "the twenties",
-            "twenties"
+            "steamboat willie"
           ],
           "choices": [
-            "The 1920s",
-            "The 1930s",
-            "The 1910s",
-            "The 1940s"
+            "Steamboat Willie",
+            "Plane Crazy",
+            "The Band Concert",
+            "The Karnival Kid"
           ],
-          "reveal": "The correct answer is the 1920s! November 18th, 1928, to be exact. [laughs] Happy birthday, Mickey!",
+          "reveal": "[whistles] Steamboat Willie! The mouse that started it all.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Disneyland opens its gates in Anaheim, California.",
-          "answer": "The 1950s",
+          "clue": "1995: This Pixar movie becomes the first feature film made entirely with computer animation.",
+          "answer": "Toy Story",
           "accept": [
-            "1950s",
-            "the 1950s",
-            "50s",
-            "the fifties",
-            "fifties"
+            "toy story"
           ],
           "choices": [
-            "The 1950s",
-            "The 1960s",
-            "The 1940s",
-            "The 1970s"
+            "Toy Story",
+            "A Bug's Life",
+            "Dinosaur",
+            "Monsters, Inc."
           ],
-          "reveal": "The correct answer is the 1950s! July 17th, 1955. Opening day was so chaotic, the press called it... [dramatic pause] Black Sunday.",
+          "reveal": "[cheering] Toy Story! To infinity and beyond the drawing board.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Toy Story becomes the first feature film made entirely with computer animation.",
-          "answer": "The 1990s",
+          "clue": "1989: This film makes a splash and kicks off the Disney Renaissance.",
+          "answer": "The Little Mermaid",
           "accept": [
-            "1990s",
-            "the 1990s",
-            "90s",
-            "the nineties",
-            "nineties"
+            "the little mermaid",
+            "little mermaid"
           ],
           "choices": [
-            "The 1990s",
-            "The 1980s",
-            "The 2000s",
-            "The 1970s"
+            "The Little Mermaid",
+            "Oliver & Company",
+            "Beauty and the Beast",
+            "The Great Mouse Detective"
           ],
-          "reveal": "The correct answer is the 1990s! 1995. To infinity and beyond, and also, to an entire new art form.",
+          "reveal": "[sings] The Little Mermaid! The Renaissance started under the sea.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "The Little Mermaid makes a splash and kicks off the Disney Renaissance.",
-          "answer": "The 1980s",
+          "clue": "1940: Fantasia premieres with this custom multi-speaker stereo system built just for the film.",
+          "answer": "Fantasound",
           "accept": [
-            "1980s",
-            "the 1980s",
-            "80s",
-            "the eighties",
-            "eighties"
+            "fantasound"
           ],
           "choices": [
-            "The 1980s",
-            "The 1990s",
-            "The 1970s",
-            "The 2000s"
+            "Fantasound",
+            "Cinerama",
+            "Vitaphone",
+            "Technisound"
           ],
-          "reveal": "The correct answer is the 1980s! It came out in November 1989, so it just snuck in. [mischievously] Gotcha if you said the 90s!",
+          "reveal": "[impressed] Fantasound! Stereo before stereo was cool.",
           "dailyDouble": true
         },
         {
           "value": 1000,
-          "clue": "Fantasia premieres, with its own special Fantasound stereo system.",
-          "answer": "The 1940s",
+          "clue": "1964: it's a small world, Carousel of Progress and Great Moments with Mr. Lincoln all debut at this event.",
+          "answer": "The New York World's Fair",
           "accept": [
-            "1940s",
-            "the 1940s",
-            "40s",
-            "the forties",
-            "forties"
+            "new york world's fair",
+            "new york worlds fair",
+            "world's fair",
+            "worlds fair"
           ],
           "choices": [
-            "The 1940s",
-            "The 1930s",
-            "The 1950s",
-            "The 1960s"
+            "The New York World's Fair",
+            "Expo 67",
+            "The Seattle World's Fair",
+            "The Brussels Expo"
           ],
-          "reveal": "The correct answer is the 1940s! November 1940. [chuckles] Walt was doing surround sound before most people owned a radio worth listening to.",
+          "reveal": "[cheering] The New York World's Fair! Walt test-drove four attractions there.",
           "dailyDouble": false
         }
       ]
@@ -254,7 +248,7 @@
             "Goofy",
             "Donald Duck"
           ],
-          "reveal": "The correct answer is Mickey Mouse! Nearly a hundred years later, he still hasn't changed his shorts. [laughs] Iconic... if a little concerning.",
+          "reveal": "[laughs] Mickey Mouse! Red shorts never go out of style.",
           "palette": [
             "#111111",
             "#D7261E",
@@ -277,7 +271,7 @@
             "Aurora",
             "Elsa"
           ],
-          "reveal": "The correct answer is Cinderella! Bibbidi-bobbidi-blue. Good thing that dress doesn't turn back until midnight.",
+          "reveal": "[dreamy] Cinderella! Fifties glam, until midnight.",
           "palette": [
             "#BFD8EE",
             "#E6F0FA",
@@ -299,7 +293,7 @@
             "Jasmine",
             "Rapunzel"
           ],
-          "reveal": "The correct answer is Ariel! [excited] Fun fact, her red hair was chosen partly so she wouldn't look like a certain blonde movie mermaid of the 80s.",
+          "reveal": "[sings] Ariel! That red hair, totally eighties.",
           "palette": [
             "#1FA774",
             "#7A4DA3",
@@ -322,7 +316,7 @@
             "Stinky Pete",
             "Bullseye"
           ],
-          "reveal": "The correct answer is Woody! Reach for the sky! [chuckles] If you said Jessie, close, but she wears a red hat.",
+          "reveal": "[yee-haw] Woody! There's a snake in my boot.",
           "palette": [
             "#F2C94C",
             "#B33A3A",
@@ -348,7 +342,7 @@
             "Pocahontas",
             "Moana"
           ],
-          "reveal": "The correct answer is Kida from 2001's Atlantis: The Lost Empire! Her full name is Kidagakash. [laughs] Try saying that three times fast.",
+          "reveal": "[impressed] Kida! Princess of Atlantis, and a royal deep cut.",
           "palette": [
             "#F7F7F2",
             "#5BC0EB",
@@ -384,7 +378,7 @@
             "Epcot",
             "Disney California Adventure"
           ],
-          "reveal": "The correct answer is Disneyland! The happiest place on Earth, and the only one Walt got to see open. [sighs]",
+          "reveal": "[cheering] Disneyland! Walt's original magic kingdom.",
           "dailyDouble": false
         },
         {
@@ -401,12 +395,12 @@
             "Disneyland",
             "Animal Kingdom"
           ],
-          "reveal": "The correct answer is Magic Kingdom! Opened October 1st, 1971, with Cinderella Castle standing tall over the swamps of Central Florida.",
+          "reveal": "[fanfare] Magic Kingdom! Walt Disney World's very first park.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Opened in 1982 under the name EPCOT Center.",
+          "clue": "This icon anchors which park?",
           "answer": "Epcot",
           "accept": [
             "epcot",
@@ -418,8 +412,18 @@
             "Tokyo Disneyland",
             "Disneyland Paris"
           ],
-          "reveal": "The correct answer is Epcot! [chuckles] Big golf ball, BIG ideas, and around the world in eleven pavilions.",
-          "dailyDouble": false
+          "reveal": "[laughs] Epcot! That giant golf ball is Spaceship Earth.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/decades-of-disney--parks-through-the-decades-600.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Spaceship_Earth_2.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Katie Rommel-Esham (contact via bdesham)"
+            }
+          }
         },
         {
           "value": 800,
@@ -434,12 +438,12 @@
             "Hong Kong Disneyland",
             "Tokyo DisneySea"
           ],
-          "reveal": "The correct answer is Tokyo Disneyland! [excited] Konnichiwa, Mickey! Paris didn't arrive until 1992.",
+          "reveal": "[cheering] Tokyo Disneyland! The first passport stamp for the mouse.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Opened in September 2001 in Chiba, Japan, this park is themed to nautical ports of call.",
+          "clue": "Name the park built around this volcano",
           "answer": "Tokyo DisneySea",
           "accept": [
             "tokyo disneysea",
@@ -453,8 +457,18 @@
             "Walt Disney Studios Park",
             "Hong Kong Disneyland"
           ],
-          "reveal": "The correct answer is Tokyo DisneySea! Many fans call it the most beautiful theme park on the planet. [whispers] I'm not arguing.",
-          "dailyDouble": false
+          "reveal": "[rumbling] Tokyo DisneySea! Mount Prometheus says hello. Loudly.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/decades-of-disney--parks-through-the-decades-1000.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Tokyo_DisneySea-Volcania.jpg",
+              "license": "CC BY-SA 2.5",
+              "author": "Okwhatev at en.wikipedia"
+            }
+          }
         }
       ]
     },
@@ -482,7 +496,7 @@
             "Moana",
             "Encanto"
           ],
-          "reveal": "The correct answer is Dumbo! 1941. That little elephant beat Elsa by more than seventy years. [laughs] Respect your elders.",
+          "reveal": "[trumpets] Dumbo! 1941, ears and all.",
           "dailyDouble": false
         },
         {
@@ -498,7 +512,7 @@
             "Ratatouille",
             "Wreck-It Ralph"
           ],
-          "reveal": "The correct answer is Aladdin! 1992. A whole new world... and a WHOLE decade before Stitch crash landed.",
+          "reveal": "[magic sparkle] Aladdin! 1992, a whole new world.",
           "dailyDouble": false
         },
         {
@@ -515,7 +529,7 @@
             "Pocahontas",
             "Mulan"
           ],
-          "reveal": "The correct answer is The Lion King, from 1994! [chuckles] Toy Story and Pocahontas both followed in 1995, and Mulan in 1998.",
+          "reveal": "[roars] The Lion King! Summer of 1994.",
           "dailyDouble": false
         },
         {
@@ -531,7 +545,7 @@
             "Sleeping Beauty",
             "One Hundred and One Dalmatians"
           ],
-          "reveal": "The correct answer is Peter Pan! 1953, then Lady and the Tramp in 1955, Sleeping Beauty in 1959, and the Dalmatians in 1961.",
+          "reveal": "[laughs] Peter Pan! 1953, second star to the right.",
           "dailyDouble": false
         },
         {
@@ -547,7 +561,7 @@
             "Dumbo",
             "Bambi"
           ],
-          "reveal": "[gasps] The correct answer is Pinocchio! February 1940, beating Fantasia by nine months. Dumbo flew in 1941 and Bambi in 1942.",
+          "reveal": "[impressed] Pinocchio! Beat Fantasia by just a few months in 1940.",
           "dailyDouble": false
         }
       ]

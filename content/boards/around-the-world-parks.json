@@ -100,18 +100,19 @@
         },
         {
           "value": 1000,
-          "clue": "Zootopia land opened at Shanghai Disneyland in December of this year, the first land of its kind in the world.",
-          "answer": "2023",
+          "clue": "Shanghai's Zootopia land, the world's first, opened in 2023 with this ride, Zootopia: ___ ___.",
+          "answer": "Hot Pursuit",
           "accept": [
-            "2023"
+            "hot pursuit",
+            "zootopia hot pursuit"
           ],
           "choices": [
-            "2023",
-            "2019",
-            "2021",
-            "2025"
+            "Hot Pursuit",
+            "Wild Pursuit",
+            "Hot Chase",
+            "Rapid Response"
           ],
-          "reveal": "[cheering] 2023! Shanghai got the world's first Zootopia land. Everyone else is still waiting in line at the DMV.",
+          "reveal": "[sirens] Hot Pursuit! Judy and Nick need backup. Hop in.",
           "dailyDouble": true
         }
       ]
@@ -408,18 +409,19 @@
         },
         {
           "value": 600,
-          "clue": "Hong Kong Disneyland opened its gates on Lantau Island in this year.",
-          "answer": "2005",
+          "clue": "Hong Kong Disneyland opened in 2005 on this island, a short train ride from the city.",
+          "answer": "Lantau Island",
           "accept": [
-            "2005"
+            "lantau island",
+            "lantau"
           ],
           "choices": [
-            "2005",
-            "1999",
-            "2001",
-            "2010"
+            "Lantau Island",
+            "Lamma Island",
+            "Hong Kong Island",
+            "Cheung Chau"
           ],
-          "reveal": "[cheering] 2005! Hong Kong Disneyland opened on Lantau Island that September.",
+          "reveal": "[cheering] Lantau Island! Hong Kong Disneyland opened there that September.",
           "dailyDouble": false
         },
         {

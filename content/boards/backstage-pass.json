@@ -485,7 +485,7 @@
         },
         {
           "value": 400,
-          "clue": "Walt used this hot-dog nickname for a big landmark, like a castle, that pulls guests down the street.",
+          "clue": "Walt's hot-dog nickname for a landmark like this?",
           "answer": "Wienie",
           "accept": [
             "wienie",
@@ -499,7 +499,17 @@
             "Topper"
           ],
           "reveal": "[laughs] A wienie! Walt loved a good landmark. And probably a good hot dog.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/backstage-pass--imagineering-insiders-400.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Cinderella_Castle_January_2021.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Backattaxk251"
+            }
+          }
         },
         {
           "value": 600,
