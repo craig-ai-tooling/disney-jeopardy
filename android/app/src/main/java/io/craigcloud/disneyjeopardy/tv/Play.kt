@@ -24,6 +24,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -45,6 +46,8 @@ import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.layout.boundsInRoot
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
@@ -117,8 +120,8 @@ fun BoardScreen(ctl: Controller, s: GameState, mem: FocusMemory) {
 @Composable
 private fun Cell(ctl: Controller, q: CellInfo, mem: FocusMemory) {
     var f by remember { mutableStateOf(false) }
-    Box(Modifier.fillMaxSize().then(mem.item("pick:${q.id}")).onFocusChanged { f = it.isFocused }
-        .tvClickable { ctl.sfx.play("pick"); mem.chose("pick:${q.id}"); ctl.send("pick", "clue" to q.id) }
+    Box(Modifier.fillMaxSize().onGloballyPositioned { ctl.cells[q.id] = it.boundsInRoot() }.then(mem.item("pick:${q.id}")).onFocusChanged { f = it.isFocused }
+        .tvClickable { mem.chose("pick:${q.id}"); ctl.send("pick", "clue" to q.id) }
         .background(if (f) Brush.radialGradient(listOf(Color(0xFF4C7BFF), Color(0xFF1438B8))) else Brush.radialGradient(listOf(Color(0xFF2457F5), Color(0xFF071A7C))))
         .then(if (f) Modifier.border(.3f.vw, Color.White) else Modifier).glass(), contentAlignment = Alignment.Center) {
         Box(Modifier.scale(if (f) 1.12f else 1f)) {
@@ -157,14 +160,15 @@ private fun ClueMedia(ctl: Controller, c: Clue, phase: String, modifier: Modifie
         c.emoji != null -> Txt(c.emoji, 8f, modifier, shadow = false)
         c.quote != null -> Txt("“${c.quote}”", 2.6f, modifier.padding(horizontal = 3.vw), color = Gold, weight = FontWeight.Bold)
         c.media?.url == null -> {}
-        c.media.type == "video" -> ClueVideo(ctl, ctl.abs(c.media.url)!!, modifier)
+        c.media.type == "video" -> ClueVideo(ctl, ctl.abs(c.media.url)!!, modifier.aspectRatio(16f / 9, matchHeightConstraintsFirst = true))
+        c.format == "picture" && phase != "reveal" -> Img(c.media.url, modifier.fillMaxWidth().clip(RoundedCornerShape(1.vw)), androidx.compose.ui.layout.ContentScale.Fit)
         else -> {
             val zoom = c.format == "zoom" && phase != "reveal"
             val z = remember(ctl.zoomSeed) { Animatable(if (zoom) 5f else 1f) }
             val origin = remember(ctl.zoomSeed) { TransformOrigin(.2f + Random.nextFloat() * .6f, .2f + Random.nextFloat() * .6f) }
             // Starts tight on a random spot and pulls back 0.25x per second (the web's zoom clue).
             LaunchedEffect(ctl.zoomSeed, zoom) { if (zoom) z.animateTo(1f, tween(16000, easing = LinearEasing)) else z.snapTo(1f) }
-            Box(modifier.height(22.vw).aspectRatio(16f / 10).clip(RoundedCornerShape(1.vw)).border(.2f.vw, Gold.copy(alpha = .6f), RoundedCornerShape(1.vw))) {
+            Box(modifier.aspectRatio(16f / 10, matchHeightConstraintsFirst = true).clip(RoundedCornerShape(1.vw)).border(.2f.vw, Gold.copy(alpha = .6f), RoundedCornerShape(1.vw))) {
                 Img(c.media.url, Modifier.fillMaxSize().graphicsLayer { scaleX = z.value; scaleY = z.value; transformOrigin = origin },
                     androidx.compose.ui.layout.ContentScale.Fit)
             }
@@ -176,8 +180,14 @@ private fun ClueMedia(ctl: Controller, c: Clue, phase: String, modifier: Modifie
 private fun ClueVideo(ctl: Controller, url: String, modifier: Modifier) {
     val ctx = LocalContext.current
     val p = remember(url) { MediaCache.player(ctx) }
-    DisposableEffect(url) { MediaCache.item(url) { p.setMediaItem(it); p.prepare(); p.play() }; onDispose { p.release() } }
-    AndroidView({ PlayerView(it).apply { useController = false; player = p } }, modifier.height(22.vw).aspectRatio(16f / 9).clip(RoundedCornerShape(1.vw)))
+    DisposableEffect(url) {
+        // The clip's own soundtrack wins: the host is muted while it plays.
+        val l = object : androidx.media3.common.Player.Listener { override fun onIsPlayingChanged(playing: Boolean) { ctl.muteNarration(playing) } }
+        p.addListener(l)
+        MediaCache.item(url) { p.setMediaItem(it); p.prepare(); p.play() }
+        onDispose { p.removeListener(l); p.release(); ctl.muteNarration(false) }
+    }
+    AndroidView({ PlayerView(it).apply { useController = false; player = p } }, modifier.clip(RoundedCornerShape(1.vw)))
 }
 
 @Composable
@@ -220,8 +230,10 @@ fun ClueScreen(ctl: Controller, s: GameState, mem: FocusMemory) {
         ClueCard(Modifier.weight(1f), crtGlitch(ctl)) {
             Meta(c.category, if (c.dailyDouble) "Daily Double · ${money(c.wager ?: 0)}" else money(c.value))
             Column(Modifier.weight(1f).fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.SpaceEvenly) {
-                ClueMedia(ctl, c, ph, Modifier)
-                if (ph != "reveal") Txt(c.text, if (c.media != null || c.palette != null) 2.6f else 3.4f, Modifier.padding(horizontal = 2.vw), weight = FontWeight.Black)
+                val picture = c.format == "picture" && c.media?.url != null && ph != "reveal"
+                val big = c.media?.url != null && (ph != "reveal" || c.media.type == "video")
+                ClueMedia(ctl, c, ph, if (big) Modifier.weight(if (picture) 1f else .8f).padding(vertical = .6f.vw) else Modifier.heightIn(max = 18.vw))
+                if (ph != "reveal") Txt(c.text, when { picture -> 2f; c.media != null || c.palette != null -> 2.4f; else -> 3.4f }, Modifier.padding(horizontal = 2.vw), weight = FontWeight.Black, maxLines = if (picture) 2 else Int.MAX_VALUE)
                 if (showChoices && ph != "reveal" && c.choices != null) FlowRow(Modifier.fillMaxWidth(.9f), horizontalArrangement = Arrangement.spacedBy(1.vw, Alignment.CenterHorizontally)) {
                     c.choices.forEachIndexed { i, x ->
                         val out = x in c.eliminated
@@ -372,9 +384,9 @@ fun Podium(ctl: Controller, s: GameState, mem: FocusMemory) {
                         Txt(p.name, 1.8f, maxLines = 1)
                         Txt(money(p.score), 2.2f, color = Gold, family = Anton, weight = FontWeight.Normal)
                         val shape = RoundedCornerShape(topStart = .8f.vw, topEnd = .8f.vw)
-                        Box(Modifier.fillMaxWidth().height(when (r) { 1 -> 16; 2 -> 11; else -> 8 }.vw).shadow(2.vw, shape)
+                        Box(Modifier.fillMaxWidth().height(when (r) { 1 -> 16; 2 -> 11; else -> 8 }.vw).shadow(2.vw, shape, clip = false)
                             .background(Brush.verticalGradient(listOf(c.copy(alpha = .95f), Color(0xFF0A1450))), shape).border(.2f.vw, Gold, shape).glass(),
-                            contentAlignment = Alignment.TopCenter) { GoldText("$r", 6f) }
+                            contentAlignment = Alignment.TopCenter) { GoldText("$r", 6f, Modifier.padding(top = .9f.vw)) }
                     }
                 }
             }

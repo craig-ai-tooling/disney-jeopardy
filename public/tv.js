@@ -66,20 +66,61 @@ function updateCam() {
 function say(m) {
   let fired = false;
   let done = () => { if (fired) return; fired = true; if (m.tag === 'cold' && S?.phase === 'coldOpen') return sock.send({ t: 'next' }); if (m.tag?.startsWith('pitch:')) { pitchIdx = Number(m.tag.slice(6)) + 1; render(); if (S?.phase === 'hostDraft' && pitchIdx < 6) setTimeout(() => sock.send({ t: 'pitch', i: pitchIdx }), 400); return; } if (m.tag) sock.send({ t: 'readDone', seq: m.tag }); };
-  speaking = m;
+  speaking = m; duckBed();
   const ownLine = !m.tag?.startsWith('pitch:');
   if (ownLine) hostMood('talk');
   const end = done;
-  done = () => { if (!fired && ownLine && speaking === m) { speaking = null; hostMood('idle'); } end(); };
+  done = () => { if (!fired && ownLine && speaking === m) { speaking = null; hostMood('idle'); duckBed(); } end(); };
   if (m.url) {
     audio.src = m.url; audio.onended = done; audio.onerror = () => speakNative(m.text, done);
     audio.play().catch(() => speakNative(m.text, done));
   } else speakNative(m.text, done);
 }
 
+// ---------- music ----------
+// Original cues in /theme/audio (also bundled in the TV app). The Final bed sits under the host and ducks while he talks.
+let bed = null, bedFade = null;
+function sting(name) { const a = new Audio(`/theme/audio/${name}`); a.play().catch(() => {}); }
+const bedVol = () => (speaking ? 0.35 : 0.8);
+function thinkBed(on) {
+  if (on === Boolean(bed)) return;
+  clearInterval(bedFade);
+  if (on) { bed = new Audio('/theme/audio/final-think.mp3'); bed.volume = bedVol(); bed.play().catch(() => thinkMusic(30)); return; }
+  const a = bed; bed = null;
+  bedFade = setInterval(() => { a.volume = Math.max(0, a.volume - 0.1); if (a.volume <= 0) { a.pause(); clearInterval(bedFade); } }, 60);
+}
+const duckBed = () => { if (bed) bed.volume = bedVol(); };
+// A video clue's own soundtrack wins: the host is muted while it plays.
+for (const ev of ['playing', 'pause', 'ended']) document.addEventListener(ev, (e) => { if (e.target.closest?.('.clue .media')) audio.muted = ev === 'playing'; }, true);
+
+// ---------- pick zoom ----------
+// Jeopardy-style pick: the chosen monitor blinks, a banner names who picked what, then the monitor grows from its
+// board position to full screen and fades into the clue (or the Daily Double reveal). Server holds the read ~1.6s.
+let pickHold = false;
+function pickZoom() {
+  const c = S.clue, cell = $(`.cell[data-id="${c.id}"]`, app);
+  if (!cell) return false;
+  const r = cell.getBoundingClientRect(), who = P(prev.control);
+  const z = document.createElement('div'); z.className = 'pickzoom';
+  z.innerHTML = `<div class="pztile" style="left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px"><div class="pzcat">${esc(c.category)}</div><div class="pzval">$${c.value}</div></div>
+    <div class="pzbanner">${who ? `${esc(who.name)} picks ` : ''}${esc(c.category)} for $${c.value}</div>`;
+  document.body.appendChild(z);
+  pickHold = true; sfx('pick');
+  setTimeout(() => z.classList.add('grow'), 650);
+  setTimeout(() => { pickHold = false; render(); z.classList.add('out'); }, 1250);
+  setTimeout(() => z.remove(), 1750);
+  return true;
+}
+
 // ---------- connection ----------
 const sock = new Socket({ role: 'tv', tv: tvId }, (m) => {
-  if (m.t === 'state') { prev = S || {}; S = m; render(); }
+  if (m.t === 'state') {
+    // While a pick zooms, later states queue up behind the frozen board; prev stays the board for effects().
+    if (pickHold) { S = m; return; }
+    const picked = S?.phase === 'board' && ['reading', 'ddWager'].includes(m.phase) && m.clue;
+    prev = S || {}; S = m;
+    if (!picked || !pickZoom()) render();
+  }
   else if (m.t === 'say') say(m);
 });
 fetch('/api/info').then((r) => r.json()).then((i) => { joinBase = i.joinBase; }).catch(() => {});
@@ -256,6 +297,7 @@ function settingsPanel() {
     ${row('Answers', Object.entries(MODES).map(([m, l]) => opt(`mode:${m}`, { mode: m }, l, set.mode === m)).join(''), 'Mixed = type or speak the 200s & 400s, multiple choice from 600 up.')}
     ${row('Wrong answers', opt('neg:1', { negatives: true }, 'Lose $', set.negatives) + opt('neg:0', { negatives: false }, 'No penalty', !set.negatives))}
     ${row('Host controls pacing', opt('pace:1', { autoAdvance: false }, 'On', set.autoAdvance === false) + opt('pace:0', { autoAdvance: true }, 'Off', set.autoAdvance !== false), 'On = the game waits for OK after each answer.')}
+    ${row('Narration', [['off', 'None'], ['light', 'Light'], ['full', 'Full']].map(([v, l]) => opt(`narr:${v}`, { narration: v }, l, (set.narration || 'light') === v)).join(''))}
     ${row('Host voice', opt('voice:1', { voice: true }, 'On', set.voice) + opt('voice:0', { voice: false }, 'Off', !set.voice))}
     ${row('Host', ['draft', ...(S.hosts || []).map((h) => h.id)].map((id) => opt(`host:${id}`, { host: id }, hostLabel(id), set.host === id)).join(''))}
     <div class="note" style="margin-top:1vw">Players can turn on "always multiple choice" or become moderator on their phones.</div>
@@ -307,7 +349,8 @@ function clueMedia(c) {
   if (c.emoji) return `<div class="emoji">${esc(c.emoji)}</div>`;
   if (c.quote) return `<div class="quote">“${esc(c.quote)}”</div>`;
   if (!c.media) return '';
-  if (c.media.type === 'video') return `<div class="media"><video src="${c.media.url}" autoplay playsinline ${S.phase === 'reveal' ? 'controls' : ''}></video></div>`;
+  if (c.media.type === 'video') return `<div class="media"><video class="clip" src="${c.media.url}" autoplay playsinline ${S.phase === 'reveal' ? 'controls' : ''}></video></div>`;
+  if (c.format === 'picture' && S.phase !== 'reveal') return `<div class="media picture"><img src="${c.media.url}" alt=""></div>`;
   if (c.format === 'zoom' && S.phase !== 'reveal') return `<div class="media zoombox"><img id="zoomimg" src="${c.media.url}" alt=""></div>`;
   return `<div class="media"><img src="${c.media.url}" alt=""></div>`;
 }
@@ -328,7 +371,7 @@ function clue() {
       ${S.lastRuling && !S.ruling && S.lastRuling.pid ? `<div class="ruling">Ruling: ${badge(S.lastRuling.accept ? 'correct' : 'wrong')} ${S.lastRuling.accept ? 'ACCEPTED' : 'REJECTED'}</div>` : ''}
       <button data-nav data-act="next" data-default style="margin-top:1.2vw">Continue ▶</button>${okHint()}`;
   }
-  return `<div class="clue ${c.media || c.palette ? 'withmedia' : ''}">
+  return `<div class="clue ${c.media || c.palette ? 'withmedia' : ''} ${c.format === 'picture' && c.media && ph !== 'reveal' ? 'picture' : ''}">
     <div class="meta"><span>${esc(c.category)}</span><span>${c.dailyDouble ? `Daily Double · ${money(c.wager ?? 0)}` : money(c.value)}</span></div>
     ${clueMedia(c)}
     ${ph === 'reveal' ? '' : `<div class="text">${esc(c.text)}</div>`}
@@ -482,8 +525,9 @@ function effects() {
   if (S.players.length > (prev.players?.length || 0) && pp) sfx('join');
   if (ph !== pp) {
     if (ph === 'buzzing') sfx('open');
-    if (ph === 'ddWager') sfx('dd');
-    if (ph === 'finalThink') thinkMusic(34);
+    if (ph === 'ddWager') sting('daily-double.mp3');
+    if (ph === 'finalWager') sting('final-reveal.mp3');
+    thinkBed(ph === 'finalThink');
     if (ph === 'podium') { sfx('fanfare'); podiumFx(); hostMood('celebrate', 8000); }
     if (ph === 'hostDraft') { pitchIdx = 0; sock.send({ t: 'pitch', i: 0 }); }
     if (ph === 'finalWheel') setTimeout(() => { const w = $('#wheel'); if (w) w.style.transform = `rotate(${w.dataset.target}deg)`; }, 300);
@@ -504,7 +548,7 @@ function effects() {
 }
 
 function render() {
-  if (!S) return;
+  if (!S || pickHold) return;
   // Lets the TV app's Back button exit (press twice) whenever no overlay is open.
   window.DJ_TV_NATIVE?.setTopLevel?.(!overlay);
   if (S.phase === 'podium') setBg(themeBg(S.board));
@@ -524,7 +568,7 @@ function render() {
     lastHtml = null;
   } else {
     // Identical markup is left alone so focus, scroll and playing media are untouched.
-    if (html !== lastHtml) { app.innerHTML = html; lastHtml = html; const box = $('.ovscroll', app); if (box && scroll != null && screen === lastScreen) box.scrollTop = scroll; }
+    if (html !== lastHtml) { app.innerHTML = html; lastHtml = html; if (!$('.clue .media video', app)) audio.muted = false; const box = $('.ovscroll', app); if (box && scroll != null && screen === lastScreen) box.scrollTop = scroll; }
     effects();
   }
   updateCam();

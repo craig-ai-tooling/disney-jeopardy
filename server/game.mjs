@@ -17,7 +17,7 @@ const mentions = (text, q) => { const t = ` ${core(text).replace(/\s+/g, ' ')} `
 const hype = (t) => (!t || /^\s*\[/.test(t) ? t : `${HYPE[t.length % HYPE.length]} ${t}`);
 const BUZZ_WINDOW = 250;
 const NARRATION = ['off', 'light', 'full'];
-const T = { buzz: 9000, answer: 15000, answerTyped: 22000, ddWager: 25000, finalWager: 35000, finalThink: 35000, ruling: 20000, reveal: 6000, earlyLock: 300, draft: 30000 };
+const T = { buzz: 9000, answer: 15000, answerTyped: 22000, ddWager: 25000, finalWager: 35000, finalThink: 35000, ruling: 20000, reveal: 6000, earlyLock: 300, draft: 30000, pick: 1600, ddSting: 1800 };
 
 const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = crypto.randomInt(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const now = () => Date.now();
@@ -301,13 +301,19 @@ export class Room {
       this.phase = 'ddWager';
       const cp = this.players.get(this.control);
       this.dd = { pid: cp.id, max: Math.max(cp.score, 1000), wager: null };
-      this.say(line('dailyDouble'), true);
+      this.afterPickZoom(() => this.phase === 'ddWager' && this.say(line('dailyDouble'), true), T.ddSting);
       this.setTimer(T.ddWager, () => this.wager(cp, Math.min(this.dd.max, Math.max(5, Math.floor(cp.score / 4) || 200))));
     } else {
       this.phase = 'reading';
-      this.readClue(f.q.clue, this.clue.seq, () => this.readDone(this.clue?.seq));
+      this.afterPickZoom(() => this.phase === 'reading' && this.readClue(f.q.clue, this.clue.seq, () => this.readDone(this.clue?.seq)));
     }
     this.broadcast();
+  }
+
+  // The TV flashes the picked monitor and zooms it to full screen before the host starts reading.
+  afterPickZoom(fn, extra = 0) {
+    const clue = this.clue;
+    setTimeout(() => { if (this.clue === clue) fn(); }, (T.pick + extra) * SCALE);
   }
 
   // The reading timer starts once the clip is on its way to the TV and lasts as long as the clip, so the

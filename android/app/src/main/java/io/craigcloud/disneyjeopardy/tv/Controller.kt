@@ -17,6 +17,9 @@ import kotlinx.serialization.json.JsonPrimitive
 enum class Mood { idle, talk, celebrate, wrong }
 enum class Overlay { boards, settings }
 
+/** A just-picked clue: the board stays up (frozen at [board]) while its monitor flashes and zooms to full screen. */
+data class PickFx(val seq: Int, val clueId: String, val picker: Player?, val category: String, val value: Int, val board: GameState, val hold: Boolean = true)
+
 /**
  * Holds the latest server state plus the TV-only presentation state (narration, host mood, flashes, overlays) and
  * runs the same side effects as `effects()` in public/tv.js. Game rules live on the server; this only renders.
@@ -24,6 +27,7 @@ enum class Overlay { boards, settings }
 class Controller(private val ctx: Context, tvId: String) {
     private val main = Handler(Looper.getMainLooper())
     val sfx = Sfx().also { it.load() }
+    val music = ThemeAudio(ctx)
     private val narrator = Narrator(ctx)
 
     var origin by mutableStateOf("")
@@ -49,6 +53,10 @@ class Controller(private val ctx: Context, tvId: String) {
     var deadlineAt by mutableLongStateOf(0L)
     var deadlineTotal by mutableLongStateOf(0L)
     var zoomSeed by mutableIntStateOf(0)
+    var pickFx by mutableStateOf<PickFx?>(null)
+    private var pickSeq = 0
+    /** Board monitor bounds in root px by clue id, written on layout; read when a pick starts zooming. */
+    val cells = HashMap<String, androidx.compose.ui.geometry.Rect>()
 
     private var moodUntil = 0L
     private val moodReset = Runnable { moodUntil = 0; setMood(if (speaking != null) Mood.talk else Mood.idle) }
@@ -76,6 +84,7 @@ class Controller(private val ctx: Context, tvId: String) {
     fun sendSettings(s: Settings) = client.send("settings", "settings" to JsonObject(mapOf(
         "mode" to JsonPrimitive(s.mode), "negatives" to JsonPrimitive(s.negatives), "voice" to JsonPrimitive(s.voice),
         "host" to JsonPrimitive(s.host), "buzzMs" to JsonPrimitive(s.buzzMs), "autoAdvance" to JsonPrimitive(s.autoAdvance),
+        "narration" to JsonPrimitive(s.narration),
     )))
 
     private fun refreshInfo() {
@@ -94,11 +103,13 @@ class Controller(private val ctx: Context, tvId: String) {
         var fired = false
         val ownLine = m.tag?.startsWith("pitch:") != true
         speaking = m
+        music.duck(true)
         if (ownLine) setMood(Mood.talk)
         narrator.say(m.copy(url = abs(m.url))) {
             if (fired) return@say
             fired = true
             if (ownLine && speaking === m) { speaking = null; setMood(Mood.idle) }
+            if (speaking == null) music.duck(false)
             val s = state
             val tag = m.tag
             when {
@@ -123,14 +134,26 @@ class Controller(private val ctx: Context, tvId: String) {
         prefetch(s)
     }
 
+    private fun startPick(s: GameState, board: GameState) {
+        val c = s.clue ?: return
+        val seq = ++pickSeq
+        pickFx = PickFx(seq, c.id, s.players.firstOrNull { it.id == board.control }, c.category, c.value, board)
+        sfx.play("pick")
+        main.postDelayed({ pickFx?.takeIf { it.seq == seq }?.let { pickFx = it.copy(hold = false) } }, PICK_HOLD_MS)
+        main.postDelayed({ if (pickFx?.seq == seq) pickFx = null }, PICK_HOLD_MS + 450)
+    }
+
     private fun effects(s: GameState, p: GameState?) {
         val ph = s.phase
         val pp = p?.phase
         if (s.players.size > (p?.players?.size ?: 0) && pp != null) sfx.play("join")
         if (ph != pp) {
+            val picked = pp == "board" && (ph == "reading" || ph == "ddWager") && s.clue != null && p != null
+            if (picked) startPick(s, p!!) else if (ph != "reading" && ph != "ddWager") pickFx = null
             if (ph == "buzzing") sfx.play("open")
-            if (ph == "ddWager") sfx.play("dd")
-            sfx.think(ph == "finalThink")
+            if (ph == "ddWager") { if (picked) main.postDelayed({ if (state?.phase == "ddWager") music.sting("daily-double.mp3") }, PICK_HOLD_MS) else music.sting("daily-double.mp3") }
+            if (ph == "finalWager") music.sting("final-reveal.mp3")
+            music.think(ph == "finalThink")
             if (ph == "podium") { sfx.play("fanfare"); podiumShow(); setMood(Mood.celebrate, 8000) }
             if (ph == "hostDraft") { pitchIdx = 0; send("pitch", "i" to 0) }
             if (ph == "finalWheel") { wheelSpin = false; main.postDelayed({ wheelSpin = true }, 300) }
@@ -204,5 +227,10 @@ class Controller(private val ctx: Context, tvId: String) {
     fun openOverlay(o: Overlay) { mems.remove("lobby:${o.name}"); overlay = o }
     fun closeOverlay() { overlay = null }
 
-    fun release() { client.stop(); narrator.release(); sfx.release() }
+    fun release() { client.stop(); narrator.release(); sfx.release(); music.release() }
+
+    /** Muted while a video clue plays its own soundtrack. */
+    fun muteNarration(on: Boolean) = narrator.mute(on)
+
+    companion object { const val PICK_HOLD_MS = 1250L }
 }

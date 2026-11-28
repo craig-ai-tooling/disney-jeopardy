@@ -7,8 +7,8 @@ plugins {
 
 // CI passes -PappVersionName=1.2.3 -PappVersionCode=142 (100 + run number). Local builds default to 100, above the
 // WebView-only CI builds (<= 99) already installed on TVs.
-val appVersionName = (findProperty("appVersionName") as String?) ?: "2.0.0"
-val appVersionCode = (findProperty("appVersionCode") as String?)?.toInt() ?: 100
+val appVersionName = (findProperty("appVersionName") as String?) ?: "2.1.0"
+val appVersionCode = (findProperty("appVersionCode") as String?)?.toInt() ?: 101
 
 android {
     namespace = "io.craigcloud.disneyjeopardy"

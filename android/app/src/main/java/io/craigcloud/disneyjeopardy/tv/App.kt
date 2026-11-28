@@ -117,8 +117,10 @@ private fun Game(ctl: Controller, s: GameState) {
     }
     Box(Modifier.fillMaxSize()) {
         Backdrop(bg)
-        AnimatedContent(screenOf(s, null), transitionSpec = { fadeIn(tween(300)) togetherWith fadeOut(tween(200)) }, label = "phase") { scr ->
-            val st = ctl.state ?: s
+        // While a pick zooms, the board stays frozen as it was; the zoom covers the cut to the clue.
+        val held = ctl.pickFx?.takeIf { it.hold }?.board
+        AnimatedContent(screenOf(held ?: s, null), transitionSpec = { fadeIn(tween(300)) togetherWith fadeOut(tween(200)) }, label = "phase") { scr ->
+            val st = if (scr == "board") held ?: ctl.state ?: s else ctl.state ?: s
             val mem = ctl.mem(scr)
             Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                 when (scr) {
@@ -147,6 +149,7 @@ private fun Game(ctl: Controller, s: GameState) {
             Overlay.settings -> { val m = ctl.mem(screen); SettingsPanel(ctl, s, m); RestoreFocus(m, s, screen) }
             null -> preview = null
         }
+        PickZoom(ctl)
         VerdictBanner(ctl)
         Flash(ctl)
         FxLayer(ctl)

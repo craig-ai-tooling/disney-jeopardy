@@ -89,3 +89,55 @@ class Sfx {
 
     companion object { const val RATE = 22050 }
 }
+
+/**
+ * Bundled music cues (assets/theme/audio, mirrored in public/theme/audio): the Daily Double sting, the Final category
+ * cue and the 30s Final "think" bed. The bed sits under the host and ducks further while he talks.
+ */
+class ThemeAudio(private val ctx: android.content.Context) {
+    private val main = android.os.Handler(android.os.Looper.getMainLooper())
+    private var sting: android.media.MediaPlayer? = null
+    private var bed: android.media.MediaPlayer? = null
+    private var bedVol = 0f
+    private var ducked = false
+    private var fade: Runnable? = null
+
+    private fun open(name: String): android.media.MediaPlayer? = runCatching {
+        ctx.assets.openFd("theme/audio/$name").use { fd ->
+            android.media.MediaPlayer().apply {
+                setAudioAttributes(AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_GAME).setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build())
+                setDataSource(fd.fileDescriptor, fd.startOffset, fd.length)
+                prepare()
+            }
+        }
+    }.getOrNull()
+
+    fun sting(name: String) {
+        sting?.release()
+        sting = open(name)?.apply { setOnCompletionListener { it.release(); if (sting === it) sting = null }; start() }
+    }
+
+    fun think(on: Boolean) {
+        if (on == (bed != null)) return
+        fade?.let(main::removeCallbacks); fade = null
+        if (on) { bed = open("final-think.mp3")?.apply { bedVol = target(); setVolume(bedVol, bedVol); start() }; return }
+        // Fade out over ~600ms rather than cutting off when the reveal starts.
+        val p = bed ?: return
+        bed = null
+        var v = bedVol
+        fade = object : Runnable { override fun run() {
+            v -= .1f
+            if (v <= 0f) { runCatching { p.stop() }; p.release(); fade = null } else { runCatching { p.setVolume(v, v) }; main.postDelayed(this, 60) }
+        } }.also { main.post(it) }
+    }
+
+    fun duck(on: Boolean) {
+        ducked = on
+        val p = bed ?: return
+        bedVol = target(); runCatching { p.setVolume(bedVol, bedVol) }
+    }
+
+    private fun target() = if (ducked) .35f else .8f
+
+    fun release() { fade?.let(main::removeCallbacks); sting?.release(); bed?.release(); sting = null; bed = null }
+}
