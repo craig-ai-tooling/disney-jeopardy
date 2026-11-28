@@ -40,7 +40,7 @@
             "Churros",
             "Croissants"
           ],
-          "reveal": "The correct answer is beignets! [cheerful] Say it with me: ben-YAYS. Now say it with powdered sugar on your shirt.",
+          "reveal": "[cheerful] Beignets: say ben-YAYS. Now say it with powdered sugar on your shirt.",
           "dailyDouble": false
         },
         {
@@ -57,7 +57,7 @@
             "Lafayette",
             "Shreveport"
           ],
-          "reveal": "The correct answer is New Orleans! [excited] The Big Easy. Easy on jazz, very hard on diets.",
+          "reveal": "[excited] New Orleans, the Big Easy. Easy on jazz, very hard on diets.",
           "dailyDouble": false
         },
         {
@@ -73,24 +73,25 @@
             "Carnival of Lights",
             "Bayou Days"
           ],
-          "reveal": "The correct answer is Mardi Gras! [laughs] King for a day, and Charlotte is princess until midnight. Royal deadlines are brutal.",
+          "reveal": "[laughs] Mardi Gras: Charlotte is princess until midnight. Royal deadlines are brutal.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Louis the alligator dreams of playing this jazz instrument.",
-          "answer": "The trumpet",
+          "clue": "Louis, the trumpet-playing gator, is voiced by this Broadway actor from Dreamgirls.",
+          "answer": "Michael-Leon Wooley",
           "accept": [
-            "the trumpet",
-            "trumpet"
+            "michael-leon wooley",
+            "michael leon wooley",
+            "wooley"
           ],
           "choices": [
-            "The trumpet",
-            "The saxophone",
-            "The trombone",
-            "The clarinet"
+            "Michael-Leon Wooley",
+            "Keith David",
+            "Terrence Howard",
+            "Jim Cummings"
           ],
-          "reveal": "The correct answer is the trumpet! [chuckles] A gator who just wants to play jazz with the big boys. Dream big, Louis.",
+          "reveal": "[chuckles] Michael-Leon Wooley, while Keith David played Dr. Facilier. Big voices on that bayou.",
           "dailyDouble": false
         },
         {
@@ -106,7 +107,7 @@
             "Elmer",
             "Eugene"
           ],
-          "reveal": "[impressed] The correct answer is Eli! Eli Big Daddy La Bouff. He loves Tiana's beignets more than anyone in town.",
+          "reveal": "[impressed] Eli Big Daddy La Bouff loves Tiana's beignets more than anyone in town.",
           "dailyDouble": false
         }
       ]
@@ -136,7 +137,7 @@
             "The bedtime",
             "The bathwater"
           ],
-          "reveal": "The correct answer is the medicine! [cheerful] In the most delightful way. Mary Poppins: practically perfect AND a pharmacist.",
+          "reveal": "[cheerful] The medicine, in the most delightful way. Practically perfect AND a pharmacist.",
           "dailyDouble": false
         },
         {
@@ -154,7 +155,7 @@
             "Trail mix",
             "A granola bar"
           ],
-          "reveal": "The correct answer is chocolate! [laughs] Kevin will follow ANYONE with chocolate. Same, Kevin. Same.",
+          "reveal": "[laughs] Kevin will follow ANYONE with chocolate. Same, Kevin. Same.",
           "dailyDouble": false
         },
         {
@@ -170,7 +171,7 @@
             "Taffyta Muttonfudge",
             "Wynchel"
           ],
-          "reveal": "The correct answer is King Candy! [gasps] Sweet on the outside, glitchy on the inside. Watch your back, Vanellope.",
+          "reveal": "[gasps] King Candy: sweet on the outside, glitchy on the inside.",
           "dailyDouble": false
         },
         {
@@ -187,7 +188,7 @@
             "The Cake Factory",
             "Sugar Speedway"
           ],
-          "reveal": "The correct answer is the Kart Bakery! [chuckles] Wreck-It Ralph baking a car... the frosting job was DEFINITELY creative.",
+          "reveal": "[chuckles] The Kart Bakery: Ralph's frosting job was DEFINITELY creative.",
           "dailyDouble": false
         },
         {
@@ -204,7 +205,7 @@
             "Carrot pops",
             "Jumbo bites"
           ],
-          "reveal": "[impressed] The correct answer is pawpsicles! [sarcastic] Totally legal hustle. Sold back to lemmings for a nice profit.",
+          "reveal": "[sarcastic] Pawpsicles, sold back to lemmings as sticks. Totally legal hustle.",
           "dailyDouble": true
         }
       ]
@@ -234,7 +235,7 @@
             "Simba Sundaes",
             "Scar Cake"
           ],
-          "reveal": "The correct answer is Scar Bars! [mischievously] Long live the king... of chocolate.",
+          "reveal": "[mischievously] Scar Bars: long live the king of chocolate.",
           "dailyDouble": false
         },
         {
@@ -250,7 +251,7 @@
             "Pluto Sorbet",
             "Pluto Tomato"
           ],
-          "reveal": "The correct answer is Pluto Gelato! [cheerful] It comes with a bone. No. Wait. Please don't add a bone.",
+          "reveal": "[cheerful] Pluto Gelato. It comes with a bone. No. Please don't add a bone.",
           "dailyDouble": false
         },
         {
@@ -266,7 +267,7 @@
             "Mushu Flan",
             "Moana Flan"
           ],
-          "reveal": "The correct answer is Mulan Flan! [laughs] Brings honor to us all. And dessert.",
+          "reveal": "[laughs] Mulan Flan brings honor to us all. And dessert.",
           "dailyDouble": false
         },
         {
@@ -283,7 +284,7 @@
             "Pascal Funnel",
             "Flynn Funnel"
           ],
-          "reveal": "The correct answer is Rapunzel Funnel! [chuckles] Seventy feet of powdered sugar, braided.",
+          "reveal": "[chuckles] Rapunzel Funnel: seventy feet of powdered sugar, braided.",
           "dailyDouble": false
         },
         {
@@ -299,7 +300,7 @@
             "Baloo Mousse",
             "Kaa Fondue"
           ],
-          "reveal": "[excited] The correct answer is Baloo Fondue! Look for the bare necessities... like a skewer and a strawberry.",
+          "reveal": "[excited] Baloo Fondue: the bare necessities, plus a skewer and a strawberry.",
           "dailyDouble": false
         }
       ]
@@ -317,19 +318,19 @@
       "clues": [
         {
           "value": 200,
-          "clue": "These Disneyland favorites are fried and rolled in this sweet coating.",
-          "answer": "Cinnamon sugar",
+          "clue": "Name this classic park snack",
+          "answer": "Churros",
           "accept": [
-            "cinnamon sugar",
-            "cinnamon and sugar"
+            "churros",
+            "churro"
           ],
           "choices": [
-            "Cinnamon sugar",
-            "Powdered sugar",
-            "Rainbow sprinkles",
-            "Caramel drizzle"
+            "Churros",
+            "Funnel cake fries",
+            "Pretzel rods",
+            "Beignets"
           ],
-          "reveal": "The correct answer is cinnamon sugar! [cheerful] The churro: the official snack of standing in line.",
+          "reveal": "[cheerful] The churro: the official snack of standing in line.",
           "media": {
             "type": "image",
             "file": "media/sweet-tooth--snap-a-snack-200.jpg",
@@ -339,11 +340,12 @@
               "author": "punctuated"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Under the chocolate coating, the classic Mickey ice cream bar is this flavor.",
+          "clue": "What ice cream flavor hides under this chocolate shell?",
           "answer": "Vanilla",
           "accept": [
             "vanilla",
@@ -355,7 +357,7 @@
             "Cookies and cream",
             "Chocolate"
           ],
-          "reveal": "The correct answer is vanilla! [laughs] Pro tip: eat the ears first. Speed matters in Florida heat.",
+          "reveal": "[laughs] Vanilla. Pro tip: eat the ears first. Speed matters in Florida heat.",
           "media": {
             "type": "image",
             "file": "media/sweet-tooth--snap-a-snack-400.jpg",
@@ -365,11 +367,12 @@
               "author": "rickpilot_2000"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "At Magic Kingdom, you can get a pineapple Dole Whip float like this one at this Adventureland stand.",
+          "clue": "Name the Magic Kingdom stand that serves this float",
           "answer": "Aloha Isle",
           "accept": [
             "aloha isle"
@@ -380,7 +383,7 @@
             "Tortuga Tavern",
             "Tropical Hideaway"
           ],
-          "reveal": "The correct answer is Aloha Isle! [excited] Right next to the Enchanted Tiki Room. The birds sing, you slurp.",
+          "reveal": "[excited] Aloha Isle, right by the Tiki Room. The birds sing, you slurp.",
           "media": {
             "type": "image",
             "file": "media/sweet-tooth--snap-a-snack-600.jpg",
@@ -390,7 +393,8 @@
               "author": "Patrick Pelletier"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -406,7 +410,7 @@
             "The Mount Mayday",
             "The Beach Bucket"
           ],
-          "reveal": "The correct answer is the Kitchen Sink! [gasps] Eight scoops, every topping, and a whole can of whipped cream. Bring friends. Lots of friends.",
+          "reveal": "[gasps] The Kitchen Sink: eight scoops, every topping and a whole can of whipped cream. Bring friends.",
           "media": {
             "type": "image",
             "prompt": "A giant ice cream sundae served in a shiny miniature metal kitchen sink, overflowing with scoops, whipped cream, cherries, brownie chunks and colorful sprinkles, on a retro soda shop counter, no people or characters",
@@ -429,7 +433,7 @@
             "Belle's Brew",
             "Village Cider"
           ],
-          "reveal": "[impressed] The correct answer is LeFou's Brew! [chuckles] Nobody sips like LeFou, nobody slurps like LeFou...",
+          "reveal": "[chuckles] LeFou's Brew. Nobody sips like LeFou, nobody slurps like LeFou...",
           "media": {
             "type": "image",
             "prompt": "A rustic wooden tavern table with a hefty foaming stein of pale frozen apple drink topped with orange foam, antlers on the stone wall behind, a crackling fireplace, no people or characters",
@@ -464,7 +468,7 @@
             "Donald Duck",
             "Goofy"
           ],
-          "reveal": "The correct answer is Mickey Mouse! [cheerful] Three circles, maximum syrup storage. Engineering!",
+          "reveal": "[cheerful] Mickey waffles: three circles, maximum syrup storage. Engineering!",
           "dailyDouble": false
         },
         {
@@ -482,7 +486,7 @@
             "Chim Chim Bakery",
             "Supercalifragilistic Sweets"
           ],
-          "reveal": "The correct answer is Jolly Holiday Bakery Cafe! [chuckles] Penguin waiters not included.",
+          "reveal": "[chuckles] Jolly Holiday Bakery Cafe. Penguin waiters not included.",
           "dailyDouble": false
         },
         {
@@ -500,7 +504,7 @@
             "Rex's Roll-Ups",
             "Bo Peep's Biscuits"
           ],
-          "reveal": "The correct answer is Lunch Box Tarts! [excited] Like the toaster pastry from your childhood, but way better.",
+          "reveal": "[excited] Lunch Box Tarts: like the toaster pastry from childhood, but way better.",
           "dailyDouble": false
         },
         {
@@ -518,7 +522,7 @@
             "Amorette's Patisserie",
             "Sprinkles"
           ],
-          "reveal": "The correct answer is Gideon's Bakehouse! [sighs] The line moves slowly, but those cookies weigh as much as a small cat.",
+          "reveal": "[sighs] Gideon's Bakehouse: slow line, but those cookies weigh as much as a small cat.",
           "dailyDouble": false
         },
         {
@@ -537,7 +541,7 @@
             "Sommerfest",
             "Les Halles Boulangerie-Patisserie"
           ],
-          "reveal": "[impressed] The correct answer is Karamell-Küche! That means caramel kitchen. [laughs] Germany: home of engineering and sticky fingers.",
+          "reveal": "[laughs] Karamell-Küche means caramel kitchen. Germany: engineering and sticky fingers.",
           "dailyDouble": false
         }
       ]

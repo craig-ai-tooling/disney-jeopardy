@@ -27,7 +27,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In 2019's live-action Aladdin, this superstar plays the big blue Genie.",
+          "clue": "Name the actor in this 2019 role",
           "answer": "Will Smith",
           "accept": [
             "will smith",
@@ -39,8 +39,18 @@
             "Eddie Murphy",
             "Kevin Hart"
           ],
-          "reveal": "The correct answer is Will Smith! [laughs] Robin Williams had the original 1992 role. Big shoes to fill... and big blue pants.",
-          "dailyDouble": false
+          "reveal": "[laughs] Will Smith took over from Robin Williams. Big shoes to fill... and big blue pants.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/remakes-and-reimaginings--circle-of-remakes-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Will_Smith_Genie.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 400,
@@ -57,7 +67,7 @@
             "Rachel Zegler",
             "Auli'i Cravalho"
           ],
-          "reveal": "The correct answer is Halle Bailey! [excited] She's also half of the singing duo Chloe x Halle with her sister. Talk about a voice worth trading for legs.",
+          "reveal": "[excited] Halle Bailey, half of Chloe x Halle with her sister. A voice worth trading for legs.",
           "dailyDouble": false
         },
         {
@@ -74,23 +84,25 @@
             "Lily James",
             "Keira Knightley"
           ],
-          "reveal": "The correct answer is Emma Watson! [chuckles] From Hermione's library to the Beast's library. She really loves books.",
+          "reveal": "[chuckles] Emma Watson went from Hermione's library to the Beast's library. She really loves books.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In 2019's The Lion King, Beyonce voices this lioness.",
-          "answer": "Nala",
+          "clue": "In 2019's The Lion King, this 12 Years a Slave star voices Scar.",
+          "answer": "Chiwetel Ejiofor",
           "accept": [
-            "nala"
+            "chiwetel ejiofor",
+            "ejiofor",
+            "chiwetel"
           ],
           "choices": [
-            "Nala",
-            "Sarabi",
-            "Shenzi",
-            "Kiara"
+            "Chiwetel Ejiofor",
+            "Idris Elba",
+            "Jeremy Irons",
+            "Mahershala Ali"
           ],
-          "reveal": "The correct answer is Nala! [excited] Queen B as a queen lioness. That's just good casting.",
+          "reveal": "[dramatic pause] Chiwetel Ejiofor's Scar barely sings Be Prepared. Mostly growls. Very scary.",
           "dailyDouble": false
         },
         {
@@ -107,7 +119,7 @@
             "Matthew Broderick",
             "Chiwetel Ejiofor"
           ],
-          "reveal": "The correct answer is James Earl Jones! [dramatic pause] Remember who you are. Nobody else could ever sound that much like a king.",
+          "reveal": "[dramatic pause] James Earl Jones. Remember who you are. Nobody else sounds that much like a king.",
           "dailyDouble": false
         }
       ]
@@ -139,7 +151,7 @@
             "Poodles",
             "Pugs"
           ],
-          "reveal": "The correct answer is Dalmatians! [mischievously] She's very stylish, very punk rock... and still not allowed near puppies.",
+          "reveal": "[mischievously] Dalmatians: Cruella is stylish, punk rock... and still not allowed near puppies.",
           "dailyDouble": false
         },
         {
@@ -156,7 +168,7 @@
             "Cate Blanchett",
             "Nicole Kidman"
           ],
-          "reveal": "The correct answer is Angelina Jolie! [laughs] Her real daughter Vivienne played little Aurora, because other kids were scared of her costume.",
+          "reveal": "[laughs] Angelina Jolie's real daughter played little Aurora, because other kids were scared of the horns.",
           "dailyDouble": false
         },
         {
@@ -172,7 +184,7 @@
             "Khan",
             "Shan Yu"
           ],
-          "reveal": "The correct answer is Mushu! [sighs] Eddie Murphy's dragon didn't make the cut. A phoenix flew in instead. Dishonor on the whole remake!",
+          "reveal": "[sighs] No Mushu! A phoenix flew in instead. Dishonor on the whole remake!",
           "dailyDouble": false
         },
         {
@@ -189,7 +201,7 @@
             "Jacob Tremblay",
             "Sunny Pawar"
           ],
-          "reveal": "The correct answer is Neel Sethi! [chuckles] He filmed almost everything on a blue screen stage, acting with puppets and people in blue suits. Bare necessities, indeed.",
+          "reveal": "[chuckles] Neel Sethi acted almost everything on a blue screen stage with puppets. Bare necessities, indeed.",
           "dailyDouble": false
         },
         {
@@ -206,7 +218,7 @@
             "Colin Firth",
             "Dustin Hoffman"
           ],
-          "reveal": "The correct answer is Jude Law! [gasps] Tick-tock! Dustin Hoffman played Hook in 1991, but that was a different studio.",
+          "reveal": "[gasps] Tick-tock! Jude Law. Dustin Hoffman's 1991 Hook was a different studio.",
           "dailyDouble": true
         }
       ]
@@ -224,7 +236,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Both an animated classic and its live-action remake feature this scene. Name the film.",
+          "clue": "Name this film from one frame",
           "answer": "Beauty and the Beast",
           "accept": [
             "beauty and the beast"
@@ -235,7 +247,7 @@
             "Sleeping Beauty",
             "Snow White and the Seven Dwarfs"
           ],
-          "reveal": "The correct answer is Beauty and the Beast! [whispers] When that last petal falls, it's game over. No pressure.",
+          "reveal": "[whispers] Beauty and the Beast. When that last petal falls, it's game over.",
           "media": {
             "type": "image",
             "file": "media/remakes-and-reimaginings--picture-the-remake-200.jpg",
@@ -245,7 +257,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -260,7 +273,7 @@
             "Mulan",
             "Raya and the Last Dragon"
           ],
-          "reveal": "The correct answer is Aladdin! [mischievously] Rule number one in the Cave of Wonders: touch NOTHING but the lamp.",
+          "reveal": "[mischievously] Aladdin's Cave of Wonders, rule number one: touch NOTHING but the lamp.",
           "media": {
             "type": "image",
             "prompt": "A vast cave filled with mountains of golden treasure, a dusty brass oil lamp glowing on a rock pedestal at the top of a stone stairway, a rolled carpet resting nearby, original artwork, no people, no characters, no text, no logos",
@@ -281,7 +294,7 @@
             "Enchanted",
             "Beauty and the Beast"
           ],
-          "reveal": "The correct answer is Cinderella! [laughs] One shoe left on the stairs at midnight. Sizing, people. It matters.",
+          "reveal": "[laughs] Cinderella: one shoe left at midnight. Sizing, people. It matters.",
           "media": {
             "type": "image",
             "prompt": "A single sparkling glass slipper resting on the steps of a grand palace staircase at midnight, a clock tower glowing in the background, a pumpkin by the gate, original artwork, no people, no characters, no text, no logos",
@@ -302,7 +315,7 @@
             "Peter Pan",
             "Dumbo"
           ],
-          "reveal": "The correct answer is Pinocchio! The live-action remake came out in 2022 on Disney Plus. [chuckles] Am I lying? Check my nose.",
+          "reveal": "[chuckles] Pinocchio got a live-action remake on Disney Plus in 2022. Am I lying? Check my nose.",
           "media": {
             "type": "image",
             "prompt": "A cozy old woodcarver's workshop full of hand-carved cuckoo clocks and music boxes, a small wooden puppet's feathered hat on the workbench, a goldfish bowl and a wishing star in the window, original artwork, no people, no characters, no text, no logos",
@@ -323,7 +336,7 @@
             "Lady and the Tramp",
             "Bambi"
           ],
-          "reveal": "The correct answer is Dumbo! Tim Burton directed the 2019 remake. [excited] Proof that big ears are a superpower.",
+          "reveal": "[excited] Dumbo! Tim Burton directed the 2019 remake. Big ears are a superpower.",
           "media": {
             "type": "image",
             "prompt": "A vintage circus big top at night with a tiny clown-painted bucket on a high platform, a single white feather floating in a spotlight, and a train car painted in old circus colors parked outside, original artwork, no people, no characters, no text, no logos",
@@ -360,7 +373,7 @@
             "Bayou Splash",
             "Louisiana Log Ride"
           ],
-          "reveal": "The correct answer is Tiana's Bayou Adventure! [excited] It opened in 2024, with music, critters and a party at the end. Dig a little deeper!",
+          "reveal": "[excited] Tiana's Bayou Adventure opened in 2024, with a party at the end. Dig a little deeper!",
           "dailyDouble": false
         },
         {
@@ -377,25 +390,24 @@
             "Anna and Elsa's Royal Welcome",
             "Arendelle Adventure"
           ],
-          "reveal": "The correct answer is Frozen Ever After! [laughs] Goodbye, old trolls and polar bear. Hello, Olaf and a whole lot of snow. Let it go!",
+          "reveal": "[laughs] Frozen Ever After: goodbye trolls and polar bear, hello Olaf. Let it go!",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In 2021, Disneyland's Snow White's Scary Adventures reopened with this new name.",
-          "answer": "Snow White's Enchanted Wish",
+          "clue": "Disneyland's Submarine Voyage was reimagined in 2007 around this Pixar film.",
+          "answer": "Finding Nemo",
           "accept": [
-            "snow white's enchanted wish",
-            "snow whites enchanted wish",
-            "enchanted wish"
+            "finding nemo",
+            "nemo"
           ],
           "choices": [
-            "Snow White's Enchanted Wish",
-            "Seven Dwarfs Mine Train",
-            "Snow White's Grotto",
-            "Whistle While You Work"
+            "Finding Nemo",
+            "The Little Mermaid",
+            "Luca",
+            "Finding Dory"
           ],
-          "reveal": "The correct answer is Snow White's Enchanted Wish! [chuckles] Fewer scares, more wishing. The witch still shows up though. She ALWAYS shows up.",
+          "reveal": "[whispers] Finding Nemo Submarine Voyage. Look out the porthole for a fish who keeps forgetting things.",
           "dailyDouble": false
         },
         {
@@ -413,24 +425,23 @@
             "Avengers Assemble: Flight Force",
             "Spider-Man W.E.B. Adventure"
           ],
-          "reveal": "The correct answer is Guardians of the Galaxy: Cosmic Rewind! [excited] It goes BACKWARDS and the cars spin to face the action. Bye-bye, Ellen's dinosaurs.",
+          "reveal": "[excited] Cosmic Rewind goes BACKWARDS and the cars spin to face the action. Bye-bye, Ellen's dinosaurs.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Disneyland's Submarine Voyage was reimagined in 2007 around this Pixar film.",
-          "answer": "Finding Nemo",
+          "clue": "Splash Mountain, before it became Tiana's ride, was based on characters from this 1946 film.",
+          "answer": "Song of the South",
           "accept": [
-            "finding nemo",
-            "nemo"
+            "song of the south"
           ],
           "choices": [
-            "Finding Nemo",
-            "The Little Mermaid",
-            "Luca",
-            "Finding Dory"
+            "Song of the South",
+            "So Dear to My Heart",
+            "Melody Time",
+            "Fun and Fancy Free"
           ],
-          "reveal": "The correct answer is Finding Nemo! [whispers] Look out the porthole and you might spot a certain fish who keeps forgetting things. Just keep swimming.",
+          "reveal": "[chuckles] Song of the South gave us Zip-a-Dee-Doo-Dah, but you won't find the film on Disney Plus.",
           "dailyDouble": false
         }
       ]
@@ -460,7 +471,7 @@
             "I Just Can't Wait to Be King",
             "Be Prepared"
           ],
-          "reveal": "The correct answer is Hakuna Matata! [laughs] Billy Eichner and Seth Rogen took over the grub-loving duo. Still no worries, for the rest of your days.",
+          "reveal": "[laughs] Billy Eichner and Seth Rogen took over Hakuna Matata. Still no worries.",
           "dailyDouble": false
         },
         {
@@ -476,7 +487,7 @@
             "Breathless",
             "Fearless"
           ],
-          "reveal": "The correct answer is Speechless! [excited] Written by Alan Menken with the La La Land songwriters. Jasmine will not be silenced!",
+          "reveal": "[excited] Speechless: Alan Menken with the La La Land songwriters. Jasmine will not be silenced!",
           "dailyDouble": false
         },
         {
@@ -493,7 +504,7 @@
             "Sebastian",
             "King Triton"
           ],
-          "reveal": "The correct answer is Prince Eric! [laughs] Finally, the prince gets his own song. He's singing about the sea. Again. Guy's got one topic.",
+          "reveal": "[laughs] Prince Eric finally gets a song. About the sea. Again. Guy's got one topic.",
           "dailyDouble": false
         },
         {
@@ -509,7 +520,7 @@
             "Shine",
             "Brave"
           ],
-          "reveal": "The correct answer is Spirit! [excited] It plays as Simba heads home to face Scar. Goosebumps, every single time.",
+          "reveal": "[excited] Spirit plays as Simba heads home to face Scar. Goosebumps, every time.",
           "dailyDouble": false
         },
         {
@@ -525,7 +536,7 @@
             "Days in the Sun",
             "How Does a Moment Last Forever"
           ],
-          "reveal": "The correct answer is Evermore! [whispers] If I Can't Love Her was the Beast's ballad in the Broadway show. Tricky, tricky.",
+          "reveal": "[whispers] Evermore. If I Can't Love Her was the Broadway ballad. Tricky, tricky.",
           "dailyDouble": false
         }
       ]

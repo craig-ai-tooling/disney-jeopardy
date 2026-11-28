@@ -24,7 +24,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Toy Story 4, Bonnie builds this new friend out of a spork, pipe cleaners, and googly eyes.",
+          "clue": "Name this character",
           "answer": "Forky",
           "accept": [
             "forky"
@@ -35,8 +35,18 @@
             "Bunny",
             "Trixie"
           ],
-          "reveal": "The correct answer is Forky! [laughs] He insists he's TRASH. Honestly, the most relatable toy in the franchise.",
-          "dailyDouble": false
+          "reveal": "[laughs] Forky insists he's TRASH. The most relatable toy in the franchise.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/sequels-and-spinoffs--to-infinity-and-beyond-again-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Forky.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 400,
@@ -53,12 +63,12 @@
             "Little Sprouts Daycare",
             "Bright Beginnings Daycare"
           ],
-          "reveal": "The correct answer is Sunnyside Daycare! It sounds so cheerful. [whispers] It is NOT cheerful. Ask the Caterpillar Room survivors.",
+          "reveal": "[whispers] Sunnyside Daycare sounds cheerful. It is NOT. Ask the Caterpillar Room survivors.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Keanu Reeves voices this Canadian motorcycle stunt toy in Toy Story 4.",
+          "clue": "Name this Canadian stunt toy",
           "answer": "Duke Caboom",
           "accept": [
             "duke caboom",
@@ -71,26 +81,34 @@
             "Rocky Gibraltar",
             "Captain Canuck"
           ],
-          "reveal": "The correct answer is Duke Caboom! [excited] Yes I CAN-ada! He's Canada's greatest stuntman. Mostly because he never actually lands the jump.",
-          "dailyDouble": false
+          "reveal": "[excited] Duke Caboom, voiced by Keanu Reeves. Yes I CAN-ada!",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/sequels-and-spinoffs--to-infinity-and-beyond-again-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Duke_Caboom.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 800,
-          "clue": "In Toy Story 2, the still-in-the-box prospector who wants to go to a museum in Japan is known by this nickname.",
-          "answer": "Stinky Pete",
+          "clue": "In Toy Story 2, Stinky Pete the Prospector is voiced by this Frasier star.",
+          "answer": "Kelsey Grammer",
           "accept": [
-            "stinky pete",
-            "the prospector",
-            "prospector",
-            "stinky pete the prospector"
+            "kelsey grammer",
+            "grammer"
           ],
           "choices": [
-            "Stinky Pete",
-            "Big Baby",
-            "Lotso",
-            "Gabby Gabby"
+            "Kelsey Grammer",
+            "David Hyde Pierce",
+            "John Ratzenberger",
+            "Wallace Shawn"
           ],
-          "reveal": "The correct answer is Stinky Pete! [sarcastic] Shocking, a guy who never left his box turned out to be bitter. Kelsey Grammer voiced him, by the way.",
+          "reveal": "[sarcastic] Kelsey Grammer: a guy who never left his box turned out bitter. Shocking.",
           "dailyDouble": false
         },
         {
@@ -106,7 +124,7 @@
             "Emily",
             "Bonnie"
           ],
-          "reveal": "The correct answer is Daisy! [sighs] She lost Lotso, Big Baby, and Chuckles at a rest stop. Emily, by the way, was Jessie's girl. Not the Rick Springfield one.",
+          "reveal": "[sighs] Daisy lost Lotso, Big Baby and Chuckles at a rest stop. Emily was Jessie's girl. Not the Rick Springfield one.",
           "dailyDouble": false
         }
       ],
@@ -137,7 +155,7 @@
             "Storm",
             "Light"
           ],
-          "reveal": "The correct answer is the Unknown! [laughs] Ahhh-ahhh, ahhh-ahhh. You hear it now. Sorry, it lives in your head forever.",
+          "reveal": "[laughs] Into the Unknown. Ahhh-ahhh. It lives in your head forever now.",
           "dailyDouble": false
         },
         {
@@ -153,7 +171,7 @@
             "Hawaii",
             "Oregon"
           ],
-          "reveal": "The correct answer is California! The institute is in Morro Bay. [chuckles] Unforgettable. Like Dory. Wait, no.",
+          "reveal": "[chuckles] California, at a Morro Bay institute. Unforgettable. Like Dory. Wait, no.",
           "dailyDouble": false
         },
         {
@@ -171,7 +189,7 @@
             "Violet",
             "Frozone"
           ],
-          "reveal": "The correct answer is Elastigirl! And Bob discovers that new math is harder than fighting supervillains. [sighs] Math is math, Bob.",
+          "reveal": "[sighs] Elastigirl saves the city, and Bob learns new math is harder than supervillains.",
           "dailyDouble": false
         },
         {
@@ -188,24 +206,24 @@
             "Python Nu Kappa",
             "Jaws Theta Chi"
           ],
-          "reveal": "The correct answer is Oozma Kappa! O K, get it? [laughs] They were not okay at first. But they got there.",
+          "reveal": "[laughs] Oozma Kappa: O K, get it? They weren't okay at first, but they got there.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Released in 1994, this Aladdin follow-up was Disney's first direct-to-video animated sequel.",
-          "answer": "The Return of Jafar",
+          "clue": "In Finding Dory, the Marine Life Institute's recorded voice belongs to this actress, playing herself.",
+          "answer": "Sigourney Weaver",
           "accept": [
-            "the return of jafar",
-            "return of jafar"
+            "sigourney weaver",
+            "weaver"
           ],
           "choices": [
-            "The Return of Jafar",
-            "Aladdin and the King of Thieves",
-            "The Lion King II: Simba's Pride",
-            "Pocahontas II: Journey to a New World"
+            "Sigourney Weaver",
+            "Diane Keaton",
+            "Jamie Lee Curtis",
+            "Meryl Streep"
           ],
-          "reveal": "The correct answer is The Return of Jafar! [dramatic pause] It sold millions of tapes and kicked off a whole decade of straight-to-VHS sequels. For better... or worse.",
+          "reveal": "[laughs] Sigourney Weaver! Dory thinks they're old pals. They are not.",
           "dailyDouble": false
         }
       ],
@@ -236,7 +254,7 @@
             "Brave",
             "Pocahontas II: Journey to a New World"
           ],
-          "reveal": "The correct answer is Frozen II! The Enchanted Forest, trapped in mist for thirty four years. [gasps] Those autumn leaves though!",
+          "reveal": "[gasps] Frozen II's Enchanted Forest, trapped in mist for thirty-four years.",
           "media": {
             "type": "image",
             "prompt": "An enchanted autumn birch forest wrapped in glowing silver mist, four towering ancient stone monoliths in a clearing, each carved with a simple elemental symbol for wind, fire, water, and earth, golden leaves swirling in the wind. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -257,7 +275,7 @@
             "Luca",
             "The Little Mermaid II: Return to the Sea"
           ],
-          "reveal": "The correct answer is Finding Dory! [excited] Just keep swimming... and follow the shells! That trail of seashells leads Dory home.",
+          "reveal": "[excited] Finding Dory: just keep swimming and follow the shells home.",
           "media": {
             "type": "image",
             "prompt": "Underwater view of a sunlit California kelp forest, a winding trail of pale seashells across the sandy sea floor leading toward a cozy rock nook, a coastal aquarium building on the cliffs seen far above the surface. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -279,7 +297,7 @@
             "Toy Story 4",
             "WALL-E"
           ],
-          "reveal": "The correct answer is Toy Story 3! [sighs] The incinerator scene. They all hold hands. I'm not crying, you're crying.",
+          "reveal": "[sighs] Toy Story 3's incinerator. They all hold hands. I'm not crying, you're crying.",
           "media": {
             "type": "image",
             "prompt": "The bottom of a vast landfill sorting facility, a conveyor belt of garbage descending into a glowing orange furnace pit, sparks and heat haze, dramatic red light against the dark walls. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -302,7 +320,7 @@
             "Big Hero 6",
             "Bolt"
           ],
-          "reveal": "The correct answer is Incredibles 2! The Parrs' borrowed mansion has waterfalls in the living room. [chuckles] And a remote with WAY too many buttons.",
+          "reveal": "[chuckles] Incredibles 2's borrowed mansion has waterfalls in the living room. And way too many buttons.",
           "media": {
             "type": "image",
             "prompt": "A sleek mid-century modern hillside mansion at night with floor-to-ceiling glass walls, an indoor waterfall cascading through the sunken living room, warm amber lights and a starry sky. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -324,7 +342,7 @@
             "Cars 2",
             "Planes"
           ],
-          "reveal": "The correct answer is Cars 3! That's the Thunder Hollow demolition derby. [laughs] Miss Fritter is the scariest school bus in cinema history.",
+          "reveal": "[laughs] Cars 3's Thunder Hollow derby, home of Miss Fritter, the scariest school bus in cinema.",
           "media": {
             "type": "image",
             "prompt": "A muddy figure-eight dirt racetrack at night in the rural woods, stadium floodlights cutting through haze, battered rusty bleachers, puddles, a crumpled old school bus fender lying in the mud. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -358,7 +376,7 @@
             "Galaxy's Edge",
             "Animation Courtyard"
           ],
-          "reveal": "The correct answer is Toy Story Land! [excited] You're shrunk down to toy size in Andy's backyard. Watch out for the giant popsicle sticks.",
+          "reveal": "[excited] Toy Story Land shrinks you to toy size in Andy's backyard.",
           "dailyDouble": false
         },
         {
@@ -376,7 +394,7 @@
             "Disney's Hollywood Studios",
             "Walt Disney Studios Park"
           ],
-          "reveal": "The correct answer is Disney California Adventure! The Cadillac Range mountains look INCREDIBLE at sunset. [whispers] Ride it at night. Trust me.",
+          "reveal": "[whispers] Radiator Springs Racers at Disney California Adventure. Ride it at sunset. Trust me.",
           "dailyDouble": false
         },
         {
@@ -393,24 +411,24 @@
             "Jungle Cruise",
             "Big Thunder Mountain Railroad"
           ],
-          "reveal": "The correct answer is Pirates of the Caribbean! [mischievously] Yo ho, a ride became a five movie franchise. Captain Jack would call that a very good haul.",
+          "reveal": "[mischievously] Pirates of the Caribbean: a ride became a five-movie franchise. Very good haul.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Dwayne Johnson and Emily Blunt starred in this 2021 film based on a skipper-guided boat ride.",
-          "answer": "Jungle Cruise",
+          "clue": "Based on a Disney attraction, this 2002 film stars a family band of singing animals.",
+          "answer": "The Country Bears",
           "accept": [
-            "jungle cruise",
-            "the jungle cruise"
+            "the country bears",
+            "country bears"
           ],
           "choices": [
-            "Jungle Cruise",
-            "Tomorrowland",
-            "Haunted Mansion",
-            "The Country Bears"
+            "The Country Bears",
+            "The Haunted Mansion",
+            "Mission to Mars",
+            "Tomorrowland"
           ],
-          "reveal": "The correct answer is Jungle Cruise! [laughs] And yes, the movie has as many puns as the real skippers. Which is a LOT.",
+          "reveal": "[laughs] The Country Bears, from the Jamboree. Christopher Walken is in it. Really.",
           "dailyDouble": true
         },
         {
@@ -428,7 +446,7 @@
             "Mission to Mars",
             "The Country Bears"
           ],
-          "reveal": "The correct answer is Tower of Terror! [gasps] It aired on The Wonderful World of Disney, before Eddie Murphy's Haunted Mansion movie was even an idea.",
+          "reveal": "[gasps] Tower of Terror aired on The Wonderful World of Disney, years before the Haunted Mansion movie.",
           "dailyDouble": false
         }
       ],
@@ -458,7 +476,7 @@
             "Space Ranger",
             "Beyond Infinity"
           ],
-          "reveal": "The correct answer is Lightyear! [chuckles] It's a movie inside a movie inside a franchise. Inception, but make it Pixar.",
+          "reveal": "[chuckles] Lightyear: a movie inside a movie inside a franchise.",
           "dailyDouble": false
         },
         {
@@ -475,7 +493,7 @@
             "Up",
             "Jet Set"
           ],
-          "reveal": "The correct answer is Planes! [laughs] It was originally planned as a direct-to-video movie before landing in theaters. Get it? Landing. I'll stop.",
+          "reveal": "[laughs] Planes was meant for home video before landing in theaters. Landing. I'll stop.",
           "dailyDouble": false
         },
         {
@@ -493,7 +511,7 @@
             "Hakuna Matata!",
             "Pride Rock Pals"
           ],
-          "reveal": "The correct answer is Timon and Pumbaa! [sighs] Hakuna matata. No worries, just years of globe-trotting and grubs. What a life.",
+          "reveal": "[sighs] Timon and Pumbaa: years of globe-trotting and grubs. What a life.",
           "dailyDouble": false
         },
         {
@@ -511,7 +529,7 @@
             "Rapunzel's Tower Tales",
             "Tangled Forever"
           ],
-          "reveal": "The correct answer is Tangled: The Series! [excited] Tangled Ever After is the short with the runaway wedding rings. Close, but no frying pan.",
+          "reveal": "[excited] Tangled: The Series. Tangled Ever After is the short with the runaway rings. Close, no frying pan.",
           "dailyDouble": false
         },
         {
@@ -528,7 +546,7 @@
             "Goof Troop",
             "Chip 'n Dale: Rescue Rangers"
           ],
-          "reveal": "The correct answer is DuckTales! Woo-oo! [laughs] Launchpad has crashed nearly every aircraft he has ever touched. Good thing he never flew ME anywhere.",
+          "reveal": "[laughs] DuckTales! Launchpad has crashed nearly every aircraft he's touched. Woo-oo!",
           "dailyDouble": false
         }
       ],

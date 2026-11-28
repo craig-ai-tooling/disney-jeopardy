@@ -29,22 +29,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Aladdin's mischievous pet monkey.",
-          "answer": "Abu",
-          "accept": [
-            "abu"
-          ],
-          "choices": [
-            "Abu",
-            "Rajah",
-            "Iago",
-            "Meeko"
-          ],
-          "reveal": "The correct answer is Abu! [laughs] Touch the treasure, Abu, and the whole cave falls in. Cute AND chaotic.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
           "clue": "The Genie grants how many wishes?",
           "answer": "Three",
           "accept": [
@@ -59,12 +43,38 @@
             "Five",
             "Unlimited"
           ],
-          "reveal": "The correct answer is three! [chuckles] And no wishing for more wishes. The Genie has rules.",
+          "reveal": "[chuckles] Three wishes, and no wishing for more wishes. The Genie has rules.",
           "dailyDouble": false
         },
         {
+          "value": 400,
+          "clue": "Name this character",
+          "answer": "Abu",
+          "accept": [
+            "abu"
+          ],
+          "choices": [
+            "Abu",
+            "Rajah",
+            "Iago",
+            "Meeko"
+          ],
+          "reveal": "[laughs] Abu! Touch the treasure and the whole cave falls in. Cute AND chaotic.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/renaissance-revival--a-whole-new-quiz-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Abu.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
+        },
+        {
           "value": 600,
-          "clue": "Jafar's loud-mouthed parrot sidekick.",
+          "clue": "Name this character",
           "answer": "Iago",
           "accept": [
             "iago"
@@ -75,25 +85,34 @@
             "Scuttle",
             "Rajah"
           ],
-          "reveal": "The correct answer is Iago, voiced by Gilbert Gottfried. [laughs] Squawk! The loudest bird in Agrabah.",
-          "dailyDouble": false
+          "reveal": "[laughs] Iago: squawk! The loudest bird in Agrabah, voiced by Gilbert Gottfried.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/renaissance-revival--a-whole-new-quiz-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Iago.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 800,
-          "clue": "This comedian voiced the Genie in the 1992 film.",
-          "answer": "Robin Williams",
+          "clue": "This Tony-winning Broadway star provided Jasmine's singing voice in 1992's Aladdin.",
+          "answer": "Lea Salonga",
           "accept": [
-            "robin williams",
-            "williams",
-            "robin"
+            "lea salonga",
+            "salonga"
           ],
           "choices": [
-            "Robin Williams",
-            "Will Smith",
-            "Billy Crystal",
-            "Eddie Murphy"
+            "Lea Salonga",
+            "Linda Larkin",
+            "Paige O'Hara",
+            "Jodi Benson"
           ],
-          "reveal": "[excited] The correct answer is Robin Williams! He improvised so much that the animators had hours of material to play with. Phenomenal cosmic powers.",
+          "reveal": "[excited] Lea Salonga sang A Whole New World, then sang for Mulan too. Two princesses, one voice!",
           "dailyDouble": false
         },
         {
@@ -110,7 +129,7 @@
             "Jafar's Revenge",
             "Aladdin and the Cave of Wonders"
           ],
-          "reveal": "The correct answer is The Return of Jafar! [mischievously] It also launched the Aladdin TV series. Jafar just would not stay in the lamp.",
+          "reveal": "[mischievously] The Return of Jafar also launched the Aladdin TV series. Jafar would not stay in the lamp.",
           "dailyDouble": false
         }
       ]
@@ -139,7 +158,7 @@
             "Achilles",
             "Zeus"
           ],
-          "reveal": "The correct answer is Pegasus! [chuckles] Made from clouds by Zeus himself. Best birthday present ever.",
+          "reveal": "[chuckles] Pegasus, made from clouds by Zeus himself. Best birthday present ever.",
           "dailyDouble": false
         },
         {
@@ -155,7 +174,7 @@
             "Khan",
             "Shan Yu"
           ],
-          "reveal": "The correct answer is Mushu! [laughs] Dishonor on you, dishonor on your cow... unless you got this one right.",
+          "reveal": "[laughs] Mushu: dishonor on your cow... unless you got this one right.",
           "dailyDouble": false
         },
         {
@@ -172,7 +191,7 @@
             "Sting",
             "Peter Gabriel"
           ],
-          "reveal": "The correct answer is Phil Collins! [excited] He even re-recorded the songs in German, French, Italian and Spanish. Talk about range.",
+          "reveal": "[excited] Phil Collins re-recorded the songs in German, French, Italian and Spanish. Talk about range.",
           "dailyDouble": false
         },
         {
@@ -190,7 +209,7 @@
             "Best Animated Feature",
             "Best Original Screenplay"
           ],
-          "reveal": "[gasps] The correct answer is Best Picture! The Best Animated Feature category didn't even exist until 2001. A tale as old as... ten years later.",
+          "reveal": "[gasps] Best Picture! The animated feature Oscar didn't exist until 2001.",
           "dailyDouble": true
         },
         {
@@ -206,7 +225,7 @@
             "Gertrude",
             "Louise"
           ],
-          "reveal": "The correct answer is Laverne! [laughs] Victor, Hugo... put those together and you get the author of the original novel. Sneaky, Disney.",
+          "reveal": "[laughs] Victor, Hugo and Laverne. Put the first two together and you get the novel's author. Sneaky!",
           "dailyDouble": false
         }
       ]
@@ -236,7 +255,7 @@
             "Tarzan",
             "Brother Bear"
           ],
-          "reveal": "The correct answer is The Lion King! [excited] It means no worries, for the rest of your days.",
+          "reveal": "[excited] The Lion King: no worries, for the rest of your days.",
           "dailyDouble": false
         },
         {
@@ -252,7 +271,7 @@
             "Mulan",
             "Brave"
           ],
-          "reveal": "The correct answer is Pocahontas! [sighs] Can you paint with all the colors of the wind? I can barely paint a fence.",
+          "reveal": "[sighs] Pocahontas. Can you paint with all the colors of the wind? I can barely paint a fence.",
           "dailyDouble": false
         },
         {
@@ -268,7 +287,7 @@
             "Tarzan",
             "Aladdin"
           ],
-          "reveal": "The correct answer is Hercules! [laughs] Zero to hero, just like that. Honey, you mean HUNK-ules.",
+          "reveal": "[laughs] Hercules, zero to hero. Honey, you mean HUNK-ules.",
           "dailyDouble": false
         },
         {
@@ -286,7 +305,7 @@
             "The Black Cauldron",
             "Hercules"
           ],
-          "reveal": "The correct answer is The Hunchback of Notre Dame! [dramatic] Bells, a cathedral and stone gargoyles. Paris in 1482 was quite a vibe.",
+          "reveal": "[dramatic] The Hunchback of Notre Dame: bells, a cathedral and gargoyles. Paris in 1482 was a vibe.",
           "dailyDouble": false
         },
         {
@@ -303,7 +322,7 @@
             "Melody Time",
             "Make Mine Music"
           ],
-          "reveal": "[excited] The correct answer is Fantasia 2000! A flamingo with a yo-yo, from the Carnival of the Animals segment. Nerd points for you.",
+          "reveal": "[excited] Fantasia 2000's flamingo with a yo-yo, from Carnival of the Animals. Nerd points!",
           "dailyDouble": false
         }
       ]
@@ -332,7 +351,7 @@
             "Tangled",
             "Cinderella"
           ],
-          "reveal": "The correct answer is Beauty and the Beast! [sighs] A rose under glass, dropping one petal at a time. Talk about pressure.",
+          "reveal": "[sighs] Beauty and the Beast's rose, dropping one petal at a time. Talk about pressure.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up composition of a single glowing red rose floating under a glass bell jar on a small table in a shadowy castle west wing, one petal falling, candlelight and moonlight through tall torn curtains. Original illustration, no people, no recognizable characters, no text or logos.",
@@ -354,7 +373,7 @@
             "Moana",
             "Pocahontas"
           ],
-          "reveal": "The correct answer is The Little Mermaid! [laughs] It's a dinglehopper, obviously. Everybody knows that's for combing your hair.",
+          "reveal": "[laughs] The Little Mermaid's dinglehopper. Everybody knows it's for combing your hair.",
           "media": {
             "type": "image",
             "prompt": "A shiny silver dinner fork lying on a wet rock in a sea grotto, a treasure trove of human objects behind it: a candelabra, a pipe, a pocket watch and a glass bottle, shafts of blue underwater light. Original illustration, no people, no recognizable characters, no text or logos.",
@@ -375,7 +394,7 @@
             "Kung Fu Panda",
             "Pocahontas"
           ],
-          "reveal": "The correct answer is Mulan! [whispers] She left her comb behind and took her father's place in the army. Legend.",
+          "reveal": "[whispers] Mulan left her comb behind and took her father's place in the army. Legend.",
           "media": {
             "type": "image",
             "prompt": "A delicate jade hair comb resting on a folded conscription scroll beside a set of ancient armor and a sword, snow falling outside a paper-screen window, cherry blossom branches. Original illustration, no people, no recognizable characters, no text or logos.",
@@ -396,7 +415,7 @@
             "Brother Bear",
             "The Lion King"
           ],
-          "reveal": "The correct answer is Tarzan! [chuckles] A ruined jungle treehouse and a tea set? Jane brought the tea, but the treehouse came first.",
+          "reveal": "[chuckles] Tarzan's treehouse. Jane brought the tea set, but the treehouse came first.",
           "media": {
             "type": "image",
             "prompt": "An old ruined wooden treehouse high in a misty rainforest canopy, wrapped in vines, a delicate china tea set and a leather-bound sketchbook left on a table inside, dappled green light. Original illustration, no people, no recognizable characters, no text or logos.",
@@ -418,7 +437,7 @@
             "Brother Bear",
             "The Fox and the Hound"
           ],
-          "reveal": "[excited] The correct answer is The Rescuers Down Under, from 1990! Disney animation's first theatrical sequel, starring a giant golden eagle named Marahute.",
+          "reveal": "[excited] The Rescuers Down Under, starring a giant golden eagle named Marahute.",
           "media": {
             "type": "image",
             "prompt": "A huge golden eagle feather caught on a sandstone cliff edge high above a red-rock Australian outback canyon at sunset, a waterfall glinting in the distance. Original illustration, no people, no recognizable characters, no text or logos.",
@@ -452,7 +471,7 @@
             "Sinbad",
             "Ali Baba"
           ],
-          "reveal": "The correct answer is Aladdin! [laughs] Watch out for the spitting camels. They have terrible aim... or great aim.",
+          "reveal": "[laughs] The Magic Carpets of Aladdin: watch out for the spitting camels.",
           "dailyDouble": false
         },
         {
@@ -470,7 +489,7 @@
             "Hollywood Studios",
             "Epcot"
           ],
-          "reveal": "The correct answer is Animal Kingdom! [excited] Acrobats, giant puppets and a whole lot of Circle of Life.",
+          "reveal": "[excited] Festival of the Lion King at Animal Kingdom: acrobats, giant puppets and a lot of Circle of Life.",
           "dailyDouble": false
         },
         {
@@ -488,7 +507,7 @@
             "Gaston's Tavern",
             "Enchanted Rose Lounge"
           ],
-          "reveal": "The correct answer is Be Our Guest Restaurant! [whispers] Ask nicely and you might peek into the West Wing. Do NOT touch the rose.",
+          "reveal": "[whispers] At Be Our Guest, you might peek into the West Wing. Do NOT touch the rose.",
           "dailyDouble": false
         },
         {
@@ -505,7 +524,7 @@
             "Fantasyland Theatre",
             "Sunset Showcase Theater"
           ],
-          "reveal": "The correct answer is Theater of the Stars! [sighs] Be our guest, take a seat, and try not to cry at the ballroom dance.",
+          "reveal": "[sighs] Theater of the Stars: take a seat and try not to cry at the ballroom dance.",
           "dailyDouble": false
         },
         {
@@ -521,7 +540,7 @@
             "Scuttle",
             "Flit"
           ],
-          "reveal": "[laughs] The correct answer is Zazu! Iago and Zazu bossing around the Tiki birds. The original birds took the place back, and frankly, good for them.",
+          "reveal": "[laughs] Iago and Zazu bossed the Tiki birds around. The originals took the place back. Good for them.",
           "dailyDouble": false
         }
       ]

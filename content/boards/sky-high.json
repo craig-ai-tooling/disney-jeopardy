@@ -38,7 +38,7 @@
             "A cave",
             "A lighthouse"
           ],
-          "reveal": "The correct answer is a tower! [chuckles] No stairs, no doors, just a whole lot of hair.",
+          "reveal": "[chuckles] No stairs, no doors, just one very tall tower and a whole lot of hair.",
           "dailyDouble": false
         },
         {
@@ -55,7 +55,7 @@
             "Samson",
             "Bullseye"
           ],
-          "reveal": "The correct answer is Maximus! [laughs] Best horse in the kingdom. Don't tell Bullseye.",
+          "reveal": "[laughs] Maximus: best horse in the kingdom, worst nose for forgiveness. Don't tell Bullseye.",
           "dailyDouble": false
         },
         {
@@ -71,7 +71,7 @@
             "I See the Light",
             "I've Got a Dream"
           ],
-          "reveal": "The correct answer is Mother Knows Best! [sarcastic] Spoiler: Mother did NOT know best.",
+          "reveal": "[sarcastic] Mother Knows Best? Spoiler: Mother did NOT know best.",
           "dailyDouble": false
         },
         {
@@ -87,7 +87,7 @@
             "Healing Incantation",
             "I've Got a Dream"
           ],
-          "reveal": "The correct answer is When Will My Life Begin! [excited] Chores never sounded so peppy. My kitchen is jealous.",
+          "reveal": "[excited] When Will My Life Begin makes chores sound peppy. My kitchen is jealous.",
           "dailyDouble": false
         },
         {
@@ -106,7 +106,7 @@
             "51st",
             "45th"
           ],
-          "reveal": "The correct answer is the 50th! [dramatic pause] Fifty films... and still letting down their hair. Big nerd points.",
+          "reveal": "[dramatic pause] Fiftieth film in the canon and still letting down its hair. Big nerd points!",
           "dailyDouble": false
         }
       ],
@@ -137,7 +137,7 @@
             "Skull Rock",
             "Pleasure Island"
           ],
-          "reveal": "The correct answer is Neverland! [chuckles] Where you never grow up. My kind of place.",
+          "reveal": "[chuckles] Neverland, where you never grow up. My kind of place.",
           "dailyDouble": false
         },
         {
@@ -155,27 +155,11 @@
             "A carpet bag",
             "A broom"
           ],
-          "reveal": "The correct answer is an umbrella! [chuckles] Practically perfect in every way, including air travel.",
+          "reveal": "[chuckles] An umbrella as an airline. Practically perfect in every way.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Carl and Ellie dreamed of moving to this South American waterfall.",
-          "answer": "Paradise Falls",
-          "accept": [
-            "paradise falls"
-          ],
-          "choices": [
-            "Paradise Falls",
-            "Angel Falls",
-            "Iguazu Falls",
-            "Victoria Falls"
-          ],
-          "reveal": "The correct answer is Paradise Falls! [sighs] And yes, Angel Falls was a real-life inspiration. Close, but no cross your heart.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Dumbo's mouse friend Timothy gives him this 'magic' object so he'll believe he can fly.",
           "answer": "A magic feather",
           "accept": [
@@ -190,7 +174,24 @@
             "A lucky horseshoe",
             "A tiny umbrella"
           ],
-          "reveal": "The correct answer is a magic feather! [whispers] Spoiler: the magic was in Dumbo all along. Aww.",
+          "reveal": "[whispers] Spoiler: the magic was never in the feather. It was in Dumbo all along.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Charles Muntz, the explorer who flies the Spirit of Adventure in Up, is voiced by this Sound of Music star.",
+          "answer": "Christopher Plummer",
+          "accept": [
+            "christopher plummer",
+            "plummer"
+          ],
+          "choices": [
+            "Christopher Plummer",
+            "Ed Asner",
+            "Max von Sydow",
+            "Bob Peterson"
+          ],
+          "reveal": "[chuckles] Christopher Plummer: Captain von Trapp turned dog-obsessed blimp villain. Squirrel!",
           "dailyDouble": false
         },
         {
@@ -207,7 +208,7 @@
             "The Sky Voyager",
             "The Spirit of St. Louis"
           ],
-          "reveal": "The correct answer is the Spirit of Adventure! [dramatic pause] Adventure is out there... and so is Muntz. Yikes.",
+          "reveal": "[dramatic pause] The Spirit of Adventure: one zeppelin, a lot of dogs, and one very grumpy explorer.",
           "dailyDouble": false
         }
       ],
@@ -221,11 +222,11 @@
       "title": "Look Up!",
       "kind": "parks",
       "format": "picture",
-      "intro": "[excited] Real photos of the tallest sights in the parks! Crane your neck and buzz in.",
+      "intro": "[excited] Real photos of the tallest sights in the parks! No hints, just the picture. Crane your neck and buzz in.",
       "clues": [
         {
           "value": 200,
-          "clue": "This tower stands in Magic Kingdom's Fantasyland. Which film's heroine does it honor?",
+          "clue": "This Fantasyland tower honors which film?",
           "answer": "Tangled",
           "accept": [
             "tangled",
@@ -237,7 +238,7 @@
             "Brave",
             "Sleeping Beauty"
           ],
-          "reveal": "The correct answer is Tangled! [laughs] Rapunzel's tower, right next to some VERY convenient restrooms.",
+          "reveal": "[laughs] Tangled! Rapunzel's tower, right next to some VERY convenient restrooms.",
           "media": {
             "type": "image",
             "source": {
@@ -247,11 +248,12 @@
             },
             "file": "media/sky-high--look-up-200.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Name the drop ride inside this spooky hotel at Disney's Hollywood Studios.",
+          "clue": "Name this Hollywood Studios attraction",
           "answer": "The Twilight Zone Tower of Terror",
           "accept": [
             "tower of terror",
@@ -263,9 +265,9 @@
             "The Twilight Zone Tower of Terror",
             "Rock 'n' Roller Coaster",
             "Guardians of the Galaxy: Mission BREAKOUT!",
-            "Haunted Mansion"
+            "Twilight Zone Hotel Plunge"
           ],
-          "reveal": "The correct answer is The Twilight Zone Tower of Terror! [gasps] Going DOWN! And up. And down again.",
+          "reveal": "[gasps] Thirteen stories of Tower of Terror. Going DOWN! And up. And down again.",
           "media": {
             "type": "image",
             "source": {
@@ -275,11 +277,12 @@
             },
             "file": "media/sky-high--look-up-400.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Name this Animal Kingdom coaster that races up a snowy Himalayan peak.",
+          "clue": "Name this coaster",
           "answer": "Expedition Everest",
           "accept": [
             "expedition everest",
@@ -289,9 +292,9 @@
             "Expedition Everest",
             "Big Thunder Mountain Railroad",
             "Matterhorn Bobsleds",
-            "Slinky Dog Dash"
+            "Grizzly River Run"
           ],
-          "reveal": "The correct answer is Expedition Everest! [whispers] Watch out for the locals. They're big. And furry.",
+          "reveal": "[whispers] Expedition Everest. Watch out for the locals. They're big. And furry.",
           "media": {
             "type": "image",
             "source": {
@@ -301,59 +304,63 @@
             },
             "file": "media/sky-high--look-up-600.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Disneyland's Matterhorn is a 1/100 scale model of a real peak on the border of Switzerland and this country.",
-          "answer": "Italy",
+          "clue": "Name this Disneyland attraction from its peak",
+          "answer": "Matterhorn Bobsleds",
           "accept": [
-            "italy"
+            "matterhorn bobsleds",
+            "matterhorn",
+            "the matterhorn",
+            "matterhorn bobsled"
           ],
           "choices": [
-            "Italy",
-            "France",
-            "Austria",
-            "Germany"
+            "Matterhorn Bobsleds",
+            "Expedition Everest",
+            "Big Thunder Mountain Railroad",
+            "Grizzly Peak"
           ],
-          "reveal": "The correct answer is Italy! [chuckles] Half Swiss, half Italian. Fondue AND pasta. Perfect mountain.",
+          "reveal": "[chuckles] The Matterhorn, a 1/100 scale Swiss peak with a basketball hoop hidden inside. True story!",
           "media": {
             "type": "image",
+            "file": "media/sky-high--look-up-800.jpg",
             "source": {
               "url": "https://commons.wikimedia.org/wiki/File:Matterhorn_Mountain.JPG",
               "license": "Public domain",
               "author": "SolarSurfer"
-            },
-            "file": "media/sky-high--look-up-800.jpg"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "According to Disney, EPCOT's 180-foot sphere is covered with exactly this many triangular panels.",
-          "answer": "11,324",
+          "clue": "Which attraction is this close-up of?",
+          "answer": "Spaceship Earth",
           "accept": [
-            "11324",
-            "11,324",
-            "eleven thousand three hundred twenty four"
+            "spaceship earth"
           ],
           "choices": [
-            "11,324",
-            "5,000",
-            "8,200",
-            "20,000"
+            "Spaceship Earth",
+            "Mission: SPACE",
+            "Space Mountain",
+            "Journey into Imagination"
           ],
-          "reveal": "The correct answer is 11,324! [laughs] Imagineers counted every single one. I tried once. I got to twelve.",
+          "reveal": "[laughs] Spaceship Earth wears 11,324 triangle panels. I tried counting once. I got to twelve.",
           "media": {
             "type": "image",
+            "file": "media/sky-high--look-up-1000.jpg",
             "source": {
               "url": "https://commons.wikimedia.org/wiki/File:Spaceship_Earth_2.jpg",
               "license": "CC BY-SA 4.0",
               "author": "Katie Rommel-Esham (contact via bdesham)"
-            },
-            "file": "media/sky-high--look-up-1000.jpg"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ],
       "art": {
@@ -382,7 +389,7 @@
             "A lake",
             "A river"
           ],
-          "reveal": "The correct answer is a moat! [chuckles] Keeps out dragons. And people who skip the line.",
+          "reveal": "[chuckles] A moat keeps out dragons. And people who skip the line.",
           "dailyDouble": false
         },
         {
@@ -401,7 +408,7 @@
             "Snow White",
             "Belle"
           ],
-          "reveal": "The correct answer is Sleeping Beauty! [excited] Le Chateau de la Belle au Bois Dormant. Say THAT five times fast.",
+          "reveal": "[excited] Le Chateau de la Belle au Bois Dormant: Sleeping Beauty's castle. Say THAT five times fast.",
           "dailyDouble": false
         },
         {
@@ -418,7 +425,7 @@
             "Ub Iwerks",
             "Michael Eisner"
           ],
-          "reveal": "The correct answer is Walt Disney! [whispers] Now lucky guests sometimes win a night inside. Pack your glass slippers.",
+          "reveal": "[whispers] Walt Disney never moved in, but lucky guests sometimes win a night in that suite. Pack your glass slippers.",
           "dailyDouble": false
         },
         {
@@ -434,7 +441,7 @@
             "Blue screen",
             "Matte painting"
           ],
-          "reveal": "The correct answer is forced perspective! [laughs] The castle's like me in photos. Just angles.",
+          "reveal": "[laughs] Forced perspective: the castle is like me in photos. Just angles.",
           "dailyDouble": false
         },
         {
@@ -450,7 +457,7 @@
             "Rapunzel",
             "Ariel"
           ],
-          "reveal": "The correct answer is Snow White! [gasps] Sleeping Beauty got the castle to promote her 1959 film. Sneaky marketing!",
+          "reveal": "[gasps] Snow White lost her castle so Sleeping Beauty could promote her 1959 film. Sneaky marketing!",
           "dailyDouble": true
         }
       ],
@@ -481,24 +488,25 @@
             "Trunk",
             "Feet"
           ],
-          "reveal": "The correct answer is his ears! [excited] Best ears in the business. Flap flap flap!",
+          "reveal": "[excited] Best ears in the business. Flap flap flap!",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "In Frozen, Elsa builds her ice palace on this mountain.",
-          "answer": "The North Mountain",
+          "clue": "Peter Pan's directions to Neverland: second star to the right and straight on till this.",
+          "answer": "Morning",
           "accept": [
-            "north mountain",
-            "the north mountain"
+            "morning",
+            "till morning",
+            "the morning"
           ],
           "choices": [
-            "The North Mountain",
-            "Mount Arendelle",
-            "Glacier Peak",
-            "Troll Mountain"
+            "Morning",
+            "Midnight",
+            "Sunrise",
+            "Dawn"
           ],
-          "reveal": "The correct answer is the North Mountain! [chuckles] Let it go... and let it go UP. Very high up.",
+          "reveal": "[whispers] Second star to the right, straight on till morning. GPS could never.",
           "dailyDouble": false
         },
         {
@@ -516,41 +524,41 @@
             "Sneezing",
             "Dancing"
           ],
-          "reveal": "The correct answer is laughing! [laughs] I love to laugh... and now I'm floating. Uh oh.",
+          "reveal": "[laughs] Uncle Albert loves laughing so much he floats. Uh oh.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Peter Pan's directions to Neverland: second star to the right and straight on till this.",
-          "answer": "Morning",
+          "clue": "In Frozen, Elsa builds her ice palace on this mountain.",
+          "answer": "The North Mountain",
           "accept": [
-            "morning",
-            "till morning",
-            "the morning"
+            "north mountain",
+            "the north mountain"
           ],
           "choices": [
-            "Morning",
-            "Midnight",
-            "Sunrise",
-            "Dawn"
+            "The North Mountain",
+            "Mount Arendelle",
+            "Glacier Peak",
+            "Troll Mountain"
           ],
-          "reveal": "The correct answer is morning! [whispers] Second star to the right... GPS could never.",
+          "reveal": "[chuckles] Let it go... all the way up the North Mountain. Very high up.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Quasimodo's three gargoyle friends are Victor, Hugo, and this one.",
-          "answer": "Laverne",
+          "clue": "This veteran actress, who died during production, voiced Laverne the gargoyle in The Hunchback of Notre Dame.",
+          "answer": "Mary Wickes",
           "accept": [
-            "laverne"
+            "mary wickes",
+            "wickes"
           ],
           "choices": [
-            "Laverne",
-            "Esmeralda",
-            "Djali",
-            "Clopin"
+            "Mary Wickes",
+            "Betty White",
+            "Estelle Getty",
+            "Eva Gabor"
           ],
-          "reveal": "The correct answer is Laverne! [laughs] Victor Hugo wrote the book, so the third one HAD to be different.",
+          "reveal": "[sighs] Mary Wickes, the original Sister Mary Lazarus from Sister Act. Laverne was her final role.",
           "dailyDouble": false
         }
       ],
