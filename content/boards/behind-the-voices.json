@@ -94,20 +94,18 @@
         },
         {
           "value": 1000,
-          "clue": "Brad Kane, not Scott Weinger, provided the SINGING voice of this Aladdin character.",
-          "answer": "Aladdin",
+          "clue": "Scott Weinger spoke for the title street rat, but this singer gave him his voice in One Jump Ahead.",
+          "answer": "Brad Kane",
           "accept": [
-            "aladdin",
-            "prince ali",
-            "al"
+            "brad kane"
           ],
           "choices": [
-            "Aladdin",
-            "The Genie",
-            "The Sultan",
-            "Jafar"
+            "Brad Kane",
+            "Jason Weaver",
+            "Donny Osmond",
+            "Joseph Williams"
           ],
-          "reveal": "[impressed] Aladdin! Scott Weinger talked, Brad Kane sang. One street rat, two voices.",
+          "reveal": "[impressed] Brad Kane! One jump ahead of everybody, vocally speaking.",
           "dailyDouble": false
         }
       ]
@@ -194,19 +192,23 @@
         },
         {
           "value": 1000,
-          "clue": "Jim Cummings voices this toothless, lovesick Cajun firefly in The Princess and the Frog.",
-          "answer": "Ray",
+          "clue": "Keith David voices this smooth-talking voodoo villain with friends on the other side in The Princess and the Frog.",
+          "answer": "Dr. Facilier",
           "accept": [
-            "ray",
-            "raymond"
+            "dr. facilier",
+            "dr facilier",
+            "doctor facilier",
+            "facilier",
+            "the shadow man",
+            "shadow man"
           ],
           "choices": [
-            "Ray",
-            "Louis",
+            "Dr. Facilier",
+            "Mama Odie",
             "Lawrence",
-            "Reggie"
+            "Prince Naveen"
           ],
-          "reveal": "[Cajun accent] Ray! Jim Cummings, lighting up the bayou for Evangeline.",
+          "reveal": "[mischievously] Dr. Facilier! Keith David's voice is so deep, my tarot cards shook.",
           "dailyDouble": false
         }
       ]
