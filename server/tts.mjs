@@ -47,6 +47,12 @@ export class Voice {
     return fs.existsSync(this.file(id)) ? `/voice/${id}.mp3` : null;
   }
 
+  // Clips are 96 kbps CBR MP3 (12 bytes per ms), so the file size gives the spoken length.
+  durationMs(url) {
+    const id = /^\/voice\/([0-9a-f]+)\.mp3$/.exec(url || '')?.[1];
+    try { return id ? Math.round(fs.statSync(this.file(id)).size / 12) : 0; } catch { return 0; }
+  }
+
   prefetch(lines) { for (const [text, who] of lines) this.get(text, who).catch(() => {}); }
 
   #schedule(fn) {
