@@ -39,7 +39,7 @@
             "Thistles",
             "Carrots"
           ],
-          "reveal": "The correct answer is honey! [laughs] Or as Pooh spells it... H-U-N-N-Y.",
+          "reveal": "[laughs] Or as Pooh spells it, H-U-N-N-Y.",
           "dailyDouble": false
         },
         {
@@ -55,7 +55,7 @@
             "Rabbit",
             "Kanga"
           ],
-          "reveal": "The correct answer is Tigger! [excited] Hoo hoo hoo HOO!",
+          "reveal": "[excited] Hoo hoo hoo HOO! The wonderful thing about Tiggers is there's only one.",
           "dailyDouble": false
         },
         {
@@ -71,7 +71,7 @@
             "Owl",
             "Rabbit"
           ],
-          "reveal": "The correct answer is Eeyore! [sighs] Thanks for noticing me.",
+          "reveal": "[sighs] Thanks for noticing me. Eeyore, everybody.",
           "dailyDouble": false
         },
         {
@@ -88,7 +88,7 @@
             "Snorkles",
             "Hoozits"
           ],
-          "reveal": "The correct answer is Woozles! [whispers] They're black, they're brown... they're up, they're down.",
+          "reveal": "[whispers] They're black, they're brown, they're up, they're down.",
           "dailyDouble": false
         },
         {
@@ -107,7 +107,7 @@
             "Mr. Bear",
             "Mr. Hunny"
           ],
-          "reveal": "[dramatic pause] The correct answer is Mr. Sanders! Pooh lives under the name, which means it's over his door.",
+          "reveal": "[dramatic pause] Pooh lives under the name Mr. Sanders, which means it's over his door. Classic Pooh logic.",
           "dailyDouble": false
         }
       ]
@@ -137,7 +137,7 @@
             "Merida",
             "Moana"
           ],
-          "reveal": "The correct answer is Elsa! [laughs] Do you wanna build a snowman? Obviously yes.",
+          "reveal": "[laughs] Do you wanna build a snowman? Obviously yes.",
           "dailyDouble": false
         },
         {
@@ -153,7 +153,7 @@
             "Pedro",
             "Boris"
           ],
-          "reveal": "The correct answer is Trusty! He's lost his sense of smell, but never his loyalty.",
+          "reveal": "[chuckles] Trusty lost his sense of smell, but never his loyalty.",
           "dailyDouble": false
         },
         {
@@ -170,7 +170,7 @@
             "Ercole",
             "Massimo"
           ],
-          "reveal": "The correct answer is Alberto! [excited] Silenzio, Bruno!",
+          "reveal": "[excited] Silenzio, Bruno! Alberto taught Luca everything, mostly wrong.",
           "dailyDouble": false
         },
         {
@@ -186,7 +186,7 @@
             "Chicha",
             "Bucky"
           ],
-          "reveal": "The correct answer is Pacha! [chuckles] Kuzco had to become a llama to finally make a friend.",
+          "reveal": "[chuckles] Kuzco had to become a llama to finally make a friend like Pacha.",
           "dailyDouble": false
         },
         {
@@ -202,7 +202,7 @@
             "Tuke",
             "Denahi"
           ],
-          "reveal": "The correct answer is Koda! [sighs] Get the tissues ready for that one.",
+          "reveal": "[sighs] Koda and Kenai at the salmon run. Get the tissues ready for that one.",
           "dailyDouble": false
         }
       ]
@@ -220,7 +220,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Two of a kind! These buddy-duo objects belong to which film?",
+          "clue": "Name the film this duo comes from.",
           "answer": "The Lion King",
           "accept": [
             "lion king",
@@ -232,7 +232,7 @@
             "Tarzan",
             "Zootopia"
           ],
-          "reveal": "The correct answer is The Lion King! [laughs] A hammock and a plate of bugs. Hakuna matata!",
+          "reveal": "[laughs] Timon and Pumbaa: a meerkat, a warthog and no worries. Hakuna matata!",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -242,7 +242,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Walt Disney Pictures / Disney Television"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -257,7 +258,7 @@
             "Hercules",
             "Mulan"
           ],
-          "reveal": "The correct answer is Aladdin! You ain't never had a friend like Genie.",
+          "reveal": "[excited] You ain't never had a friend like Genie.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -279,7 +280,7 @@
             "Inside Out",
             "Bolt"
           ],
-          "reveal": "The correct answer is Wreck-It Ralph! [chuckles] A wrecker and a racer. Best friends forever.",
+          "reveal": "[chuckles] A wrecker and a racer. Best friends forever.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -289,7 +290,7 @@
         },
         {
           "value": 800,
-          "clue": "Two of a kind! These buddy-duo objects belong to which film?",
+          "clue": "Name the film this duo comes from.",
           "answer": "Beauty and the Beast",
           "accept": [
             "beauty and the beast"
@@ -300,7 +301,7 @@
             "Sleeping Beauty",
             "Enchanted"
           ],
-          "reveal": "The correct answer is Beauty and the Beast! Mrs. Potts and Chip, mother and son... and best friends.",
+          "reveal": "[chuckles] Mrs. Potts and Chip, mother and son, and best friends. Tale as old as time.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -310,11 +311,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Walt Disney Pictures / Disney Television"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "Two of a kind! These buddy-duo objects belong to which film?",
+          "clue": "Name the film this duo comes from.",
           "answer": "Robin Hood",
           "accept": [
             "robin hood"
@@ -325,7 +327,7 @@
             "Brave",
             "The Black Cauldron"
           ],
-          "reveal": "[excited] The correct answer is Robin Hood! Robin and Little John, the original buddy duo of Sherwood Forest.",
+          "reveal": "[excited] Robin and Little John, the original buddy duo of Sherwood Forest. Oo-de-lally!",
           "dailyDouble": true,
           "media": {
             "type": "image",
@@ -335,7 +337,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Walt Disney Pictures / Disney Television"
             }
-          }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -365,7 +368,7 @@
             "Under the Sea: Journey of the Little Mermaid",
             "Mickey's PhilharMagic"
           ],
-          "reveal": "The correct answer is The Many Adventures of Winnie the Pooh! [whispers] Watch out for the Heffalumps.",
+          "reveal": "[whispers] Watch out for the Heffalumps.",
           "dailyDouble": false
         },
         {
@@ -383,7 +386,7 @@
             "Radiator Springs Racers",
             "Mater's Tractor Tippin'"
           ],
-          "reveal": "The correct answer is Mater's Junkyard Jamboree! [laughs] Dad-gum, that's a fun ride.",
+          "reveal": "[laughs] Dad-gum, that's a fun ride.",
           "dailyDouble": false
         },
         {
@@ -400,7 +403,7 @@
             "Liberty Tree Tavern",
             "The Plaza Restaurant"
           ],
-          "reveal": "The correct answer is The Crystal Palace! Breakfast with the Hundred Acre Wood crew. Bring your appetite!",
+          "reveal": "[chuckles] Breakfast with the Hundred Acre Wood crew. Bring your appetite!",
           "dailyDouble": false
         },
         {
@@ -418,7 +421,7 @@
             "Mickey Shorts Theater",
             "Mickey's Magical Music Hall"
           ],
-          "reveal": "The correct answer is Mickey's PhilharMagic! [sarcastic] Donald, buddy... you were told not to touch the hat.",
+          "reveal": "[sarcastic] Donald, buddy, you were told not to touch the hat.",
           "dailyDouble": false
         },
         {
@@ -437,7 +440,7 @@
             "Pixar Wonder Wheel",
             "Incredi-Wheel"
           ],
-          "reveal": "The correct answer is Pixar Pal-A-Round! [excited] Swinging gondolas with your best pal. Hold on tight!",
+          "reveal": "[excited] Swinging gondolas with your best pal. Hold on tight!",
           "dailyDouble": false
         }
       ]
@@ -467,7 +470,7 @@
             "Buzz Lightyear",
             "Stinky Pete"
           ],
-          "reveal": "The correct answer is Woody! [laughs] Reach for the sky, partner.",
+          "reveal": "[laughs] Reach for the sky, partner.",
           "quote": "There's a snake in my boot!",
           "dailyDouble": false
         },
@@ -484,7 +487,7 @@
             "Nemo",
             "Hank"
           ],
-          "reveal": "The correct answer is Dory! And yes... she called that jellyfish Squishy.",
+          "reveal": "[chuckles] And yes, she really called that jellyfish Squishy.",
           "quote": "I shall call him Squishy, and he shall be mine.",
           "dailyDouble": false
         },
@@ -502,7 +505,7 @@
             "Flash",
             "Finnick"
           ],
-          "reveal": "The correct answer is Nick Wilde! [mischievously] The fox with the hustle and the heart.",
+          "reveal": "[mischievously] The fox with the hustle and the heart.",
           "quote": "It's called a hustle, sweetheart.",
           "dailyDouble": false
         },
@@ -519,7 +522,7 @@
             "Dug",
             "Kevin"
           ],
-          "reveal": "The correct answer is Russell, Wilderness Explorer extraordinaire! Caw caw, ROAR!",
+          "reveal": "[laughs] Wilderness Explorer extraordinaire! Caw caw, ROAR!",
           "quote": "The wilderness must be explored!",
           "dailyDouble": false
         },
@@ -537,7 +540,7 @@
             "Jumba",
             "Pleakley"
           ],
-          "reveal": "[sighs] The correct answer is Stitch. Ohana means family, and family means nobody gets left behind.",
+          "reveal": "[sighs] Ohana means family, and family means nobody gets left behind.",
           "quote": "This is my family. It's little, and broken, but still good.",
           "dailyDouble": false
         }
