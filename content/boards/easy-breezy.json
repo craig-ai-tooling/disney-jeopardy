@@ -39,7 +39,7 @@
             "Moana",
             "Rapunzel"
           ],
-          "reveal": "The correct answer is Elsa! [laughs] Queen of Arendelle, master of ice, and the reason every parent knows all the words to Let It Go.",
+          "reveal": "[laughs] Elsa: Queen of Arendelle, master of ice, and the reason every parent knows all the words to Let It Go.",
           "dailyDouble": false
         },
         {
@@ -55,7 +55,7 @@
             "Sven",
             "Kristoff"
           ],
-          "reveal": "The correct answer is Olaf! A snowman who loves summer. [chuckles] What could possibly go wrong?",
+          "reveal": "[chuckles] Olaf is a snowman who loves summer. What could possibly go wrong?",
           "dailyDouble": false
         },
         {
@@ -71,7 +71,7 @@
             "Blitzen",
             "Comet"
           ],
-          "reveal": "The correct answer is Sven! [laughs] Kristoff even does Sven's voice for him. Reindeers are better than people, after all.",
+          "reveal": "[laughs] Kristoff even does Sven's voice for him. Reindeers are better than people, after all.",
           "dailyDouble": true
         },
         {
@@ -89,7 +89,7 @@
             "Atlantica",
             "Agrabah"
           ],
-          "reveal": "The correct answer is Arendelle! The kingdom is inspired by Norway, from the fjords to the wooden stave churches.",
+          "reveal": "[excited] Arendelle is inspired by Norway, from the fjords to the wooden stave churches.",
           "dailyDouble": false
         },
         {
@@ -106,7 +106,7 @@
             "Today",
             "Again"
           ],
-          "reveal": "The correct answer is anyway! [excited] And then she slams the door on her ice palace. Iconic.",
+          "reveal": "[excited] Anyway! And then she slams the door on her ice palace. Iconic.",
           "dailyDouble": false
         }
       ]
@@ -135,7 +135,7 @@
             "Green",
             "Yellow"
           ],
-          "reveal": "The correct answer is red! [excited] Red shorts, yellow shoes and white gloves. The most famous outfit in the world.",
+          "reveal": "[excited] Red shorts, yellow shoes and white gloves. The most famous outfit in the world.",
           "dailyDouble": false
         },
         {
@@ -151,7 +151,7 @@
             "Green",
             "Orange"
           ],
-          "reveal": "The correct answer is blue! Experiment 626 is fluffy, blue and very, very naughty. [laughs]",
+          "reveal": "[laughs] Experiment 626 is fluffy, blue and very, very naughty.",
           "dailyDouble": false
         },
         {
@@ -167,7 +167,7 @@
             "Brown",
             "Red"
           ],
-          "reveal": "The correct answer is green! [chuckles] A big green dinosaur who is scared of almost everything.",
+          "reveal": "[chuckles] Rex is a big green dinosaur who is scared of almost everything.",
           "dailyDouble": false
         },
         {
@@ -186,7 +186,7 @@
             "Pink",
             "Red"
           ],
-          "reveal": "The correct answer is yellow! Some call it gold. Either way, it's one of the most famous dresses in Disney history.",
+          "reveal": "[excited] Yellow, or gold if you're fancy. One of the most famous dresses in Disney history.",
           "dailyDouble": false
         },
         {
@@ -202,7 +202,7 @@
             "Blue",
             "Purple"
           ],
-          "reveal": "The correct answer is green! [whispers] Made out of leaves, and sprinkled with a little pixie dust.",
+          "reveal": "[whispers] Tink's little green dress is made out of leaves, with a sprinkle of pixie dust.",
           "dailyDouble": false
         }
       ]
@@ -212,7 +212,7 @@
       "title": "Who Lives Here?",
       "kind": "media",
       "format": "picture",
-      "intro": "Knock knock! In this picture category, look at the house and tell me which movie it comes from.",
+      "intro": "Knock knock! In this picture category, all you get is a house. Tell me which movie it comes from.",
       "art": {
         "prompt": "Original painterly digital illustration, 16:9, cinematic lighting, rich saturated colour, no people, no characters, no logos, no text or lettering. A storybook street of whimsical cottages, a treehouse, a tall stone tower and a balloon-lifted house floating overhead, warm golden light.",
         "file": "media/easy-breezy--who-lives-here.jpg"
@@ -220,7 +220,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Look at this house lifted by balloons! Which movie is it from?",
+          "clue": "Who lives here? Name the movie.",
           "answer": "Up",
           "accept": [
             "up"
@@ -231,7 +231,7 @@
             "Cars",
             "Inside Out"
           ],
-          "reveal": "The correct answer is Up! [excited] Thousands and thousands of balloons. Adventure is out there!",
+          "reveal": "[excited] Thousands and thousands of balloons in Up. Adventure is out there!",
           "media": {
             "type": "image",
             "file": "media/easy-breezy--who-lives-here-200.jpg",
@@ -241,11 +241,12 @@
               "author": "Disney/Pixar"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This tall tower is hidden deep in the forest. Which movie is it from?",
+          "clue": "Who lives here? Name the movie.",
           "answer": "Tangled",
           "accept": [
             "tangled"
@@ -256,7 +257,7 @@
             "Brave",
             "Sleeping Beauty"
           ],
-          "reveal": "The correct answer is Tangled! [laughs] Eighteen years in one tower. Rapunzel deserved that adventure.",
+          "reveal": "[laughs] Eighteen years in one tower. Rapunzel deserved her Tangled adventure.",
           "media": {
             "type": "image",
             "file": "media/easy-breezy--who-lives-here-400.jpg",
@@ -266,34 +267,12 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Seven tiny beds are lined up in this cottage. Which movie is it from?",
-          "answer": "Snow White and the Seven Dwarfs",
-          "accept": [
-            "snow white and the seven dwarfs",
-            "snow white",
-            "snow white and the 7 dwarfs"
-          ],
-          "choices": [
-            "Snow White and the Seven Dwarfs",
-            "Sleeping Beauty",
-            "Cinderella",
-            "Pinocchio"
-          ],
-          "reveal": "The correct answer is Snow White and the Seven Dwarfs! [chuckles] Seven little beds, and a whole lot of dusting to do.",
-          "media": {
-            "type": "image",
-            "prompt": "Original painterly digital illustration, no people, no characters, no logos, no text or lettering. Inside a cosy woodland cottage, seven tiny wooden beds in a row with carved headboards, a stone fireplace, pickaxes by the door and a basket of red apples.",
-            "file": "media/easy-breezy--who-lives-here-600.jpg"
-          },
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Somebody who loves honey lives in this tree. Which movie is it from?",
+          "clue": "Who lives here? Name the movie.",
           "answer": "Winnie the Pooh",
           "accept": [
             "winnie the pooh",
@@ -307,17 +286,22 @@
             "Robin Hood",
             "The Fox and the Hound"
           ],
-          "reveal": "The correct answer is Winnie the Pooh! [laughs] A silly old bear in the Hundred Acre Wood, with a cupboard full of hunny pots.",
+          "reveal": "[laughs] A silly old bear lives here, with a cupboard full of hunny pots. Oh, bother!",
           "media": {
             "type": "image",
-            "prompt": "Original painterly digital illustration, no people, no characters, no logos, no text or lettering. A big friendly hollow oak tree in a sunny forest with a round wooden door, a little window, a bell rope and clay honey pots stacked by the entrance, bees buzzing.",
-            "file": "media/easy-breezy--who-lives-here-800.jpg"
+            "source": {
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television",
+              "url": "https://disney.fandom.com/wiki/File:Pooh's_House_13.png"
+            },
+            "file": "media/easy-breezy--who-lives-here-600.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
-          "value": 1000,
-          "clue": "This magical house has candles and flowers in every window. Which movie is it from?",
+          "value": 800,
+          "clue": "Who lives here? Name the movie.",
           "answer": "Encanto",
           "accept": [
             "encanto"
@@ -328,17 +312,46 @@
             "Moana",
             "Luca"
           ],
-          "reveal": "The correct answer is Encanto! [excited] La Casita can move its tiles and shutters all by itself. A house with personality!",
+          "reveal": "[excited] La Casita in Encanto can move its tiles and shutters all by itself. A house with personality!",
           "media": {
             "type": "image",
-            "file": "media/easy-breezy--who-lives-here-1000.jpg",
+            "file": "media/easy-breezy--who-lives-here-800.jpg",
             "source": {
               "url": "https://disney.fandom.com/wiki/File:Casa_Madrigal.jpg",
               "license": "Copyrighted; used under fair use",
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
+        },
+        {
+          "value": 1000,
+          "clue": "Who lives here? Name the movie.",
+          "answer": "Snow White and the Seven Dwarfs",
+          "accept": [
+            "snow white and the seven dwarfs",
+            "snow white",
+            "snow white and the 7 dwarfs"
+          ],
+          "choices": [
+            "Snow White and the Seven Dwarfs",
+            "Sleeping Beauty",
+            "Cinderella",
+            "Pinocchio"
+          ],
+          "reveal": "[chuckles] The Seven Dwarfs' cottage: seven little beds, and a whole lot of dusting to do for Snow White.",
+          "media": {
+            "type": "image",
+            "source": {
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television",
+              "url": "https://disney.fandom.com/wiki/File:Snow_White_and_the_Seven_Dwarfs_Cottage_Concept_Art_1.jpg"
+            },
+            "file": "media/easy-breezy--who-lives-here-1000.jpg"
+          },
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -368,44 +381,28 @@
             "Belle",
             "Ariel"
           ],
-          "reveal": "The correct answer is Cinderella! [excited] Cinderella Castle stands at the center of the park, and it is always ready for a photo.",
+          "reveal": "[excited] Cinderella Castle stands at the center of the park, always ready for a photo.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "EPCOT's giant shiny ball that looks like a huge golf ball is called this.",
-          "answer": "Spaceship Earth",
+          "clue": "On this ride, you fly in circles on the back of an elephant with giant ears.",
+          "answer": "Dumbo the Flying Elephant",
           "accept": [
-            "spaceship earth"
+            "dumbo the flying elephant",
+            "dumbo"
           ],
           "choices": [
-            "Spaceship Earth",
-            "Space Mountain",
-            "Mission: SPACE",
-            "Test Track"
+            "Dumbo the Flying Elephant",
+            "The Magic Carpets of Aladdin",
+            "Astro Orbiter",
+            "Peter Pan's Flight"
           ],
-          "reveal": "The correct answer is Spaceship Earth! [laughs] Some people call it the giant golf ball. Inside there is a ride through history.",
+          "reveal": "[excited] Pull the lever and your Dumbo flies higher. Ears not included.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "At Disney's Animal Kingdom, this giant tree is covered in carvings of animals.",
-          "answer": "The Tree of Life",
-          "accept": [
-            "the tree of life",
-            "tree of life"
-          ],
-          "choices": [
-            "The Tree of Life",
-            "The Swiss Family Treehouse",
-            "The Tree of Wishes",
-            "The Jungle Gym"
-          ],
-          "reveal": "The correct answer is the Tree of Life! Look closely and you'll find hundreds of animals carved all over it.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "On this spinning ride, you sit inside giant teacups.",
           "answer": "Mad Tea Party",
           "accept": [
@@ -420,24 +417,40 @@
             "Astro Orbiter",
             "Prince Charming Regal Carrousel"
           ],
-          "reveal": "The correct answer is the Mad Tea Party! [laughs] Spin the wheel in the middle to go faster. Please don't eat a big lunch first.",
+          "reveal": "[laughs] Spin the wheel in the middle of your teacup to go faster. Please don't eat a big lunch first.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "EPCOT's giant shiny ball that looks like a huge golf ball is called this.",
+          "answer": "Spaceship Earth",
+          "accept": [
+            "spaceship earth"
+          ],
+          "choices": [
+            "Spaceship Earth",
+            "Space Mountain",
+            "Mission: SPACE",
+            "Test Track"
+          ],
+          "reveal": "[laughs] Spaceship Earth looks like a giant golf ball, and inside there's a ride through history.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "On this ride, you fly in circles on the back of an elephant with giant ears.",
-          "answer": "Dumbo the Flying Elephant",
+          "clue": "At Disney's Animal Kingdom, this giant tree is covered in carvings of animals.",
+          "answer": "The Tree of Life",
           "accept": [
-            "dumbo the flying elephant",
-            "dumbo"
+            "the tree of life",
+            "tree of life"
           ],
           "choices": [
-            "Dumbo the Flying Elephant",
-            "The Magic Carpets of Aladdin",
-            "Astro Orbiter",
-            "Peter Pan's Flight"
+            "The Tree of Life",
+            "The Swiss Family Treehouse",
+            "The Tree of Wishes",
+            "The Jungle Gym"
           ],
-          "reveal": "The correct answer is Dumbo the Flying Elephant! [excited] Pull the lever and your elephant flies higher. Ears not included.",
+          "reveal": "[excited] Look closely and you'll find hundreds of animals carved all over the Tree of Life.",
           "dailyDouble": false
         }
       ]
@@ -467,7 +480,7 @@
             "Zootopia",
             "Brother Bear"
           ],
-          "reveal": "The correct answer is The Lion King! [excited] Hakuna matata, my friends.",
+          "reveal": "[excited] Hakuna matata, my friends.",
           "dailyDouble": false
         },
         {
@@ -484,7 +497,7 @@
             "Luca",
             "Moana"
           ],
-          "reveal": "The correct answer is Finding Nemo! [laughs] Just keep swimming, just keep swimming.",
+          "reveal": "[laughs] Just keep swimming, just keep swimming.",
           "dailyDouble": false
         },
         {
@@ -500,11 +513,27 @@
             "Lightyear",
             "Wreck-It Ralph"
           ],
-          "reveal": "The correct answer is Toy Story! To infinity, and beyond!",
+          "reveal": "[excited] To infinity, and beyond!",
           "dailyDouble": false
         },
         {
           "value": 800,
+          "clue": "🧞🪔🐒 Hint: three wishes",
+          "answer": "Aladdin",
+          "accept": [
+            "aladdin"
+          ],
+          "choices": [
+            "Aladdin",
+            "Hercules",
+            "Mulan",
+            "Pocahontas"
+          ],
+          "reveal": "[excited] Phenomenal cosmic powers, itty bitty living space.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
           "clue": "🐀👨‍🍳🇫🇷 Hint: anyone can cook",
           "answer": "Ratatouille",
           "accept": [
@@ -518,23 +547,7 @@
             "The Aristocats",
             "Luca"
           ],
-          "reveal": "The correct answer is Ratatouille! [chuckles] A rat who cooks, in Paris. Please wash your hands.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
-          "clue": "🧞🪔🐒 Hint: three wishes",
-          "answer": "Aladdin",
-          "accept": [
-            "aladdin"
-          ],
-          "choices": [
-            "Aladdin",
-            "Hercules",
-            "Mulan",
-            "Pocahontas"
-          ],
-          "reveal": "The correct answer is Aladdin! [excited] Phenomenal cosmic powers, itty bitty living space.",
+          "reveal": "[chuckles] A rat who cooks, in Paris. Please wash your hands.",
           "dailyDouble": false
         }
       ]
