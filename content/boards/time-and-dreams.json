@@ -40,24 +40,27 @@
             "Twinkle",
             "Comet"
           ],
-          "reveal": "The correct answer is Star! [laughs] Cute, bouncy, and makes animals talk. Total package.",
+          "reveal": "[laughs] Cute, bouncy, and makes animals talk. Total package.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Wish is set in this Mediterranean island kingdom.",
-          "answer": "Rosas",
+          "clue": "Wish was released in 2023 to celebrate the 100th anniversary of this.",
+          "answer": "The Walt Disney Company",
           "accept": [
-            "rosas",
-            "the kingdom of rosas"
+            "the walt disney company",
+            "disney",
+            "walt disney company",
+            "disney studios",
+            "the disney company"
           ],
           "choices": [
-            "Rosas",
-            "Corona",
-            "Arendelle",
-            "Auradon"
+            "The Walt Disney Company",
+            "Disneyland",
+            "Mickey Mouse",
+            "Walt Disney World"
           ],
-          "reveal": "The correct answer is Rosas! Founded by a king who promised to keep everyone's wishes safe.",
+          "reveal": "[excited] Founded in October 1923. Happy 100th!",
           "dailyDouble": false
         },
         {
@@ -74,27 +77,24 @@
             "King Stefan",
             "King Triton"
           ],
-          "reveal": "The correct answer is King Magnifico! [chuckles] He's really, really into mirrors.",
+          "reveal": "[chuckles] He's really, really into mirrors.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Wish was released in 2023 to celebrate the 100th anniversary of this.",
-          "answer": "The Walt Disney Company",
+          "clue": "Wish is set in this Mediterranean island kingdom.",
+          "answer": "Rosas",
           "accept": [
-            "the walt disney company",
-            "disney",
-            "walt disney company",
-            "disney studios",
-            "the disney company"
+            "rosas",
+            "the kingdom of rosas"
           ],
           "choices": [
-            "The Walt Disney Company",
-            "Disneyland",
-            "Mickey Mouse",
-            "Walt Disney World"
+            "Rosas",
+            "Corona",
+            "Arendelle",
+            "Auradon"
           ],
-          "reveal": "The correct answer is the Walt Disney Company! [excited] Founded in October 1923. Happy 100th!",
+          "reveal": "Founded by a king who promised to keep everyone's wishes safe.",
           "dailyDouble": false
         },
         {
@@ -110,7 +110,7 @@
             "Knowing What I Know Now",
             "I'm a Star"
           ],
-          "reveal": "The correct answer is This Wish! Written by Julia Michaels and Benjamin Rice.",
+          "reveal": "Written by Julia Michaels and Benjamin Rice.",
           "dailyDouble": false
         }
       ]
@@ -128,24 +128,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Alice in Wonderland, this anxious character keeps checking his pocket watch, crying I'm late!",
-          "answer": "The White Rabbit",
-          "accept": [
-            "the white rabbit",
-            "white rabbit",
-            "rabbit"
-          ],
-          "choices": [
-            "The White Rabbit",
-            "The March Hare",
-            "The Mad Hatter",
-            "The Dormouse"
-          ],
-          "reveal": "The correct answer is the White Rabbit! [laughs] For a very important date, apparently.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
           "clue": "The Fairy Godmother warns Cinderella that the magic will end at this time.",
           "answer": "Midnight",
           "accept": [
@@ -160,7 +142,25 @@
             "Ten o'clock",
             "One o'clock"
           ],
-          "reveal": "The correct answer is midnight! On the stroke of twelve, it's back to a pumpkin.",
+          "reveal": "On the stroke of twelve, it's back to a pumpkin.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "clue": "In Alice in Wonderland, this anxious character keeps checking his pocket watch, crying I'm late!",
+          "answer": "The White Rabbit",
+          "accept": [
+            "the white rabbit",
+            "white rabbit",
+            "rabbit"
+          ],
+          "choices": [
+            "The White Rabbit",
+            "The March Hare",
+            "The Mad Hatter",
+            "The Dormouse"
+          ],
+          "reveal": "[laughs] For a very important date, apparently.",
           "dailyDouble": false
         },
         {
@@ -177,7 +177,7 @@
             "Operation Rewind",
             "The Quantum Leap"
           ],
-          "reveal": "The correct answer is the Time Heist! [excited] Featuring one very confused Captain America yelling at himself.",
+          "reveal": "[excited] Featuring one very confused Captain America yelling at himself.",
           "dailyDouble": false
         },
         {
@@ -196,7 +196,7 @@
             "The Time Keepers' Guild",
             "The Chronos Agency"
           ],
-          "reveal": "The correct answer is the Time Variance Authority, or the TVA! [laughs] Take a number. Time is extremely relative there.",
+          "reveal": "Or the TVA! [laughs] Take a number. Time is extremely relative there.",
           "dailyDouble": true
         },
         {
@@ -212,7 +212,7 @@
             "Mother",
             "Zed"
           ],
-          "reveal": "The correct answer is Max! Voiced by Paul Reubens. [chuckles] Compliance!",
+          "reveal": "Voiced by Paul Reubens. [chuckles] Compliance!",
           "dailyDouble": false
         }
       ]
@@ -230,7 +230,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the Disney movie.",
+          "clue": "Name this Disney movie from one frame.",
           "answer": "Cinderella",
           "accept": [
             "cinderella"
@@ -241,13 +241,18 @@
             "Snow White and the Seven Dwarfs",
             "Enchanted"
           ],
-          "reveal": "The correct answer is Cinderella! [gasps] A glass slipper left on the stairs at the stroke of midnight.",
+          "reveal": "[gasps] A glass slipper left on the stairs at the stroke of midnight.",
           "media": {
             "type": "image",
-            "prompt": "A single sparkling glass slipper resting on a grand moonlit palace staircase, a huge clock tower in the background with both hands pointing at twelve Original artwork, no people, no characters, no text, no logos.",
-            "file": "media/time-and-dreams--dreamscapes-200.jpg"
+            "file": "media/time-and-dreams--dreamscapes-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Cinderella-disneyscreencaps.com-3577.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -262,7 +267,7 @@
             "Cinderella",
             "Snow White and the Seven Dwarfs"
           ],
-          "reveal": "The correct answer is Sleeping Beauty! [whispers] Touch the spindle. Touch it, I say.",
+          "reveal": "[whispers] Touch the spindle. Touch it, I say.",
           "media": {
             "type": "image",
             "prompt": "An antique spinning wheel in a dark stone tower room, its spindle glowing with an eerie green light, swirling green mist curling up the stairs Original artwork, no people, no characters, no text, no logos.",
@@ -283,7 +288,7 @@
             "Coco",
             "Elemental"
           ],
-          "reveal": "The correct answer is Inside Out! Riley's memories glow on endless shelves of Long Term Memory.",
+          "reveal": "Riley's memories glow on endless shelves of Long Term Memory.",
           "media": {
             "type": "image",
             "prompt": "Endless winding shelves stretching into a misty distance, filled with glowing colored glass marbles in gold, blue, green, red and purple, a little vacuum tube overhead Original artwork, no people, no characters, no text, no logos.",
@@ -293,7 +298,7 @@
         },
         {
           "value": 800,
-          "clue": "Name the Disney movie.",
+          "clue": "Name this Disney movie from one frame.",
           "answer": "Pinocchio",
           "accept": [
             "pinocchio"
@@ -304,17 +309,22 @@
             "Fun and Fancy Free",
             "Fantasia"
           ],
-          "reveal": "The correct answer is Pinocchio! When you wish upon a star, it makes no difference who you are.",
+          "reveal": "When you wish upon a star, it makes no difference who you are.",
           "media": {
             "type": "image",
-            "prompt": "A cozy wooden toymaker's workshop at night full of cuckoo clocks and wooden toys, a bright blue wishing star shining through an open window over a goldfish bowl Original artwork, no people, no characters, no text, no logos.",
-            "file": "media/time-and-dreams--dreamscapes-800.jpg"
+            "file": "media/time-and-dreams--dreamscapes-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Pinocchio-disneyscreencaps.com-826.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "Name this Disney short, begun in 1945 as a collaboration with a famous surrealist painter and finally finished in 2003.",
+          "clue": "Name this Dalí collaboration from one frame.",
           "answer": "Destino",
           "accept": [
             "destino"
@@ -325,7 +335,7 @@
             "The Little Matchgirl",
             "Paperman"
           ],
-          "reveal": "The correct answer is Destino! Walt Disney and Salvador Dali started it in 1945. It finally premiered 58 years later.",
+          "reveal": "Walt Disney and Salvador Dali started it in 1945. It finally premiered 58 years later.",
           "media": {
             "type": "image",
             "file": "media/time-and-dreams--dreamscapes-1000.jpg",
@@ -335,7 +345,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -365,11 +376,29 @@
             "Dreams Come True",
             "Disney Enchantment"
           ],
-          "reveal": "The correct answer is Wishes! [sighs] Jiminy Cricket narrated. Grown adults cried every night.",
+          "reveal": "[sighs] Jiminy Cricket narrated. Grown adults cried every night.",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "Disneyland's Remember... Dreams Come True fireworks premiered to celebrate the park's 50th anniversary in this year.",
+          "answer": "2005",
+          "accept": [
+            "2005",
+            "two thousand five",
+            "two thousand and five"
+          ],
+          "choices": [
+            "2005",
+            "2000",
+            "2003",
+            "2008"
+          ],
+          "reveal": "[excited] Fifty years after that first opening day in July 1955.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "Spaceship Earth's time machine ride at EPCOT traces how humans have done this, from cave paintings to computers.",
           "answer": "Communicated",
           "accept": [
@@ -384,11 +413,11 @@
             "Traveled",
             "Cooked food"
           ],
-          "reveal": "The correct answer is communicated! [chuckles] Don't forget to wave at the Romans.",
+          "reveal": "[chuckles] Don't forget to wave at the Romans.",
           "dailyDouble": false
         },
         {
-          "value": 600,
+          "value": 800,
           "clue": "During the Year of a Million Dreams celebration from 2006 to 2008, lucky guests won a night in this secret Magic Kingdom spot.",
           "answer": "The Cinderella Castle Suite",
           "accept": [
@@ -403,11 +432,11 @@
             "Walt's apartment",
             "The Grand Floridian Suite"
           ],
-          "reveal": "The correct answer is the Cinderella Castle Suite! [gasps] Built where an apartment for the Disney family was once planned.",
+          "reveal": "[gasps] Built where an apartment for the Disney family was once planned.",
           "dailyDouble": false
         },
         {
-          "value": 800,
+          "value": 1000,
           "clue": "This time-traveling Circle-Vision 360 show in Magic Kingdom's Tomorrowland starred a robot voiced by Robin Williams.",
           "answer": "The Timekeeper",
           "accept": [
@@ -421,25 +450,7 @@
             "Horizons",
             "Back to Neverland"
           ],
-          "reveal": "The correct answer is The Timekeeper! It ran in Florida from 1994 to 2006, with a robot sidekick named 9-Eye.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
-          "clue": "Disneyland's Remember... Dreams Come True fireworks premiered to celebrate the park's 50th anniversary in this year.",
-          "answer": "2005",
-          "accept": [
-            "2005",
-            "two thousand five",
-            "two thousand and five"
-          ],
-          "choices": [
-            "2005",
-            "2000",
-            "2003",
-            "2008"
-          ],
-          "reveal": "The correct answer is 2005! [excited] Fifty years after that first opening day in July 1955.",
+          "reveal": "It ran in Florida from 1994 to 2006, with a robot sidekick named 9-Eye.",
           "dailyDouble": false
         }
       ]
@@ -472,11 +483,44 @@
             "A rooster's crow",
             "A fairy's song"
           ],
-          "reveal": "The correct answer is true love's kiss! [laughs] Phillip slays a dragon first, though. Overachiever.",
+          "reveal": "[laughs] Phillip slays a dragon first, though. Overachiever.",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "In Monsters, Inc., monsters scare sleeping kids at night. Sulley's tiny human friend is nicknamed this.",
+          "answer": "Boo",
+          "accept": [
+            "boo"
+          ],
+          "choices": [
+            "Boo",
+            "Kitty",
+            "Mary",
+            "Roz"
+          ],
+          "reveal": "Sulley calls her Kitty. Her real name is Mary, on her drawings.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "After the Evil Queen's poisoned apple, the dwarfs place Snow White in a coffin made of gold and this.",
+          "answer": "Glass",
+          "accept": [
+            "glass",
+            "crystal"
+          ],
+          "choices": [
+            "Glass",
+            "Silver",
+            "Marble",
+            "Diamonds"
+          ],
+          "reveal": "The Prince finds her there in the spring, and one kiss later, she wakes up.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "In Inside Out, Riley's dreams are filmed like movies in this studio inside her mind.",
           "answer": "Dream Productions",
           "accept": [
@@ -490,40 +534,7 @@
             "Imagination Land",
             "Headquarters"
           ],
-          "reveal": "The correct answer is Dream Productions! [chuckles] Every night is opening night.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "In Monsters, Inc., monsters scare sleeping kids at night. Sulley's tiny human friend is nicknamed this.",
-          "answer": "Boo",
-          "accept": [
-            "boo"
-          ],
-          "choices": [
-            "Boo",
-            "Kitty",
-            "Mary",
-            "Roz"
-          ],
-          "reveal": "The correct answer is Boo! Sulley calls her Kitty. Her real name is Mary, on her drawings.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "After the Evil Queen's poisoned apple, the dwarfs place Snow White in a coffin made of gold and this.",
-          "answer": "Glass",
-          "accept": [
-            "glass",
-            "crystal"
-          ],
-          "choices": [
-            "Glass",
-            "Silver",
-            "Marble",
-            "Diamonds"
-          ],
-          "reveal": "The correct answer is glass! The Prince finds her there in the spring, and one kiss later, she wakes up.",
+          "reveal": "[chuckles] Every night is opening night.",
           "dailyDouble": false
         },
         {
@@ -540,7 +551,7 @@
             "Rainbow Unicorn",
             "Mr. Giggles"
           ],
-          "reveal": "The correct answer is Jangles! [gasps] A giant clown in your dreams. Effective, but terrifying.",
+          "reveal": "[gasps] A giant clown in your dreams. Effective, but terrifying.",
           "dailyDouble": false
         }
       ]

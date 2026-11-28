@@ -40,7 +40,7 @@
             "The Knucklepuck",
             "The Iron Wall"
           ],
-          "reveal": "The correct answer is The Flying V! [excited] Honk if you tried it at recess.",
+          "reveal": "[excited] Honk if you tried it at recess.",
           "dailyDouble": false
         },
         {
@@ -59,7 +59,7 @@
             "Hans Bauer",
             "Charlie Conway"
           ],
-          "reveal": "The correct answer is Gordon Bombay. He went from courtroom to coach's box, and never looked back.",
+          "reveal": "He went from courtroom to coach's box, and never looked back.",
           "dailyDouble": false
         },
         {
@@ -78,29 +78,24 @@
             "The San Jose Sharks",
             "The California Golden Seals"
           ],
-          "reveal": "The correct answer is the Mighty Ducks of Anaheim! [laughs] A movie made a real team. Today they're just the Anaheim Ducks.",
+          "reveal": "[laughs] A movie made a real team. Today they're just the Anaheim Ducks.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In D2: The Mighty Ducks, the team represents this country at the Junior Goodwill Games.",
-          "answer": "The United States",
+          "clue": "In D2: The Mighty Ducks, Team USA faces this country's squad in the Junior Goodwill Games final.",
+          "answer": "Iceland",
           "accept": [
-            "united states",
-            "the united states",
-            "usa",
-            "team usa",
-            "america",
-            "the usa",
-            "us"
+            "iceland",
+            "team iceland"
           ],
           "choices": [
-            "The United States",
-            "Canada",
             "Iceland",
-            "Jamaica"
+            "Russia",
+            "Germany",
+            "Trinidad and Tobago"
           ],
-          "reveal": "The correct answer is the United States. Team USA takes on Iceland in the big finale!",
+          "reveal": "[growls] Wolf Stansson and company never saw the knucklepuck coming.",
           "dailyDouble": false
         },
         {
@@ -117,7 +112,7 @@
             "The Cardinals",
             "The Flames"
           ],
-          "reveal": "The correct answer is the Hawks! [gasps] And Bombay was a Hawk himself as a kid. Talk about awkward.",
+          "reveal": "[gasps] And Bombay was a Hawk himself as a kid. Talk about awkward.",
           "dailyDouble": false
         }
       ]
@@ -147,7 +142,7 @@
             "Football",
             "Baseball"
           ],
-          "reveal": "The correct answer is basketball! [laughs] Nothing but net. And a little drool.",
+          "reveal": "[laughs] Nothing but net. And a little drool.",
           "dailyDouble": false
         },
         {
@@ -166,11 +161,28 @@
             "Luge",
             "Speed skating"
           ],
-          "reveal": "The correct answer is bobsled! A team from a tropical island, sliding on ice. Pure Disney.",
+          "reveal": "A team from a tropical island, sliding on ice. Pure Disney.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "Dennis Quaid plays Jim Morris, a high school science teacher who reaches the major leagues at age 35, in this 2002 film.",
+          "answer": "The Rookie",
+          "accept": [
+            "the rookie",
+            "rookie"
+          ],
+          "choices": [
+            "The Rookie",
+            "Million Dollar Arm",
+            "Angels in the Outfield",
+            "The Sandlot"
+          ],
+          "reveal": "Morris really did debut for Tampa Bay in 1999. Never too late, folks.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "Denzel Washington plays this real-life head coach of T.C. Williams High School in Remember the Titans.",
           "answer": "Herman Boone",
           "accept": [
@@ -184,24 +196,7 @@
             "Herb Brooks",
             "Don Haskins"
           ],
-          "reveal": "The correct answer is Herman Boone! The 1971 Titans went undefeated and won the Virginia state title.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Dennis Quaid plays Jim Morris, a high school science teacher who reaches the major leagues at age 35, in this 2002 film.",
-          "answer": "The Rookie",
-          "accept": [
-            "the rookie",
-            "rookie"
-          ],
-          "choices": [
-            "The Rookie",
-            "Million Dollar Arm",
-            "Angels in the Outfield",
-            "The Sandlot"
-          ],
-          "reveal": "The correct answer is The Rookie! Morris really did debut for Tampa Bay in 1999. Never too late, folks.",
+          "reveal": "The 1971 Titans went undefeated and won the Virginia state title.",
           "dailyDouble": false
         },
         {
@@ -220,7 +215,7 @@
             "The Pittsburgh Steelers",
             "The Dallas Cowboys"
           ],
-          "reveal": "The correct answer is the Philadelphia Eagles! [excited] Fly, Eagles, fly! Papale made the team in 1976 after an open tryout.",
+          "reveal": "[excited] Fly, Eagles, fly! Papale made the team in 1976 after an open tryout.",
           "dailyDouble": false
         }
       ]
@@ -249,7 +244,7 @@
             "Rookie of the Year",
             "Air Bud: Seventh Inning Fetch"
           ],
-          "reveal": "The correct answer is Angels in the Outfield! Those glowing helpers gave the 1994 Angels a heavenly boost.",
+          "reveal": "Those glowing helpers gave the 1994 Angels a heavenly boost.",
           "media": {
             "type": "image",
             "prompt": "A leather baseball glove in the outfield grass with a single glowing white angel feather resting in its pocket, soft golden halo light, stadium lights blurred behind Original artwork, no people, no characters, no text, no logos.",
@@ -270,7 +265,7 @@
             "Eight Below",
             "Snowball Express"
           ],
-          "reveal": "The correct answer is Cool Runnings! Green, gold and black, just like the flag of Jamaica.",
+          "reveal": "Green, gold and black, just like the flag of Jamaica.",
           "media": {
             "type": "image",
             "prompt": "Close-up of a dented bobsled nose painted in bold green, gold and black stripes, frost on the metal, an icy track curving away under floodlights Original artwork, no people, no characters, no text, no logos.",
@@ -291,7 +286,7 @@
             "Dreamer",
             "Black Beauty"
           ],
-          "reveal": "The correct answer is Secretariat! Blue and white checks were the colors of Meadow Stable, home of the 1973 Triple Crown winner.",
+          "reveal": "Blue and white checks were the colors of Meadow Stable, home of the 1973 Triple Crown winner.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of jockey racing silks with bold blue and white checkerboard blocks and blue bands on the sleeves, draped over a saddle on a fence at a racetrack Original artwork, no people, no characters, no text, no logos.",
@@ -312,7 +307,7 @@
             "Bend It Like Beckham",
             "Lagaan"
           ],
-          "reveal": "The correct answer is Million Dollar Arm! Jon Hamm's agent recruits two young men from India to try out as baseball pitchers.",
+          "reveal": "Jon Hamm's agent recruits two young men from India to try out as baseball pitchers.",
           "media": {
             "type": "image",
             "prompt": "A red leather cricket ball with raised seam resting inside a baseball catcher's mitt, marigold petals scattered on a dusty pitch, a cricket wicket blurred in the background Original artwork, no people, no characters, no text, no logos.",
@@ -335,7 +330,7 @@
             "Remember the Titans",
             "The Greatest Game Ever Played"
           ],
-          "reveal": "The correct answer is McFarland, USA! Kevin Costner coaches a cross-country team of farmworkers' kids in California's Central Valley.",
+          "reveal": "Kevin Costner coaches a cross-country team of farmworkers' kids in California's Central Valley.",
           "media": {
             "type": "image",
             "prompt": "Worn, dusty running shoes on a dirt road between endless rows of green crops in California farm fields at sunrise, a water tower on the horizon Original artwork, no people, no characters, no text, no logos.",
@@ -358,7 +353,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This Walt Disney World value resort is decorated with giant football helmets, surfboards and basketballs.",
+          "clue": "Which Walt Disney World resort has this giant helmet?",
           "answer": "Disney's All-Star Sports Resort",
           "accept": [
             "all-star sports",
@@ -373,12 +368,22 @@
             "Disney's Pop Century Resort",
             "Disney's Art of Animation Resort"
           ],
-          "reveal": "The correct answer is Disney's All-Star Sports Resort! [laughs] It's the only hotel where your building might be a giant football helmet.",
-          "dailyDouble": false
+          "reveal": "[laughs] It's the only hotel where your building might be a giant football helmet.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/underdog-champions--victory-lap-200.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Disney's_All-Star_Sports_Resort_08.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Michael Rivera"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Riders race down a Swiss mountain in bobsleds on this attraction, which opened at Disneyland in 1959.",
+          "clue": "Which attraction is this?",
           "answer": "Matterhorn Bobsleds",
           "accept": [
             "matterhorn bobsleds",
@@ -391,8 +396,18 @@
             "Big Thunder Mountain Railroad",
             "Space Mountain"
           ],
-          "reveal": "The correct answer is Matterhorn Bobsleds! [whispers] And yes, there really is a basketball hoop hidden up inside the mountain.",
-          "dailyDouble": false
+          "reveal": "[whispers] And yes, there really is a basketball hoop hidden up inside the mountain.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/underdog-champions--victory-lap-400.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Matterhorn_Bobsleds_from_Tomorrowland.JPG",
+              "license": "CC BY-SA 3.0",
+              "author": "JeroenZ85"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -410,7 +425,7 @@
             "The Miami Marlins",
             "The New York Yankees"
           ],
-          "reveal": "The correct answer is the Atlanta Braves! They swapped Mickey for a new home in North Port, Florida.",
+          "reveal": "They swapped Mickey for a new home in North Port, Florida.",
           "dailyDouble": false
         },
         {
@@ -430,7 +445,7 @@
             "The Milwaukee Bucks",
             "The Boston Celtics"
           ],
-          "reveal": "The correct answer is the Los Angeles Lakers! They beat the Miami Heat. [chuckles] Imagine winning a title and riding the Skyliner home.",
+          "reveal": "They beat the Miami Heat. [chuckles] Imagine winning a title and riding the Skyliner home.",
           "dailyDouble": false
         },
         {
@@ -448,7 +463,7 @@
             "2001",
             "2003"
           ],
-          "reveal": "The correct answer is 2002! The Angels beat the Giants in seven games, Rally Monkey and all.",
+          "reveal": "The Angels beat the Giants in seven games, Rally Monkey and all.",
           "dailyDouble": true
         }
       ]
@@ -477,7 +492,7 @@
             "Turbo",
             "Herbie: Fully Loaded"
           ],
-          "reveal": "The correct answer is Cars! Lightning McQueen's pre-race pep talk to himself. Ka-chow!",
+          "reveal": "Lightning McQueen's pre-race pep talk to himself. Ka-chow!",
           "quote": "Speed. I am speed.",
           "dailyDouble": false
         },
@@ -494,7 +509,7 @@
             "The Mighty Ducks",
             "Eddie the Eagle"
           ],
-          "reveal": "The correct answer is Cool Runnings! [laughs] Try it in the car. Everyone will join in.",
+          "reveal": "[laughs] Try it in the car. Everyone will join in.",
           "quote": "Feel the rhythm! Feel the rhyme! Get on up, it's bobsled time!",
           "dailyDouble": false
         },
@@ -511,7 +526,7 @@
             "Bolt",
             "Snow Buddies"
           ],
-          "reveal": "The correct answer is Air Bud! Rule books everywhere were stumped.",
+          "reveal": "Rule books everywhere were stumped.",
           "quote": "Ain't no rule says a dog can't play basketball.",
           "dailyDouble": false
         },
@@ -528,7 +543,7 @@
             "Friday Night Lights",
             "The Express"
           ],
-          "reveal": "The correct answer is Remember the Titans! Julius tells Gerry he has to lead the team before the team will follow.",
+          "reveal": "Julius tells Gerry he has to lead the team before the team will follow.",
           "quote": "Attitude reflects leadership, captain.",
           "dailyDouble": false
         },
@@ -545,7 +560,7 @@
             "Invincible",
             "Glory Road"
           ],
-          "reveal": "The correct answer is Miracle! Herb Brooks' locker-room speech before the 1980 Olympic upset of the Soviet team.",
+          "reveal": "Herb Brooks' locker-room speech before the 1980 Olympic upset of the Soviet team.",
           "quote": "Great moments are born from great opportunity.",
           "dailyDouble": false
         }

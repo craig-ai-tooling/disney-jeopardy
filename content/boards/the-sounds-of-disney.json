@@ -40,7 +40,7 @@
             "Sand",
             "Rocks"
           ],
-          "reveal": "The correct answer is trash! [chuckles] Seven hundred years of tidying up. My kids could never.",
+          "reveal": "[chuckles] Seven hundred years of tidying up. My kids could never.",
           "dailyDouble": false
         },
         {
@@ -59,7 +59,7 @@
             "A tin can",
             "A lunch box"
           ],
-          "reveal": "The correct answer is an old boot! [whispers] A little sprout in a big boot. The whole plot, really.",
+          "reveal": "[whispers] A little sprout in a big boot. The whole plot, really.",
           "dailyDouble": false
         },
         {
@@ -76,7 +76,7 @@
             "M-O",
             "GO-4"
           ],
-          "reveal": "The correct answer is AUTO! [dramatic pause] A big red eye that will NOT let you go home. Sound familiar?",
+          "reveal": "[dramatic pause] A big red eye that will NOT let you go home. Sound familiar?",
           "dailyDouble": false
         },
         {
@@ -93,7 +93,7 @@
             "Randy Thom",
             "John Williams"
           ],
-          "reveal": "The correct answer is Ben Burtt! [excited] R2-D2 AND WALL-E. The man speaks fluent robot.",
+          "reveal": "[excited] R2-D2 AND WALL-E. The man speaks fluent robot.",
           "dailyDouble": false
         },
         {
@@ -111,7 +111,7 @@
             "Moon-Class",
             "Space-Class"
           ],
-          "reveal": "The correct answer is Earth-Class! [dramatic pause] Waste Allocation Load Lifter, Earth-Class. TRUE Pixar nerd!",
+          "reveal": "[dramatic pause] Waste Allocation Load Lifter, Earth-Class. TRUE Pixar nerd!",
           "dailyDouble": false
         }
       ],
@@ -140,11 +140,27 @@
             "Marlin",
             "Gill"
           ],
-          "reveal": "The correct answer is Dory! [laughs] Just keep swimming... and just keep scoring.",
+          "reveal": "[laughs] Just keep swimming... and just keep scoring.",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "Dwayne Johnson voices this shape-shifting demigod.",
+          "answer": "Maui",
+          "accept": [
+            "maui"
+          ],
+          "choices": [
+            "Maui",
+            "Hercules",
+            "Hades",
+            "Kronk"
+          ],
+          "reveal": "[chuckles] What can I say except... you got it right.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "This comedian improvised his way through the role of the Genie in 1992's Aladdin.",
           "answer": "Robin Williams",
           "accept": [
@@ -157,44 +173,11 @@
             "Jim Carrey",
             "Eddie Murphy"
           ],
-          "reveal": "The correct answer is Robin Williams! [excited] Phenomenal cosmic powers... itty bitty recording booth.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Dwayne Johnson voices this shape-shifting demigod.",
-          "answer": "Maui",
-          "accept": [
-            "maui"
-          ],
-          "choices": [
-            "Maui",
-            "Hercules",
-            "Hades",
-            "Kronk"
-          ],
-          "reveal": "The correct answer is Maui! [chuckles] What can I say except... you got it right.",
+          "reveal": "[excited] Phenomenal cosmic powers... itty bitty recording booth.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Clarence Nash voiced this hot-tempered character for over 50 years.",
-          "answer": "Donald Duck",
-          "accept": [
-            "donald",
-            "donald duck"
-          ],
-          "choices": [
-            "Donald Duck",
-            "Goofy",
-            "Pluto",
-            "Daisy Duck"
-          ],
-          "reveal": "The correct answer is Donald Duck! [laughs] Nobody could understand him... and that was the POINT.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "Sterling Holloway voiced Winnie the Pooh, Kaa, and this grinning cat from 1951's Alice in Wonderland.",
           "answer": "The Cheshire Cat",
           "accept": [
@@ -208,7 +191,24 @@
             "Figaro",
             "Lucifer"
           ],
-          "reveal": "The correct answer is the Cheshire Cat! [mischievously] We're all mad here. Especially the nerds who got that one.",
+          "reveal": "[mischievously] We're all mad here. Especially the nerds who got that one.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "In 1985 this voice actor took over Donald Duck from Clarence Nash, and he's still quacking today.",
+          "answer": "Tony Anselmo",
+          "accept": [
+            "tony anselmo",
+            "anselmo"
+          ],
+          "choices": [
+            "Tony Anselmo",
+            "Bill Farmer",
+            "Jim Cummings",
+            "Corey Burton"
+          ],
+          "reveal": "[quacks] Nash trained him personally. Talk about a tough apprenticeship.",
           "dailyDouble": false
         }
       ],
@@ -226,7 +226,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the attraction this creaky, ghostly scene evokes.",
+          "clue": "Which attraction's eerie queue is this?",
           "answer": "Haunted Mansion",
           "accept": [
             "haunted mansion",
@@ -238,7 +238,7 @@
             "Tower of Terror",
             "Pirates of the Caribbean"
           ],
-          "reveal": "The correct answer is the Haunted Mansion! [laughs] That spooky organ music gets me every time. Foolish mortal!",
+          "reveal": "[laughs] That spooky organ music gets me every time. Foolish mortal!",
           "media": {
             "type": "image",
             "file": "media/the-sounds-of-disney--hear-it-in-the-parks-200.jpg",
@@ -248,11 +248,12 @@
               "author": "deror_avi"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Skippers on this river ride are famous for their groan-worthy puns. Name it.",
+          "clue": "Name this pun-filled river ride.",
           "answer": "Jungle Cruise",
           "accept": [
             "jungle cruise",
@@ -264,7 +265,7 @@
             "Rivers of America",
             "Liberty Belle Riverboat"
           ],
-          "reveal": "The correct answer is the Jungle Cruise! [sarcastic] And the backside of water. Never gets old. Okay, it gets a LITTLE old.",
+          "reveal": "[sarcastic] And the backside of water. Never gets old. Okay, it gets a LITTLE old.",
           "media": {
             "type": "image",
             "file": "media/the-sounds-of-disney--hear-it-in-the-parks-400.jpg",
@@ -274,7 +275,8 @@
               "author": "Boris  Dzhingarov"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
@@ -291,7 +293,7 @@
             "Muppet*Vision 3D",
             "Wonderful World of Animation"
           ],
-          "reveal": "The correct answer is Mickey's PhilharMagic! [laughs] Donald and an orchestra. What could POSSIBLY go wrong?",
+          "reveal": "[laughs] Donald and an orchestra. What could POSSIBLY go wrong?",
           "media": {
             "type": "image",
             "prompt": "A grand empty concert hall stage with a floating blue starry sorcerer's hat, a conductor's baton, music stands and swirling golden musical notes in the air. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -301,7 +303,33 @@
         },
         {
           "value": 800,
-          "clue": "Jerry Goldsmith composed the sweeping score for this hang-gliding flight attraction.",
+          "clue": "Michael Giacchino scored this coaster's onboard soundtrack. Name it.",
+          "answer": "Space Mountain",
+          "accept": [
+            "space mountain"
+          ],
+          "choices": [
+            "Space Mountain",
+            "Hyperspace Mountain",
+            "Rock 'n' Roller Coaster",
+            "TRON Lightcycle Run"
+          ],
+          "reveal": "[gasps] Blasting through the stars with a Giacchino soundtrack. Pure magic.",
+          "media": {
+            "type": "image",
+            "file": "media/the-sounds-of-disney--hear-it-in-the-parks-800.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Space_Mountain_Top_Platform.JPG",
+              "license": "Public domain",
+              "author": "SolarSurfer"
+            }
+          },
+          "dailyDouble": false,
+          "format": "picture"
+        },
+        {
+          "value": 1000,
+          "clue": "Jerry Goldsmith scored this attraction. Which one is it?",
           "answer": "Soarin'",
           "accept": [
             "soarin",
@@ -316,42 +344,18 @@
             "Peter Pan's Flight",
             "Mission: SPACE"
           ],
-          "reveal": "The correct answer is Soarin'! [excited] That music, that breeze... and that smell of oranges. Chills.",
+          "reveal": "[excited] That music, that breeze... and that smell of oranges. Chills.",
           "media": {
             "type": "image",
-            "file": "media/the-sounds-of-disney--hear-it-in-the-parks-800.jpg",
+            "file": "media/the-sounds-of-disney--hear-it-in-the-parks-1000.jpg",
             "source": {
               "url": "https://commons.wikimedia.org/wiki/File:Soarin_-_EPCOT_-_3092034331.jpg",
               "license": "CC BY-SA 2.0",
               "author": "Josh Hallett"
             }
           },
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
-          "clue": "Disneyland's version of this coaster got an onboard score by Michael Giacchino in 2005.",
-          "answer": "Space Mountain",
-          "accept": [
-            "space mountain"
-          ],
-          "choices": [
-            "Space Mountain",
-            "Hyperspace Mountain",
-            "Rock 'n' Roller Coaster",
-            "TRON Lightcycle Run"
-          ],
-          "reveal": "The correct answer is Space Mountain! [gasps] Blasting through the stars with a Giacchino soundtrack. Pure magic.",
-          "media": {
-            "type": "image",
-            "file": "media/the-sounds-of-disney--hear-it-in-the-parks-1000.jpg",
-            "source": {
-              "url": "https://commons.wikimedia.org/wiki/File:Space_Mountain_Top_Platform.JPG",
-              "license": "Public domain",
-              "author": "SolarSurfer"
-            }
-          },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ],
       "art": {
@@ -381,7 +385,7 @@
             "Lasers",
             "Bubbles"
           ],
-          "reveal": "The correct answer is fireworks! [excited] Kaboom! Ooh! Ahh! That was me, by the way.",
+          "reveal": "[excited] Kaboom! Ooh! Ahh! That was me, by the way.",
           "dailyDouble": false
         },
         {
@@ -400,11 +404,29 @@
             "Flamingos",
             "Owls"
           ],
-          "reveal": "The correct answer is parrots! [laughs] Jose, Michael, Pierre and Fritz. All the birds sing words!",
+          "reveal": "[laughs] Jose, Michael, Pierre and Fritz. All the birds sing words!",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "The Dapper Dans harmonize on Main Street, U.S.A. as this kind of singing group.",
+          "answer": "A barbershop quartet",
+          "accept": [
+            "barbershop quartet",
+            "a barbershop quartet",
+            "barbershop"
+          ],
+          "choices": [
+            "A barbershop quartet",
+            "A gospel choir",
+            "A doo-wop trio",
+            "A mariachi band"
+          ],
+          "reveal": "[laughs] Straw hats, striped vests and perfect harmony.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "Steam whistles echo around Magic Kingdom from this train, which stops at Main Street, Frontierland and Fantasyland.",
           "answer": "Walt Disney World Railroad",
           "accept": [
@@ -419,25 +441,7 @@
             "Wildlife Express Train",
             "Casey Jr. Circus Train"
           ],
-          "reveal": "The correct answer is the Walt Disney World Railroad! [excited] All aboard! Toot toot! That one's for the train nerds.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "The Dapper Dans harmonize on Main Street, U.S.A. as this kind of singing group.",
-          "answer": "A barbershop quartet",
-          "accept": [
-            "barbershop quartet",
-            "a barbershop quartet",
-            "barbershop"
-          ],
-          "choices": [
-            "A barbershop quartet",
-            "A gospel choir",
-            "A doo-wop trio",
-            "A mariachi band"
-          ],
-          "reveal": "The correct answer is a barbershop quartet! [laughs] Straw hats, striped vests and perfect harmony.",
+          "reveal": "[excited] All aboard! Toot toot! That one's for the train nerds.",
           "dailyDouble": false
         },
         {
@@ -454,7 +458,7 @@
             "Vincent Price",
             "Corey Burton"
           ],
-          "reveal": "The correct answer is Paul Frees! [dramatic pause] Thurl Ravenscroft is a singing bust. TRUE mansion nerds knew it.",
+          "reveal": "[dramatic pause] Thurl Ravenscroft is a singing bust. TRUE mansion nerds knew it.",
           "dailyDouble": true
         }
       ],
@@ -484,11 +488,28 @@
             "Rock",
             "Scorpion"
           ],
-          "reveal": "The correct answer is snake! [laughs] Reach for the sky! You got it, partner.",
+          "reveal": "[laughs] Reach for the sky! You got it, partner.",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "In Dumbo, the crows sing that they've seen a lot of things, but never seen an elephant do this.",
+          "answer": "Fly",
+          "accept": [
+            "fly",
+            "flying"
+          ],
+          "choices": [
+            "Fly",
+            "Sing",
+            "Dance",
+            "Swim"
+          ],
+          "reveal": "[chuckles] When I See an Elephant Fly. Spoiler: they DO see it.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "Louis, the jazz-loving alligator in The Princess and the Frog, plays this instrument.",
           "answer": "Trumpet",
           "accept": [
@@ -502,24 +523,7 @@
             "Trombone",
             "Clarinet"
           ],
-          "reveal": "The correct answer is the trumpet! [excited] Toot toot! He just wants to play with the big boys.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "In Dumbo, the crows sing that they've seen a lot of things, but never seen an elephant do this.",
-          "answer": "Fly",
-          "accept": [
-            "fly",
-            "flying"
-          ],
-          "choices": [
-            "Fly",
-            "Sing",
-            "Dance",
-            "Swim"
-          ],
-          "reveal": "The correct answer is fly! [chuckles] When I See an Elephant Fly. Spoiler: they DO see it.",
+          "reveal": "[excited] Toot toot! He just wants to play with the big boys.",
           "dailyDouble": false
         },
         {
@@ -538,7 +542,7 @@
             "Bret Iwan",
             "Clarence Nash"
           ],
-          "reveal": "The correct answer is Jimmy MacDonald! [whispers] Wayne Allwine took the ears next. Ha-ha!",
+          "reveal": "[whispers] Wayne Allwine took the ears next. Ha-ha!",
           "dailyDouble": false
         },
         {
@@ -557,7 +561,7 @@
             "Ladysmith Black Mambazo",
             "Johnny Clegg"
           ],
-          "reveal": "The correct answer is Lebo M! [excited] Naaants ingonyama! Sorry. I had to.",
+          "reveal": "[excited] Naaants ingonyama! Sorry. I had to.",
           "dailyDouble": false
         }
       ],

@@ -29,6 +29,23 @@
       "clues": [
         {
           "value": 200,
+          "clue": "In The Emperor's New Groove, Kuzco is turned into this animal.",
+          "answer": "A llama",
+          "accept": [
+            "a llama",
+            "llama"
+          ],
+          "choices": [
+            "A llama",
+            "An alpaca",
+            "A goat",
+            "A camel"
+          ],
+          "reveal": "[excited] Pull the lever, Kronk! Wrong lever!",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
           "clue": "In Lilo & Stitch, Stitch's original name is Experiment this number.",
           "answer": "626",
           "accept": [
@@ -43,24 +60,7 @@
             "221",
             "1138"
           ],
-          "reveal": "The correct answer is 626! [laughs] Built to destroy, but really he just wanted an ohana.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
-          "clue": "In The Emperor's New Groove, Kuzco is turned into this animal.",
-          "answer": "A llama",
-          "accept": [
-            "a llama",
-            "llama"
-          ],
-          "choices": [
-            "A llama",
-            "An alpaca",
-            "A goat",
-            "A camel"
-          ],
-          "reveal": "The correct answer is a llama! [excited] Pull the lever, Kronk! Wrong lever!",
+          "reveal": "[laughs] Built to destroy, but really he just wanted an ohana.",
           "dailyDouble": false
         },
         {
@@ -76,7 +76,7 @@
             "Tug",
             "Denahi"
           ],
-          "reveal": "The correct answer is Koda! [chuckles] Kenai is the brother. Koda is the cub who won't stop talking.",
+          "reveal": "[chuckles] Kenai is the brother. Koda is the cub who won't stop talking.",
           "dailyDouble": false
         },
         {
@@ -92,7 +92,7 @@
             "Rocket",
             "Rufus"
           ],
-          "reveal": "The correct answer is Rhino! [laughs] Small hamster, enormous attitude.",
+          "reveal": "[laughs] Small hamster, enormous attitude.",
           "dailyDouble": false
         },
         {
@@ -109,7 +109,7 @@
             "Never give up",
             "To infinity and beyond"
           ],
-          "reveal": "The correct answer is Keep moving forward! [excited] Walt said it best. We keep opening new doors.",
+          "reveal": "[excited] Walt said it best. We keep opening new doors.",
           "dailyDouble": true
         }
       ]
@@ -139,7 +139,7 @@
             "Sharpay Evans",
             "Raven Baxter"
           ],
-          "reveal": "The correct answer is Hannah Montana! [laughs] A blonde wig, and nobody can tell. You get the best of both worlds.",
+          "reveal": "[laughs] A blonde wig, and nobody can tell. You get the best of both worlds.",
           "dailyDouble": false
         },
         {
@@ -156,11 +156,27 @@
             "Lemonade Mouth",
             "Starstruck"
           ],
-          "reveal": "The correct answer is High School Musical! [excited] Go Wildcats! We're all in this together.",
+          "reveal": "[excited] Go Wildcats! We're all in this together.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "Kim Possible's sidekick Ron Stoppable carries a naked mole rat named this.",
+          "answer": "Rufus",
+          "accept": [
+            "rufus"
+          ],
+          "choices": [
+            "Rufus",
+            "Rhino",
+            "Pascal",
+            "Remy"
+          ],
+          "reveal": "[excited] So what's the sitch? Rufus is the real hero, and everybody knows it.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "Zack and Cody live in a fancy Boston hotel with this name.",
           "answer": "The Tipton",
           "accept": [
@@ -175,23 +191,7 @@
             "The Plaza",
             "The Grand Floridian"
           ],
-          "reveal": "The correct answer is the Tipton! [laughs] Mr. Moseby would like you to stop running in the lobby.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Kim Possible's sidekick Ron Stoppable carries a naked mole rat named this.",
-          "answer": "Rufus",
-          "accept": [
-            "rufus"
-          ],
-          "choices": [
-            "Rufus",
-            "Rhino",
-            "Pascal",
-            "Remy"
-          ],
-          "reveal": "The correct answer is Rufus! [excited] So what's the sitch? Rufus is the real hero, and everybody knows it.",
+          "reveal": "[laughs] Mr. Moseby would like you to stop running in the lobby.",
           "dailyDouble": false
         },
         {
@@ -208,7 +208,7 @@
             "Matthew",
             "Ethan"
           ],
-          "reveal": "The correct answer is David! [chuckles] David Gordon. Nobody called him that, ever.",
+          "reveal": "[chuckles] David Gordon. Nobody called him that, ever.",
           "dailyDouble": false
         }
       ]
@@ -226,7 +226,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "A clownfish in a sea anemone. Which 2000s Pixar movie is this?",
+          "clue": "Name this 2000s Pixar film from one frame.",
           "answer": "Finding Nemo",
           "accept": [
             "finding nemo",
@@ -238,17 +238,22 @@
             "Luca",
             "A Bug's Life"
           ],
-          "reveal": "The correct answer is Finding Nemo! [excited] Fish are friends, not food.",
+          "reveal": "[excited] Fish are friends, not food.",
           "media": {
             "type": "image",
-            "prompt": "Original painterly digital illustration, no people, no characters, no logos, no text or lettering. A small orange-and-white striped clownfish peeking out of a purple sea anemone on a bright coral reef, a diver's mask lying on the sand, a dentist office fish tank glimpsed in a bubble.",
-            "file": "media/y2k-disney--pixar-prop-closet-200.jpg"
+            "file": "media/y2k-disney--pixar-prop-closet-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Finding-nemo-disneyscreencaps.com-10833.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "A super suit on a mannequin, and no capes allowed. Which 2000s Pixar movie is this?",
+          "clue": "Name this 2000s Pixar film from one frame.",
           "answer": "The Incredibles",
           "accept": [
             "the incredibles",
@@ -260,17 +265,22 @@
             "Lightyear",
             "Bolt"
           ],
-          "reveal": "The correct answer is The Incredibles! [laughs] And remember, no capes!",
+          "reveal": "[laughs] And remember, no capes!",
           "media": {
             "type": "image",
-            "prompt": "Original painterly digital illustration, no people, no characters, no logos, no text or lettering. A sleek futuristic fashion design studio with a red-and-black super suit on a mannequin, a cape crossed out on a sketch pad, rocket-shaped furniture.",
-            "file": "media/y2k-disney--pixar-prop-closet-400.jpg"
+            "file": "media/y2k-disney--pixar-prop-closet-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Incredibles-disneyscreencaps.com-10004.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "A desert motel made of giant traffic cones. Which 2000s Pixar movie is this?",
+          "clue": "Name this 2000s Pixar film from one frame.",
           "answer": "Cars",
           "accept": [
             "cars"
@@ -281,7 +291,7 @@
             "Toy Story 2",
             "Up"
           ],
-          "reveal": "The correct answer is Cars! [excited] Radiator Springs, where the motel rooms are giant traffic cones. Ka-chow!",
+          "reveal": "[excited] Radiator Springs, where the motel rooms are giant traffic cones. Ka-chow!",
           "media": {
             "type": "image",
             "file": "media/y2k-disney--pixar-prop-closet-600.jpg",
@@ -291,11 +301,12 @@
               "author": "Disney/Pixar"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "A chef's hat and a fancy Paris kitchen. Which 2000s Pixar movie is this?",
+          "clue": "Name this 2000s Pixar film from one frame.",
           "answer": "Ratatouille",
           "accept": [
             "ratatouille",
@@ -308,17 +319,22 @@
             "Soul",
             "Coco"
           ],
-          "reveal": "The correct answer is Ratatouille! [chuckles] A tall chef's hat, a fancy Paris kitchen and a dish named after a peasant stew.",
+          "reveal": "[chuckles] A tall chef's hat, a fancy Paris kitchen and a dish named after a peasant stew.",
           "media": {
             "type": "image",
-            "prompt": "Original painterly digital illustration, no people, no characters, no logos, no text or lettering. A gleaming Paris restaurant kitchen at night, a tall white chef toque on the counter, a plate of thinly sliced layered vegetables in a spiral, copper pots and a view of the Eiffel Tower through the window.",
-            "file": "media/y2k-disney--pixar-prop-closet-800.jpg"
+            "file": "media/y2k-disney--pixar-prop-closet-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Ratatouille-disneyscreencaps.com-5920.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "A tiny seedling in a boot, surrounded by trash. Which 2000s Pixar movie is this?",
+          "clue": "Name this 2000s Pixar film from one frame.",
           "answer": "WALL-E",
           "accept": [
             "wall-e",
@@ -331,7 +347,7 @@
             "Toy Story",
             "Elemental"
           ],
-          "reveal": "The correct answer is WALL-E! [whispers] A single green seedling in an old boot. That's how you save a planet.",
+          "reveal": "[whispers] A single green seedling in an old boot. That's how you save a planet.",
           "media": {
             "type": "image",
             "file": "media/y2k-disney--pixar-prop-closet-1000.jpg",
@@ -341,7 +357,8 @@
               "author": "Disney/Pixar"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -358,41 +375,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disney California Adventure opened next to Disneyland in this year.",
-          "answer": "2001",
-          "accept": [
-            "2001",
-            "two thousand and one",
-            "two thousand one"
-          ],
-          "choices": [
-            "2001",
-            "1998",
-            "2003",
-            "2005"
-          ],
-          "reveal": "The correct answer is 2001! [laughs] It opened in February and has been rebuilt quite a bit since.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
-          "clue": "This Disney park opened on Lantau Island in 2005.",
-          "answer": "Hong Kong Disneyland",
-          "accept": [
-            "hong kong disneyland",
-            "hong kong"
-          ],
-          "choices": [
-            "Hong Kong Disneyland",
-            "Shanghai Disneyland",
-            "Tokyo DisneySea",
-            "Walt Disney Studios Park"
-          ],
-          "reveal": "The correct answer is Hong Kong Disneyland! It opened in September 2005, making it Disney's second resort in Asia after Tokyo.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
           "clue": "This 2006 Animal Kingdom coaster has a yeti waiting inside the mountain.",
           "answer": "Expedition Everest",
           "accept": [
@@ -405,11 +387,11 @@
             "Matterhorn Bobsleds",
             "Primeval Whirl"
           ],
-          "reveal": "The correct answer is Expedition Everest! [gasps] The train even goes backwards. Watch out for the yeti!",
+          "reveal": "[gasps] The train even goes backwards. Watch out for the yeti!",
           "dailyDouble": false
         },
         {
-          "value": 800,
+          "value": 400,
           "clue": "This 2001 hang-gliding ride debuted at Disney California Adventure, then came to EPCOT in 2005.",
           "answer": "Soarin'",
           "accept": [
@@ -425,7 +407,42 @@
             "Test Track",
             "Avatar Flight of Passage"
           ],
-          "reveal": "The correct answer is Soarin'! [laughs] Smell the orange groves, and try not to drop your shoes.",
+          "reveal": "[laughs] Smell the orange groves, and try not to drop your shoes.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "This Disney park opened on Lantau Island in 2005.",
+          "answer": "Hong Kong Disneyland",
+          "accept": [
+            "hong kong disneyland",
+            "hong kong"
+          ],
+          "choices": [
+            "Hong Kong Disneyland",
+            "Shanghai Disneyland",
+            "Tokyo DisneySea",
+            "Walt Disney Studios Park"
+          ],
+          "reveal": "It opened in September 2005, making it Disney's second resort in Asia after Tokyo.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Disney California Adventure opened next to Disneyland in this year.",
+          "answer": "2001",
+          "accept": [
+            "2001",
+            "two thousand and one",
+            "two thousand one"
+          ],
+          "choices": [
+            "2001",
+            "1998",
+            "2003",
+            "2005"
+          ],
+          "reveal": "[laughs] It opened in February and has been rebuilt quite a bit since.",
           "dailyDouble": false
         },
         {
@@ -442,7 +459,7 @@
             "Body Wars",
             "Spaceship Earth"
           ],
-          "reveal": "The correct answer is Mission: SPACE! [laughs] It was so intense they added a gentler version. Please take the motion sickness bags seriously.",
+          "reveal": "[laughs] It was so intense they added a gentler version. Please take the motion sickness bags seriously.",
           "dailyDouble": false
         }
       ]
@@ -473,7 +490,7 @@
             "Davy Jones",
             "Will Turner"
           ],
-          "reveal": "The correct answer is Captain Jack Sparrow! [laughs] Why is the rum gone?",
+          "reveal": "[laughs] Why is the rum gone?",
           "dailyDouble": false
         },
         {
@@ -490,7 +507,7 @@
             "The Interceptor",
             "The Queen Anne's Revenge"
           ],
-          "reveal": "The correct answer is the Black Pearl! It's the ship in the movie's title.",
+          "reveal": "It's the ship in the movie's title.",
           "dailyDouble": false
         },
         {
@@ -507,7 +524,7 @@
             "Geoffrey Rush",
             "Jack Davenport"
           ],
-          "reveal": "The correct answer is Orlando Bloom! [chuckles] Blacksmith by day, swordsman whenever he needs to save Elizabeth.",
+          "reveal": "[chuckles] Blacksmith by day, swordsman whenever he needs to save Elizabeth.",
           "dailyDouble": false
         },
         {
@@ -525,7 +542,7 @@
             "Maya",
             "Spanish"
           ],
-          "reveal": "The correct answer is Aztec! [whispers] Take one coin and you're cursed. In the moonlight, the crew are skeletons.",
+          "reveal": "[whispers] Take one coin and you're cursed. In the moonlight, the crew are skeletons.",
           "dailyDouble": false
         },
         {
@@ -543,7 +560,7 @@
             "Hector",
             "Elizabeth"
           ],
-          "reveal": "The correct answer is Jack! [laughs] The monkey is named after Jack Sparrow, just to annoy him.",
+          "reveal": "[laughs] The monkey is named after Jack Sparrow, just to annoy him.",
           "dailyDouble": false
         }
       ]

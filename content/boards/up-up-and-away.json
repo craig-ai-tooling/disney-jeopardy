@@ -42,7 +42,7 @@
             "Bird watching",
             "First aid"
           ],
-          "reveal": "The correct answer is assisting the elderly! [laughs] Lucky for Russell, Carl was right on the porch.",
+          "reveal": "[laughs] Lucky for Russell, Carl was right on the porch.",
           "dailyDouble": false
         },
         {
@@ -59,7 +59,7 @@
             "The Paradise Clipper",
             "The Sky Rover"
           ],
-          "reveal": "The correct answer is the Spirit of Adventure! [gasps] Full of dogs, and a very grumpy captain.",
+          "reveal": "[gasps] Full of dogs, and a very grumpy captain.",
           "dailyDouble": false
         },
         {
@@ -78,7 +78,7 @@
             "Orange soda",
             "Cherry cola"
           ],
-          "reveal": "The correct answer is grape soda! [sighs] Carl pins it on Russell at the end. Tissues, anyone?",
+          "reveal": "[sighs] Carl pins it on Russell at the end. Tissues, anyone?",
           "dailyDouble": false
         },
         {
@@ -96,7 +96,7 @@
             "The Sundance Film Festival",
             "The Toronto International Film Festival"
           ],
-          "reveal": "The correct answer is the Cannes Film Festival! Carl Fredricksen on the French Riviera. [laughs] He probably complained about the noise.",
+          "reveal": "Carl Fredricksen on the French Riviera. [laughs] He probably complained about the noise.",
           "dailyDouble": false
         },
         {
@@ -113,7 +113,7 @@
             "Dug's Special Mission",
             "George and A.J."
           ],
-          "reveal": "The correct answer is Carl's Date! It played in theaters before Elemental. Ed Asner's last time voicing Carl.",
+          "reveal": "It played in theaters before Elemental. Ed Asner's last time voicing Carl.",
           "dailyDouble": false
         }
       ]
@@ -145,29 +145,11 @@
             "His tail",
             "His feet"
           ],
-          "reveal": "The correct answer is his ears! [laughs] Big ears, big dreams.",
+          "reveal": "[laughs] Big ears, big dreams.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "The magic feather that helps Dumbo believe he can fly comes from this flock of birds.",
-          "answer": "Crows",
-          "accept": [
-            "crows",
-            "the crows",
-            "crow"
-          ],
-          "choices": [
-            "Crows",
-            "Storks",
-            "Pigeons",
-            "Seagulls"
-          ],
-          "reveal": "The correct answer is crows! Then Dumbo finds out the magic was in him all along.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
           "clue": "To fly to Neverland, it's second star to the right and straight on till this.",
           "answer": "Morning",
           "accept": [
@@ -181,7 +163,25 @@
             "Sunset",
             "Noon"
           ],
-          "reveal": "The correct answer is morning! [whispers] Think happy thoughts.",
+          "reveal": "[whispers] Think happy thoughts.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "The magic feather that helps Dumbo believe he can fly comes from this flock of birds.",
+          "answer": "Crows",
+          "accept": [
+            "crows",
+            "the crows",
+            "crow"
+          ],
+          "choices": [
+            "Crows",
+            "Storks",
+            "Pigeons",
+            "Seagulls"
+          ],
+          "reveal": "Then Dumbo finds out the magic was in him all along.",
           "dailyDouble": false
         },
         {
@@ -201,7 +201,7 @@
             "A seaplane",
             "A fighter jet"
           ],
-          "reveal": "The correct answer is a crop duster! He's afraid of heights, which is a real problem for a plane.",
+          "reveal": "He's afraid of heights, which is a real problem for a plane.",
           "dailyDouble": false
         },
         {
@@ -218,7 +218,7 @@
             "The Sky Goose",
             "The Cloud Clipper"
           ],
-          "reveal": "The correct answer is the Sea Duck! [excited] Kit Cloudkicker surfs behind it on his airfoil board.",
+          "reveal": "[excited] Kit Cloudkicker surfs behind it on his airfoil board.",
           "dailyDouble": false
         }
       ]
@@ -247,7 +247,7 @@
             "Ratatouille",
             "Soul"
           ],
-          "reveal": "The correct answer is Up! [laughs] Thousands of balloons and one very determined widower.",
+          "reveal": "[laughs] Thousands of balloons and one very determined widower.",
           "media": {
             "type": "image",
             "prompt": "Close-up of a brick chimney on an old wooden house roof with hundreds of colorful balloon strings tied around it, balloons stretching up into a bright sky Original artwork, no people, no characters, no text, no logos.",
@@ -268,7 +268,7 @@
             "Peter Pan",
             "The Rescuers"
           ],
-          "reveal": "The correct answer is Dumbo! That black feather was just a confidence booster.",
+          "reveal": "That black feather was just a confidence booster.",
           "media": {
             "type": "image",
             "prompt": "Close-up of a single glossy black crow feather drifting above a striped red and yellow circus tent top, a tiny pennant flag on the peak Original artwork, no people, no characters, no text, no logos.",
@@ -278,7 +278,7 @@
         },
         {
           "value": 600,
-          "clue": "Zoomed in. Name the Disney movie.",
+          "clue": "Name this film from one frame.",
           "answer": "Tangled",
           "accept": [
             "tangled"
@@ -289,7 +289,7 @@
             "Frozen",
             "Moana"
           ],
-          "reveal": "The correct answer is Tangled! [excited] Thousands of lanterns light the sky every year on the lost princess's birthday.",
+          "reveal": "[excited] Thousands of lanterns light the sky every year on the lost princess's birthday.",
           "media": {
             "type": "image",
             "file": "media/up-up-and-away--sky-high-close-ups-600.jpg",
@@ -299,7 +299,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -314,7 +315,7 @@
             "Chicken Little",
             "The Black Cauldron"
           ],
-          "reveal": "The correct answer is James and the Giant Peach! A team of seagulls carries the peach across the ocean to New York.",
+          "reveal": "A team of seagulls carries the peach across the ocean to New York.",
           "media": {
             "type": "image",
             "prompt": "Close-up of fuzzy orange-pink peach skin with dozens of strings looped around a stem, pulled upward toward flapping seagull wings above the ocean Original artwork, no people, no characters, no text, no logos.",
@@ -324,7 +325,7 @@
         },
         {
           "value": 1000,
-          "clue": "Zoomed in. Name the Disney movie.",
+          "clue": "Name this film from one frame.",
           "answer": "Treasure Planet",
           "accept": [
             "treasure planet"
@@ -335,7 +336,7 @@
             "Atlantis: The Lost Empire",
             "Strange World"
           ],
-          "reveal": "The correct answer is Treasure Planet! [excited] Jim Hawkins solar surfs through space on a rocket-powered board.",
+          "reveal": "[excited] Jim Hawkins solar surfs through space on a rocket-powered board.",
           "media": {
             "type": "image",
             "file": "media/up-up-and-away--sky-high-close-ups-1000.jpg",
@@ -345,7 +346,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -377,7 +379,7 @@
             "Spaceship Earth",
             "Test Track"
           ],
-          "reveal": "The correct answer is Soarin' Around the World! [whispers] Breathe deep. Some scenes come with smells.",
+          "reveal": "[whispers] Breathe deep. Some scenes come with smells.",
           "dailyDouble": false
         },
         {
@@ -395,7 +397,7 @@
             "Disney Monorail",
             "Sky Pathway"
           ],
-          "reveal": "The correct answer is the Disney Skyliner! [excited] A flying cabin, with air conditioning.",
+          "reveal": "[excited] A flying cabin, with air conditioning.",
           "dailyDouble": false
         },
         {
@@ -414,7 +416,7 @@
             "Disneyland Park",
             "Tokyo DisneySea"
           ],
-          "reveal": "The correct answer is Disney California Adventure! The ride came to EPCOT four years later, in 2005.",
+          "reveal": "The ride came to EPCOT four years later, in 2005.",
           "dailyDouble": false
         },
         {
@@ -433,7 +435,7 @@
             "Apples",
             "Peaches"
           ],
-          "reveal": "The correct answer is oranges! [laughs] Orange County, orange groves, orange you glad you got that?",
+          "reveal": "[laughs] Orange County, orange groves, orange you glad you got that?",
           "dailyDouble": true
         },
         {
@@ -451,7 +453,7 @@
             "Orbitron",
             "Astro Jets"
           ],
-          "reveal": "The correct answer is Astro Orbiter! You ride an elevator just to get to the launch pad.",
+          "reveal": "You ride an elevator just to get to the launch pad.",
           "dailyDouble": false
         }
       ]
@@ -483,7 +485,7 @@
             "A carpetbag",
             "A hot air balloon"
           ],
-          "reveal": "The correct answer is an umbrella! [laughs] And hers has a talking parrot head handle.",
+          "reveal": "[laughs] And hers has a talking parrot head handle.",
           "dailyDouble": false
         },
         {
@@ -500,7 +502,7 @@
             "Bouncing with flair",
             "Floating with flair"
           ],
-          "reveal": "The correct answer is falling with style! [chuckles] Woody, buddy, it still counts.",
+          "reveal": "[chuckles] Woody, buddy, it still counts.",
           "dailyDouble": false
         },
         {
@@ -519,7 +521,7 @@
             "A rocking chair",
             "A dining table"
           ],
-          "reveal": "The correct answer is a bed! It even visits the bottom of the sea and an island full of animals.",
+          "reveal": "It even visits the bottom of the sea and an island full of animals.",
           "dailyDouble": false
         },
         {
@@ -541,7 +543,7 @@
             "A flying car",
             "A hot air balloon"
           ],
-          "reveal": "The correct answer is a rocket pack! Set in 1938 Los Angeles. [excited] And yes, he wears a cool finned helmet.",
+          "reveal": "Set in 1938 Los Angeles. [excited] And yes, he wears a cool finned helmet.",
           "dailyDouble": false
         },
         {
@@ -561,7 +563,7 @@
             "Changing size",
             "Talking"
           ],
-          "reveal": "The correct answer is turning invisible! Handy when you're a dragon living in a small fishing town.",
+          "reveal": "Handy when you're a dragon living in a small fishing town.",
           "dailyDouble": false
         }
       ]

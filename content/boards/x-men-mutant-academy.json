@@ -38,7 +38,7 @@
             "Daken",
             "X-23"
           ],
-          "reveal": "[excited] The correct answer is Wolverine! Best at what he does, bub.",
+          "reveal": "[excited] Best at what he does, bub.",
           "dailyDouble": false
         },
         {
@@ -54,7 +54,7 @@
             "Jubilee",
             "Psylocke"
           ],
-          "reveal": "The correct answer is Storm! [dramatically] Bring an umbrella.",
+          "reveal": "[dramatically] Bring an umbrella.",
           "dailyDouble": false
         },
         {
@@ -70,7 +70,7 @@
             "Cable",
             "Iceman"
           ],
-          "reveal": "[excited] The correct answer is Cyclops! Ruby glasses, serious attitude.",
+          "reveal": "[excited] Ruby glasses, serious attitude.",
           "dailyDouble": false
         },
         {
@@ -86,26 +86,24 @@
             "Blink",
             "Shadowcat"
           ],
-          "reveal": "The correct answer is Nightcrawler! [chuckles] Bamf! There he goes.",
+          "reveal": "[chuckles] Bamf! There he goes.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Jean Grey becomes the host of this cosmic fiery force.",
-          "answer": "Phoenix",
+          "clue": "Kitty Pryde, who can phase through walls, has most famously used this code name.",
+          "answer": "Shadowcat",
           "accept": [
-            "phoenix",
-            "the phoenix",
-            "dark phoenix",
-            "phoenix force"
+            "shadowcat",
+            "shadow cat"
           ],
           "choices": [
-            "Phoenix",
-            "Firestar",
-            "Magik",
-            "Polaris"
+            "Shadowcat",
+            "Blink",
+            "Dazzler",
+            "Magik"
           ],
-          "reveal": "[dramatically] The correct answer is the Phoenix! It always comes back. Always.",
+          "reveal": "[whoosh] She also went by Sprite and Ariel. Walls were never a problem.",
           "dailyDouble": false
         }
       ]
@@ -136,7 +134,7 @@
             "Summers",
             "Grey"
           ],
-          "reveal": "[excited] The correct answer is Xavier! Professor X, the mind behind the mansion.",
+          "reveal": "[excited] Professor X, the mind behind the mansion.",
           "dailyDouble": false
         },
         {
@@ -154,29 +152,11 @@
             "Gravity",
             "Fire"
           ],
-          "reveal": "The correct answer is magnetism! [dramatically] Never wear a belt buckle near him.",
+          "reveal": "[dramatically] Never wear a belt buckle near him.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Xavier's mansion stands in this New York county north of the city.",
-          "answer": "Westchester",
-          "accept": [
-            "westchester",
-            "westchester county",
-            "salem center"
-          ],
-          "choices": [
-            "Westchester",
-            "Long Island",
-            "Albany County",
-            "Staten Island"
-          ],
-          "reveal": "[excited] The correct answer is Westchester County! Salem Center, to be exact.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "These giant purple robots were built to hunt mutants.",
           "answer": "Sentinels",
           "accept": [
@@ -190,11 +170,11 @@
             "Doombots",
             "Brood"
           ],
-          "reveal": "The correct answer is Sentinels! [dramatically] Big, purple, and never friendly.",
-          "dailyDouble": true
+          "reveal": "[dramatically] Big, purple, and never friendly.",
+          "dailyDouble": false
         },
         {
-          "value": 1000,
+          "value": 800,
           "clue": "This ancient villain, often called the first mutant, believes only the strong should survive.",
           "answer": "Apocalypse",
           "accept": [
@@ -207,7 +187,25 @@
             "Onslaught",
             "Exodus"
           ],
-          "reveal": "[dramatically] The correct answer is Apocalypse! Blue, huge, and very into dramatic entrances.",
+          "reveal": "[dramatically] Blue, huge, and very into dramatic entrances.",
+          "dailyDouble": true
+        },
+        {
+          "value": 1000,
+          "clue": "Xavier's mansion stands in this New York county north of the city.",
+          "answer": "Westchester",
+          "accept": [
+            "westchester",
+            "westchester county",
+            "salem center"
+          ],
+          "choices": [
+            "Westchester",
+            "Long Island",
+            "Albany County",
+            "Staten Island"
+          ],
+          "reveal": "[excited] County! Salem Center, to be exact.",
           "dailyDouble": false
         }
       ]
@@ -225,7 +223,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Whose famous weapons are these? Pictured: three long gleaming metal claws lying side by side on a scratched wooden table.",
+          "clue": "Whose famous claws are these?",
           "answer": "Wolverine",
           "accept": [
             "wolverine",
@@ -237,17 +235,22 @@
             "Deadpool",
             "Lady Deathstrike"
           ],
-          "reveal": "[excited] The correct answer is Wolverine! Snikt! Don't hug him.",
+          "reveal": "[excited] Snikt! Don't hug him.",
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "Three long gleaming metal claws lying side by side on a scratched wooden table, dramatic side lighting, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
-            "file": "media/x-men-mutant-academy--mutant-gear-200.jpg"
-          }
+            "file": "media/x-men-mutant-academy--mutant-gear-200.jpg",
+            "source": {
+              "url": "https://marvel.fandom.com/wiki/File:Wolverine_%26_Black_Cat_Claws_2_Vol_1_3_Textless.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Which team leader needs this to keep his powers in check?",
+          "clue": "Which team leader wears this visor?",
           "answer": "Cyclops",
           "accept": [
             "cyclops",
@@ -259,7 +262,7 @@
             "Cable",
             "Bishop"
           ],
-          "reveal": "The correct answer is Cyclops! [chuckles] Never let him take it off indoors.",
+          "reveal": "[chuckles] Never let him take it off indoors.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -269,11 +272,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Which charming mutant charges up these?",
+          "clue": "Which charming mutant charges these up?",
           "answer": "Gambit",
           "accept": [
             "gambit",
@@ -286,7 +290,7 @@
             "Psylocke",
             "Rogue"
           ],
-          "reveal": "[excited] The correct answer is Gambit! He always plays the right card.",
+          "reveal": "[excited] He always plays the right card.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -296,11 +300,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Professor X sits in this machine to find mutants anywhere on Earth. Name it.",
+          "clue": "Name this mutant-finding machine.",
           "answer": "Cerebro",
           "accept": [
             "cerebro"
@@ -311,7 +316,7 @@
             "Mindscape",
             "The Sentinel"
           ],
-          "reveal": "The correct answer is Cerebro! [whispers] Find them. All of them.",
+          "reveal": "[whispers] Find them. All of them.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -321,11 +326,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "This helmet blocks telepaths. Which master of magnetism wears it?",
+          "clue": "Whose telepath-blocking helmet is this?",
           "answer": "Magneto",
           "accept": [
             "magneto",
@@ -338,7 +344,7 @@
             "Mister Sinister",
             "Apocalypse"
           ],
-          "reveal": "[dramatically] The correct answer is Magneto! Fashion and psychic protection in one.",
+          "reveal": "[dramatically] Fashion and psychic protection in one.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -348,7 +354,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -377,27 +384,11 @@
             "Walker",
             "Wells"
           ],
-          "reveal": "[excited] The correct answer is Wilson! Wade Wilson, maximum effort.",
+          "reveal": "[excited] Wade Wilson, maximum effort.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Disney completed its purchase of 21st Century Fox, bringing the X-Men home, in this year.",
-          "answer": "2019",
-          "accept": [
-            "2019"
-          ],
-          "choices": [
-            "2019",
-            "2015",
-            "2017",
-            "2021"
-          ],
-          "reveal": "The correct answer is 2019! [excited] Welcome home, mutants.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
           "clue": "Deadpool & Wolverine is the first Deadpool film released by this Disney studio.",
           "answer": "Marvel Studios",
           "accept": [
@@ -410,28 +401,11 @@
             "Warner Bros.",
             "Lionsgate"
           ],
-          "reveal": "[excited] The correct answer is Marvel Studios! He made a lot of jokes about it.",
+          "reveal": "[excited] He made a lot of jokes about it.",
           "dailyDouble": false
         },
         {
-          "value": 800,
-          "clue": "The villain of Deadpool & Wolverine is this woman, Charles Xavier's twin sister.",
-          "answer": "Cassandra Nova",
-          "accept": [
-            "cassandra nova",
-            "cassandra"
-          ],
-          "choices": [
-            "Cassandra Nova",
-            "Mystique",
-            "Selene",
-            "Emma Frost"
-          ],
-          "reveal": "The correct answer is Cassandra Nova! [dramatically] Bald, brilliant, and very scary.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
+          "value": 600,
           "clue": "Deadpool & Wolverine introduces this adorable canine variant of Deadpool.",
           "answer": "Dogpool",
           "accept": [
@@ -444,7 +418,40 @@
             "Lucky",
             "Cosmo"
           ],
-          "reveal": "[laughs] The correct answer is Dogpool! Played by a real pup named Peggy.",
+          "reveal": "[laughs] Played by a real pup named Peggy.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Disney completed its purchase of 21st Century Fox, bringing the X-Men home, in this year.",
+          "answer": "2019",
+          "accept": [
+            "2019"
+          ],
+          "choices": [
+            "2019",
+            "2015",
+            "2017",
+            "2021"
+          ],
+          "reveal": "[excited] Welcome home, mutants.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "The villain of Deadpool & Wolverine is this woman, Charles Xavier's twin sister.",
+          "answer": "Cassandra Nova",
+          "accept": [
+            "cassandra nova",
+            "cassandra"
+          ],
+          "choices": [
+            "Cassandra Nova",
+            "Mystique",
+            "Selene",
+            "Emma Frost"
+          ],
+          "reveal": "[dramatically] Bald, brilliant, and very scary.",
           "dailyDouble": false
         }
       ]
@@ -462,40 +469,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "X-Men '97 picks up from an X-Men cartoon that first aired in 1992 on this kids' TV block.",
-          "answer": "Fox Kids",
-          "accept": [
-            "fox kids",
-            "fox"
-          ],
-          "choices": [
-            "Fox Kids",
-            "Kids' WB",
-            "Nickelodeon",
-            "Cartoon Network"
-          ],
-          "reveal": "[excited] The correct answer is Fox Kids! Saturday mornings were never the same.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
-          "clue": "In X-Men '97, Professor X's will names this former foe as the new leader of the X-Men.",
-          "answer": "Magneto",
-          "accept": [
-            "magneto",
-            "erik lehnsherr"
-          ],
-          "choices": [
-            "Magneto",
-            "Cyclops",
-            "Storm",
-            "Beast"
-          ],
-          "reveal": "The correct answer is Magneto! [dramatically] The team was thrilled. Not.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
           "clue": "Rogue absorbs powers and memories through this.",
           "answer": "Touch",
           "accept": [
@@ -510,7 +483,41 @@
             "Sight",
             "Voice"
           ],
-          "reveal": "[excited] The correct answer is touch! That's why the gloves stay on.",
+          "reveal": "[excited] That's why the gloves stay on.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "clue": "X-Men '97 picks up from an X-Men cartoon that first aired in 1992 on this kids' TV block.",
+          "answer": "Fox Kids",
+          "accept": [
+            "fox kids",
+            "fox"
+          ],
+          "choices": [
+            "Fox Kids",
+            "Kids' WB",
+            "Nickelodeon",
+            "Cartoon Network"
+          ],
+          "reveal": "[excited] Saturday mornings were never the same.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "In X-Men '97, Professor X's will names this former foe as the new leader of the X-Men.",
+          "answer": "Magneto",
+          "accept": [
+            "magneto",
+            "erik lehnsherr"
+          ],
+          "choices": [
+            "Magneto",
+            "Cyclops",
+            "Storm",
+            "Beast"
+          ],
+          "reveal": "[dramatically] The team was thrilled. Not.",
           "dailyDouble": false
         },
         {
@@ -526,7 +533,7 @@
             "Muir Island",
             "Wakanda"
           ],
-          "reveal": "[softly] The correct answer is Genosha. The episode that left fans speechless.",
+          "reveal": "[softly] The episode that left fans speechless.",
           "dailyDouble": false
         },
         {
@@ -542,7 +549,7 @@
             "Master Mold",
             "Mister Sinister"
           ],
-          "reveal": "[dramatically] The correct answer is Bastion! A walking anti-mutant manifesto.",
+          "reveal": "[dramatically] A walking anti-mutant manifesto.",
           "dailyDouble": false
         }
       ]

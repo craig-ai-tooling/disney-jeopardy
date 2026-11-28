@@ -40,7 +40,7 @@
             "Twitches",
             "The Witches"
           ],
-          "reveal": "The correct answer is Hocus Pocus! [laughs] Amok, amok, amok! It became a huge hit years later on TV.",
+          "reveal": "[laughs] Amok, amok, amok! It became a huge hit years later on TV.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Miracle",
             "Snow Dogs"
           ],
-          "reveal": "The correct answer is Cool Runnings! [excited] Feel the rhythm, feel the rhyme. Get on up, it's bobsled time!",
+          "reveal": "[excited] Feel the rhythm, feel the rhyme. Get on up, it's bobsled time!",
           "dailyDouble": false
         },
         {
@@ -73,7 +73,7 @@
             "Angels in the Outfield",
             "Air Bud"
           ],
-          "reveal": "The correct answer is The Mighty Ducks! Quack, quack, quack! Disney even named a real NHL team after it.",
+          "reveal": "Quack, quack, quack! Disney even named a real NHL team after it.",
           "dailyDouble": false
         },
         {
@@ -90,7 +90,7 @@
             "Camp Anawanna",
             "Camp Crystal Lake"
           ],
-          "reveal": "The correct answer is Camp Walden! [laughs] One fencing match, one secret handshake, and two parents who never saw it coming.",
+          "reveal": "[laughs] One fencing match, one secret handshake, and two parents who never saw it coming.",
           "dailyDouble": true
         },
         {
@@ -106,7 +106,7 @@
             "Sassy",
             "Rocket"
           ],
-          "reveal": "The correct answer is Chance! [chuckles] Sally Field is Sassy the cat and Don Ameche is wise old Shadow.",
+          "reveal": "[chuckles] Sally Field is Sassy the cat and Don Ameche is wise old Shadow.",
           "dailyDouble": false
         }
       ]
@@ -136,7 +136,7 @@
             "Quack Pack",
             "Goof Troop"
           ],
-          "reveal": "The correct answer is DuckTales! [excited] Life is like a hurricane here in Duckburg.",
+          "reveal": "[excited] Life is like a hurricane here in Duckburg.",
           "dailyDouble": false
         },
         {
@@ -153,7 +153,7 @@
             "Goof Troop",
             "Gummi Bears"
           ],
-          "reveal": "The correct answer is TaleSpin! [laughs] Baloo as a pilot, Louie as a club owner, and Shere Khan as a business tycoon.",
+          "reveal": "[laughs] Baloo as a pilot, Louie as a club owner, and Shere Khan as a business tycoon.",
           "dailyDouble": false
         },
         {
@@ -173,7 +173,7 @@
             "Bonkers",
             "Timon & Pumbaa"
           ],
-          "reveal": "The correct answer is Chip 'n Dale: Rescue Rangers! Monterey Jack gets wobbly at the smell of cheese. [laughs] Relatable.",
+          "reveal": "Monterey Jack gets wobbly at the smell of cheese. [laughs] Relatable.",
           "dailyDouble": false
         },
         {
@@ -191,7 +191,7 @@
             "Spoonerville",
             "Cape Suzette"
           ],
-          "reveal": "The correct answer is St. Canard! [excited] I am the terror that flaps in the night!",
+          "reveal": "[excited] I am the terror that flaps in the night!",
           "dailyDouble": false
         },
         {
@@ -207,7 +207,7 @@
             "Quack Pack",
             "Raw Toonage"
           ],
-          "reveal": "The correct answer is Bonkers! [laughs] A Toon cop who bounced through The Disney Afternoon for a season.",
+          "reveal": "[laughs] A Toon cop who bounced through The Disney Afternoon for a season.",
           "dailyDouble": false
         }
       ]
@@ -225,7 +225,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "A magic lamp in a cave of treasure. Which 1990s animated movie is this?",
+          "clue": "Name this 1990s Disney film from one frame.",
           "answer": "Aladdin",
           "accept": [
             "aladdin"
@@ -236,17 +236,22 @@
             "Mulan",
             "Pocahontas"
           ],
-          "reveal": "The correct answer is Aladdin! [excited] Rub the lamp, get three wishes. Just don't wish for more wishes.",
+          "reveal": "[excited] Rub the lamp, get three wishes. Just don't wish for more wishes.",
           "media": {
             "type": "image",
-            "prompt": "Original painterly digital illustration, no people, no characters, no logos, no text or lettering. A battered golden oil lamp glowing on a pile of gold coins in a vast cave of treasure, a red jewel and a flying patterned rug in the background.",
-            "file": "media/totally-90s--pass-the-props-200.jpg"
+            "file": "media/totally-90s--pass-the-props-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Aladdin-disneyscreencaps.com-9775.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "A rose under glass in a cursed castle. Which 1990s animated movie is this?",
+          "clue": "Name this 1990s Disney film from one frame.",
           "answer": "Beauty and the Beast",
           "accept": [
             "beauty and the beast"
@@ -257,17 +262,22 @@
             "Sleeping Beauty",
             "The Little Mermaid"
           ],
-          "reveal": "The correct answer is Beauty and the Beast! [whispers] Last petal falls, and that's it. No pressure.",
+          "reveal": "[whispers] Last petal falls, and that's it. No pressure.",
           "media": {
             "type": "image",
-            "prompt": "Original painterly digital illustration, no people, no characters, no logos, no text or lettering. A single glowing red rose floating under a glass bell jar on a table in a dark castle wing, a hand mirror beside it and petals scattered on the wood.",
-            "file": "media/totally-90s--pass-the-props-400.jpg"
+            "file": "media/totally-90s--pass-the-props-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:The_Enchanted_Rose.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Giant bells and stone gargoyles high above Paris. Which 1990s animated movie is this?",
+          "clue": "Name this 1990s Disney film from one frame.",
           "answer": "The Hunchback of Notre Dame",
           "accept": [
             "the hunchback of notre dame",
@@ -280,17 +290,22 @@
             "Ratatouille",
             "Beauty and the Beast"
           ],
-          "reveal": "The correct answer is The Hunchback of Notre Dame! [chuckles] Bells, stone gargoyles and a hand-carved model of Paris.",
+          "reveal": "[chuckles] Bells, stone gargoyles and a hand-carved model of Paris.",
           "media": {
             "type": "image",
-            "prompt": "Original painterly digital illustration, no people, no characters, no logos, no text or lettering. Inside a gothic cathedral bell tower high above Paris, enormous bronze bells, three stone gargoyles on a ledge and a tiny hand-carved wooden model of a medieval town.",
-            "file": "media/totally-90s--pass-the-props-600.jpg"
+            "file": "media/totally-90s--pass-the-props-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Hunchback-of-the-notre-dame-disneyscreencaps.com-3602.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "A lucky cricket, a hair comb and a sword. Which 1990s animated movie is this?",
+          "clue": "Name this 1990s Disney film from one frame.",
           "answer": "Mulan",
           "accept": [
             "mulan"
@@ -301,17 +316,22 @@
             "Pocahontas",
             "Brother Bear"
           ],
-          "reveal": "The correct answer is Mulan! A lucky cricket in a cage, a comb from her father and a sword. [excited] Let's get down to business!",
+          "reveal": "A lucky cricket in a cage, a comb from her father and a sword. [excited] Let's get down to business!",
           "media": {
             "type": "image",
-            "prompt": "Original painterly digital illustration, no people, no characters, no logos, no text or lettering. A small bamboo cricket cage, an ornate hair comb and a sword resting on folded armour beneath a blossoming plum tree, a stone dragon statue in the background.",
-            "file": "media/totally-90s--pass-the-props-800.jpg"
+            "file": "media/totally-90s--pass-the-props-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Cri_Kee_Mulan_2.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "A Victorian tea set in a jungle treehouse. Which 1990s animated movie is this?",
+          "clue": "Name this 1990s Disney film from one frame.",
           "answer": "Tarzan",
           "accept": [
             "tarzan"
@@ -322,13 +342,18 @@
             "Brother Bear",
             "Atlantis: The Lost Empire"
           ],
-          "reveal": "The correct answer is Tarzan! [laughs] A Victorian tea set in a jungle treehouse, plus a sketchbook full of gorillas. You'll be in my heart.",
+          "reveal": "[laughs] A Victorian tea set in a jungle treehouse, plus a sketchbook full of gorillas. You'll be in my heart.",
           "media": {
             "type": "image",
-            "prompt": "Original painterly digital illustration, no people, no characters, no logos, no text or lettering. A ruined wooden treehouse high in a misty jungle with a porcelain Victorian tea set, a parasol, a sketchbook of drawings and a pocket knife resting on the floorboards.",
-            "file": "media/totally-90s--pass-the-props-1000.jpg"
+            "file": "media/totally-90s--pass-the-props-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Tarzan-disneyscreencaps.com-7350.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -356,7 +381,7 @@
             "England",
             "Spain"
           ],
-          "reveal": "The correct answer is France! [laughs] It opened as Euro Disney. Today it's Disneyland Paris.",
+          "reveal": "[laughs] It opened as Euro Disney. Today it's Disneyland Paris.",
           "dailyDouble": false
         },
         {
@@ -374,7 +399,7 @@
             "1996",
             "2000"
           ],
-          "reveal": "The correct answer is 1998! It opened on April 22nd, Earth Day. Nahtazu, as they say. Not a zoo.",
+          "reveal": "It opened on April 22nd, Earth Day. Nahtazu, as they say. Not a zoo.",
           "dailyDouble": false
         },
         {
@@ -392,7 +417,7 @@
             "1992",
             "1997"
           ],
-          "reveal": "The correct answer is 1994! [gasps] It opened in July, and people are still screaming.",
+          "reveal": "[gasps] It opened in July, and people are still screaming.",
           "dailyDouble": false
         },
         {
@@ -408,7 +433,7 @@
             "Kali River Rapids",
             "Grizzly River Run"
           ],
-          "reveal": "The correct answer is Splash Mountain! [excited] A five-story drop into the briar patch, now home to Tiana.",
+          "reveal": "[excited] A five-story drop into the briar patch, now home to Tiana.",
           "dailyDouble": false
         },
         {
@@ -425,7 +450,7 @@
             "Stitch's Great Escape",
             "Timekeeper"
           ],
-          "reveal": "The correct answer is Alien Encounter! [whispers] It was so scary that Stitch's Great Escape took over the building in 2004.",
+          "reveal": "[whispers] It was so scary that Stitch's Great Escape took over the building in 2004.",
           "dailyDouble": false
         }
       ]
@@ -455,7 +480,7 @@
             "Twitches",
             "Under Wraps"
           ],
-          "reveal": "The correct answer is Halloweentown! [laughs] Grandma Aggie is the coolest grandma ever.",
+          "reveal": "[laughs] Grandma Aggie is the coolest grandma ever.",
           "dailyDouble": false
         },
         {
@@ -472,7 +497,7 @@
             "Model Behavior",
             "The Thirteenth Year"
           ],
-          "reveal": "The correct answer is Smart House! [chuckles] PAT starts out making smoothies and ends up locking everyone in.",
+          "reveal": "[chuckles] PAT starts out making smoothies and ends up locking everyone in.",
           "dailyDouble": false
         },
         {
@@ -490,7 +515,7 @@
             "Phantom of the Megaplex",
             "Up, Up and Away"
           ],
-          "reveal": "The correct answer is Zenon: Girl of the 21st Century! [excited] Zoom zoom zoom, make my heart go boom boom!",
+          "reveal": "[excited] Zoom zoom zoom, make my heart go boom boom!",
           "dailyDouble": false
         },
         {
@@ -507,7 +532,7 @@
             "Rip Girls",
             "Motocrossed"
           ],
-          "reveal": "The correct answer is Brink! [laughs] Skating for fun versus skating for money. Very nineties.",
+          "reveal": "[laughs] Skating for fun versus skating for money. Very nineties.",
           "dailyDouble": false
         },
         {
@@ -523,7 +548,7 @@
             "Rip Girls",
             "Motocrossed"
           ],
-          "reveal": "The correct answer is Johnny Tsunami! [chuckles] Big waves become big snow. Tough trade.",
+          "reveal": "[chuckles] Big waves become big snow. Tough trade.",
           "dailyDouble": false
         }
       ]

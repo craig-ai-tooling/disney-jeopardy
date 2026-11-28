@@ -24,7 +24,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Mickey Mouse's famous 1928 sound cartoon shows him whistling as he steers a riverboat.",
+          "clue": "Name this 1928 cartoon from one frame.",
           "answer": "Steamboat Willie",
           "accept": [
             "steamboat willie"
@@ -35,8 +35,18 @@
             "The Gallopin' Gaucho",
             "The Band Concert"
           ],
-          "reveal": "The correct answer is Steamboat Willie! [excited] November 18, 1928 is considered Mickey's birthday. Fun fact, Plane Crazy was actually made first, but it had no sound.",
-          "dailyDouble": false
+          "reveal": "[excited] November 18, 1928 is considered Mickey's birthday. Fun fact, Plane Crazy was actually made first, but it had no sound.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/walt-and-imagineering--the-mouse-that-started-it-all-200.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Mickey_Mouse_-_Steamboat_Willie_(1928).jpg",
+              "license": "Public domain",
+              "author": "Walt Disney / Ub Iwerks"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -52,7 +62,7 @@
             "Goofy",
             "Pluto"
           ],
-          "reveal": "The correct answer is Mickey Mouse! [chuckles] Walt voiced him from 1928 until 1947. Donald, meanwhile, was Clarence Nash. Nobody else could make THAT noise.",
+          "reveal": "[chuckles] Walt voiced him from 1928 until 1947. Donald, meanwhile, was Clarence Nash. Nobody else could make THAT noise.",
           "dailyDouble": false
         },
         {
@@ -69,7 +79,7 @@
             "Felix the Cat",
             "Mortimer Mouse"
           ],
-          "reveal": "The correct answer is Oswald the Lucky Rabbit! [sighs] Not so lucky for Walt. But in 2006 Disney finally got him back in a trade that involved a sportscaster. Seriously.",
+          "reveal": "[sighs] Not so lucky for Walt. But in 2006 Disney finally got him back in a trade that involved a sportscaster. Seriously.",
           "dailyDouble": false
         },
         {
@@ -86,12 +96,12 @@
             "Milton",
             "Maxwell"
           ],
-          "reveal": "The correct answer is Mortimer! [laughs] Lillian thought it sounded too pompous. Mortimer Mouse did show up later, though, as Mickey's rival for Minnie.",
+          "reveal": "[laughs] Lillian thought it sounded too pompous. Mortimer Mouse did show up later, though, as Mickey's rival for Minnie.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Walt's first Academy Award came for this 1932 Silly Symphony, the first cartoon released in full three-strip Technicolor.",
+          "clue": "Name this 1932 short from one frame.",
           "answer": "Flowers and Trees",
           "accept": [
             "flowers and trees"
@@ -102,8 +112,18 @@
             "The Skeleton Dance",
             "The Old Mill"
           ],
-          "reveal": "The correct answer is Flowers and Trees! [gasps] It was originally started in black and white, then Walt had it redone in color. Talk about plussing.",
-          "dailyDouble": false
+          "reveal": "[gasps] It was originally started in black and white, then Walt had it redone in color. Talk about plussing.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/walt-and-imagineering--the-mouse-that-started-it-all-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Blog_flowers_and_trees.JPG",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         }
       ],
       "art": {
@@ -134,7 +154,7 @@
             "Raymond Disney",
             "Elias Disney"
           ],
-          "reveal": "The correct answer is Roy O. Disney! [chuckles] Walt dreamed it, Roy figured out how to pay for it. Roy also delayed retirement to finish building Walt Disney World.",
+          "reveal": "[chuckles] Walt dreamed it, Roy figured out how to pay for it. Roy also delayed retirement to finish building Walt Disney World.",
           "dailyDouble": false
         },
         {
@@ -150,7 +170,7 @@
             "St. Louis",
             "Milwaukee"
           ],
-          "reveal": "The correct answer is Chicago! [excited] December 5, 1901. Then the family moved to a farm in Marceline, Missouri, the town that inspired Main Street U.S.A.",
+          "reveal": "[excited] December 5, 1901. Then the family moved to a farm in Marceline, Missouri, the town that inspired Main Street U.S.A.",
           "dailyDouble": false
         },
         {
@@ -170,7 +190,7 @@
             "Hyperion Studio",
             "Iwerks-Disney Commercial Artists"
           ],
-          "reveal": "The correct answer is Laugh-O-Gram Studio! [sighs] Walt was so broke he reportedly lived in the office. Then he bought a train ticket west with what little he had left.",
+          "reveal": "[sighs] Walt was so broke he reportedly lived in the office. Then he bought a train ticket west with what little he had left.",
           "dailyDouble": false
         },
         {
@@ -188,7 +208,7 @@
             "Santa Fe and Disneyland Railroad",
             "Lilly Belle Line"
           ],
-          "reveal": "The correct answer is the Carolwood Pacific Railroad! [laughs] Named after his street, Carolwood Drive. Its engine was called the Lilly Belle, after Lillian.",
+          "reveal": "[laughs] Named after his street, Carolwood Drive. Its engine was called the Lilly Belle, after Lillian.",
           "dailyDouble": true
         },
         {
@@ -206,7 +226,7 @@
             "Walt Disney Productions",
             "Hyperion Animation Company"
           ],
-          "reveal": "The correct answer is the Disney Brothers Cartoon Studio! [mischievously] October 16, 1923, the official birthday of the company. Roy, of course, signed the checks.",
+          "reveal": "[mischievously] October 16, 1923, the official birthday of the company. Roy, of course, signed the checks.",
           "dailyDouble": false
         }
       ],
@@ -236,7 +256,7 @@
             "Magic Kingdom Showcase",
             "EPCOT World Showcase Lagoon"
           ],
-          "reveal": "The correct answer is Walt Disney World Showcase! [chuckles] Get it? World, World. Stack 'em up. You're a natural.",
+          "reveal": "[chuckles] Get it? World, World. Stack 'em up. You're a natural.",
           "dailyDouble": false
         },
         {
@@ -253,7 +273,7 @@
             "Jungle Cruise Ship",
             "Adventureland Cruise Line"
           ],
-          "reveal": "The correct answer is Jungle Cruise Line! [laughs] Imagine a whole cruise of skipper jokes. The backside of water, for seven nights.",
+          "reveal": "[laughs] Imagine a whole cruise of skipper jokes. The backside of water, for seven nights.",
           "dailyDouble": false
         },
         {
@@ -269,7 +289,7 @@
             "Mickey and the Giant Willie",
             "Plane Crazy Giant"
           ],
-          "reveal": "The correct answer is Steamboat Willie the Giant! [gasps] Willie the Giant is from Mickey and the Beanstalk in Fun and Fancy Free. Fee fi fo fum, you got it.",
+          "reveal": "[gasps] Willie the Giant is from Mickey and the Beanstalk in Fun and Fancy Free. Fee fi fo fum, you got it.",
           "dailyDouble": false
         },
         {
@@ -285,7 +305,7 @@
             "Club 33 Mouseketeers",
             "Mickey Mouse Blue Bayou"
           ],
-          "reveal": "The correct answer is Mickey Mouse Club 33! [whispers] Club 33 is the exclusive club Walt planned for VIPs. The waitlist is legendary. M-I-C, see you real soon.",
+          "reveal": "[whispers] Club 33 is the exclusive club Walt planned for VIPs. The waitlist is legendary. M-I-C, see you real soon.",
           "dailyDouble": false
         },
         {
@@ -301,7 +321,7 @@
             "Great Big Beautiful City",
             "Carousel of Tomorrow"
           ],
-          "reveal": "The correct answer is Carousel of Progress City! [excited] Progress City was Walt's dream community. The Carousel still spins at Magic Kingdom, with a great big beautiful tomorrow.",
+          "reveal": "[excited] Progress City was Walt's dream community. The Carousel still spins at Magic Kingdom, with a great big beautiful tomorrow.",
           "dailyDouble": false
         }
       ],
@@ -330,7 +350,7 @@
             "Los Angeles",
             "Long Beach"
           ],
-          "reveal": "The correct answer is Anaheim! [chuckles] Back then it was orange groves as far as the eye could see. Now it's churros as far as the eye can see.",
+          "reveal": "[chuckles] Back then it was orange groves as far as the eye could see. Now it's churros as far as the eye can see.",
           "dailyDouble": false
         },
         {
@@ -348,7 +368,7 @@
             "Snow White",
             "Belle"
           ],
-          "reveal": "The correct answer is Sleeping Beauty! [gasps] The castle opened four years BEFORE the movie came out. Talk about marketing.",
+          "reveal": "[gasps] The castle opened four years BEFORE the movie came out. Talk about marketing.",
           "dailyDouble": false
         },
         {
@@ -364,32 +384,23 @@
             "Critter Country",
             "Mickey's Toontown"
           ],
-          "reveal": "The correct answer is Tomorrowland! [laughs] It was so rushed on opening day that Walt covered the empty spots with balloons and banners. The future was... under construction.",
+          "reveal": "[laughs] It was so rushed on opening day that Walt covered the empty spots with balloons and banners. The future was... under construction.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Walt had a private apartment above this building on Main Street, U.S.A., and a lamp in the window is still kept lit.",
-          "answer": "The Fire Station",
+          "clue": "Sponsored by TWA, this 1955 Tomorrowland attraction sent guests on a simulated trip into space.",
+          "answer": "Rocket to the Moon",
           "accept": [
-            "fire station",
-            "the fire station",
-            "firehouse",
-            "the firehouse",
-            "fire house"
+            "rocket to the moon"
           ],
           "choices": [
-            "The Fire Station",
-            "City Hall",
-            "The Emporium",
-            "Main Street Cinema"
+            "Rocket to the Moon",
+            "Flight to the Moon",
+            "Mission to Mars",
+            "Space Station X-1"
           ],
-          "reveal": "The correct answer is the Fire Station! [whispers] When the lamp is on, it means Walt is in the park. And they never turn it off.",
-          "media": {
-            "type": "image",
-            "prompt": "A red brick turn-of-the-century fire station on a quaint main street at dusk, an antique horse-drawn fire wagon parked in front, a single warm lamp glowing in an upstairs window. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
-            "file": "media/walt-and-imagineering--opening-day-1955-800.jpg"
-          },
+          "reveal": "[rumbling] Strap in, folks. The in-flight peanuts were extra.",
           "dailyDouble": false
         },
         {
@@ -405,7 +416,7 @@
             "Blue Monday",
             "Hot Asphalt Day"
           ],
-          "reveal": "The correct answer is Black Sunday! [sighs] Dateline Disneyland was the live TV broadcast that day. Women's high heels were literally sinking into the fresh asphalt.",
+          "reveal": "[sighs] Dateline Disneyland was the live TV broadcast that day. Women's high heels were literally sinking into the fresh asphalt.",
           "media": {
             "type": "image",
             "prompt": "A sweltering 1950s theme park main street on a crowded summer day, fresh black asphalt shimmering with heat waves, a lone high-heeled shoe stuck in the soft pavement, a broken drinking fountain. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -440,7 +451,7 @@
             "Cast Members",
             "Animators"
           ],
-          "reveal": "The correct answer is Imagineers! [excited] Walt Disney Imagineering started back in 1952 as WED Enterprises. W, E, D, for Walter Elias Disney.",
+          "reveal": "[excited] Walt Disney Imagineering started back in 1952 as WED Enterprises. W, E, D, for Walter Elias Disney.",
           "dailyDouble": false
         },
         {
@@ -459,7 +470,7 @@
             "Mechanimatics",
             "Animagics"
           ],
-          "reveal": "The correct answer is Audio-Animatronics! [laughs] In the tiki tiki tiki tiki tiki room. Dozens of singing birds, flowers, and tiki gods. ALL robots.",
+          "reveal": "[laughs] In the tiki tiki tiki tiki tiki room. Dozens of singing birds, flowers, and tiki gods. ALL robots.",
           "dailyDouble": false
         },
         {
@@ -475,7 +486,7 @@
             "Hidden Mickey",
             "Plussing"
           ],
-          "reveal": "The correct answer is forced perspective! [chuckles] The castle uses it too. Your eye goes up, the castle feels HUGE. Your feet, meanwhile, feel the twenty thousand steps.",
+          "reveal": "[chuckles] The castle uses it too. Your eye goes up, the castle feels HUGE. Your feet, meanwhile, feel the twenty thousand steps.",
           "dailyDouble": false
         },
         {
@@ -493,7 +504,7 @@
             "Hub",
             "Beacon"
           ],
-          "reveal": "The correct answer is a weenie! [laughs] Walt supposedly named it after the hot dogs he used to lead his poodle around. Yes, really.",
+          "reveal": "[laughs] Walt supposedly named it after the hot dogs he used to lead his poodle around. Yes, really.",
           "dailyDouble": false
         },
         {
@@ -511,7 +522,7 @@
             "Weenie-ing",
             "Storyboarding"
           ],
-          "reveal": "The correct answer is plussing! [excited] Walt said Disneyland will never be completed as long as there is imagination left in the world. Plus it up, people!",
+          "reveal": "[excited] Walt said Disneyland will never be completed as long as there is imagination left in the world. Plus it up, people!",
           "dailyDouble": false
         }
       ],

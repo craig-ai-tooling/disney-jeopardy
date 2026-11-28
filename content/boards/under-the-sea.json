@@ -40,7 +40,7 @@
             "Angelfish",
             "Pufferfish"
           ],
-          "reveal": "[excited] The correct answer is clownfish. And no, Marlin is not funny. He will tell you that himself.",
+          "reveal": "[excited] No, Marlin is not funny. He will tell you that himself.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Peach",
             "Destiny"
           ],
-          "reveal": "The correct answer is Dory, voiced by Ellen DeGeneres. [laughs] She speaks whale, she reads, and she forgets all of it in about ten seconds.",
+          "reveal": "Voiced by Ellen DeGeneres. [laughs] She speaks whale, she reads, and she forgets all of it in about ten seconds.",
           "dailyDouble": false
         },
         {
@@ -75,11 +75,27 @@
             "42 Koala Court, Melbourne",
             "12 Dingo Drive, Perth"
           ],
-          "reveal": "The correct answer is... P. Sherman, 42 Wallaby Way, Sydney. Say it with me. If you can't, Dory can, forever.",
+          "reveal": "Sherman, 42 Wallaby Way, Sydney. Say it with me. If you can't, Dory can, forever.",
           "dailyDouble": false
         },
         {
           "value": 800,
+          "clue": "This scarred Moorish idol leads the Tank Gang in the dentist's office and plans the big escape.",
+          "answer": "Gill",
+          "accept": [
+            "gill"
+          ],
+          "choices": [
+            "Gill",
+            "Bloat",
+            "Jacques",
+            "Bubbles"
+          ],
+          "reveal": "Voiced by Willem Dafoe. His escape plan works perfectly, if you ignore everything that went wrong.",
+          "dailyDouble": true
+        },
+        {
+          "value": 1000,
           "clue": "The totally chill sea turtle Crush tells Marlin he is this many years old, and still young, dude.",
           "answer": "150",
           "accept": [
@@ -94,23 +110,7 @@
             "200",
             "75"
           ],
-          "reveal": "The correct answer is 150. [chuckles] A hundred and fifty, dude, and still young. Rock on. Director Andrew Stanton voiced Crush himself.",
-          "dailyDouble": true
-        },
-        {
-          "value": 1000,
-          "clue": "This scarred Moorish idol leads the Tank Gang in the dentist's office and plans the big escape.",
-          "answer": "Gill",
-          "accept": [
-            "gill"
-          ],
-          "choices": [
-            "Gill",
-            "Bloat",
-            "Jacques",
-            "Bubbles"
-          ],
-          "reveal": "The correct answer is Gill, voiced by Willem Dafoe. His escape plan works perfectly, if you ignore everything that went wrong.",
+          "reveal": "[chuckles] A hundred and fifty, dude, and still young. Rock on. Director Andrew Stanton voiced Crush himself.",
           "dailyDouble": false
         }
       ]
@@ -139,7 +139,7 @@
             "Scuttle",
             "Nemo"
           ],
-          "reveal": "The correct answer is Flounder. Fun fact, he is not actually a flounder. He looks a lot more like a tropical fish. [whispers] Don't tell him.",
+          "reveal": "Fun fact, he is not actually a flounder. He looks a lot more like a tropical fish. [whispers] Don't tell him.",
           "dailyDouble": false
         },
         {
@@ -156,7 +156,7 @@
             "King Neptune",
             "Prince Eric"
           ],
-          "reveal": "The correct answer is King Triton. [laughs] Seven daughters, one trident and zero tolerance for humans.",
+          "reveal": "[laughs] Seven daughters, one trident and zero tolerance for humans.",
           "dailyDouble": false
         },
         {
@@ -172,7 +172,7 @@
             "Kakamora",
             "Heihei"
           ],
-          "reveal": "The correct answer is... Tamatoa, voiced by Jemaine Clement. He is a coconut crab who really needs to work on his collecting habit.",
+          "reveal": "Voiced by Jemaine Clement. He is a coconut crab who really needs to work on his collecting habit.",
           "dailyDouble": false
         },
         {
@@ -190,7 +190,7 @@
             "Pain and Panic",
             "Bloat and Gill"
           ],
-          "reveal": "The correct answer is Flotsam and Jetsam. [chuckles] Their names come from sailor slang for floating shipwreck junk. Fitting.",
+          "reveal": "[chuckles] Their names come from sailor slang for floating shipwreck junk. Fitting.",
           "dailyDouble": false
         },
         {
@@ -207,7 +207,7 @@
             "A blue whale",
             "A hammerhead shark"
           ],
-          "reveal": "The correct answer is a whale shark. Her buddy Bailey is the beluga with the busted echolocation. Great pair, terrible at parallel parking.",
+          "reveal": "Her buddy Bailey is the beluga with the busted echolocation. Great pair, terrible at parallel parking.",
           "dailyDouble": false
         }
       ]
@@ -225,7 +225,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the film this picture evokes.",
+          "clue": "Name this film from one frame.",
           "answer": "The Little Mermaid",
           "accept": [
             "little mermaid",
@@ -237,17 +237,22 @@
             "Finding Nemo",
             "Luca"
           ],
-          "reveal": "[excited] The correct answer is The Little Mermaid. That is a dinglehopper, of course. Scuttle says you comb your hair with it.",
+          "reveal": "[excited] That is a dinglehopper, of course. Scuttle says you comb your hair with it.",
           "media": {
             "type": "image",
-            "prompt": "Underwater grotto lit by shafts of blue light, a silver dinner fork resting among seashells and pearls on a rock shelf, shelves of sunken human trinkets in the background, painterly animated film style, no characters, no text",
-            "file": "media/under-the-sea--treasures-of-the-deep-200.jpg"
+            "file": "media/under-the-sea--treasures-of-the-deep-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Little-mermaid-1080p-disneyscreencaps.com-1589.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Name the film this picture evokes.",
+          "clue": "Name this film from one frame.",
           "answer": "Finding Nemo",
           "accept": [
             "finding nemo",
@@ -259,17 +264,22 @@
             "The Little Mermaid",
             "Shark Tale"
           ],
-          "reveal": "The correct answer is Finding Nemo. A swaying sea anemone and a lost diver's mask on the sand. [laughs] Somewhere a dad is panicking.",
+          "reveal": "A swaying sea anemone and a lost diver's mask on the sand. [laughs] Somewhere a dad is panicking.",
           "media": {
             "type": "image",
-            "prompt": "Sunlit coral reef with a large purple sea anemone, a white scuba diving mask lying in the sand nearby, a dark drop-off into deep blue water beyond, vibrant animated film style, no fish characters, no text or writing",
-            "file": "media/under-the-sea--treasures-of-the-deep-400.jpg"
+            "file": "media/under-the-sea--treasures-of-the-deep-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Finding-nemo-disneyscreencaps.com-230.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Name the film this picture evokes.",
+          "clue": "Name this film from one frame.",
           "answer": "Moana",
           "accept": [
             "moana"
@@ -280,7 +290,7 @@
             "The Little Mermaid",
             "Raya and the Last Dragon"
           ],
-          "reveal": "The correct answer is... Moana. That little green stone with the spiral is the heart of Te Fiti. Please return it, Maui.",
+          "reveal": "That little green stone with the spiral is the heart of Te Fiti. Please return it, Maui.",
           "media": {
             "type": "image",
             "file": "media/under-the-sea--treasures-of-the-deep-600.jpg",
@@ -290,11 +300,12 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Name the film this picture evokes.",
+          "clue": "Name this film from one frame.",
           "answer": "Luca",
           "accept": [
             "luca"
@@ -305,17 +316,22 @@
             "Moana",
             "Turning Red"
           ],
-          "reveal": "The correct answer is Luca. [chuckles] Two sea monsters building a homemade scooter. Silencio, Bruno!",
+          "reveal": "[chuckles] Two sea monsters building a homemade scooter. Silencio, Bruno!",
           "media": {
             "type": "image",
-            "prompt": "A rickety homemade scooter cobbled together from scrap wood, old pipes and a fruit crate, parked on a sunny rocky cliff above a turquoise Italian Riviera sea, colorful fishing village in the distance, animated film style, no people, no text",
-            "file": "media/under-the-sea--treasures-of-the-deep-800.jpg"
+            "file": "media/under-the-sea--treasures-of-the-deep-800.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Luca-pixar-film-enrico-casarosa-still-luca-e-alberto.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "Name the film this picture evokes.",
+          "clue": "Name this film from one frame.",
           "answer": "Atlantis: The Lost Empire",
           "accept": [
             "atlantis",
@@ -327,13 +343,18 @@
             "The Little Mermaid",
             "Treasure Planet"
           ],
-          "reveal": "The correct answer is Atlantis: The Lost Empire from 2001. Milo's journal and a glowing crystal. Michael J. Fox voiced him. Underrated film!",
+          "reveal": "From 2001. Milo's journal and a glowing crystal. Michael J. Fox voiced him. Underrated film!",
           "media": {
             "type": "image",
-            "prompt": "A glowing blue crystal pendant on a cord resting on an open weathered leather explorer's journal full of sketches of a sunken city, brass submarine porthole behind, deep ocean light, illustrated adventure film style, no people, no readable text",
-            "file": "media/under-the-sea--treasures-of-the-deep-1000.jpg"
+            "file": "media/under-the-sea--treasures-of-the-deep-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Atlantis-disneyscreencaps.com-5560.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -365,7 +386,7 @@
             "A Doom Buggy",
             "A spinning teacup"
           ],
-          "reveal": "[excited] The correct answer is a clamshell. You'll find the ride in New Fantasyland, tucked under Prince Eric's castle on the cliff.",
+          "reveal": "[excited] You'll find the ride in New Fantasyland, tucked under Prince Eric's castle on the cliff.",
           "dailyDouble": false
         },
         {
@@ -383,7 +404,7 @@
             "Dory",
             "Crush"
           ],
-          "reveal": "The correct answer is friends. The Seas with Nemo and Friends holds millions of gallons of water. [laughs] That is a lot of bathwater.",
+          "reveal": "The Seas with Nemo and Friends holds millions of gallons of water. [laughs] That is a lot of bathwater.",
           "dailyDouble": false
         },
         {
@@ -401,7 +422,7 @@
             "Shelly",
             "Squirtle"
           ],
-          "reveal": "The correct answer is... Crush, in Turtle Talk with Crush. The show is improvised, so every conversation is different. Totally.",
+          "reveal": "In Turtle Talk with Crush. The show is improvised, so every conversation is different. Totally.",
           "dailyDouble": false
         },
         {
@@ -418,7 +439,7 @@
             "Treasure Cay",
             "Discovery Island"
           ],
-          "reveal": "The correct answer is Castaway Cay. [chuckles] Lookout Cay at Lighthouse Point is the newer island destination. Both have very sandy feet.",
+          "reveal": "[chuckles] Lookout Cay at Lighthouse Point is the newer island destination. Both have very sandy feet.",
           "dailyDouble": false
         },
         {
@@ -434,7 +455,7 @@
             "Arabian Coast",
             "Port Discovery"
           ],
-          "reveal": "The correct answer is Mermaid Lagoon, with an indoor under the sea area inside Triton's Kingdom. Tokyo DisneySea is pure magic.",
+          "reveal": "With an indoor under the sea area inside Triton's Kingdom. Tokyo DisneySea is pure magic.",
           "dailyDouble": false
         }
       ]
@@ -464,7 +485,7 @@
             "Deeper",
             "Colder"
           ],
-          "reveal": "[excited] The correct answer is wetter, take it from me. Sebastian with the life advice and the calypso beat.",
+          "reveal": "[excited] Take it from me. Sebastian with the life advice and the calypso beat.",
           "dailyDouble": false
         },
         {
@@ -482,11 +503,27 @@
             "Walkin'",
             "Swimmin'"
           ],
-          "reveal": "The correct answer is dancing, walking around on those, what do you call 'em? Oh, feet. [laughs] Part of Your World.",
+          "reveal": "Oh, feet. [laughs] Part of Your World.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "My oh my, look like the boy too shy, ain't gonna ...",
+          "answer": "Kiss the girl",
+          "accept": [
+            "kiss the girl"
+          ],
+          "choices": [
+            "Kiss the girl",
+            "Ask her out",
+            "Hold her hand",
+            "Win her heart"
+          ],
+          "reveal": "[chuckles] Sha la la la la la. Eric took about three whole days and still needed a lagoon full of help.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "See the line where the sky meets the sea? It ...",
           "answer": "Calls me",
           "accept": [
@@ -499,23 +536,7 @@
             "Waits for me",
             "Beckons me"
           ],
-          "reveal": "The correct answer is... calls me. How Far I'll Go, written by Lin-Manuel Miranda. And no one knows how far it goes.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "My oh my, look like the boy too shy, ain't gonna ...",
-          "answer": "Kiss the girl",
-          "accept": [
-            "kiss the girl"
-          ],
-          "choices": [
-            "Kiss the girl",
-            "Ask her out",
-            "Hold her hand",
-            "Win her heart"
-          ],
-          "reveal": "The correct answer is kiss the girl. [chuckles] Sha la la la la la. Eric took about three whole days and still needed a lagoon full of help.",
+          "reveal": "How Far I'll Go, written by Lin-Manuel Miranda. And no one knows how far it goes.",
           "dailyDouble": false
         },
         {
@@ -531,7 +552,7 @@
             "Good manners",
             "Holding your tongue"
           ],
-          "reveal": "The correct answer is body language. Ha! Ursula's whole pitch is that men up there don't like a lot of blabber. Iconic, and a little rude.",
+          "reveal": "Ha! Ursula's whole pitch is that men up there don't like a lot of blabber. Iconic, and a little rude.",
           "dailyDouble": false
         }
       ]

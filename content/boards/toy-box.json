@@ -39,7 +39,7 @@
             "Hamm",
             "Zurg"
           ],
-          "reveal": "[excited] The correct answer is Buzz Lightyear. That is not flying. That is falling, with style.",
+          "reveal": "[excited] That is not flying. That is falling, with style.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Bonnie",
             "Al"
           ],
-          "reveal": "The correct answer is Andy. Woody spends the whole first movie worried about being replaced. [laughs] Relatable.",
+          "reveal": "Woody spends the whole first movie worried about being replaced. [laughs] Relatable.",
           "dailyDouble": false
         },
         {
@@ -72,7 +72,7 @@
             "Planet Pizza",
             "Cosmic Burger"
           ],
-          "reveal": "The correct answer is... Pizza Planet. And that Pizza Planet truck shows up in almost every Pixar movie. Keep your eyes peeled.",
+          "reveal": "That Pizza Planet truck shows up in almost every Pixar movie. Keep your eyes peeled.",
           "dailyDouble": false
         },
         {
@@ -89,7 +89,7 @@
             "The Crane",
             "The Grabber"
           ],
-          "reveal": "The correct answer is the Claw. [high-pitched] Ooooooh. You saved our lives. We are eternally grateful.",
+          "reveal": "[high-pitched] Ooooooh. You saved our lives. We are eternally grateful.",
           "dailyDouble": false
         },
         {
@@ -106,7 +106,7 @@
             "McWhorter",
             "McDougal"
           ],
-          "reveal": "The correct answer is McWhiggin. Al McWhiggin, the chicken-suited TV pitchman. Only TRUE toy nerds had that one.",
+          "reveal": "Al McWhiggin, the chicken-suited TV pitchman. Only TRUE toy nerds had that one.",
           "dailyDouble": false
         }
       ]
@@ -124,7 +124,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Geppetto carves this wooden puppet who dreams of becoming a real boy.",
+          "clue": "Name this film from one frame.",
           "answer": "Pinocchio",
           "accept": [
             "pinocchio"
@@ -135,8 +135,18 @@
             "Figaro",
             "Gideon"
           ],
-          "reveal": "[excited] The correct answer is Pinocchio. Just don't ask him if he likes your trivia skills. Watch the nose.",
-          "dailyDouble": false
+          "reveal": "[excited] Just don't ask him if he likes your trivia skills. Watch the nose.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/toy-box--toys-will-be-toys-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Pinocchio-disneyscreencaps.com-3863.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -152,7 +162,7 @@
             "Robin Hood",
             "Peter"
           ],
-          "reveal": "The correct answer is Christopher Robin. The Hundred Acre Wood was based on a real forest in England. [laughs] Bring honey.",
+          "reveal": "The Hundred Acre Wood was based on a real forest in England. [laughs] Bring honey.",
           "dailyDouble": false
         },
         {
@@ -171,7 +181,7 @@
             "Sugar Rush",
             "Turbo Time"
           ],
-          "reveal": "The correct answer is... Fix-It Felix Jr. Thirty years of getting thrown off a building. Ralph deserves that medal.",
+          "reveal": "Thirty years of getting thrown off a building. Ralph deserves that medal.",
           "dailyDouble": false
         },
         {
@@ -187,7 +197,7 @@
             "Knick Knack",
             "Red's Dream"
           ],
-          "reveal": "The correct answer is Tin Toy, starring a toy named Tinny. It inspired Toy Story. [shudders] That baby still gives me nightmares.",
+          "reveal": "Starring a toy named Tinny. It inspired Toy Story. [shudders] That baby still gives me nightmares.",
           "dailyDouble": true
         },
         {
@@ -203,7 +213,7 @@
             "Toy Tinkers",
             "Bedknobs and Broomsticks"
           ],
-          "reveal": "The correct answer is Babes in Toyland, with Ray Bolger as the villain Barnaby. Yes, the Scarecrow from Oz played a bad guy.",
+          "reveal": "With Ray Bolger as the villain Barnaby. Yes, the Scarecrow from Oz played a bad guy.",
           "dailyDouble": false
         }
       ]
@@ -233,7 +243,7 @@
             "Woody, Hamm, Rex",
             "Hamm, Woody, Rex"
           ],
-          "reveal": "[excited] The correct answer is Hamm, Rex, Woody. H, R, W. Even a T. rex with tiny arms can count to three.",
+          "reveal": "[excited] H, R, W. Even a T. rex with tiny arms can count to three.",
           "dailyDouble": false
         },
         {
@@ -252,7 +262,7 @@
             "Jessie, Bullseye, Buzz Lightyear",
             "Bullseye, Jessie, Buzz Lightyear"
           ],
-          "reveal": "The correct answer is Bullseye, Buzz, Jessie. Bul beats Buz, so the horse wins by a nose. [laughs] Giddy up!",
+          "reveal": "Bul beats Buz, so the horse wins by a nose. [laughs] Giddy up!",
           "dailyDouble": false
         },
         {
@@ -270,7 +280,7 @@
             "Lotso, Duke Caboom, Forky",
             "Forky, Duke Caboom, Lotso"
           ],
-          "reveal": "The correct answer is... Duke Caboom, Forky, Lotso. D, F, L. Lotso still smells great, even in last place.",
+          "reveal": "D, F, L. Lotso still smells great, even in last place.",
           "dailyDouble": false
         },
         {
@@ -289,7 +299,7 @@
             "Slinky Dog, Bo Peep, Wheezy",
             "Bo Peep, Wheezy, Slinky Dog"
           ],
-          "reveal": "The correct answer is Bo Peep, Slinky Dog, Wheezy. [chuckles] Wheezy got his squeaker fixed and sang You've Got a Friend in Me. Legend.",
+          "reveal": "[chuckles] Wheezy got his squeaker fixed and sang You've Got a Friend in Me. Legend.",
           "dailyDouble": false
         },
         {
@@ -308,7 +318,7 @@
             "Zurg, Gabby Gabby, Stinky Pete",
             "Gabby Gabby, Zurg, Stinky Pete"
           ],
-          "reveal": "The correct answer is Gabby Gabby, Stinky Pete, Zurg. Call him the Prospector and it still works. G, P, Z. Villains in order, how tidy.",
+          "reveal": "Call him the Prospector and it still works. G, P, Z. Villains in order, how tidy.",
           "dailyDouble": false
         }
       ]
@@ -326,7 +336,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Toy Story Land you can zoom around a roller coaster themed to this springy pup.",
+          "clue": "This coaster's train is shaped like which toy?",
           "answer": "Slinky Dog",
           "accept": [
             "slinky dog",
@@ -339,8 +349,18 @@
             "Buster",
             "Rex"
           ],
-          "reveal": "[excited] The correct answer is Slinky Dog, on Slinky Dog Dash. Andy built that coaster himself, according to the story. Talented kid.",
-          "dailyDouble": false
+          "reveal": "[excited] On Slinky Dog Dash. Andy built that coaster himself, according to the story. Talented kid.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/toy-box--playtime-in-the-parks-200.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Slinky_Dog_Dash_Sunset.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "U+1F360"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -357,11 +377,29 @@
             "Epcot",
             "Disney's Animal Kingdom"
           ],
-          "reveal": "The correct answer is Disney's Hollywood Studios. You are shrunk down to the size of a toy in Andy's backyard. [laughs] Watch out for the sprinkler.",
+          "reveal": "You are shrunk down to the size of a toy in Andy's backyard. [laughs] Watch out for the sprinkler.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "To play the carnival games on Toy Story Mania!, guests must wear these.",
+          "answer": "3D glasses",
+          "accept": [
+            "3d glasses",
+            "3-d glasses",
+            "glasses"
+          ],
+          "choices": [
+            "3D glasses",
+            "Space ranger helmets",
+            "Cowboy hats",
+            "Headphones"
+          ],
+          "reveal": "[chuckles] You fire virtual darts and pies at the screen. It is the only place pie throwing is encouraged.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "This Toy Story Land quick-service spot serves grilled cheese and totchos from a giant lunch box.",
           "answer": "Woody's Lunch Box",
           "accept": [
@@ -376,25 +414,7 @@
             "Jessie's Snack Roundup",
             "Al's Toy Barn"
           ],
-          "reveal": "The correct answer is... Woody's Lunch Box. Order the totchos. Trust me. Your diet can start in the 800 round.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "To play the carnival games on Toy Story Mania!, guests must wear these.",
-          "answer": "3D glasses",
-          "accept": [
-            "3d glasses",
-            "3-d glasses",
-            "glasses"
-          ],
-          "choices": [
-            "3D glasses",
-            "Space ranger helmets",
-            "Cowboy hats",
-            "Headphones"
-          ],
-          "reveal": "The correct answer is 3D glasses. [chuckles] You fire virtual darts and pies at the screen. It is the only place pie throwing is encouraged.",
+          "reveal": "Order the totchos. Trust me. Your diet can start in the 800 round.",
           "dailyDouble": false
         },
         {
@@ -411,7 +431,7 @@
             "2017",
             "2019"
           ],
-          "reveal": "The correct answer is 2018, on June 30th. Slinky Dog Dash and Alien Swirling Saucers both opened that day.",
+          "reveal": "On June 30th. Slinky Dog Dash and Alien Swirling Saucers both opened that day.",
           "dailyDouble": false
         }
       ]
@@ -441,7 +461,7 @@
             "Billy Crystal",
             "Tom Cruise"
           ],
-          "reveal": "[excited] The correct answer is Tom Hanks. His brother Jim Hanks voices Woody for a lot of the toys and video games.",
+          "reveal": "[excited] His brother Jim Hanks voices Woody for a lot of the toys and video games.",
           "dailyDouble": false
         },
         {
@@ -458,28 +478,11 @@
             "Tom Hanks",
             "Steve Carell"
           ],
-          "reveal": "The correct answer is Tim Allen. Chris Evans voiced the movie Buzz in the 2022 film Lightyear. [laughs] Different Buzz, same buzz.",
+          "reveal": "Chris Evans voiced the movie Buzz in the 2022 film Lightyear. [laughs] Different Buzz, same buzz.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "The Matrix star Keanu Reeves voices this Canadian stuntman toy in Toy Story 4.",
-          "answer": "Duke Caboom",
-          "accept": [
-            "duke caboom",
-            "duke"
-          ],
-          "choices": [
-            "Duke Caboom",
-            "Forky",
-            "Ducky",
-            "Combat Carl"
-          ],
-          "reveal": "The correct answer is... Duke Caboom, Canada's greatest stuntman. Yes, Keanu. You're breathtaking.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Yodel-ay-hee-hoo! Joan Cusack voices this cowgirl.",
           "answer": "Jessie",
           "accept": [
@@ -492,26 +495,42 @@
             "Gabby Gabby",
             "Trixie"
           ],
-          "reveal": "The correct answer is Jessie. When She Loved Me still makes grown adults cry. [sniffles] Grab a tissue.",
+          "reveal": "When She Loved Me still makes grown adults cry. [sniffles] Grab a tissue.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "The Matrix star Keanu Reeves voices this Canadian stuntman toy in Toy Story 4.",
+          "answer": "Duke Caboom",
+          "accept": [
+            "duke caboom",
+            "duke"
+          ],
+          "choices": [
+            "Duke Caboom",
+            "Forky",
+            "Ducky",
+            "Combat Carl"
+          ],
+          "reveal": "Canada's greatest stuntman. Yes, Keanu. You're breathtaking.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Ned Beatty voices this huggable villain in Toy Story 3.",
-          "answer": "Lotso",
+          "clue": "Kelsey Grammer voices this mint-in-box prospector who schemes to ship Woody off to a Tokyo museum.",
+          "answer": "Stinky Pete",
           "accept": [
-            "lotso",
-            "lots-o'-huggin' bear",
-            "lotso huggin bear",
-            "lots o huggin bear"
+            "stinky pete",
+            "stinky pete the prospector",
+            "the prospector"
           ],
           "choices": [
-            "Lotso",
-            "Big Baby",
-            "Chuckles",
-            "Ken"
+            "Stinky Pete",
+            "Al McWhiggin",
+            "Sid Phillips",
+            "Emperor Zurg"
           ],
-          "reveal": "The correct answer is Lots-o'-Huggin' Bear. Smells like strawberries, runs Sunnyside Daycare like a prison. Classic.",
+          "reveal": "[cackles] Never opened, never played with, never stopped grumbling.",
           "dailyDouble": false
         }
       ]
