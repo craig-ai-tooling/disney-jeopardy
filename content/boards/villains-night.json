@@ -95,22 +95,19 @@
         },
         {
           "value": 1000,
-          "clue": "The music of Sleeping Beauty is adapted from the ballet by this Russian composer.",
-          "answer": "Pyotr Ilyich Tchaikovsky",
+          "clue": "Eleanor Audley voiced Maleficent, and earlier she voiced this wicked stepmother in 1950's Cinderella.",
+          "answer": "Lady Tremaine",
           "accept": [
-            "tchaikovsky",
-            "pyotr tchaikovsky",
-            "peter tchaikovsky",
-            "chaikovsky",
-            "tchaikovski"
+            "lady tremaine",
+            "tremaine"
           ],
           "choices": [
-            "Pyotr Ilyich Tchaikovsky",
-            "Sergei Rachmaninoff",
-            "Igor Stravinsky",
-            "Sergei Prokofiev"
+            "Lady Tremaine",
+            "The Queen of Hearts",
+            "The Evil Queen",
+            "Madam Mim"
           ],
-          "reveal": "Once Upon a Dream is built on a waltz from his 1890 ballet. Not bad for a guy who never got a Disney Plus residual.",
+          "reveal": "[evil laugh] Two of Disney's coldest stares, one voice.",
           "dailyDouble": false
         }
       ]
@@ -182,22 +179,18 @@
         },
         {
           "value": 800,
-          "clue": "This smooth-talking voodoo man in The Princess and the Frog has friends on the other side.",
-          "answer": "Dr. Facilier",
+          "clue": "In Hercules, Hades' bumbling shape-shifting minions are Pain and this little blue imp.",
+          "answer": "Panic",
           "accept": [
-            "dr facilier",
-            "facilier",
-            "doctor facilier",
-            "the shadow man",
-            "shadow man"
+            "panic"
           ],
           "choices": [
-            "Dr. Facilier",
-            "Mama Odie",
-            "Ratigan",
-            "Shere Khan"
+            "Panic",
+            "Terror",
+            "Fear",
+            "Chaos"
           ],
-          "reveal": "Also known as the Shadow Man. Pro tip: never shake hands with a guy whose shadow moves on its own.",
+          "reveal": "[screams] Pain and Panic, reporting for blame.",
           "dailyDouble": true
         },
         {

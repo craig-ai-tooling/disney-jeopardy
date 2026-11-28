@@ -98,20 +98,25 @@
         },
         {
           "value": 1000,
-          "clue": "WALL-E's name is short for Waste Allocation Load Lifter, this class.",
-          "answer": "Earth-Class",
+          "clue": "When WALL-E reboots after a full solar charge, he plays the startup chime of this classic Apple computer.",
+          "answer": "Macintosh",
           "accept": [
-            "earth class",
-            "earth-class",
-            "earth"
+            "macintosh",
+            "the macintosh",
+            "apple macintosh",
+            "mac startup chime",
+            "the mac startup chime",
+            "mac",
+            "apple mac",
+            "a mac"
           ],
           "choices": [
-            "Earth-Class",
-            "Mars-Class",
-            "Moon-Class",
-            "Space-Class"
+            "Macintosh",
+            "Apple II",
+            "Newton",
+            "Lisa"
           ],
-          "reveal": "[dramatic pause] Waste Allocation Load Lifter, Earth-Class. TRUE Pixar nerd!",
+          "reveal": "[chimes] Bong! Ben Burtt raided the desk drawer for that one.",
           "dailyDouble": false
         }
       ],
@@ -178,20 +183,19 @@
         },
         {
           "value": 800,
-          "clue": "Sterling Holloway voiced Winnie the Pooh, Kaa, and this grinning cat from 1951's Alice in Wonderland.",
-          "answer": "The Cheshire Cat",
+          "clue": "In 1953's Peter Pan, this actor voiced both the dastardly Captain Hook and stuffy George Darling.",
+          "answer": "Hans Conried",
           "accept": [
-            "cheshire cat",
-            "the cheshire cat",
-            "cheshire"
+            "hans conried",
+            "conried"
           ],
           "choices": [
-            "The Cheshire Cat",
-            "Dinah",
-            "Figaro",
-            "Lucifer"
+            "Hans Conried",
+            "Bill Thompson",
+            "Paul Frees",
+            "Sterling Holloway"
           ],
-          "reveal": "[mischievously] We're all mad here. Especially the nerds who got that one.",
+          "reveal": "[tick-tock] Same voice, two dads of chaos. Peter Pan stage tradition.",
           "dailyDouble": false
         },
         {
@@ -404,7 +408,7 @@
             "Flamingos",
             "Owls"
           ],
-          "reveal": "[laughs] Jose, Michael, Pierre and Fritz. All the birds sing words!",
+          "reveal": "[laughs] All the birds sing words and the flowers croon!",
           "dailyDouble": false
         },
         {
@@ -427,21 +431,18 @@
         },
         {
           "value": 800,
-          "clue": "Steam whistles echo around Magic Kingdom from this train, which stops at Main Street, Frontierland and Fantasyland.",
-          "answer": "Walt Disney World Railroad",
+          "clue": "José, Michael and Pierre host the Enchanted Tiki Room alongside this German-accented parrot.",
+          "answer": "Fritz",
           "accept": [
-            "walt disney world railroad",
-            "wdw railroad",
-            "the railroad",
-            "disney world railroad"
+            "fritz"
           ],
           "choices": [
-            "Walt Disney World Railroad",
-            "Disneyland Railroad",
-            "Wildlife Express Train",
-            "Casey Jr. Circus Train"
+            "Fritz",
+            "Hans",
+            "Otto",
+            "Klaus"
           ],
-          "reveal": "[excited] All aboard! Toot toot! That one's for the train nerds.",
+          "reveal": "[squawks] All together now: in the Tiki, Tiki, Tiki, Tiki Room!",
           "dailyDouble": false
         },
         {

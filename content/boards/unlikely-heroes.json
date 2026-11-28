@@ -96,20 +96,21 @@
         },
         {
           "value": 1000,
-          "clue": "Flik's warrior squad is actually a group of out-of-work circus performers from the circus run by this flea.",
-          "answer": "P.T. Flea",
+          "clue": "Dave Foley voices Flik in A Bug's Life, and this Seinfeld star voices the ants' anxious young princess.",
+          "answer": "Julia Louis-Dreyfus",
           "accept": [
-            "p.t. flea",
-            "pt flea",
-            "p t flea"
+            "julia louis-dreyfus",
+            "julia louis dreyfus",
+            "louis-dreyfus",
+            "louis dreyfus"
           ],
           "choices": [
-            "P.T. Flea",
-            "Heimlich",
-            "Manny",
-            "Mr. Soil"
+            "Julia Louis-Dreyfus",
+            "Phyllis Diller",
+            "Madeline Kahn",
+            "Bonnie Hunt"
           ],
-          "reveal": "[excited] A pun on P.T. Barnum. He fires his whole troupe, and they turn into heroes. [chuckles] Talk about a career change.",
+          "reveal": "[laughs] Elaine, now with antennae. Get out!",
           "dailyDouble": false
         }
       ]

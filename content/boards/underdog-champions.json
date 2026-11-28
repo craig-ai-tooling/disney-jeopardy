@@ -100,19 +100,19 @@
         },
         {
           "value": 1000,
-          "clue": "In the first Mighty Ducks film, District 5's bitter rivals are this team, coached by Bombay's own old coach, Jack Reilly.",
-          "answer": "The Hawks",
+          "clue": "In D2: The Mighty Ducks, this lasso-twirling cowboy from Texas joins Team USA.",
+          "answer": "Dwayne Robertson",
           "accept": [
-            "the hawks",
-            "hawks"
+            "dwayne robertson",
+            "dwayne"
           ],
           "choices": [
-            "The Hawks",
-            "The Eagles",
-            "The Cardinals",
-            "The Flames"
+            "Dwayne Robertson",
+            "Luis Mendoza",
+            "Ken Wu",
+            "Russ Tyler"
           ],
-          "reveal": "[gasps] And Bombay was a Hawk himself as a kid. Talk about awkward.",
+          "reveal": "[yeehaw] Hockey, but make it rodeo.",
           "dailyDouble": false
         }
       ]
@@ -450,20 +450,22 @@
         },
         {
           "value": 1000,
-          "clue": "Disney owned baseball's Anaheim Angels from 1996 to 2003, and the team won its first World Series in this year.",
-          "answer": "2002",
+          "clue": "Disney owned the Anaheim Angels when they won the 2002 World Series in seven games over this team.",
+          "answer": "The San Francisco Giants",
           "accept": [
-            "2002",
-            "two thousand two",
-            "twenty oh two"
+            "san francisco giants",
+            "the san francisco giants",
+            "giants",
+            "the giants",
+            "sf giants"
           ],
           "choices": [
-            "2002",
-            "1998",
-            "2001",
-            "2003"
+            "The San Francisco Giants",
+            "The New York Yankees",
+            "The St. Louis Cardinals",
+            "The Minnesota Twins"
           ],
-          "reveal": "The Angels beat the Giants in seven games, Rally Monkey and all.",
+          "reveal": "[crowd roars] Rally Monkey for the win!",
           "dailyDouble": true
         }
       ]

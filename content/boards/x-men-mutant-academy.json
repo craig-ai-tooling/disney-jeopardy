@@ -423,18 +423,20 @@
         },
         {
           "value": 800,
-          "clue": "Disney completed its purchase of 21st Century Fox, bringing the X-Men home, in this year.",
-          "answer": "2019",
+          "clue": "In Deadpool & Wolverine, Wade's smug TVA handler Mr. Paradox is played by this Succession star.",
+          "answer": "Matthew Macfadyen",
           "accept": [
-            "2019"
+            "matthew macfadyen",
+            "macfadyen",
+            "matthew mcfadyen"
           ],
           "choices": [
-            "2019",
-            "2015",
-            "2017",
-            "2021"
+            "Matthew Macfadyen",
+            "Kieran Culkin",
+            "Jeremy Strong",
+            "Alan Ruck"
           ],
-          "reveal": "[excited] Welcome home, mutants.",
+          "reveal": "[smirks] Cousin Greg would have been less trouble.",
           "dailyDouble": false
         },
         {
