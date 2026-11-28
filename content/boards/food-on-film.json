@@ -411,21 +411,20 @@
         },
         {
           "value": 800,
-          "clue": "Pym Test Kitchen in Avengers Campus serves super-sized and shrunken food inspired by this size-changing hero.",
-          "answer": "Ant-Man",
+          "clue": "Avengers Campus has Pym Test Kitchen and Pym Tasting Lab, named for this scientist who first wore the Ant-Man suit.",
+          "answer": "Hank Pym",
           "accept": [
-            "ant-man",
-            "ant man",
-            "antman",
-            "ant-man and the wasp"
+            "hank pym",
+            "henry pym",
+            "dr. hank pym"
           ],
           "choices": [
-            "Ant-Man",
-            "Spider-Man",
-            "Hulk",
-            "Doctor Strange"
+            "Hank Pym",
+            "Scott Lang",
+            "Bill Foster",
+            "Darren Cross"
           ],
-          "reveal": "[laughs] Giant pretzels, tiny burgers. Pym particles are great for portion control.",
+          "reveal": "[laughs] Hank Pym's shrinking tech makes a giant pretzel AND a teeny tiny one. Scott Lang just eats them.",
           "dailyDouble": false
         },
         {
