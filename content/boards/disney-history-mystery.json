@@ -39,7 +39,7 @@
             "1919",
             "1937"
           ],
-          "reveal": "[excited] The correct answer is 1923! Disney turned 100 in 2023. Happy birthday, old friend.",
+          "reveal": "[excited] 1923 is the year it all started, which is why Disney threw itself a hundredth birthday in 2023.",
           "dailyDouble": false
         },
         {
@@ -55,7 +55,7 @@
             "1960",
             "1971"
           ],
-          "reveal": "The correct answer is 1955! [laughs] Opening day was a mess. Disney called it Black Sunday.",
+          "reveal": "[laughs] Disneyland's opening day in 1955 was such a mess that staff called it Black Sunday. It got better.",
           "dailyDouble": false
         },
         {
@@ -71,7 +71,7 @@
             "1940",
             "1950"
           ],
-          "reveal": "[excited] The correct answer is 1937! People called it Disney's Folly. Then it became a huge hit.",
+          "reveal": "[excited] Critics called it Disney's Folly. Then Snow White became the hit of 1937.",
           "dailyDouble": false
         },
         {
@@ -87,7 +87,7 @@
             "1979",
             "1989"
           ],
-          "reveal": "The correct answer is 1982! [chuckles] Exactly eleven years after Magic Kingdom opened.",
+          "reveal": "[chuckles] EPCOT Center opened in 1982, exactly eleven years to the day after Magic Kingdom.",
           "dailyDouble": false
         },
         {
@@ -103,7 +103,7 @@
             "1928",
             "1966"
           ],
-          "reveal": "[excited] The correct answer is 1940! Disney had big debts and big dreams, so it went public.",
+          "reveal": "[excited] Big debts, bigger dreams: Disney went public in 1940 to keep the pencils moving.",
           "dailyDouble": false
         }
       ]
@@ -133,7 +133,7 @@
             "Illumination",
             "Blue Sky"
           ],
-          "reveal": "[excited] The correct answer is Pixar! Disney had been working with them for years. Then it just bought them.",
+          "reveal": "[excited] Disney worked with Pixar for years, then simply bought the whole lamp.",
           "dailyDouble": false
         },
         {
@@ -150,7 +150,7 @@
             "Image Comics",
             "Dark Horse"
           ],
-          "reveal": "The correct answer is Marvel! [laughs] Avengers, assemble... at Disney.",
+          "reveal": "[laughs] Avengers, assemble... at Disney. Marvel joined the family for about four billion dollars.",
           "dailyDouble": false
         },
         {
@@ -167,29 +167,11 @@
             "Amblin",
             "Paramount"
           ],
-          "reveal": "[excited] The correct answer is Lucasfilm! About four billion dollars. The Force is strong with that deal.",
+          "reveal": "[excited] About four billion dollars for Lucasfilm. The Force is strong with that deal.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In 1996, Disney finished buying Capital Cities, the parent company of this TV network.",
-          "answer": "ABC",
-          "accept": [
-            "abc",
-            "american broadcasting company",
-            "capital cities/abc"
-          ],
-          "choices": [
-            "ABC",
-            "CBS",
-            "NBC",
-            "Fox"
-          ],
-          "reveal": "The correct answer is ABC! [chuckles] Now Disney owns the news, too.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "In 2019, Disney finished buying most of this company's film and TV business, getting The Simpsons.",
           "answer": "21st Century Fox",
           "accept": [
@@ -204,7 +186,25 @@
             "Paramount",
             "Sony Pictures"
           ],
-          "reveal": "[gasps] The correct answer is 21st Century Fox! It cost about 71 billion dollars. That's a lot of churros.",
+          "reveal": "[chuckles] Buying Capital Cities brought ABC into the family. Now Disney owns the news, too.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "In 1996, Disney finished buying Capital Cities, the parent company of this TV network.",
+          "answer": "ABC",
+          "accept": [
+            "abc",
+            "american broadcasting company",
+            "capital cities/abc"
+          ],
+          "choices": [
+            "ABC",
+            "CBS",
+            "NBC",
+            "Fox"
+          ],
+          "reveal": "[gasps] 21st Century Fox cost about 71 billion dollars. That's a LOT of churros, and a lot of Simpsons.",
           "dailyDouble": true
         }
       ]
@@ -234,7 +234,7 @@
             "Fantasia",
             "Bambi"
           ],
-          "reveal": "[excited] The correct answer is Snow White and the Seven Dwarfs! Heigh-ho, it's off to history we go.",
+          "reveal": "[excited] Heigh-ho, it's off to history we go! Snow White and the Seven Dwarfs started the whole feature film parade.",
           "dailyDouble": false
         },
         {
@@ -250,7 +250,7 @@
             "The Karnival Kid",
             "The Band Concert"
           ],
-          "reveal": "[laughs] The correct answer is Steamboat Willie! Mickey was whistling from the start.",
+          "reveal": "[laughs] Mickey was whistling from the start. Steamboat Willie, 1928!",
           "dailyDouble": false
         },
         {
@@ -266,7 +266,7 @@
             "The Old Mill",
             "The Skeleton Dance"
           ],
-          "reveal": "[excited] The correct answer is Flowers and Trees! Color cartoons changed everything.",
+          "reveal": "[excited] Flowers and Trees brought full Technicolor to cartoons and took home the first Oscar for a cartoon short.",
           "dailyDouble": false
         },
         {
@@ -282,7 +282,7 @@
             "Cinerama",
             "Vitaphone"
           ],
-          "reveal": "[gasps] The correct answer is Fantasound! Sound coming from all around you. In 1940!",
+          "reveal": "[gasps] Fantasound put speakers all around the audience. In 1940!",
           "dailyDouble": false
         },
         {
@@ -299,7 +299,7 @@
             "Walt Disney",
             "Dean Jones"
           ],
-          "reveal": "[excited] The correct answer is Fred MacMurray! The first Disney Legend. Very cool trivia.",
+          "reveal": "[excited] Fred MacMurray, the Absent-Minded Professor himself, was Disney Legend number one.",
           "dailyDouble": false
         }
       ]
@@ -317,7 +317,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This 1955 castle was the first one at a Disney park. Name it.",
+          "clue": "Name this castle.",
           "answer": "Sleeping Beauty Castle",
           "accept": [
             "sleeping beauty castle",
@@ -329,7 +329,7 @@
             "Le Château de la Belle au Bois Dormant",
             "Enchanted Storybook Castle"
           ],
-          "reveal": "[excited] The correct answer is Sleeping Beauty Castle! It looks small, but it has a lot of history.",
+          "reveal": "[excited] Sleeping Beauty Castle looks small, but since 1955 it's had a drawbridge, a walk-through and a whole lot of history.",
           "media": {
             "type": "image",
             "file": "media/disney-history-mystery--history-hideouts-200.jpg",
@@ -339,7 +339,8 @@
               "author": "CrispyCream27"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -355,7 +356,7 @@
             "Marceline",
             "Los Angeles"
           ],
-          "reveal": "The correct answer is Chicago! [chuckles] Walt was a city kid before he moved to a farm in Marceline.",
+          "reveal": "[chuckles] Walt was a Chicago kid before his family moved to a farm in Marceline.",
           "media": {
             "type": "image",
             "file": "media/disney-history-mystery--history-hideouts-400.jpg",
@@ -369,7 +370,7 @@
         },
         {
           "value": 600,
-          "clue": "This covered Main Street is in the first Disney park outside the United States, opened in 1983. Name the park.",
+          "clue": "Name the park with this covered Main Street.",
           "answer": "Tokyo Disneyland",
           "accept": [
             "tokyo disneyland",
@@ -381,7 +382,7 @@
             "Hong Kong Disneyland",
             "Tokyo DisneySea"
           ],
-          "reveal": "[excited] The correct answer is Tokyo Disneyland! World Bazaar has a glass roof, so you don't get wet.",
+          "reveal": "[excited] Tokyo Disneyland's World Bazaar has a glass roof, so you never get rained on.",
           "media": {
             "type": "image",
             "file": "media/disney-history-mystery--history-hideouts-600.jpg",
@@ -391,7 +392,8 @@
               "author": "Rob Young from United Kingdom"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -407,7 +409,7 @@
             "Chicago",
             "Omaha"
           ],
-          "reveal": "[sighs] The correct answer is Kansas City! It didn't work out, but Walt kept going.",
+          "reveal": "[sighs] Laugh-O-Gram went bust in Kansas City, but Walt kept going. Next stop: California.",
           "media": {
             "type": "image",
             "file": "media/disney-history-mystery--history-hideouts-800.jpg",
@@ -433,7 +435,7 @@
             "Hollywood",
             "Anaheim"
           ],
-          "reveal": "[excited] The correct answer is Burbank! The Animation Building was where a lot of classic films were made.",
+          "reveal": "[excited] The Animation Building in Burbank is where a lot of the classics were drawn.",
           "media": {
             "type": "image",
             "file": "media/disney-history-mystery--history-hideouts-1000.jpg",
@@ -472,7 +474,7 @@
             "Milton",
             "Morty"
           ],
-          "reveal": "[laughs] The correct answer is Mortimer! Lillian saved the day. Mortimer just doesn't sound as nice.",
+          "reveal": "[laughs] Lillian vetoed Mortimer. Good call. Mortimer just doesn't fit on a pair of ears.",
           "dailyDouble": false
         },
         {
@@ -489,28 +491,11 @@
             "Thumper",
             "Bugs Bunny"
           ],
-          "reveal": "[sighs] The correct answer is Oswald the Lucky Rabbit! Losing him led to Mickey, so it all worked out.",
+          "reveal": "[sighs] Losing Oswald the Lucky Rabbit led to Mickey, so it all worked out.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In 2006, Disney got Oswald back by letting this sportscaster leave for NBC.",
-          "answer": "Al Michaels",
-          "accept": [
-            "al michaels",
-            "michaels"
-          ],
-          "choices": [
-            "Al Michaels",
-            "John Madden",
-            "Bob Costas",
-            "Al Pacino"
-          ],
-          "reveal": "[laughs] The correct answer is Al Michaels! Traded for a cartoon rabbit.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "This animator worked with Walt and drew the first Mickey Mouse cartoons.",
           "answer": "Ub Iwerks",
           "accept": [
@@ -524,7 +509,24 @@
             "Marc Davis",
             "Frank Thomas"
           ],
-          "reveal": "[excited] The correct answer is Ub Iwerks! He was super fast at drawing.",
+          "reveal": "[excited] Ub Iwerks could draw hundreds of drawings a day. Mickey's first animator was fast!",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "In 2006, Disney got Oswald back by letting this sportscaster leave for NBC.",
+          "answer": "Al Michaels",
+          "accept": [
+            "al michaels",
+            "michaels"
+          ],
+          "choices": [
+            "Al Michaels",
+            "John Madden",
+            "Bob Costas",
+            "Joe Buck"
+          ],
+          "reveal": "[laughs] Al Michaels went to NBC, and Disney got a cartoon rabbit. Best trade in sports history?",
           "dailyDouble": false
         },
         {
@@ -542,7 +544,7 @@
             "Lilly Belle Line",
             "Burbank Western"
           ],
-          "reveal": "[excited] The correct answer is the Carolwood Pacific Railroad! Walt loved trains so much that he built one at home.",
+          "reveal": "[excited] Walt loved trains so much he built the Carolwood Pacific in his own backyard.",
           "dailyDouble": false
         }
       ]
