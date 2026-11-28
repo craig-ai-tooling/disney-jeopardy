@@ -42,7 +42,7 @@
             "A singer",
             "A detective"
           ],
-          "reveal": "[cheerful] The correct answer is a chef! And in EPCOT's France pavilion, you can shrink down to Remy size on Remy's Ratatouille Adventure. Hairnets not included.",
+          "reveal": "[cheerful] In EPCOT's France pavilion, you can shrink down to chef size on Remy's Ratatouille Adventure. Hairnets not included.",
           "dailyDouble": false
         },
         {
@@ -60,7 +60,7 @@
             "Le Petit Chef",
             "Bistro Linguini"
           ],
-          "reveal": "[chuckles] The correct answer is Gusteau's! Five stars, then four, then a very grumpy review. [whispers] Restaurants are tough, folks.",
+          "reveal": "[chuckles] Gusteau's went from five stars to four, then a very grumpy review. Restaurants are tough, folks.",
           "dailyDouble": false
         },
         {
@@ -77,7 +77,7 @@
             "Taste Everything",
             "Never Stop Stirring"
           ],
-          "reveal": "[playfully] The correct answer is Anyone Can Cook! Which is true, unless you're me with a microwave burrito. [laughs] Then it's anyone can burn.",
+          "reveal": "[playfully] Anyone Can Cook, unless you're me with a microwave burrito. Then it's anyone can burn.",
           "dailyDouble": false
         },
         {
@@ -94,7 +94,7 @@
             "Auguste Gusteau",
             "Horst"
           ],
-          "reveal": "[impressed] The correct answer is Anton Ego! One bite of Remy's ratatouille sent him straight back to his mom's kitchen. That's the power of comfort food.",
+          "reveal": "[impressed] One bite of ratatouille sent Anton Ego straight back to his mom's kitchen. That's comfort food.",
           "dailyDouble": false
         },
         {
@@ -111,7 +111,7 @@
             "Coq au vin",
             "Tian provencal"
           ],
-          "reveal": "[whispers] The correct answer is confit byaldi! Thomas Keller of The French Laundry helped Pixar design the dish. [chuckles] True Disney nerd points if you got that one.",
+          "reveal": "[whispers] Thomas Keller of The French Laundry helped Pixar design the confit byaldi. True Disney nerd points!",
           "dailyDouble": false
         }
       ]
@@ -143,7 +143,7 @@
             "Westminster Abbey",
             "St. Peter's Basilica"
           ],
-          "reveal": "[excited] The correct answer is Notre-Dame! The Hunchback of Notre Dame is set there, and the real cathedral reopened in 2024 after the big fire. [mischievously] Bells and all.",
+          "reveal": "[mischievously] The real Notre-Dame reopened in 2024 after the big fire. Bells and all.",
           "dailyDouble": false
         },
         {
@@ -160,7 +160,7 @@
             "Atlanta",
             "Savannah"
           ],
-          "reveal": "[excited] The correct answer is New Orleans! And Disneyland's New Orleans Square serves Mickey-shaped beignets. Powdered sugar on your shirt is mandatory.",
+          "reveal": "[excited] New Orleans Square at Disneyland serves Mickey-shaped beignets. Powdered sugar on your shirt is mandatory.",
           "dailyDouble": false
         },
         {
@@ -177,7 +177,7 @@
             "Oahu",
             "Molokai"
           ],
-          "reveal": "[excited] The correct answer is Kauai! The Garden Isle. Stitch would like to remind you that he is not a dog. He is a koala. [sarcastic] Allegedly.",
+          "reveal": "[sarcastic] Kauai, the Garden Isle. Stitch would like to remind you that he is not a dog. He is a koala. Allegedly.",
           "dailyDouble": false
         },
         {
@@ -194,7 +194,7 @@
             "Edinburgh Castle",
             "Chateau de Chambord"
           ],
-          "reveal": "The correct answer is Neuschwanstein Castle! [laughs] Built by King Ludwig the Second, it's the fairy-tale castle fairy-tale castles want to be when they grow up.",
+          "reveal": "[laughs] King Ludwig the Second's Neuschwanstein is the castle fairy-tale castles want to be when they grow up.",
           "dailyDouble": false
         },
         {
@@ -211,7 +211,7 @@
             "Lake Como",
             "Capri"
           ],
-          "reveal": "[impressed] The correct answer is Cinque Terre! Director Enrico Casarosa grew up near there, and the Portorosso piazza borrows from the village of Vernazza. Silenzio, Bruno!",
+          "reveal": "[impressed] Director Enrico Casarosa grew up near Cinque Terre, and Portorosso borrows from Vernazza. Silenzio, Bruno!",
           "dailyDouble": false
         }
       ]
@@ -240,7 +240,7 @@
             "Tangled",
             "Encanto"
           ],
-          "reveal": "The correct answer is Frozen! Arendelle is inspired by Norway, and you can ride Frozen Ever After in EPCOT's Norway pavilion. [whispers] Let it go, let it go.",
+          "reveal": "[whispers] You can ride Frozen Ever After in EPCOT's Norway pavilion. Let it go, let it go.",
           "dailyDouble": false
         },
         {
@@ -256,7 +256,7 @@
             "Onward",
             "The Three Caballeros"
           ],
-          "reveal": "The correct answer is Coco! Those marigold petals guide the family home. Remember me, though I have to say goodbye... [laughs] sorry, I'm crying again.",
+          "reveal": "[laughs] Those marigold petals guide the family home in Coco. Sorry, I'm crying again.",
           "dailyDouble": false
         },
         {
@@ -272,49 +272,50 @@
             "Mulan",
             "Frozen"
           ],
-          "reveal": "The correct answer is Brave! Merida shot for her own hand, and the closest World Showcase stop is the United Kingdom pavilion. Bring a bear-proof bag.",
+          "reveal": "[chuckles] Merida shot for her own hand in Brave. Bring a bear-proof bag.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Hint: a warrior who takes her father's place, with a tiny dragon. 🗡️🐉🏯",
-          "answer": "Mulan",
+          "clue": "Hint: a 1944 film where Donald gets a birthday visit from two feathered pals. 🎂🦜🐓🇲🇽",
+          "answer": "The Three Caballeros",
           "accept": [
-            "mulan"
+            "the three caballeros",
+            "three caballeros"
           ],
           "choices": [
-            "Mulan",
-            "Raya and the Last Dragon",
-            "Kung Fu Panda",
-            "Turning Red"
+            "The Three Caballeros",
+            "Saludos Amigos",
+            "Fun and Fancy Free",
+            "Melody Time"
           ],
-          "reveal": "[dramatic pause] The correct answer is Mulan! The China pavilion is the perfect spot to strike a pose. Dishonor on anyone who missed this one. [chuckles] Dishonor on your cow!",
+          "reveal": "[excited] The Three Caballeros! José Carioca and Panchito still ride with Donald in the Mexico pavilion.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Hint: a Pixar teen who poofs into an animal in Canada's biggest city. 🐼🔴🇨🇦",
-          "answer": "Turning Red",
+          "clue": "Hint: the 1942 travelogue where Donald and Goofy tour South America and Donald first meets a Brazilian parrot. ✈️🇧🇷🇦🇷🦜",
+          "answer": "Saludos Amigos",
           "accept": [
-            "turning red"
+            "saludos amigos"
           ],
           "choices": [
-            "Turning Red",
-            "Elemental",
-            "Luca",
-            "Inside Out"
+            "Saludos Amigos",
+            "The Three Caballeros",
+            "Make Mine Music",
+            "Melody Time"
           ],
-          "reveal": "[gasps] The correct answer is Turning Red! Mei poofs into a red panda in Toronto. Nobody tell her the Canada pavilion has lumberjacks. [mischievously] She'll get excited.",
+          "reveal": "[gasps] Saludos Amigos! That's where José Carioca made his debut, two years before the Three Caballeros got together.",
           "dailyDouble": false
         }
       ]
     },
     {
       "id": "passport-please",
-      "title": "Passport, Please",
+      "title": "Where in the World Showcase?",
       "kind": "parks",
-      "intro": "Time for a lap around World Showcase. I describe the spot, you name the pavilion's country. [chuckles] Comfortable shoes recommended.",
-      "format": "text",
+      "intro": "[excited] Picture time! No hints this round, just a photo from World Showcase. Name the country.",
+      "format": "picture",
       "art": {
         "prompt": "A sunlit promenade around a lagoon lined with miniature country pavilions: a Norwegian stave church, a Moroccan gate with mosaic tiles, a red Japanese torii gate in the water, a German biergarten, a Mexican pyramid Original illustration, 16:9, rich saturated colors, cinematic lighting, no people, no characters, no text, no logos.",
         "file": "media/epcot-world-tour--passport-please.jpg"
@@ -322,23 +323,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "You can sail into Arendelle on the Frozen Ever After boat ride in this pavilion.",
-          "answer": "Norway",
-          "accept": [
-            "norway"
-          ],
-          "choices": [
-            "Norway",
-            "Germany",
-            "Canada",
-            "United Kingdom"
-          ],
-          "reveal": "[cheerful] The correct answer is Norway! Frozen Ever After replaced the old Maelstrom ride in 2016. Trolls, polar bears, and now a snowman who loves warm hugs.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
-          "clue": "This pavilion's centerpiece is a pyramid inspired by Mesoamerican temples, and the Three Caballeros ride boats inside it.",
+          "clue": "Which World Showcase country is this?",
           "answer": "Mexico",
           "accept": [
             "mexico"
@@ -349,44 +334,22 @@
             "China",
             "Italy"
           ],
-          "reveal": "[chuckles] The correct answer is Mexico! It's always twilight inside that pyramid, which is the perfect excuse for a margarita at any hour. [sarcastic] For the grown-ups.",
-          "dailyDouble": false
+          "reveal": "[chuckles] It's always twilight inside Mexico's pyramid. Perfect excuse for a margarita, for the grown-ups.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/epcot-world-tour--passport-please-200.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:PyramidmexEPCOT.jpg",
+              "license": "CC BY-SA 3.0",
+              "author": "TheGreatGlobetrotter"
+            }
+          }
         },
         {
-          "value": 600,
-          "clue": "A miniature Bavarian village with model trains chugging through it sits right next to this pavilion.",
-          "answer": "Germany",
-          "accept": [
-            "germany"
-          ],
-          "choices": [
-            "Germany",
-            "Norway",
-            "Italy",
-            "France"
-          ],
-          "reveal": "[playfully] The correct answer is Germany! The little train village debuted at the 1995 Flower and Garden Festival and was supposed to be temporary. [laughs] Nobody let it leave.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "King Hassan the Second sent skilled artisans to create the hand-cut tile mosaics in this pavilion, which opened in 1984.",
-          "answer": "Morocco",
-          "accept": [
-            "morocco"
-          ],
-          "choices": [
-            "Morocco",
-            "Japan",
-            "Mexico",
-            "Italy"
-          ],
-          "reveal": "[impressed] The correct answer is Morocco! It was the first pavilion added after World Showcase opened. Those tiles were made by hand, so please don't lick them.",
-          "dailyDouble": true
-        },
-        {
-          "value": 1000,
-          "clue": "This pavilion's Mitsukoshi store is run by a retailer that traces its roots back to a kimono shop opened in 1673.",
+          "value": 400,
+          "clue": "Which World Showcase country is this?",
           "answer": "Japan",
           "accept": [
             "japan"
@@ -397,8 +360,96 @@
             "Morocco",
             "United Kingdom"
           ],
-          "reveal": "[whispers] The correct answer is Japan! Mitsukoshi started as a kimono shop called Echigoya. Three hundred and fifty years of shopping, and I still can't find my wallet.",
-          "dailyDouble": false
+          "reveal": "[whispers] That torii gate stands in the lagoon at Japan, inspired by the famous one at Itsukushima Shrine.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/epcot-world-tour--passport-please-400.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:EPCOT-Torii.jpg",
+              "license": "CC BY 2.5",
+              "author": "SteamFan"
+            }
+          }
+        },
+        {
+          "value": 600,
+          "clue": "Which World Showcase country is this?",
+          "answer": "Norway",
+          "accept": [
+            "norway"
+          ],
+          "choices": [
+            "Norway",
+            "Germany",
+            "Canada",
+            "United Kingdom"
+          ],
+          "reveal": "[cheerful] That stave church is in Norway, right next door to Frozen Ever After.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/epcot-world-tour--passport-please-600.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:StavenorEPCOT.jpg",
+              "license": "CC BY-SA 3.0",
+              "author": "TheGreatGlobetrotter"
+            }
+          }
+        },
+        {
+          "value": 800,
+          "clue": "Which World Showcase country is this?",
+          "answer": "Morocco",
+          "accept": [
+            "morocco"
+          ],
+          "choices": [
+            "Morocco",
+            "Japan",
+            "Mexico",
+            "Italy"
+          ],
+          "reveal": "[impressed] Morocco's tilework was hand-cut by artisans sent by King Hassan the Second. Please don't lick them.",
+          "dailyDouble": true,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/epcot-world-tour--passport-please-800.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Morocco_Pavilion_(32272553154).jpg",
+              "license": "CC BY 2.0",
+              "author": "Sam Howzit"
+            }
+          }
+        },
+        {
+          "value": 1000,
+          "clue": "Which World Showcase country is this?",
+          "answer": "Germany",
+          "accept": [
+            "germany"
+          ],
+          "choices": [
+            "Germany",
+            "Norway",
+            "Italy",
+            "France"
+          ],
+          "reveal": "[playfully] Germany! Bavarian rooftops, and a model train village that was supposed to be temporary. Nobody let it leave.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/epcot-world-tour--passport-please-1000.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Germany_Pavilion_(41459027350).jpg",
+              "license": "CC BY 2.0",
+              "author": "HarshLight from San Jose, CA, USA"
+            }
+          }
         }
       ]
     },
@@ -426,24 +477,26 @@
             "Test Track",
             "Soarin'"
           ],
-          "reveal": "[excited] The correct answer is Spaceship Earth! Yes, the golf ball. Everybody calls it the golf ball. [laughs] Please don't try to tee off.",
+          "reveal": "[laughs] Spaceship Earth: everybody calls it the golf ball. Please don't try to tee off.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "EPCOT Center first opened its gates in this year.",
-          "answer": "1982",
+          "clue": "EPCOT Center opened on October 1, 1982, exactly this many years after Magic Kingdom.",
+          "answer": "Eleven",
           "accept": [
-            "1982",
-            "nineteen eighty two"
+            "eleven",
+            "11",
+            "eleven years",
+            "11 years"
           ],
           "choices": [
-            "1982",
-            "1971",
-            "1986",
-            "1979"
+            "Eleven",
+            "Ten",
+            "Five",
+            "Fifteen"
           ],
-          "reveal": "[excited] The correct answer is 1982! October 1, 1982, exactly eleven years after Magic Kingdom opened. Happy birthday, EPCOT.",
+          "reveal": "[excited] Eleven years to the day. Happy shared birthday, Magic Kingdom and EPCOT.",
           "dailyDouble": false
         },
         {
@@ -459,7 +512,7 @@
             "Mushu",
             "Spyro"
           ],
-          "reveal": "[excited] The correct answer is Figment! Two tiny wings, eyes big and yellow, horns of a steer, what a lovable fellow. Spyro? [chuckles] Wrong company, buddy.",
+          "reveal": "[chuckles] Figment: two tiny wings, eyes big and yellow, horns of a steer. Spyro? Wrong company, buddy.",
           "dailyDouble": false
         },
         {
@@ -475,7 +528,7 @@
             "Experimental Park of Culture and Technology",
             "Exploring Planet Communities of Tomorrow"
           ],
-          "reveal": "The correct answer is Experimental Prototype Community of Tomorrow! [mischievously] Although Every Person Comes Out Tired is also technically accurate after a full day of World Showcase.",
+          "reveal": "[mischievously] Experimental Prototype Community of Tomorrow, although Every Person Comes Out Tired is also accurate.",
           "dailyDouble": false
         },
         {
@@ -492,7 +545,7 @@
             "Professor Wonder",
             "Dr. Channing"
           ],
-          "reveal": "[impressed] The correct answer is Dreamfinder! He left the ride in 1998, and EPCOT fans have been asking for him back ever since. We miss you, big red beard.",
+          "reveal": "[impressed] Dreamfinder left the ride in 1998, and fans have been asking for him back ever since. We miss you, big red beard.",
           "dailyDouble": false
         }
       ]
