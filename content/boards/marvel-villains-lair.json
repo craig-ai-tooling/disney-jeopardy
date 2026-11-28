@@ -324,7 +324,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This garish palace rules a trash planet. Name the planet.",
+          "clue": "Name this trash planet.",
           "answer": "Sakaar",
           "accept": [
             "sakaar"
@@ -345,11 +345,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This mining town is built inside a giant floating head. Name it.",
+          "clue": "Name this mining town in a giant head.",
           "answer": "Knowhere",
           "accept": [
             "knowhere"
@@ -370,7 +371,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,

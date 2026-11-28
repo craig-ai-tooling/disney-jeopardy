@@ -232,7 +232,7 @@
             "Let's Groove",
             "Shining Star"
           ],
-          "reveal": "[sings] Ba-dee-ya!",
+          "reveal": "[sings] Ba-dee-ya! Earth, Wind & Fire is the groove that launches the whole coaster.",
           "dailyDouble": false
         },
         {
@@ -415,7 +415,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Peter's mom gave him his music on this format.",
+          "clue": "Name this format of Star-Lord's music.",
           "answer": "Cassette tape",
           "accept": [
             "cassette",
@@ -440,11 +440,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This little sprout grows into which Guardian? Pictured: a tiny cheerful tree sapling with two small arms dancing in a clay flowerpot on a control panel.",
+          "clue": "Name this little Guardian.",
           "answer": "Groot",
           "accept": [
             "groot",
@@ -456,17 +457,22 @@
             "Mantis",
             "Drax"
           ],
-          "reveal": "[warmly] I am Groot.",
+          "reveal": "[deep voice] I am Groot. [laughs] Translation: nailed it!",
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "A tiny cheerful tree sapling with two small arms dancing in a clay flowerpot on a control panel, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
+            "source": {
+              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:Potted_Baby_Groot.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            },
             "file": "media/guardians-awesome-mix--galaxy-gear-400.jpg"
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Star-Lord's ship shares its name with an actress he had a crush on. What's the ship called?",
+          "clue": "Name Star-Lord's ship.",
           "answer": "The Milano",
           "accept": [
             "milano",
@@ -488,7 +494,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,

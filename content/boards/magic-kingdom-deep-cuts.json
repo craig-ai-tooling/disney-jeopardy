@@ -234,7 +234,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This replica of a famous American artifact sits in Magic Kingdom's Liberty Square. What is it?",
+          "clue": "Name this Liberty Square replica.",
           "answer": "The Liberty Bell",
           "accept": [
             "the liberty bell",
@@ -257,11 +257,12 @@
               "author": "George Bannister"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Name the Magic Kingdom show that takes place in this theater.",
+          "clue": "Name the show inside this theater.",
           "answer": "The Hall of Presidents",
           "accept": [
             "the hall of presidents",
@@ -283,11 +284,12 @@
               "author": "TheSplendid1"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Name this Adventureland show, where hundreds of birds, flowers and tiki poles sing.",
+          "clue": "Name this Adventureland show.",
           "answer": "Walt Disney's Enchanted Tiki Room",
           "accept": [
             "walt disney's enchanted tiki room",
@@ -311,11 +313,12 @@
               "author": "Freddo"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "This giant tree is home to which Adventureland attraction, based on a 1960 Disney film?",
+          "clue": "Name the attraction in this tree.",
           "answer": "Swiss Family Treehouse",
           "accept": [
             "swiss family treehouse",
@@ -338,11 +341,12 @@
               "author": "David Bjorgen"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "Harper's Mill, seen here, stood on which Magic Kingdom attraction until it closed in 2025?",
+          "clue": "Harper's Mill stood on which attraction?",
           "answer": "Tom Sawyer Island",
           "accept": [
             "tom sawyer island",
@@ -365,7 +369,8 @@
               "author": "SteamFan"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -456,18 +461,18 @@
         },
         {
           "value": 1000,
-          "clue": "Tomorrowland's coaster TRON Lightcycle / Run opened at Magic Kingdom in this year.",
-          "answer": "2023",
+          "clue": "Since 1994, the father in Carousel of Progress has been voiced by this narrator of A Christmas Story.",
+          "answer": "Jean Shepherd",
           "accept": [
-            "2023"
+            "jean shepherd"
           ],
           "choices": [
-            "2023",
-            "2019",
-            "2021",
-            "2016"
+            "Jean Shepherd",
+            "Rex Allen",
+            "Corey Burton",
+            "Paul Frees"
           ],
-          "reveal": "[excited] It debuted in Shanghai first, then raced its way to Florida. Lean forward, user!",
+          "reveal": "[chuckles] He took over from cowboy singer Rex Allen, and yes, the dog is still named Rover.",
           "dailyDouble": false
         }
       ]

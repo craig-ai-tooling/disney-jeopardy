@@ -42,7 +42,7 @@
         },
         {
           "value": 400,
-          "clue": "Flora loves pink and Fauna loves green, but this third good fairy insists that Aurora's gown should be blue.",
+          "clue": "Name this good fairy.",
           "answer": "Merryweather",
           "accept": [
             "merryweather",
@@ -55,7 +55,17 @@
             "Primrose"
           ],
           "reveal": "The pink versus blue dress battle is still going on at the end of the movie. [laughs] I am TEAM BLUE, sorry Flora.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Merryweather.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            },
+            "file": "media/golden-age-classics--once-upon-a-dream-400.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -436,7 +446,7 @@
         },
         {
           "value": 1000,
-          "clue": "In 2021, Disneyland's Snow White's Scary Adventures reopened with a softer story and this new name.",
+          "clue": "Name this Disneyland dark ride, as reimagined in 2021.",
           "answer": "Snow White's Enchanted Wish",
           "accept": [
             "snow white's enchanted wish",
@@ -459,7 +469,8 @@
               "author": "Jeremy Thompson"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ],
       "art": {

@@ -44,7 +44,7 @@
         },
         {
           "value": 400,
-          "clue": "Danny DeVito voices this grumpy satyr who trains Hercules to become a true hero.",
+          "clue": "Name the hero's short, grumpy trainer.",
           "answer": "Phil",
           "accept": [
             "phil",
@@ -57,7 +57,17 @@
             "Nessus"
           ],
           "reveal": ", short for Philoctetes! [sighs] Two words: he's retired. Well, until Hercules shows up.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Philoctetes_and_Hercules.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            },
+            "file": "media/heroes-and-sidekicks--zero-to-hero-400.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -173,7 +183,7 @@
         },
         {
           "value": 800,
-          "clue": "Pocahontas' fluttering hummingbird pal.",
+          "clue": "Name this hummingbird pal.",
           "answer": "Flit",
           "accept": [
             "flit"
@@ -185,7 +195,17 @@
             "Zazu"
           ],
           "reveal": "Meeko is the raccoon and Percy is the pampered pug. Flit is the tiny bird with the big attitude.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Flit_%26_Pocahontas.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            },
+            "file": "media/heroes-and-sidekicks--trusty-sidekicks-800.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 1000,

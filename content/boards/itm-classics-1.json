@@ -326,7 +326,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This water park's giant surf pool sits below a shrimp boat stuck on top of Mount Mayday. Name the water park.",
+          "clue": "Name this water park.",
           "answer": "Typhoon Lagoon",
           "accept": [
             "typhoon lagoon",
@@ -348,11 +348,12 @@
               "author": "elisfkc from Orlando, FL, United States"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This air-conditioned EPCOT pavilion is home to Soarin' and Living with the Land. Name it.",
+          "clue": "Name this EPCOT pavilion.",
           "answer": "The Land",
           "accept": [
             "the land",
@@ -368,18 +369,19 @@
           "reveal": "Grab a seat at the Garden Grill, which slowly rotates while you eat. [chuckles] Dinner and a ride.",
           "media": {
             "type": "image",
-            "file": "media/itm-classics-1--beat-the-heat-400.jpg",
             "source": {
-              "url": "https://commons.wikimedia.org/wiki/File:TheLandatEpcot.JPG",
-              "license": "CC BY-SA 3.0",
-              "author": "UpstateNYer"
-            }
+              "url": "https://commons.wikimedia.org/wiki/File:The_Land_entrance.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Michael Rivera"
+            },
+            "file": "media/itm-classics-1--beat-the-heat-400.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Sit in the first rows of this Hollywood Studios amphitheater and you may get splashed during this nighttime show.",
+          "clue": "Which nighttime show splashes this stage?",
           "answer": "Fantasmic!",
           "accept": [
             "fantasmic",
@@ -401,37 +403,39 @@
               "author": "Whitenep"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "This shady Animal Kingdom theater hosted Tarzan Rocks! before Finding Nemo: The Musical arrived in 2007. Name the venue.",
-          "answer": "Theater in the Wild",
+          "clue": "Name this water park.",
+          "answer": "Blizzard Beach",
           "accept": [
-            "theater in the wild",
-            "theatre in the wild"
+            "blizzard beach",
+            "disney's blizzard beach"
           ],
           "choices": [
-            "Theater in the Wild",
-            "Festival of the Lion King Theater",
-            "Harambe Theatre",
-            "Hyperion Theater"
+            "Blizzard Beach",
+            "Typhoon Lagoon",
+            "River Country",
+            "Volcano Bay"
           ],
-          "reveal": "Swim on over and enjoy some air conditioning with your fish.",
+          "reveal": "[laughs] Legend says a freak Florida snowstorm built a ski resort, then it melted into a water park. Summit Plummet drops 120 feet!",
           "media": {
             "type": "image",
-            "file": "media/itm-classics-1--beat-the-heat-800.jpg",
             "source": {
-              "url": "https://commons.wikimedia.org/wiki/File:Finding_Nemo_The_Musical_at_Animal_Kingdom.JPG",
+              "url": "https://commons.wikimedia.org/wiki/File:Summit_Plummet.jpg",
               "license": "Public domain",
-              "author": "Malpass93"
-            }
+              "author": "User:Dr latino999"
+            },
+            "file": "media/itm-classics-1--beat-the-heat-800.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "This often-forgotten EPCOT building between Test Track and Mexico is a cool spot for events and festivals. Name it.",
+          "clue": "Name this often-forgotten EPCOT building.",
           "answer": "Odyssey Pavilion",
           "accept": [
             "odyssey",
@@ -454,7 +458,8 @@
               "author": "Jedi94"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },

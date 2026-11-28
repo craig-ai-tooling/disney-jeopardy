@@ -333,7 +333,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This Southern-style mansion opened at Disneyland in 1969. Name the attraction inside.",
+          "clue": "Name the attraction inside this Disneyland mansion.",
           "answer": "Haunted Mansion",
           "accept": [
             "haunted mansion",
@@ -355,11 +355,12 @@
             },
             "file": "media/halloween-at-the-parks--spirited-facades-200.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This crumbling Hollywood landmark at Disney's Hollywood Studios hides a runaway elevator. Name the hotel.",
+          "clue": "Name this crumbling Hollywood Studios hotel.",
           "answer": "The Hollywood Tower Hotel",
           "accept": [
             "hollywood tower hotel",
@@ -383,25 +384,23 @@
             },
             "file": "media/halloween-at-the-parks--spirited-facades-400.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Magic Kingdom's mansion, unlike Disneyland's, is styled after Dutch Gothic manors of this New York river valley.",
-          "answer": "The Hudson River Valley",
+          "clue": "Name this haunted manor in Disneyland Paris.",
+          "answer": "Phantom Manor",
           "accept": [
-            "hudson river valley",
-            "hudson valley",
-            "hudson river",
-            "the hudson valley"
+            "phantom manor"
           ],
           "choices": [
-            "The Hudson River Valley",
-            "The Ohio River Valley",
-            "The Mississippi Delta",
-            "The Connecticut River Valley"
+            "Phantom Manor",
+            "Mystic Manor",
+            "Ravenswood Manor",
+            "Hightower Manor"
           ],
-          "reveal": "Sleepy Hollow country. [chuckles] Fitting, since it sits in colonial Liberty Square.",
+          "reveal": "[spooky] It looms over Thunder Mesa, and its jilted bride, Melanie, is still waiting at the altar.",
           "media": {
             "type": "image",
             "source": {
@@ -411,11 +410,12 @@
             },
             "file": "media/halloween-at-the-parks--spirited-facades-600.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "In this Hong Kong Disneyland mansion, a magic music box brings Lord Henry's collection to life. His monkey Albert opened it.",
+          "clue": "Name this Hong Kong Disneyland mansion.",
           "answer": "Mystic Manor",
           "accept": [
             "mystic manor"
@@ -436,32 +436,35 @@
             },
             "file": "media/halloween-at-the-parks--spirited-facades-800.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "This Wild West haunted manor in Disneyland Paris opened with the park in this year.",
-          "answer": "1992",
+          "clue": "Name this Tokyo DisneySea hotel.",
+          "answer": "Hotel Hightower",
           "accept": [
-            "1992"
+            "hotel hightower",
+            "hightower hotel"
           ],
           "choices": [
-            "1992",
-            "1983",
-            "1995",
-            "2002"
+            "Hotel Hightower",
+            "Hollywood Tower Hotel",
+            "Hotel MiraCosta",
+            "Hotel Ravenswood"
           ],
-          "reveal": "Phantom Manor opened with Euro Disneyland that April. [whispers] Its ghostly bride still waits on Thunder Mesa.",
+          "reveal": "[cackles] Harrison Hightower III swiped a cursed idol named Shiriki Utundu in 1899 and was never seen again. Check-out time is never!",
           "media": {
             "type": "image",
             "source": {
-              "url": "https://commons.wikimedia.org/wiki/File:Phantom_Manor_%C3%A0_Disneyland_Paris.jpg",
-              "license": "CC0",
-              "author": "Buzzz1981"
+              "url": "https://commons.wikimedia.org/wiki/File:Tower_of_Terror_TDS.JPG",
+              "license": "CC BY-SA 4.0",
+              "author": "Freddo"
             },
             "file": "media/halloween-at-the-parks--spirited-facades-1000.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },

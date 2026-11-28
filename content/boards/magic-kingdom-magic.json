@@ -191,19 +191,18 @@
         },
         {
           "value": 1000,
-          "clue": "Above Tomorrowland, guests take a slow elevated tour on the Tomorrowland Transit Authority this.",
-          "answer": "PeopleMover",
+          "clue": "Added to Magic Kingdom in 2012, this Fantasyland area is home to Dumbo and The Barnstormer.",
+          "answer": "Storybook Circus",
           "accept": [
-            "peoplemover",
-            "people mover"
+            "storybook circus"
           ],
           "choices": [
-            "PeopleMover",
-            "Skyway",
-            "Monorail",
-            "Speedway"
+            "Storybook Circus",
+            "Toontown Fair",
+            "Storybook Land",
+            "Mickey's Birthdayland"
           ],
-          "reveal": "It's the most relaxing ride in the park, and it even peeks inside Space Mountain.",
+          "reveal": "[laughs] It replaced Mickey's Toontown Fair, and Goofy got a circus-stunt makeover. Peanuts, anyone?",
           "dailyDouble": false
         }
       ]
@@ -364,7 +363,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This indoor coaster rockets through the dark like you're flying through outer space.",
+          "clue": "Name this mountain.",
           "answer": "Space Mountain",
           "accept": [
             "space mountain"
@@ -376,11 +375,21 @@
             "TRON Lightcycle Run"
           ],
           "reveal": "[excited] Hold on tight, the stars are closer than they look.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Magic_Kingdom_Space_Mountain.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Benjamin D. Esham (bdesham)"
+            },
+            "file": "media/magic-kingdom-magic--mountain-range-200.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This Fantasyland coaster's mine cars pass a sparkling diamond mine full of singing workers.",
+          "clue": "Name this Fantasyland coaster.",
           "answer": "Seven Dwarfs Mine Train",
           "accept": [
             "seven dwarfs mine train",
@@ -394,11 +403,21 @@
             "Matterhorn Bobsleds"
           ],
           "reveal": "The cars swing side to side. Heigh-ho, heigh-ho!",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Seven_Dwarfs_Mine_Train.jpg",
+              "license": "CC BY-SA 2.0",
+              "author": "Josh Hallett from Winter Haven, FL, USA"
+            },
+            "file": "media/magic-kingdom-magic--mountain-range-400.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "This Frontierland coaster calls itself the wildest ride in the wilderness.",
+          "clue": "Name this mountain.",
           "answer": "Big Thunder Mountain Railroad",
           "accept": [
             "big thunder mountain railroad",
@@ -412,7 +431,17 @@
             "Grizzly River Run"
           ],
           "reveal": "[sarcastic] A runaway mine train, and no one is driving. Totally fine.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Big_Thunder_Mountain_Railroad_2.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "AmaryllisGardener"
+            },
+            "file": "media/magic-kingdom-magic--mountain-range-600.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 800,

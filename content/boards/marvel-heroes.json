@@ -254,7 +254,8 @@
               "author": "Marvel Studios"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -281,7 +282,8 @@
               "author": "Marvel Studios"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
@@ -307,7 +309,8 @@
               "author": "Marvel Studios"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -335,7 +338,8 @@
               "author": "Marvel Studios"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -354,10 +358,15 @@
           "reveal": "Those golden horns are pure mischief. [laughs] Even his helmet is dramatic.",
           "media": {
             "type": "image",
-            "prompt": "A golden helmet with two long curved horns sitting on a green velvet cushion in an Asgard-style throne room, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
+            "source": {
+              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:Loki%27s_Helmet_Thor_Ragnarok.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            },
             "file": "media/marvel-heroes--hero-gear-1000.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },

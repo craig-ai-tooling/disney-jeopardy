@@ -182,7 +182,7 @@
         },
         {
           "value": 800,
-          "clue": "Hades sends this pair of bumbling, shape-shifting imp minions to get rid of baby Hercules",
+          "clue": "Name this pair of Hades' minions.",
           "answer": "Pain and Panic",
           "accept": [
             "pain and panic",
@@ -195,7 +195,17 @@
             "Shenzi and Banzai"
           ],
           "reveal": "[laughs] Pain was voiced by Bobcat Goldthwait and Panic by Matt Frewer. Not exactly employees of the month.",
-          "dailyDouble": true
+          "dailyDouble": true,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Pain-Panic-Hades.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            },
+            "file": "media/halloween-spooktacular--villains-after-dark-800.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -488,7 +498,7 @@
         },
         {
           "value": 400,
-          "clue": "Sulley's best friend and scare assistant is this one-eyed green monster",
+          "clue": "Name this monster.",
           "answer": "Mike Wazowski",
           "accept": [
             "mike wazowski",
@@ -502,11 +512,21 @@
             "Fungus"
           ],
           "reveal": ", voiced by Billy Crystal. Put that thing back where it came from, or so help me!",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Mike_Wazowski.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            },
+            "file": "media/halloween-spooktacular--monster-mash-400.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "This sneaky, color-changing lizard monster is Sulley's bitter scaring rival",
+          "clue": "Name this monster.",
           "answer": "Randall Boggs",
           "accept": [
             "randall boggs",
@@ -519,7 +539,17 @@
             "Fungus"
           ],
           "reveal": ", voiced by Steve Buscemi. [sarcastic] Nothing says trustworthy like a guy who can turn invisible.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Randall_Boggs.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            },
+            "file": "media/halloween-spooktacular--monster-mash-600.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 800,

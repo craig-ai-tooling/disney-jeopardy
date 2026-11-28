@@ -347,7 +347,7 @@
         },
         {
           "value": 400,
-          "clue": "These let Scott Lang shrink and grow. Name them.",
+          "clue": "Name these vials.",
           "answer": "Pym Particles",
           "accept": [
             "pym particles",
@@ -369,11 +369,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Drinking from this glowing plant grants the power of the Black Panther. Name it.",
+          "clue": "Name this glowing plant.",
           "answer": "Heart-Shaped Herb",
           "accept": [
             "heart-shaped herb",
@@ -396,7 +397,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
@@ -423,7 +425,7 @@
         },
         {
           "value": 1000,
-          "clue": "Sorcerers slip this onto their fingers to open spinning portals. Name it.",
+          "clue": "Name this sorcerer's tool.",
           "answer": "Sling ring",
           "accept": [
             "sling ring",
@@ -446,7 +448,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         }
       ]
     },

@@ -384,7 +384,7 @@
         },
         {
           "value": 800,
-          "clue": "Every holiday season, Disneyland's Haunted Mansion gets a makeover themed to this Tim Burton-produced film",
+          "clue": "This holiday overlay is themed to which film?",
           "answer": "The Nightmare Before Christmas",
           "accept": [
             "the nightmare before christmas",
@@ -407,7 +407,8 @@
               "license": "CC BY 2.0",
               "author": "HarshLight from San Jose, CA, USA"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -442,7 +443,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Toy Story 2, this trusty horse becomes Woody's loyal steed",
+          "clue": "Name this trusty steed.",
           "answer": "Bullseye",
           "accept": [
             "bullseye",
@@ -456,11 +457,21 @@
             "Rex"
           ],
           "reveal": "He acts more like a puppy than a horse, which is adorable... [chuckles] and also a little confusing.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Bullseye-Woody-Jessie-Toy-Story-2.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            },
+            "file": "media/holiday-magic--santas-workshop-200.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "In Toy Story 3, this pink, strawberry-scented teddy bear rules Sunnyside Daycare",
+          "clue": "Name this strawberry-scented bear.",
           "answer": "Lotso",
           "accept": [
             "lotso",
@@ -475,7 +486,17 @@
             "Stretch"
           ],
           "reveal": "[sarcastic] He smells like strawberries and acts like a grumpy landlord.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Lotso.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            },
+            "file": "media/holiday-magic--santas-workshop-400.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 600,

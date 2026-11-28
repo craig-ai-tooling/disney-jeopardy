@@ -324,7 +324,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This glowing object carries the Space Stone. Name it.",
+          "clue": "Name this glowing cube.",
           "answer": "Tesseract",
           "accept": [
             "tesseract",
@@ -347,11 +347,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Which trickster swung this staff in The Avengers?",
+          "clue": "Whose scepter is this?",
           "answer": "Loki",
           "accept": [
             "loki",
@@ -373,7 +374,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -400,11 +402,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Star-Lord swipes this metal sphere in Guardians of the Galaxy. Which Infinity Stone hides inside?",
+          "clue": "Which Infinity Stone hides inside this orb?",
           "answer": "Power Stone",
           "accept": [
             "power stone",
@@ -426,11 +429,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "This swirling crimson substance from Thor: The Dark World is called this. Pictured: swirling dark red liquid smoke twisting through the air inside an ancient stone chamber.",
+          "clue": "Name this crimson substance.",
           "answer": "Aether",
           "accept": [
             "aether",
@@ -446,9 +450,14 @@
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "Swirling dark red liquid smoke twisting through the air inside an ancient stone chamber, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
+            "source": {
+              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:JaneFoster-Aether.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            },
             "file": "media/infinity-saga-stones--gem-gallery-1000.jpg"
-          }
+          },
+          "format": "picture"
         }
       ]
     },

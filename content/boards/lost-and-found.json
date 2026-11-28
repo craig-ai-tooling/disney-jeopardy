@@ -471,7 +471,7 @@
         },
         {
           "value": 400,
-          "clue": "In Up, Russell names the rare, lost giant bird they find in South America this.",
+          "clue": "Name this rare bird.",
           "answer": "Kevin",
           "accept": [
             "kevin"
@@ -483,7 +483,17 @@
             "Kenny"
           ],
           "reveal": "[laughs] And then it turns out Kevin is a girl. A mom, actually.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Kevin.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            },
+            "file": "media/lost-and-found--missing-persons-400.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -503,7 +513,7 @@
         },
         {
           "value": 800,
-          "clue": "In The Rescuers, Bernard and Bianca search for this missing orphan girl.",
+          "clue": "Name this missing orphan.",
           "answer": "Penny",
           "accept": [
             "penny"
@@ -515,7 +525,17 @@
             "Daisy"
           ],
           "reveal": "The Rescue Aid Society to the rescue! [chuckles] Size doesn't matter when you've got heart.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Penny_(The_Rescuers).png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            },
+            "file": "media/lost-and-found--missing-persons-800.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 1000,

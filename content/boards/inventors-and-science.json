@@ -311,7 +311,7 @@
         },
         {
           "value": 1000,
-          "clue": "This invention comes from which Disney movie?",
+          "clue": "Name the film from this frame.",
           "answer": "20,000 Leagues Under the Sea",
           "accept": [
             "20,000 leagues under the sea",
@@ -334,7 +334,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -455,7 +456,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This chicken inventor is Duckburg's resident genius in DuckTales.",
+          "clue": "Name this Duckburg inventor.",
           "answer": "Gyro Gearloose",
           "accept": [
             "gyro gearloose",
@@ -468,7 +469,17 @@
             "Ludwig Von Drake"
           ],
           "reveal": "[chuckles] His inventions work perfectly, about half the time.",
-          "dailyDouble": false
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:DT2017_Gyro_Gearloose.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            },
+            "file": "media/inventors-and-science--duckburg-brainiacs-200.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 400,

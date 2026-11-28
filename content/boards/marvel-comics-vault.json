@@ -171,7 +171,7 @@
             "Strange Tales",
             "Journey into Mystery"
           ],
-          "reveal": "[excited] Issue 39.",
+          "reveal": "[excited] Issue 39, March 1963, and Tony's clunky gray armor stole the show.",
           "dailyDouble": false
         },
         {
@@ -325,7 +325,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Marvel Comics #1 starred an android who did this. Name him. Pictured: a glowing humanoid figure made entirely of flames flying over a 1940s city skyline at night.",
+          "clue": "Name this 1939 hero from Marvel Comics #1.",
           "answer": "The Human Torch",
           "accept": [
             "human torch",
@@ -342,33 +342,43 @@
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "A glowing humanoid figure made entirely of flames flying over a 1940s city skyline at night, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
+            "source": {
+              "url": "https://marvel.fandom.com/wiki/File:Marvel_Vol_1_1_Textless.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            },
             "file": "media/marvel-comics-vault--key-issue-gallery-200.jpg"
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Bruce Banner was caught in the blast of this kind of bomb, shown here. Pictured: a desert test site with a huge glowing green blast cloud rising over the horizon and a small jeep in the foreground.",
-          "answer": "Gamma bomb",
+          "clue": "Name this hero, shown in his original 1962 color.",
+          "answer": "The Hulk",
           "accept": [
-            "gamma bomb",
-            "gamma",
-            "gamma radiation",
-            "a gamma bomb"
+            "the hulk",
+            "hulk",
+            "the incredible hulk",
+            "incredible hulk"
           ],
           "choices": [
-            "Gamma bomb",
-            "Atomic bomb",
-            "Cosmic ray bomb",
-            "Neutron bomb"
+            "The Hulk",
+            "The Thing",
+            "The Abomination",
+            "The Leader"
           ],
-          "reveal": "[dramatically] He went to save a teenager. Hero move.",
+          "reveal": "[laughs] He was gray for exactly one issue! The printer couldn't keep the shade consistent, so issue two went green.",
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "A desert test site with a huge glowing green blast cloud rising over the horizon and a small jeep in the foreground, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
+            "source": {
+              "url": "https://marvel.fandom.com/wiki/File:Incredible_Hulk_Vol_1_1.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            },
             "file": "media/marvel-comics-vault--key-issue-gallery-400.jpg"
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,

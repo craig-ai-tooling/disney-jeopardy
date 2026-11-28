@@ -258,7 +258,7 @@
         },
         {
           "value": 400,
-          "clue": "Name the Disney live-action film this scene evokes.",
+          "clue": "Name the film from one frame.",
           "answer": "Enchanted",
           "accept": [
             "enchanted"
@@ -279,11 +279,12 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Name the Disney live-action film this scene evokes.",
+          "clue": "Name the film from one frame.",
           "answer": "Bedknobs and Broomsticks",
           "accept": [
             "bedknobs and broomsticks",
@@ -306,7 +307,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,

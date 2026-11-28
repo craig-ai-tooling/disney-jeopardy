@@ -81,7 +81,7 @@
         },
         {
           "value": 800,
-          "clue": "In Toy Story, Buzz Lightyear first learns he's a toy when he sees a TV ad for this toy store.",
+          "clue": "In Toy Story 2, the owner of this toy store stars in its TV ads wearing a chicken suit.",
           "answer": "Al's Toy Barn",
           "accept": [
             "al's toy barn",
@@ -178,7 +178,7 @@
         },
         {
           "value": 600,
-          "clue": "This wearable band, introduced at Walt Disney World in 2013, can be your park ticket and hotel room key.",
+          "clue": "Name this wearable.",
           "answer": "MagicBand",
           "accept": [
             "magicband",
@@ -202,11 +202,12 @@
               "license": "CC BY-SA 2.0",
               "author": "elisfkc from Orlando, FL, United States"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "These crank machines squash a coin into an oval souvenir with a picture on it. Name the souvenir.",
+          "clue": "Name these souvenirs.",
           "answer": "Pressed pennies",
           "accept": [
             "pressed pennies",
@@ -227,9 +228,14 @@
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "An old-fashioned brass penny-pressing machine with a big crank handle, and a few stretched oval copper coins scattered on a velvet tray Original artwork, no people, no characters, no text, no logos.",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Enlongatedcoins.jpg",
+              "license": "Public domain",
+              "author": "J. Van Meter (talk)"
+            },
             "file": "media/merch-and-ears--souvenir-silhouettes-800.jpg"
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,

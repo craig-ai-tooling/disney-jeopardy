@@ -250,7 +250,7 @@
         },
         {
           "value": 400,
-          "clue": "Which sharpshooting Avenger uses this?",
+          "clue": "Whose gear is this?",
           "answer": "Hawkeye",
           "accept": [
             "hawkeye",
@@ -273,11 +273,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Which flying hero straps on this?",
+          "clue": "Whose gear is this?",
           "answer": "Falcon",
           "accept": [
             "falcon",
@@ -300,11 +301,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Which purple villain wore this to snap his fingers?",
+          "clue": "Whose gear is this?",
           "answer": "Thanos",
           "accept": [
             "thanos"
@@ -325,7 +327,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
