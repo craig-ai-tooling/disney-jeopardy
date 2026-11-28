@@ -691,9 +691,13 @@ export class Room {
     const c = this.clue;
     if (!c) return null;
     const revealed = this.phase === 'reveal';
+    const media = c.q.media && !c.q.media.missing ? { type: c.q.media.type, url: this.rooms.media.url(c.q.media.file) } : null;
+    // A clue's own format (e.g. a picture-only clue in a text category) wins; image formats need an image.
+    let format = c.q.format || c.cat.format || 'text';
+    if (['picture', 'zoom'].includes(format) && !media) format = 'text';
     return {
-      id: c.q.id, value: c.q.value, category: c.cat.title, catId: c.cat.id, text: plain(c.q.clue), format: c.cat.format || c.q.format || 'text',
-      media: c.q.media && !c.q.media.missing ? { type: c.q.media.type, url: this.rooms.media.url(c.q.media.file) } : null,
+      id: c.q.id, value: c.q.value, category: c.cat.title, catId: c.cat.id, text: plain(c.q.clue), format,
+      media,
       palette: c.q.palette || null, quote: c.q.quote || null, emoji: c.q.emoji || null,
       dailyDouble: Boolean(this.dd), wager: this.dd?.wager ?? null, ddPlayer: this.dd?.pid || null,
       choices: c.choices, eliminated: [...c.eliminated], attempted: [...c.attempted], answerer: c.answerer, mode: c.mode || null,
