@@ -40,7 +40,7 @@
             "Valhalla",
             "Rainbow Road"
           ],
-          "reveal": "[excited] The correct answer is the Bifrost! Mind the gap.",
+          "reveal": "[booming] The Bifrost! Rainbow bridge, express lane to Asgard.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Hogun",
             "Fandral"
           ],
-          "reveal": "The correct answer is Heimdall! [whispers] He's watching. Always watching.",
+          "reveal": "[deep voice] Heimdall! He sees everything. Yes, even that.",
           "dailyDouble": false
         },
         {
@@ -72,7 +72,7 @@
             "Topaz",
             "Valkyrie"
           ],
-          "reveal": "[laughs] The correct answer is Korg! Made of rocks, but don't let that intimidate you.",
+          "reveal": "[laughs] Korg! Rock guy, gentle soul, terrible at paper-scissors.",
           "dailyDouble": false
         },
         {
@@ -89,7 +89,7 @@
             "Kurse",
             "Surtur"
           ],
-          "reveal": "[dramatically] The correct answer is Gorr the God Butcher! Very serious, very pale.",
+          "reveal": "[ominous] Gorr the God Butcher! Gods everywhere, check your locks.",
           "dailyDouble": false
         },
         {
@@ -105,7 +105,7 @@
             "Laufey",
             "Fenris"
           ],
-          "reveal": "The correct answer is Surtur! [dramatically] He really brought the heat.",
+          "reveal": "[roars] Surtur! Ragnarok arrived, and it was on fire.",
           "dailyDouble": false
         }
       ]
@@ -138,7 +138,7 @@
             "Army",
             "Marines"
           ],
-          "reveal": "[excited] The correct answer is the Air Force! Call sign Avenger, by the way.",
+          "reveal": "[jet roars] The Air Force! Higher, further, faster, baby.",
           "dailyDouble": false
         },
         {
@@ -156,7 +156,7 @@
             "Shi'ar",
             "Chitauri"
           ],
-          "reveal": "The correct answer is the Kree! [dramatically] Turns out they were not the good guys.",
+          "reveal": "[ominous] The Kree! Blue blood, bad bosses.",
           "dailyDouble": false
         },
         {
@@ -172,7 +172,7 @@
             "Korath",
             "Yon-Rogg"
           ],
-          "reveal": "[excited] The correct answer is Talos! The friendliest Skrull in the galaxy.",
+          "reveal": "[laughs] Talos! The Skrull with the best one-liners.",
           "dailyDouble": false
         },
         {
@@ -189,28 +189,24 @@
             "Minn-Erva",
             "Sharon Carter"
           ],
-          "reveal": "[warmly] The correct answer is Maria Rambeau! Lieutenant Trouble's mom.",
+          "reveal": "[cheering] Maria Rambeau! Carol's wingwoman and Monica's mom.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Captain Marvel takes place in this decade, complete with dial-up internet.",
-          "answer": "1990s",
+          "clue": "In Captain Marvel, Carol crash-lands on 1990s Earth right through the roof of this video-rental store.",
+          "answer": "Blockbuster",
           "accept": [
-            "1990s",
-            "90s",
-            "the 90s",
-            "the 1990s",
-            "1995",
-            "nineties"
+            "blockbuster",
+            "blockbuster video"
           ],
           "choices": [
-            "1990s",
-            "1970s",
-            "1980s",
-            "2000s"
+            "Blockbuster",
+            "Hollywood Video",
+            "RadioShack",
+            "Tower Records"
           ],
-          "reveal": "The correct answer is the 1990s! [laughs] She crashed through a video rental store.",
+          "reveal": "[laughs] Blockbuster! Be kind, rewind, and watch out for falling heroes.",
           "dailyDouble": false
         }
       ]
@@ -240,7 +236,7 @@
             "Elders of the Universe",
             "Kree"
           ],
-          "reveal": "[dramatically] The correct answer is the Celestials! Big, ancient, and hard to impress.",
+          "reveal": "[booming] The Celestials! Planet-sized and very hands-off.",
           "dailyDouble": false
         },
         {
@@ -257,7 +253,7 @@
             "Chitauri",
             "Brood"
           ],
-          "reveal": "The correct answer is the Deviants! [shivers] Many teeth.",
+          "reveal": "[growls] The Deviants! Bad teeth, worse tempers.",
           "dailyDouble": false
         },
         {
@@ -274,7 +270,7 @@
             "Jack of Hearts",
             "Richard Rider"
           ],
-          "reveal": "[excited] The correct answer is Norrin Radd! He traded his planet's safety for a cosmic surfboard.",
+          "reveal": "[impressed] Norrin Radd! Before the board, he was just a guy from Zenn-La.",
           "dailyDouble": false
         },
         {
@@ -292,25 +288,24 @@
             "Terrax",
             "Frankie Raye"
           ],
-          "reveal": "The correct answer is Shalla-Bal! [excited] A new spin on a cosmic classic.",
+          "reveal": "[dramatic] Shalla-Bal! A new Silver Surfer rides for Galactus.",
           "dailyDouble": true
         },
         {
           "value": 1000,
-          "clue": "The Fantastic Four: First Steps takes place on Earth number this.",
-          "answer": "828",
+          "clue": "In The Fantastic Four: First Steps, this actor gives Galactus his booming voice and towering presence.",
+          "answer": "Ralph Ineson",
           "accept": [
-            "828",
-            "earth-828",
-            "earth 828"
+            "ralph ineson",
+            "ineson"
           ],
           "choices": [
-            "828",
-            "616",
-            "838",
-            "199999"
+            "Ralph Ineson",
+            "Javier Bardem",
+            "Josh Brolin",
+            "Mads Mikkelsen"
           ],
-          "reveal": "[excited] The correct answer is Earth-828! A retro-future world all its own.",
+          "reveal": "[booming] Ralph Ineson! A voice big enough to eat a planet.",
           "dailyDouble": false
         }
       ]
@@ -341,7 +336,7 @@
             "Quasar",
             "Human Torch"
           ],
-          "reveal": "[excited] The correct answer is the Silver Surfer! Hang ten, cosmically.",
+          "reveal": "[surfing] The Silver Surfer! Cowabunga, cosmic style.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -355,7 +350,7 @@
         },
         {
           "value": 400,
-          "clue": "These intergalactic officers protect Xandar. Name them.",
+          "clue": "Name these Xandar officers",
           "answer": "Nova Corps",
           "accept": [
             "nova corps",
@@ -367,7 +362,7 @@
             "Ravagers",
             "Shi'ar Imperial Guard"
           ],
-          "reveal": "The correct answer is the Nova Corps! [excited] Their ships hold hands, like a big shiny net.",
+          "reveal": "[salutes] The Nova Corps! Xandar's finest.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -381,7 +376,7 @@
         },
         {
           "value": 600,
-          "clue": "Dwarves forge legendary weapons around a dying star here. Name it. Pictured: an enormous metal ring forge wrapped around a dim dying star in deep space.",
+          "clue": "Name this dwarf forge world",
           "answer": "Nidavellir",
           "accept": [
             "nidavellir"
@@ -392,7 +387,7 @@
             "Vanaheim",
             "Sakaar"
           ],
-          "reveal": "[dramatically] The correct answer is Nidavellir! The forge that made Stormbreaker.",
+          "reveal": "[clang] Nidavellir! Where Stormbreaker was forged around a dying star.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -413,7 +408,7 @@
             "Thanos",
             "Knull"
           ],
-          "reveal": "The correct answer is Galactus! [chuckles] He never orders a side salad.",
+          "reveal": "[ominous] Galactus! Hungry. Always hungry.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -427,7 +422,7 @@
         },
         {
           "value": 1000,
-          "clue": "This golden being emerges from here in Guardians Vol. 3. Name him.",
+          "clue": "Name the golden being from this cocoon",
           "answer": "Adam Warlock",
           "accept": [
             "adam warlock",
@@ -439,7 +434,7 @@
             "Quasar",
             "Ego"
           ],
-          "reveal": "[excited] The correct answer is Adam Warlock! The Sovereign's golden boy.",
+          "reveal": "[gasps] Adam Warlock! Fresh out of the cocoon and ready for trouble.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -466,18 +461,19 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Stan Lee and Jack Kirby launched the Fantastic Four in this year.",
-          "answer": "1961",
+          "clue": "Stan Lee and Jack Kirby kicked off the Marvel Age in 1961 with issue #1 of this team's comic.",
+          "answer": "Fantastic Four",
           "accept": [
-            "1961"
+            "fantastic four",
+            "the fantastic four"
           ],
           "choices": [
-            "1961",
-            "1959",
-            "1963",
-            "1966"
+            "Fantastic Four",
+            "X-Men",
+            "Avengers",
+            "Inhumans"
           ],
-          "reveal": "[excited] The correct answer is 1961! The family that started the Marvel Age.",
+          "reveal": "[cheering] The Fantastic Four! 1961, and Marvel was off and running.",
           "dailyDouble": false
         },
         {
@@ -495,7 +491,7 @@
             "Mister Fantastic",
             "Invisible Woman"
           ],
-          "reveal": "The correct answer is the Thing! [laughs] Ever-lovin' blue-eyed Thing.",
+          "reveal": "[gruff] The Thing! It's clobberin' time!",
           "dailyDouble": false
         },
         {
@@ -512,7 +508,7 @@
             "John Byrne",
             "George Perez"
           ],
-          "reveal": "[excited] The correct answer is Jim Starlin! The Mad Titan's mad creator.",
+          "reveal": "[impressed] Jim Starlin! Thanos was his idea. Inevitable.",
           "dailyDouble": false
         },
         {
@@ -528,23 +524,24 @@
             "Strange Tales",
             "Tales to Astonish"
           ],
-          "reveal": "The correct answer is Journey into Mystery! [excited] Issue 83, to be precise.",
+          "reveal": "[thunder] Journey into Mystery! Thor's debut in 1962.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Carol Danvers officially took the title Captain Marvel in the comics in this year.",
-          "answer": "2012",
+          "clue": "Carol Danvers took the Captain Marvel title in a 2012 series written by this author.",
+          "answer": "Kelly Sue DeConnick",
           "accept": [
-            "2012"
+            "kelly sue deconnick",
+            "deconnick"
           ],
           "choices": [
-            "2012",
-            "1977",
-            "1968",
-            "2019"
+            "Kelly Sue DeConnick",
+            "G. Willow Wilson",
+            "Gail Simone",
+            "Jason Aaron"
           ],
-          "reveal": "[excited] The correct answer is 2012! She'd been Ms. Marvel since 1977.",
+          "reveal": "[cheering] Kelly Sue DeConnick! Carol got her new name and a whole Carol Corps.",
           "dailyDouble": false
         }
       ]

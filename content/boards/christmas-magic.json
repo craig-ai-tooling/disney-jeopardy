@@ -41,7 +41,7 @@
             "Fred",
             "Jacob Marley"
           ],
-          "reveal": "The correct answer is Bob Cratchit! He even asks for half of Christmas Day off. [sighs] Scrooge's answer? Very chilly.",
+          "reveal": "[laughs] Bob Cratchit! Mickey's the hardest-working clerk in London, and the most underpaid.",
           "dailyDouble": false
         },
         {
@@ -61,7 +61,7 @@
             "Santa's boots",
             "A magic snow globe"
           ],
-          "reveal": "The correct answer is Santa's suit! Read the fine print, folks. [laughs] That card was a binding contract.",
+          "reveal": "[ho ho ho] Santa's suit! Put it on, and you're signed up. Read the fine print, Scott.",
           "dailyDouble": false
         },
         {
@@ -78,7 +78,7 @@
             "Fozzie",
             "Rizzo"
           ],
-          "reveal": "The correct answer is Gonzo! With Rizzo the Rat as his sidekick. [chuckles] Light the lamp, not the rat!",
+          "reveal": "[laughs] Gonzo! The great Charles Dickens, with a rat sidekick.",
           "dailyDouble": false
         },
         {
@@ -95,7 +95,7 @@
             "Las Vegas",
             "San Diego"
           ],
-          "reveal": "The correct answer is Phoenix, Arizona! Nick goes there to relax on a yoga retreat. [laughs] Santa in the desert. Very little snow.",
+          "reveal": "[sunny] Phoenix! Santa's son ran off to the desert. Bring sunscreen, Noelle.",
           "dailyDouble": false
         },
         {
@@ -112,7 +112,7 @@
             "Curtis",
             "Quintin"
           ],
-          "reveal": "The correct answer is Judy! Not too hot, extra chocolate, shaken not stirred. [excited] I want that recipe.",
+          "reveal": "[slurps] Judy! Twelve hundred years of cocoa practice. Worth it.",
           "dailyDouble": false
         }
       ]
@@ -143,7 +143,7 @@
             "Apple cider",
             "Peppermint tea"
           ],
-          "reveal": "The correct answer is hot cocoa! [chuckles] Pro tip: dunk the cookie.",
+          "reveal": "[slurps] Hot cocoa! Free refills and cookies on Main Street.",
           "dailyDouble": false
         },
         {
@@ -162,7 +162,7 @@
             "Frontierland",
             "Tomorrowland"
           ],
-          "reveal": "The correct answer is Main Street, U.S.A.! The snow is soap bubbles. [whispers] Don't try to catch it with your tongue.",
+          "reveal": "[shivers] Main Street, U.S.A.! It snows in Florida, every party night.",
           "dailyDouble": false
         },
         {
@@ -182,23 +182,25 @@
             "Olaf",
             "The Toy Soldiers"
           ],
-          "reveal": "The correct answer is Santa Claus! He always closes the parade. [laughs] He's saving his energy for the big night.",
+          "reveal": "[ho ho ho] Santa! He saves the best float for last.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "The very first Mickey's Very Merry Christmas Party was held for one night in this year.",
-          "answer": "1983",
+          "clue": "The very first Mickey's Very Merry Christmas Party, held at Magic Kingdom in 1983, lasted only this long.",
+          "answer": "One night",
           "accept": [
-            "1983"
+            "one night",
+            "a single night",
+            "1 night"
           ],
           "choices": [
-            "1983",
-            "1971",
-            "1995",
-            "1989"
+            "One night",
+            "One week",
+            "Three nights",
+            "A whole weekend"
           ],
-          "reveal": "The correct answer is 1983! One night only, December 16th. [excited] Now it runs most of the season.",
+          "reveal": "[laughs] One night! It started as a single party and became a whole season.",
           "dailyDouble": false
         },
         {
@@ -215,7 +217,7 @@
             "Wishes",
             "Happily Ever After"
           ],
-          "reveal": "The correct answer is Holiday Wishes! It sparkled over the castle for years. [sighs] Then Minnie took over the sky.",
+          "reveal": "[sighs] Holiday Wishes! Minnie took over the sky in 2019.",
           "dailyDouble": false
         }
       ]
@@ -249,7 +251,7 @@
             "The Night Before Christmas",
             "The Nutcracker"
           ],
-          "reveal": "The correct answer is the Christmas story, the Nativity. [whispers] With a mass choir and a fifty-piece orchestra backing it up.",
+          "reveal": "[softly] The Christmas story! Read aloud by a celebrity narrator. Goosebumps every time.",
           "dailyDouble": false
         },
         {
@@ -269,7 +271,7 @@
             "United Kingdom",
             "Germany"
           ],
-          "reveal": "The correct answer is the American Adventure! Right in the middle of World Showcase. [chuckles] Fitting for a show that started with Walt.",
+          "reveal": "[proudly] The American Adventure! The theater out front hosts the processional.",
           "dailyDouble": false
         },
         {
@@ -289,7 +291,7 @@
             "A candy cane",
             "A star"
           ],
-          "reveal": "The correct answer is a Christmas tree, the living Christmas tree! [excited] Best tree you'll ever hear.",
+          "reveal": "[sings] A Christmas tree! A living, singing one. Watch out for tinsel.",
           "dailyDouble": false
         },
         {
@@ -309,7 +311,7 @@
             "Lightning Lane",
             "Holiday Ticket"
           ],
-          "reveal": "The correct answer is the Candlelight Dining Package! Dinner plus a seat. [laughs] Feed your stomach and your soul.",
+          "reveal": "[laughs] A dining package! Dinner first, best seats second.",
           "dailyDouble": true
         },
         {
@@ -327,7 +329,7 @@
             "Judas Maccabaeus",
             "Israel in Egypt"
           ],
-          "reveal": "The correct answer is Messiah! [gasps] When that chorus hits, the whole theater gets goosebumps.",
+          "reveal": "[sings] Messiah! Hallelujah! Everybody stand up.",
           "dailyDouble": false
         }
       ]
@@ -345,7 +347,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This Magic Kingdom castle is wearing its holiday icicle lights. Name it.",
+          "clue": "Name this castle in its holiday icicle lights",
           "answer": "Cinderella Castle",
           "accept": [
             "cinderella castle",
@@ -358,7 +360,7 @@
             "Castle of Magical Dreams",
             "Enchanted Storybook Castle"
           ],
-          "reveal": "The correct answer is Cinderella Castle! [gasps] Like it's been dipped in ice and sprinkled with stars.",
+          "reveal": "[gasps] Cinderella Castle! Icicles all over. Looks like Elsa visited.",
           "media": {
             "type": "image",
             "source": {
@@ -372,7 +374,7 @@
         },
         {
           "value": 400,
-          "clue": "Name this Disneyland boat ride, which gets a holiday makeover with Jingle Bells mixed into its famous song.",
+          "clue": "Name this Disneyland ride in its holiday finery",
           "answer": "it's a small world",
           "accept": [
             "it's a small world",
@@ -387,7 +389,7 @@
             "Jungle Cruise",
             "Pirates of the Caribbean"
           ],
-          "reveal": "The correct answer is it's a small world, in its holiday version! [laughs] Now the song gets stuck in your head with sleigh bells on.",
+          "reveal": "[sings] it's a small world! Jingle bells, jingle bells... it's a small world after all.",
           "media": {
             "type": "image",
             "source": {
@@ -401,7 +403,7 @@
         },
         {
           "value": 600,
-          "clue": "Each holiday season since 2001, this Disneyland haunt gets an overlay themed to which Tim Burton-produced film?",
+          "clue": "Which Tim Burton-produced film themes this holiday overlay?",
           "answer": "The Nightmare Before Christmas",
           "accept": [
             "the nightmare before christmas",
@@ -414,7 +416,7 @@
             "Frankenweenie",
             "Coraline"
           ],
-          "reveal": "The correct answer is The Nightmare Before Christmas! Haunted Mansion Holiday. [chuckles] Jack Skellington redecorates, and the ghosts get presents.",
+          "reveal": "[spooky] The Nightmare Before Christmas! Jack Skellington moves into the Haunted Mansion every holiday.",
           "media": {
             "type": "image",
             "source": {
@@ -428,7 +430,7 @@
         },
         {
           "value": 800,
-          "clue": "This frosty holiday castle, the first castle Disney ever built, is in which park?",
+          "clue": "This frosty castle is in which park?",
           "answer": "Disneyland",
           "accept": [
             "disneyland",
@@ -442,7 +444,7 @@
             "Disneyland Paris",
             "Tokyo Disneyland"
           ],
-          "reveal": "The correct answer is Disneyland! Sleeping Beauty Castle, open since 1955. [whispers] Every winter it gets snowy rooftops and icicles.",
+          "reveal": "[cheering] Disneyland! The original castle, frosted like a gingerbread house.",
           "media": {
             "type": "image",
             "source": {
@@ -456,7 +458,7 @@
         },
         {
           "value": 1000,
-          "clue": "Disneyland's giant Main Street Christmas tree stands each year in this spot near the park entrance.",
+          "clue": "Disneyland's Main Street tree stands in this spot. Name it.",
           "answer": "Town Square",
           "accept": [
             "town square",
@@ -469,7 +471,7 @@
             "Sleeping Beauty Castle forecourt",
             "Main Street Station"
           ],
-          "reveal": "The correct answer is Town Square! It's the first thing you see after the train station. [excited] Instant Christmas.",
+          "reveal": "[sings] Town Square! The big tree welcomes everybody at the front gate.",
           "media": {
             "type": "image",
             "source": {
@@ -507,7 +509,7 @@
             "Tangled",
             "Brave"
           ],
-          "reveal": "The correct answer is Frozen! [chuckles] Not technically a Christmas movie. But it's very, very cold.",
+          "reveal": "[sings] Frozen! Let it snow, let it go.",
           "dailyDouble": false
         },
         {
@@ -524,7 +526,7 @@
             "The Santa Clauses",
             "Prep & Landing"
           ],
-          "reveal": "The correct answer is The Santa Clause! [laughs] With an E at the end, because it's a legal clause.",
+          "reveal": "[ho ho ho] The Santa Clause! Read the card. Always read the card.",
           "dailyDouble": false
         },
         {
@@ -542,7 +544,7 @@
             "The Muppet Christmas Carol",
             "Mickey's Once Upon a Christmas"
           ],
-          "reveal": "The correct answer is Mickey's Christmas Carol! [laughs] Bah, humbug, quack quack.",
+          "reveal": "[Scrooge voice] Mickey's Christmas Carol! Bah, humbug!",
           "dailyDouble": false
         },
         {
@@ -559,7 +561,7 @@
             "Frankenweenie",
             "Hocus Pocus"
           ],
-          "reveal": "The correct answer is The Nightmare Before Christmas! [chuckles] Halloween and Christmas in one movie. That's efficient.",
+          "reveal": "[spooky] The Nightmare Before Christmas! What's this? What's this?",
           "dailyDouble": false
         },
         {
@@ -576,7 +578,7 @@
             "Olaf's Frozen Adventure",
             "Elf"
           ],
-          "reveal": "The correct answer is Prep and Landing! Wayne and Lanny, elite elves of Christmas. [whispers] Mission accomplished.",
+          "reveal": "[whispers] Prep and Landing! Elves on a mission before Santa lands.",
           "dailyDouble": false
         }
       ]

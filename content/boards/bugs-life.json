@@ -28,21 +28,29 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In A Bug's Life, the ants must gather food every year for this gang of bullying insects",
-          "answer": "Grasshoppers",
+          "clue": "Name this hungry circus bug",
+          "answer": "Heimlich",
           "accept": [
-            "grasshoppers",
-            "grasshopper",
-            "the grasshoppers"
+            "heimlich"
           ],
           "choices": [
-            "Grasshoppers",
-            "Beetles",
-            "Wasps",
-            "Locusts"
+            "Heimlich",
+            "Francis",
+            "Dim",
+            "Slim"
           ],
-          "reveal": "The correct answer is grasshoppers! [sarcastic] Hopper and his gang. Real charmers.",
-          "dailyDouble": false
+          "reveal": "[German accent] Heimlich! Someday he will be a beautiful butterfly. Someday.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/bugs-life--ant-ics-200.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Heimlich_screaming.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Pixar Animation Studios"
+            }
+          }
         },
         {
           "value": 400,
@@ -58,7 +66,7 @@
             "Rosie",
             "Gypsy"
           ],
-          "reveal": "The correct answer is Princess Atta! Her little sister Dot is the real scene-stealer though.",
+          "reveal": "[dreamy] Atta! Future queen, current worrier.",
           "dailyDouble": false
         },
         {
@@ -78,7 +86,7 @@
             "A theater troupe",
             "A magic show"
           ],
-          "reveal": "The correct answer is a flea circus! [chuckles] Run by P.T. Flea himself.",
+          "reveal": "[laughs] A flea circus! The warriors were really clowns. Flik never checked references.",
           "dailyDouble": false
         },
         {
@@ -96,26 +104,24 @@
             "A lizard",
             "A spider"
           ],
-          "reveal": "The correct answer is a bird! [gasps] Grasshoppers' worst nightmare, made of leaves and twigs.",
+          "reveal": "[squawks] A bird! Made of leaves and twigs, and Hopper still ran.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "A Bug's Life was Pixar's feature film number this",
-          "answer": "2",
+          "clue": "Dave Foley voiced Flik, and this Seinfeld star voiced Princess Atta.",
+          "answer": "Julia Louis-Dreyfus",
           "accept": [
-            "2",
-            "second",
-            "two",
-            "2nd"
+            "julia louis-dreyfus",
+            "julia louis dreyfus"
           ],
           "choices": [
-            "2",
-            "1",
-            "3",
-            "4"
+            "Julia Louis-Dreyfus",
+            "Lisa Kudrow",
+            "Jennifer Aniston",
+            "Ellen DeGeneres"
           ],
-          "reveal": "The correct answer is number two, released in 1998 right after Toy Story! [excited] TWO for the bugs!",
+          "reveal": "[impressed] Julia Louis-Dreyfus! From Elaine to ant royalty.",
           "dailyDouble": false
         }
       ]
@@ -146,12 +152,12 @@
             "Cri-Kee",
             "Ray"
           ],
-          "reveal": "The correct answer is Jiminy Cricket! [laughs] Always let your conscience be your guide.",
+          "reveal": "[sings] Jiminy Cricket! When you wish upon a star, bring a conscience.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "In Mulan, Grandmother Fa gives Mulan this lucky cricket",
+          "clue": "Name this lucky cricket",
           "answer": "Cri-Kee",
           "accept": [
             "cri-kee",
@@ -165,8 +171,18 @@
             "Khan",
             "Little Brother"
           ],
-          "reveal": "The correct answer is Cri-Kee! Lucky? [sarcastic] Well... mostly.",
-          "dailyDouble": false
+          "reveal": "[chirps] Cri-Kee! Lucky? Debatable. Loyal? Absolutely.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/bugs-life--creepy-crawlies-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Cri_Kee_Mulan_2.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Feature Animation"
+            }
+          }
         },
         {
           "value": 600,
@@ -183,7 +199,7 @@
             "The Dodo",
             "The March Hare"
           ],
-          "reveal": "The correct answer is the Caterpillar! W-H-O are YOU? [chuckles]",
+          "reveal": "[smoky] The Caterpillar! Whooo... are... you?",
           "dailyDouble": false
         },
         {
@@ -199,7 +215,7 @@
             "Ray",
             "Wilbur"
           ],
-          "reveal": "The correct answer is Evinrude! Named after a famous brand of boat motor. [laughs] Vroom vroom!",
+          "reveal": "[buzzes] Evinrude! One dragonfly, one outboard motor's worth of hustle.",
           "dailyDouble": true
         },
         {
@@ -217,7 +233,7 @@
             "Miss Spider",
             "The Grasshopper"
           ],
-          "reveal": "The correct answer is the Earthworm! [sighs] Nervous, but brave when it counts.",
+          "reveal": "[nervous] The Earthworm! He worried the whole way across the ocean.",
           "dailyDouble": false
         }
       ]
@@ -246,7 +262,7 @@
             "Turbo",
             "Toy Story"
           ],
-          "reveal": "The correct answer is Cars! [excited] Ka-chow... with a ladybug passenger.",
+          "reveal": "[revs engine] Cars! Ka-chow, from down at bumper level.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -270,7 +286,7 @@
             "Robin Hood",
             "The Fox and the Hound"
           ],
-          "reveal": "The correct answer is The Many Adventures of Winnie the Pooh! Oh bother, those bees.",
+          "reveal": "[laughs] Winnie the Pooh! Oh, bother, a bug in the Hundred Acre Wood.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -291,7 +307,7 @@
             "Cinderella",
             "Tangled"
           ],
-          "reveal": "The correct answer is Beauty and the Beast! That rose is in a hurry... and so is that beetle.",
+          "reveal": "[sings] Beauty and the Beast! A bug's-eye seat for the ballroom.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -313,7 +329,7 @@
             "Pocahontas",
             "Brother Bear"
           ],
-          "reveal": "The correct answer is The Princess and the Frog! [sighs] Fireflies on the bayou... so romantic.",
+          "reveal": "[jazz] The Princess and the Frog! Ray the firefly would approve.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -334,7 +350,7 @@
             "Alice in Wonderland",
             "Dumbo"
           ],
-          "reveal": "[dramatic pause] The correct answer is Fantasia! Those dancing mushrooms gave it away.",
+          "reveal": "[impressed] Fantasia! Fairies, flowers and a whole lotta orchestra.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -370,7 +386,7 @@
             "Bugs on Parade",
             "Flik's Flying Circus"
           ],
-          "reveal": "The correct answer is It's Tough to Be a Bug! [laughs] Remember the stink bug? Your nose does.",
+          "reveal": "[laughs] It's Tough to Be a Bug! Hold on to your seat. It pokes back.",
           "dailyDouble": false
         },
         {
@@ -388,7 +404,7 @@
             "Robin Hood",
             "Finding Nemo"
           ],
-          "reveal": "The correct answer is Zootopia! The new show is Zootopia: Better Zoogether.",
+          "reveal": "[excited] Zootopia! The animals took over the Tree of Life theater.",
           "dailyDouble": false
         },
         {
@@ -405,7 +421,7 @@
             "Dragonflies",
             "Fireflies"
           ],
-          "reveal": "The correct answer is butterflies! [whispers] Stand still and one might land on you.",
+          "reveal": "[softly] Butterflies! Walk slowly, one might land on you.",
           "dailyDouble": false
         },
         {
@@ -422,7 +438,7 @@
             "Cars Land",
             "Hollywood Land"
           ],
-          "reveal": "The correct answer is Avengers Campus! From Flik to Spider-Man, still a land of web-slingers.",
+          "reveal": "[cheering] Avengers Campus! The bugs moved out and the heroes moved in.",
           "dailyDouble": false
         },
         {
@@ -440,7 +456,7 @@
             "Flik's Flyers",
             "Tuck and Roll's Drive 'Em Buggies"
           ],
-          "reveal": "The correct answer is Heimlich's Chew Chew Train! [chuckles] Next stop... a candy corn!",
+          "reveal": "[German accent] Heimlich's Chew Chew Train! He smelled the snacks before he saw them.",
           "dailyDouble": false
         }
       ]
@@ -469,7 +485,7 @@
             "Percy",
             "Rajah"
           ],
-          "reveal": "The correct answer is Meeko! [laughs] A bandit with a mask and everything.",
+          "reveal": "[laughs] Meeko! Biscuit thief, raccoon hero.",
           "dailyDouble": false
         },
         {
@@ -488,12 +504,12 @@
             "Gus",
             "Roquefort"
           ],
-          "reveal": "The correct answer is Timothy Q. Mouse! Small mouse, BIG pep talks.",
+          "reveal": "[squeaks] Timothy Q. Mouse! Small mouse, big manager energy.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In Frozen II, Elsa befriends this little fire spirit salamander",
+          "clue": "Name this little salamander",
           "answer": "Bruni",
           "accept": [
             "bruni"
@@ -504,8 +520,18 @@
             "Sven",
             "Nokk"
           ],
-          "reveal": "The correct answer is Bruni! [excited] Cute, purple, and occasionally on fire.",
-          "dailyDouble": false
+          "reveal": "[giggles] Bruni! Hot little lizard, cool new friend for Elsa.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/bugs-life--small-wonders-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Elsa_and_Bruni_Illustration.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Animation Studios"
+            }
+          }
         },
         {
           "value": 800,
@@ -521,7 +547,7 @@
             "Dr. Dawson",
             "Toby"
           ],
-          "reveal": "The correct answer is Professor Ratigan! [whispers] Don't call him a rat to his face.",
+          "reveal": "[sinister] Professor Ratigan! He is NOT a rat. Do not say rat.",
           "dailyDouble": false
         },
         {
@@ -539,7 +565,7 @@
             "A rat",
             "A weasel"
           ],
-          "reveal": "The correct answer is a bat, named Fidget! [mischievously] Peg leg, broken wing, and STILL causing trouble.",
+          "reveal": "[squeaks] A bat! Fidget, peg leg and all.",
           "dailyDouble": false
         }
       ]

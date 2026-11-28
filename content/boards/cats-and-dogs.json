@@ -42,7 +42,7 @@
             "A rug",
             "A blanket"
           ],
-          "reveal": "The correct answer is a coat! If she doesn't scare you, no evil thing will. [sarcastic] Fashion crimes, literally.",
+          "reveal": "[gasps] A coat! Cruella's fashion sense is truly villainous.",
           "dailyDouble": false
         },
         {
@@ -59,7 +59,7 @@
             "Horace",
             "Danny"
           ],
-          "reveal": "The correct answer is Roger Radcliffe! Pongo basically set him up with Anita in the park. [laughs] Best wingman EVER.",
+          "reveal": "[sings] Roger! Songwriter, dog owner, and author of the Cruella De Vil song.",
           "dailyDouble": false
         },
         {
@@ -76,7 +76,7 @@
             "The Moonlight Yelp",
             "The Evening Woof"
           ],
-          "reveal": "The correct answer is the Twilight Bark! [chuckles] Doggy group chat, 1961 style. No phones, just lungs.",
+          "reveal": "[howls] The Twilight Bark! Woof, woof, pass it on across London.",
           "dailyDouble": false
         },
         {
@@ -93,7 +93,7 @@
             "Seventeen",
             "Ninety-nine"
           ],
-          "reveal": "The correct answer is fifteen! Add the eighty-four puppies they rescue, plus Mom and Dad, and you get... [dramatic pause] one hundred and one!",
+          "reveal": "[laughs] Fifteen! That's a lot of spots before the other eighty-four showed up.",
           "dailyDouble": true
         },
         {
@@ -112,7 +112,7 @@
             "Colonel",
             "Lucky"
           ],
-          "reveal": "The correct answer is Sergeant Tibbs! A cat saving ninety-nine dogs. [laughs] The internet's cat people have been bragging about it ever since.",
+          "reveal": "[salutes] Sergeant Tibbs! A cat in a dog's rescue mission. Brave little guy.",
           "dailyDouble": false
         }
       ]
@@ -141,7 +141,7 @@
             "Dinah",
             "Mittens"
           ],
-          "reveal": "The correct answer is Duchess! Classy, kind and voiced by Eva Gabor. [excited] Everybody wants to be her.",
+          "reveal": "[purrs] Duchess! Elegant mama, voice of an angel.",
           "dailyDouble": false
         },
         {
@@ -157,12 +157,12 @@
             "Figaro",
             "Toulouse"
           ],
-          "reveal": "The correct answer is Lucifer! Animator Ward Kimball modeled him partly on his own chubby cat. [mischievously] Hopefully that cat was nicer.",
+          "reveal": "[hisses] Lucifer! He never met a mouse he liked.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Geppetto's little black and white kitten in Pinocchio.",
+          "clue": "Name this kitten",
           "answer": "Figaro",
           "accept": [
             "figaro"
@@ -173,12 +173,22 @@
             "Cleo",
             "Berlioz"
           ],
-          "reveal": "The correct answer is Figaro! Walt loved him so much, he later became Minnie Mouse's pet. [laughs] Big promotion.",
-          "dailyDouble": false
+          "reveal": "[meows] Figaro! Tiny kitten, big attitude. Geppetto's favorite roommate.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/cats-and-dogs--cat-egory-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Figaro-Pinocchio.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Productions"
+            }
+          }
         },
         {
           "value": 800,
-          "clue": "In 2008's Bolt, this streetwise alley cat teaches Bolt how to be a real dog.",
+          "clue": "In 2008's Bolt, comedian Susie Essman voices this streetwise alley cat who teaches Bolt how to be a real dog.",
           "answer": "Mittens",
           "accept": [
             "mittens"
@@ -189,7 +199,7 @@
             "Dinah",
             "Pepita"
           ],
-          "reveal": "The correct answer is Mittens! She taught a super dog how to beg, chase sticks and stick his head out the car window. ICONIC mentor.",
+          "reveal": "[laughs] Mittens! She taught a TV superdog how to beg for snacks.",
           "dailyDouble": false
         },
         {
@@ -208,7 +218,7 @@
             "Scat Cat",
             "Roquefort"
           ],
-          "reveal": "The correct answer is O'Malley! Thomas O'Malley, the alley cat. [laughs] Try putting all that on a name tag.",
+          "reveal": "[sings] O'Malley! Say the whole name three times fast.",
           "dailyDouble": false
         }
       ]
@@ -237,7 +247,7 @@
             "One Hundred and One Dalmatians",
             "The Aristocats"
           ],
-          "reveal": "The correct answer is Lady and the Tramp! One plate of spaghetti, one moonlit alley, and the most famous meatball nudge in history. [sighs]",
+          "reveal": "[romantic] Lady and the Tramp! Bella notte, pass the meatball.",
           "media": {
             "type": "image",
             "prompt": "Painterly storybook illustration of a single plate of spaghetti and meatballs on a red-and-white checkered tablecloth in a moonlit cobblestone back alley behind an Italian restaurant, a candle in a straw-wrapped bottle, an accordion resting on a wooden crate, warm golden light, no people, no animals, no text",
@@ -258,7 +268,7 @@
             "Homeward Bound",
             "Oliver and Company"
           ],
-          "reveal": "The correct answer is Bolt! That hamster ball belongs to Rhino, the most confident hamster in the world. [laughs] Total awesomeness!",
+          "reveal": "[barks] Bolt! Superbark! He totally thinks it's real.",
           "media": {
             "type": "image",
             "file": "media/cats-and-dogs--paws-for-a-close-up-400.jpg",
@@ -284,7 +294,7 @@
             "Bolt",
             "One Hundred and One Dalmatians"
           ],
-          "reveal": "The correct answer is Oliver and Company! 1988, New York City, and a kitten who joins a gang of dogs. [chuckles] Why should he worry?",
+          "reveal": "[cheering] Oliver and Company! Why should I worry? New York's got this.",
           "media": {
             "type": "image",
             "prompt": "Rainy 1980s New York City street at night illustrated in a gritty hand-painted animation style, a steaming hot dog cart under a striped umbrella, a cardboard box marked with nothing on the wet sidewalk, yellow taxi headlights reflecting in puddles, a barge docked at a pier in the background, no people, no animals, no text, no logos",
@@ -306,7 +316,7 @@
             "Oliver and Company",
             "Bolt"
           ],
-          "reveal": "The correct answer is The Aristocats! Those bowls hold creme de la creme a la Edgar, laced with sleeping pills. [mischievously] Never trust a butler with a whisk.",
+          "reveal": "[sings] The Aristocats! Everybody wants to be a cat.",
           "media": {
             "type": "image",
             "prompt": "Elegant 1910 Paris townhouse parlor illustrated in loose watercolor and ink, a grand piano with sheet music, a velvet cushion, a silver tray holding four small porcelain bowls of cream, tall windows looking out to Parisian rooftops and the Eiffel Tower, no people, no animals, no text",
@@ -328,7 +338,7 @@
             "Bambi",
             "Robin Hood"
           ],
-          "reveal": "The correct answer is The Fox and the Hound! A hunting horn, a farm fence and a friendship that was never supposed to happen. [sighs] Pass the tissues.",
+          "reveal": "[softly] The Fox and the Hound! Best friends forever, even when it's complicated.",
           "media": {
             "type": "image",
             "prompt": "Autumn countryside farm illustrated in soft painterly 1980s storybook style, a weathered wooden fence beside a red barn, a brass hunting horn hanging on a fence post, a rustic dog barrel kennel with a rope, golden leaves and a winding creek, no people, no animals, no text",
@@ -362,7 +372,7 @@
             "Max",
             "Butch"
           ],
-          "reveal": "The correct answer is Pluto! And yes, Goofy is also a dog. [laughs] Please do not ask me to explain it. I've tried. I can't.",
+          "reveal": "[laughs] Pluto! Mickey's best pal never says a word and still steals the show.",
           "dailyDouble": false
         },
         {
@@ -380,7 +390,7 @@
             "Ferrets",
             "Dogs"
           ],
-          "reveal": "The correct answer is cats! Disneyland's cat colony works the night shift. [whispers] Mickey is the only mouse allowed in that park.",
+          "reveal": "[whispers] Cats! Disneyland's night shift keeps the mice... well, the other mice... away.",
           "dailyDouble": false
         },
         {
@@ -399,29 +409,11 @@
             "A cat",
             "A monkey"
           ],
-          "reveal": "The correct answer is a dog! He's held those keys in his mouth for decades. [chuckles] Talk about job security.",
+          "reveal": "[pirate voice] A dog! Here, poochie, bring us them keys!",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Dogs are welcome at this rustic Walt Disney World campground resort on the shores of Bay Lake.",
-          "answer": "Fort Wilderness",
-          "accept": [
-            "fort wilderness",
-            "disney's fort wilderness",
-            "fort wilderness resort and campground"
-          ],
-          "choices": [
-            "Fort Wilderness",
-            "Wilderness Lodge",
-            "Animal Kingdom Lodge",
-            "Saratoga Springs"
-          ],
-          "reveal": "The correct answer is Disney's Fort Wilderness Resort and Campground! Pups can camp out too. S'mores not included for the dog. [laughs]",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "In the Haunted Mansion graveyard, the frightened caretaker clutches his lantern beside this shivering companion.",
           "answer": "His dog",
           "accept": [
@@ -436,7 +428,25 @@
             "His raven",
             "His owl"
           ],
-          "reveal": "The correct answer is his dog! Scrawny, terrified, and honestly... the most relatable character in the whole Mansion.",
+          "reveal": "[spooky] His dog! Even the dog is shaking in that graveyard.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "Dogs are welcome at this rustic Walt Disney World campground resort on the shores of Bay Lake.",
+          "answer": "Fort Wilderness",
+          "accept": [
+            "fort wilderness",
+            "disney's fort wilderness",
+            "fort wilderness resort and campground"
+          ],
+          "choices": [
+            "Fort Wilderness",
+            "Wilderness Lodge",
+            "Animal Kingdom Lodge",
+            "Saratoga Springs"
+          ],
+          "reveal": "[excited] Fort Wilderness! Campfires, Bay Lake, and happy tails.",
           "dailyDouble": false
         }
       ]
@@ -454,7 +464,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Up, this golden retriever with a talking collar says he just met you, and he loves you.",
+          "clue": "Name this talking dog",
           "answer": "Dug",
           "accept": [
             "dug"
@@ -465,12 +475,22 @@
             "Bolt",
             "Dante"
           ],
-          "reveal": "The correct answer is Dug! He was hiding under your porch because he loves you. [gasps] SQUIRREL!",
-          "dailyDouble": false
+          "reveal": "[happy] Dug! I have just met you, and I love you!",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/cats-and-dogs--who-let-the-dogs-out-200.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Dug-up.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Pixar Animation Studios"
+            }
+          }
         },
         {
           "value": 400,
-          "clue": "In Toy Story, the stretchy dachshund toy with a coil for a middle.",
+          "clue": "Name this toy dog",
           "answer": "Slinky Dog",
           "accept": [
             "slinky",
@@ -482,8 +502,18 @@
             "Sparky",
             "Bullseye"
           ],
-          "reveal": "The correct answer is Slinky Dog! Buster is Andy's real dog, and Bullseye is a horse. [laughs] Nice try.",
-          "dailyDouble": false
+          "reveal": "[laughs] Slinky Dog! Stretchy, loyal, and now a roller coaster.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/cats-and-dogs--who-let-the-dogs-out-400.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Pixar_slinky_dog_dash.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Pixar Animation Studios"
+            }
+          }
         },
         {
           "value": 600,
@@ -498,7 +528,7 @@
             "Dug",
             "Pancho"
           ],
-          "reveal": "The correct answer is Dante! The Xolo is the national dog of Mexico. Pepita is the winged spirit guide cat.",
+          "reveal": "[laughs] Dante! Goofy tongue, spirit-guide heart.",
           "dailyDouble": false
         },
         {
@@ -514,7 +544,7 @@
             "Bolivar",
             "Copper"
           ],
-          "reveal": "The correct answer is Max! He knows Ariel's scent before Eric does. [chuckles] Smartest one in the castle.",
+          "reveal": "[barks] Max! Eric's furry first mate.",
           "dailyDouble": false
         },
         {
@@ -530,7 +560,7 @@
             "Shadow",
             "Winston"
           ],
-          "reveal": "The correct answer is Sparky! Tim Burton first made this story as a live-action Disney short back in 1984. [dramatic pause] It's ALIVE!",
+          "reveal": "[gasps] Sparky! It's alive! And still wagging.",
           "dailyDouble": false
         }
       ]

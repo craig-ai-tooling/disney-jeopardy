@@ -20,7 +20,7 @@
       "title": "Rare Character Sightings",
       "kind": "fan",
       "intro": "[gasps] Autograph books ready! These characters don't come out very often, so spotting them is like finding a hidden Mickey. [excited] Let's go hunting!",
-      "format": "text",
+      "format": "picture",
       "art": {
         "prompt": "An open autograph book with a fancy pen on a park bench, glowing sparkles drifting up toward a castle at golden hour, no writing on the pages Original illustration, 16:9, rich saturated colors, cinematic lighting, no people, no characters, no text, no logos.",
         "file": "media/characters-meet-and-greet--rare-character-sightings.jpg"
@@ -28,7 +28,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Tokyo DisneySea made this sailor-suited teddy bear, Mickey's gift from Minnie, a superstar starting in 2005.",
+          "clue": "Name this sailor-suited bear",
           "answer": "Duffy",
           "accept": [
             "duffy",
@@ -41,12 +41,21 @@
             "ShellieMay",
             "Lotso"
           ],
-          "reveal": "[excited] The correct answer is Duffy! In Japan, he's an absolute rock star. Fans carry him everywhere.",
-          "dailyDouble": false
+          "reveal": "[aww] Duffy! Minnie's gift to Mickey became Tokyo DisneySea's biggest star.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/characters-meet-and-greet--rare-character-sightings-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Duffy_the_Disney_Bear_.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Parks and Resorts"
+            }
+          }
         },
         {
           "value": 400,
-          "clue": "This little purple dragon from EPCOT's Journey Into Imagination sometimes pops up to meet his fans.",
+          "clue": "Name this EPCOT mascot",
           "answer": "Figment",
           "accept": [
             "figment"
@@ -57,12 +66,21 @@
             "Mushu",
             "Dreamfinder"
           ],
-          "reveal": "[laughs] The correct answer is Figment! One little spark of imagination is all it takes.",
-          "dailyDouble": false
+          "reveal": "[sings] Figment! One little spark of imagination, plus purple wings.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/characters-meet-and-greet--rare-character-sightings-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Figment.gif",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Parks and Resorts"
+            }
+          }
         },
         {
           "value": 600,
-          "clue": "This citrus-headed bird debuted at Magic Kingdom's Sunshine Tree Terrace in 1971 and became a cult favorite.",
+          "clue": "Name this Magic Kingdom mascot",
           "answer": "Orange Bird",
           "accept": [
             "orange bird",
@@ -74,12 +92,21 @@
             "Tiki Bird",
             "Sunshine Bird"
           ],
-          "reveal": "[excited] The correct answer is the Orange Bird! Created to promote Florida oranges, and now fans line up for him.",
-          "dailyDouble": false
+          "reveal": "[laughs] The Orange Bird! He thinks in orange smoke. Very juicy fan favorite.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/characters-meet-and-greet--rare-character-sightings-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Orange_Bird_sad.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Parks and Resorts"
+            }
+          }
         },
         {
           "value": 800,
-          "clue": "This pink fox with a magnifying glass joined Duffy and Friends after first appearing at Shanghai Disneyland.",
+          "clue": "Name this Duffy and Friends character",
           "answer": "LinaBell",
           "accept": [
             "linabell",
@@ -91,12 +118,21 @@
             "StellaLou",
             "Olu Mel"
           ],
-          "reveal": "[gasps] The correct answer is LinaBell! She solves mysteries and breaks the internet. Very busy fox.",
-          "dailyDouble": false
+          "reveal": "[excited] LinaBell! Pink fox, magnifying glass, case closed.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/characters-meet-and-greet--rare-character-sightings-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:LinaBell.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Parks and Resorts"
+            }
+          }
         },
         {
           "value": 1000,
-          "clue": "This pistol-packing rooster from The Three Caballeros is one of the rarest characters to meet in the parks.",
+          "clue": "Name this rare character",
           "answer": "Panchito Pistoles",
           "accept": [
             "panchito",
@@ -108,8 +144,17 @@
             "Señor Gallo",
             "Pedro"
           ],
-          "reveal": "[excited] The correct answer is Panchito Pistoles! The third caballero. Ay, ay, ay!",
-          "dailyDouble": false
+          "reveal": "[shouts] Ay-yi-yi! Panchito Pistoles! Good luck finding this rooster in the parks.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/characters-meet-and-greet--rare-character-sightings-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Panchito_Pistoles.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Productions"
+            }
+          }
         }
       ]
     },
@@ -126,7 +171,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Princesses host meals inside this Magic Kingdom landmark's restaurant. Name the restaurant.",
+          "clue": "Princesses dine inside this landmark. Name the restaurant.",
           "answer": "Cinderella's Royal Table",
           "accept": [
             "cinderella's royal table",
@@ -139,7 +184,7 @@
             "Akershus Royal Banquet Hall",
             "Bon Voyage Adventure Breakfast"
           ],
-          "reveal": "[excited] The correct answer is Cinderella's Royal Table! You eat inside the castle. Up the stairs, past the mosaics, very fancy.",
+          "reveal": "[dreamy] Cinderella's Royal Table! Lunch in the castle. Very fancy.",
           "media": {
             "type": "image",
             "file": "media/characters-meet-and-greet--breakfast-with-friends-200.jpg",
@@ -153,7 +198,7 @@
         },
         {
           "value": 400,
-          "clue": "Pooh and his pals host meals at this Victorian glass restaurant on Main Street. Name it.",
+          "clue": "Pooh and pals host meals in this Main Street spot. Name it.",
           "answer": "The Crystal Palace",
           "accept": [
             "crystal palace",
@@ -165,7 +210,7 @@
             "Tony's Town Square",
             "Liberty Tree Tavern"
           ],
-          "reveal": "[chuckles] The correct answer is The Crystal Palace! Tigger will bounce right up to your table.",
+          "reveal": "[laughs] The Crystal Palace! Pooh brought the hunny. Tigger brought the bounce.",
           "media": {
             "type": "image",
             "file": "media/characters-meet-and-greet--breakfast-with-friends-400.jpg",
@@ -179,7 +224,7 @@
         },
         {
           "value": 600,
-          "clue": "Chef Mickey's is inside this resort, where the monorail runs through the building. Name the resort.",
+          "clue": "Chef Mickey's is inside this resort. Name it.",
           "answer": "Disney's Contemporary Resort",
           "accept": [
             "contemporary",
@@ -193,7 +238,7 @@
             "Disney's Grand Floridian Resort",
             "Disney's Wilderness Lodge"
           ],
-          "reveal": "[excited] The correct answer is Disney's Contemporary Resort! Eat with Mickey while a monorail flies by. Peak Disney.",
+          "reveal": "[cheering] The Contemporary! The monorail drives right through your breakfast.",
           "media": {
             "type": "image",
             "file": "media/characters-meet-and-greet--breakfast-with-friends-600.jpg",
@@ -207,7 +252,7 @@
         },
         {
           "value": 800,
-          "clue": "This building hosts 'Ohana and a Lilo and Stitch breakfast. Name the resort it's in.",
+          "clue": "'Ohana is in this building. Name the resort.",
           "answer": "Disney's Polynesian Village Resort",
           "accept": [
             "polynesian",
@@ -222,7 +267,7 @@
             "Disney's Caribbean Beach Resort",
             "Aulani"
           ],
-          "reveal": "[laughs] The correct answer is Disney's Polynesian Village Resort! The Great Ceremonial House. Aloha to you too.",
+          "reveal": "[aloha] The Polynesian! 'Ohana means family. Family means seconds.",
           "media": {
             "type": "image",
             "file": "media/characters-meet-and-greet--breakfast-with-friends-800.jpg",
@@ -236,7 +281,7 @@
         },
         {
           "value": 1000,
-          "clue": "This EPCOT restaurant hosts a princess meal and takes its name from a fortress in Oslo. Name it.",
+          "clue": "This EPCOT princess hall is named for an Oslo fortress. Name it.",
           "answer": "Akershus Royal Banquet Hall",
           "accept": [
             "akershus",
@@ -248,7 +293,7 @@
             "Biergarten",
             "Rose & Crown Dining Room"
           ],
-          "reveal": "[excited] The correct answer is Akershus Royal Banquet Hall! A princess meal in Norway. Very regal.",
+          "reveal": "[Norwegian accent] Akershus! Princesses and meatballs in Norway.",
           "media": {
             "type": "image",
             "file": "media/characters-meet-and-greet--breakfast-with-friends-1000.jpg",
@@ -287,7 +332,7 @@
             "Liberty Square",
             "Market Square"
           ],
-          "reveal": "[excited] The correct answer is Town Square! Mickey even does magic there. Abracadabra.",
+          "reveal": "[excited] Town Square! Mickey's waiting backstage at the theater.",
           "dailyDouble": false
         },
         {
@@ -303,7 +348,7 @@
             "Adventureland",
             "Fantasyland Forest"
           ],
-          "reveal": "The correct answer is Storybook Circus! [laughs] Step right up, folks.",
+          "reveal": "[laughs] Storybook Circus! Pete's Silly Sideshow is the best tent in Fantasyland.",
           "dailyDouble": false
         },
         {
@@ -321,7 +366,7 @@
             "Critter Country",
             "Frontierland"
           ],
-          "reveal": "[excited] The correct answer is Mickey's Toontown! It's a whole cartoon town. Toot toot.",
+          "reveal": "[cheering] Mickey's Toontown! Knock on his door. He's usually home.",
           "dailyDouble": false
         },
         {
@@ -339,7 +384,7 @@
             "Disney's Hollywood Studios",
             "Magic Kingdom"
           ],
-          "reveal": "[laughs] The correct answer is Disney's Animal Kingdom! Mickey in a safari hat. It's adorable.",
+          "reveal": "[safari voice] Animal Kingdom! Mickey and Minnie in khaki. Adorable.",
           "dailyDouble": true
         },
         {
@@ -356,7 +401,7 @@
             "Stave Church Gallery",
             "Kringla Bakeri og Kafe"
           ],
-          "reveal": "[gasps] The correct answer is Royal Sommerhus! The royal summer house. Bring your Frozen gloves.",
+          "reveal": "[sings] Royal Sommerhus! Anna and Elsa's summer cottage in Norway.",
           "dailyDouble": false
         }
       ]
@@ -386,7 +431,7 @@
             "Donuts",
             "Croissants"
           ],
-          "reveal": "[excited] The correct answer is beignets! Tiana's beignets. Watch out for the powdered sugar.",
+          "reveal": "[sings] Beignets! Tiana's are worth the trip to New Orleans.",
           "dailyDouble": false
         },
         {
@@ -403,7 +448,7 @@
             "Pancakes",
             "Sausages"
           ],
-          "reveal": "[laughs] The correct answer is eggs! Five dozen. That's sixty eggs. Gaston, buddy, see a doctor.",
+          "reveal": "[flexing] Eggs! Five dozen. Gaston is roughly the size of a barge.",
           "dailyDouble": false
         },
         {
@@ -422,7 +467,7 @@
             "The pink cream",
             "The cheese souffle"
           ],
-          "reveal": "[chuckles] The correct answer is the grey stuff! Don't believe me? Ask the dishes.",
+          "reveal": "[laughs] The grey stuff! It's delicious. Don't believe me? Ask the dishes.",
           "dailyDouble": false
         },
         {
@@ -438,7 +483,7 @@
             "Luigi",
             "Mario"
           ],
-          "reveal": "[sighs] The correct answer is Joe! He sings Bella Notte while they share a noodle. It's the most romantic noodle ever.",
+          "reveal": "[Italian accent] Joe! Bella notte, the night they call it.",
           "dailyDouble": false
         },
         {
@@ -455,7 +500,7 @@
             "Tian provençal",
             "Bouillabaisse"
           ],
-          "reveal": "[excited] The correct answer is confit byaldi! Thinly sliced veggies in a pretty spiral. Anton Ego cried. I would too.",
+          "reveal": "[impressed] Confit byaldi! Remy's ratatouille is fancier than it looks.",
           "dailyDouble": false
         }
       ]
@@ -486,7 +531,7 @@
             "The Nutcracker",
             "Mrs. Claus"
           ],
-          "reveal": "[excited] The correct answer is Santa Claus! He saves the best for last. Ho ho ho!",
+          "reveal": "[ho ho ho] Santa Claus! Last float, best seat.",
           "dailyDouble": false
         },
         {
@@ -503,7 +548,7 @@
             "Zero",
             "The Mayor"
           ],
-          "reveal": "[laughs] The correct answer is Jack Skellington! What's this? What's this? A Halloween party!",
+          "reveal": "[spooky] Jack Skellington! The Pumpkin King loves a party.",
           "dailyDouble": false
         },
         {
@@ -521,7 +566,7 @@
             "The Weird Sisters",
             "The Fates"
           ],
-          "reveal": "[gasps] The correct answer is the Sanderson Sisters! Amok, amok, amok!",
+          "reveal": "[cackles] The Sanderson Sisters! Amok, amok, amok!",
           "dailyDouble": false
         },
         {
@@ -538,26 +583,24 @@
             "The Phantom Rider",
             "The Pumpkin King"
           ],
-          "reveal": "[gasps] The correct answer is the Headless Horseman! Hold on to your heads, folks.",
+          "reveal": "[horse gallops] The Headless Horseman! He's got no head, but he's got great timing.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "The Halloween event called Oogie Boogie Bash takes place in this Disneyland Resort park.",
-          "answer": "Disney California Adventure",
+          "clue": "Sally, who meets guests with Jack at Halloween parties, was voiced in the film by this actress.",
+          "answer": "Catherine O'Hara",
           "accept": [
-            "california adventure",
-            "disney california adventure",
-            "dca",
-            "disney california adventure park"
+            "catherine o'hara",
+            "catherine ohara"
           ],
           "choices": [
-            "Disney California Adventure",
-            "Disneyland Park",
-            "Magic Kingdom",
-            "Disney's Hollywood Studios"
+            "Catherine O'Hara",
+            "Helena Bonham Carter",
+            "Winona Ryder",
+            "Madeline Kahn"
           ],
-          "reveal": "[laughs] The correct answer is Disney California Adventure! Oogie Boogie throws a great party. Just don't play dice with him.",
+          "reveal": "[impressed] Catherine O'Hara! She stitched Sally together with that sweet, sad voice.",
           "dailyDouble": false
         }
       ]

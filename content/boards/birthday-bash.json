@@ -40,12 +40,12 @@
             "Hungry",
             "Sleepy"
           ],
-          "reveal": "The correct answer is late! [laughs] I'm late, I'm late, for a very important date. Honestly, that's me every morning before the show.",
+          "reveal": "[panicked] I'm late, I'm late! [laughs] The White Rabbit has never once been on time.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "At the unbirthday tea party, the Mad Hatter is joined by this twitchy, tea-pouring hare.",
+          "clue": "Name this unbirthday party guest",
           "answer": "The March Hare",
           "accept": [
             "march hare",
@@ -57,8 +57,18 @@
             "The White Hare",
             "The Cheshire Hare"
           ],
-          "reveal": "The correct answer is the March Hare! [chuckles] He and the Hatter would happily pour you a cup, then tell you to move down because there's no room. Rude.",
-          "dailyDouble": false
+          "reveal": "[laughs] The March Hare! Twitchy ears, flying teacups, and zero table manners.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/birthday-bash--a-very-merry-unbirthday-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_March_Hare.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Productions"
+            }
+          }
         },
         {
           "value": 600,
@@ -73,24 +83,24 @@
             "Try Me",
             "Sip Me"
           ],
-          "reveal": "The correct answer is Drink Me! [laughs] Later a cookie says Eat Me, and Alice shoots up like a beanstalk. Wonderland really needs a food safety inspector.",
+          "reveal": "[chuckles] Drink Me! Alice did, and shrank down to the size of a doorknob's best friend.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "The Queen of Hearts plays croquet using these pink birds as mallets, with hedgehogs as the balls.",
-          "answer": "Flamingos",
+          "clue": "At the unbirthday tea party, this sleepy little guest keeps getting stuffed back into the teapot.",
+          "answer": "The Dormouse",
           "accept": [
-            "flamingos",
-            "flamingo"
+            "dormouse",
+            "the dormouse"
           ],
           "choices": [
-            "Flamingos",
-            "Ostriches",
-            "Peacocks",
-            "Storks"
+            "The Dormouse",
+            "Bill the Lizard",
+            "Dinah",
+            "The Caterpillar"
           ],
-          "reveal": "The correct answer is... [chuckles] flamingos! The hedgehogs roll up as the balls. It's the least regulation croquet match in history, and the Queen still cheats.",
+          "reveal": "[whispers] The Dormouse! Shh, he's sleeping. Pass the jam. Gently.",
           "dailyDouble": false
         },
         {
@@ -107,7 +117,7 @@
             "Jerry Colonna",
             "Bill Thompson"
           ],
-          "reveal": "The correct answer is Ed Wynn! [mischievously] The distractors were sneaky: Sterling Holloway was the Cheshire Cat, Jerry Colonna the March Hare, and Bill Thompson the White Rabbit.",
+          "reveal": "[impressed] Ed Wynn! That wobbly giggle made the Mad Hatter the maddest of them all.",
           "dailyDouble": false
         }
       ]
@@ -137,7 +147,7 @@
             "Zurg",
             "Jessie"
           ],
-          "reveal": "The correct answer is Buzz Lightyear! [excited] To infinity and beyond, and straight into Woody's jealousy zone.",
+          "reveal": "[excited] Buzz Lightyear! The birthday present that turned Woody's world upside down.",
           "dailyDouble": false
         },
         {
@@ -156,12 +166,12 @@
             "Balloons",
             "Doves"
           ],
-          "reveal": "The correct answer is floating lanterns! [sighs] The king and queen launch them hoping their lost princess will come home. Have a tissue ready for that one.",
+          "reveal": "[dreamy] Floating lanterns! Every birthday, the sky lights up for the lost princess.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In the 2015 short Frozen Fever, Elsa has a cold on Anna's birthday, and every sneeze creates these tiny snowmen.",
+          "clue": "Name these tiny sneeze-born snowmen",
           "answer": "Snowgies",
           "accept": [
             "snowgies",
@@ -174,8 +184,18 @@
             "Frosties",
             "Snowbabies"
           ],
-          "reveal": "The correct answer is... [laughs] the snowgies! They end up living with Marshmallow up in the ice palace. Bless you, Elsa.",
-          "dailyDouble": false
+          "reveal": "[laughs] Snowgies! Achoo! Tiny snowmen everywhere. Bless you, Elsa.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/birthday-bash--party-animals-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Kristoff-snowgies-frozen-fever.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Animation Studios"
+            }
+          }
         },
         {
           "value": 800,
@@ -192,7 +212,7 @@
             "Green and purple",
             "Pink and yellow"
           ],
-          "reveal": "The correct answer is pink and blue! [chuckles] Flora wants pink, Merryweather wants blue, and the dress keeps flipping right up to the final dance. I'm team blue, sorry Flora.",
+          "reveal": "[chuckles] Pink and blue! Make it pink! Make it blue! The fairies never did agree.",
           "dailyDouble": false
         },
         {
@@ -208,7 +228,7 @@
             "Merryweather",
             "The Blue Fairy"
           ],
-          "reveal": "The correct answer is Fauna! [laughs] Her lopsided, candle-sliding cake is a true work of art. Eventually the wands come out and magic saves the day.",
+          "reveal": "[laughs] Fauna! She baked the cake herself. It was... leaning. Very leaning.",
           "dailyDouble": false
         }
       ]
@@ -238,7 +258,7 @@
             "Donald Duck",
             "Goofy"
           ],
-          "reveal": "The correct answer is Mickey Mouse! [laughs] Red shorts, yellow shoes, white gloves. Ninety plus years and he still hasn't changed his outfit.",
+          "reveal": "[cheering] Mickey Mouse! Red shorts, yellow shoes, and a birthday every November 18.",
           "palette": [
             "#000000",
             "#E5242B",
@@ -260,7 +280,7 @@
             "Cinderella",
             "Aurora"
           ],
-          "reveal": "The correct answer is... Snow White! Blue bodice, yellow skirt, red bow. The fairest colour scheme of them all.",
+          "reveal": "[softly] Snow White! Blue, yellow and red. Fairest outfit of them all.",
           "palette": [
             "#1F4E9E",
             "#F7D348",
@@ -284,7 +304,7 @@
             "Bullseye",
             "Stinky Pete"
           ],
-          "reveal": "The correct answer is Woody! [excited] Yellow plaid, a cow print vest, blue jeans and a red bandana. There's a snake in his boot, but not in this palette.",
+          "reveal": "[cowboy voice] Woody! Yellow shirt, cow-print vest. Howdy, partner!",
           "palette": [
             "#F2C230",
             "#FFFFFF",
@@ -308,7 +328,7 @@
             "Pete",
             "Max"
           ],
-          "reveal": "The correct answer is Goofy! [sarcastic] I gave you a hint with gawrsh, so if you missed it, I'm a little disappointed.",
+          "reveal": "[laughs] Goofy! Gawrsh, that green hat is iconic.",
           "palette": [
             "#F07F1E",
             "#111111",
@@ -331,7 +351,7 @@
             "Disgust",
             "Fear"
           ],
-          "reveal": "The correct answer is Joy from Inside Out! [chuckles] Sadness is blue all over and Disgust is green, so this one was a real brain teaser. Literally.",
+          "reveal": "[excited] Joy! Yellow glow, blue hair. She runs the headquarters in Riley's head.",
           "palette": [
             "#FFE36E",
             "#9BD36A",
@@ -369,28 +389,11 @@
             "A birthday wristband",
             "A birthday sash"
           ],
-          "reveal": "The correct answer is a birthday button! [excited] Wear it proudly and get ready for a whole lot of happy birthdays from complete strangers.",
+          "reveal": "[cheering] A birthday button! Wear it and every cast member wishes you a happy birthday.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Disneyland in Anaheim opened its gates for the very first time on July 17 of this year.",
-          "answer": "1955",
-          "accept": [
-            "1955",
-            "nineteen fifty five"
-          ],
-          "choices": [
-            "1955",
-            "1971",
-            "1965",
-            "1983"
-          ],
-          "reveal": "The correct answer is 1955! [laughs] Opening day was chaos: melting asphalt, broken drinking fountains, and way too many guests. Walt still called it a success.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
           "clue": "This Walt Disney World park opened on Earth Day, April 22, 1998.",
           "answer": "Animal Kingdom",
           "accept": [
@@ -403,11 +406,11 @@
             "Hollywood Studios",
             "Blizzard Beach"
           ],
-          "reveal": "The correct answer is... [chuckles] Animal Kingdom! A perfectly on brand birthday. The Tree of Life has been growing its party guest list ever since.",
+          "reveal": "[excited] Animal Kingdom! It opened on Earth Day, 1998. Very on brand.",
           "dailyDouble": false
         },
         {
-          "value": 800,
+          "value": 600,
           "clue": "For Disneyland's 50th anniversary in 2005, one vehicle on each original 1955 ride, like a Dumbo and a teacup, was painted this colour.",
           "answer": "Gold",
           "accept": [
@@ -420,24 +423,42 @@
             "Purple",
             "Rainbow"
           ],
-          "reveal": "The correct answer is gold! [gasps] A golden Dumbo, a golden teacup, even a golden Jungle Cruise boat. I would have waited an extra hour just to ride the gold one.",
+          "reveal": "[impressed] Gold! For the fiftieth, one ride vehicle on each original attraction went golden.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Disneyland's opening-day TV broadcast in 1955 was co-hosted by this actor, a future U.S. president.",
+          "answer": "Ronald Reagan",
+          "accept": [
+            "ronald reagan",
+            "reagan"
+          ],
+          "choices": [
+            "Ronald Reagan",
+            "Gerald Ford",
+            "Richard Nixon",
+            "Jimmy Carter"
+          ],
+          "reveal": "[laughs] Ronald Reagan! Before the White House, he was hosting a party in Anaheim.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "EPCOT opened on October 1 of this year, exactly eleven years to the day after Magic Kingdom.",
-          "answer": "1982",
+          "clue": "On Disneyland's packed opening day, so many guests crowded aboard this attraction that its deck nearly went underwater.",
+          "answer": "Mark Twain Riverboat",
           "accept": [
-            "1982",
-            "nineteen eighty two"
+            "mark twain riverboat",
+            "the mark twain",
+            "mark twain"
           ],
           "choices": [
-            "1982",
-            "1979",
-            "1984",
-            "1986"
+            "Mark Twain Riverboat",
+            "Sailing Ship Columbia",
+            "Jungle Cruise",
+            "Storybook Land Canal Boats"
           ],
-          "reveal": "The correct answer is... 1982! Magic Kingdom opened October 1, 1971, and EPCOT followed on October 1, 1982. Two parks, one shared birthday. Very efficient.",
+          "reveal": "[gasps] The Mark Twain Riverboat! So many guests piled on, water washed over the deck. Opening day was wild.",
           "dailyDouble": false
         }
       ]
@@ -448,14 +469,14 @@
       "kind": "fan",
       "intro": "Club DJ picked this one: famous Disney birthdays and ages. [whispers] If you know how old Ariel is, you're in GREAT shape.",
       "art": {
-        "prompt": "16:9 card art: a vintage calendar wall with circled dates, a row of cupcakes with candles of different ages, an old 1920s film reel and a steamboat whistle on a shelf, sepia mixed with bright party colors. No people, no recognizable characters, no text or logos.",
+        "prompt": "16:9 card art: a vintage calendar wall with circled dates, a row of little party cakes with candles of different ages, an old 1920s film reel and a steamboat whistle on a shelf, sepia mixed with bright party colors. No people, no recognizable characters, no text or logos.",
         "file": "media/birthday-bash--happy-birthday-to-who.jpg"
       },
       "format": "text",
       "clues": [
         {
           "value": 200,
-          "clue": "Mickey Mouse's birthday is celebrated on November 18, the date this 1928 cartoon premiered in New York.",
+          "clue": "Name this 1928 cartoon from one frame",
           "answer": "Steamboat Willie",
           "accept": [
             "steamboat willie"
@@ -466,8 +487,18 @@
             "The Band Concert",
             "The Karnival Kid"
           ],
-          "reveal": "The correct answer is Steamboat Willie! [whispers] Plane Crazy was made first, but Steamboat Willie, with its synchronized sound, is the one that made Mickey a star.",
-          "dailyDouble": false
+          "reveal": "[whistles] Steamboat Willie! Mickey whistling at the wheel, November 18, 1928. Happy birthday, Mickey!",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/birthday-bash--happy-birthday-to-who-200.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Mickey_Mouse_and_Peg_Leg_Pete_(Steamboat_Willie_frame).jpg",
+              "license": "Public domain",
+              "author": "Ub Iwerks"
+            }
+          }
         },
         {
           "value": 400,
@@ -483,7 +514,7 @@
             "18",
             "21"
           ],
-          "reveal": "The correct answer is sixteen! [laughs] I'm sixteen years old, I'm not a child. Every dad watching just felt that one in their soul.",
+          "reveal": "[laughs] Sixteen! Ariel insisted she was all grown up. King Triton disagreed.",
           "dailyDouble": false
         },
         {
@@ -503,24 +534,24 @@
             "Her 21st",
             "Her 13th"
           ],
-          "reveal": "The correct answer is... [sighs] her eighteenth! Eighteen years of lanterns watched from a tower window, then one wild road trip with Flynn Rider.",
+          "reveal": "[dreamy] Her 18th! Rapunzel just wanted to see the lights. Who could blame her?",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Walt Disney was born in Chicago on December 5 of this year.",
-          "answer": "1901",
+          "clue": "Walt Disney was born on December 5, 1901, in this U.S. city.",
+          "answer": "Chicago",
           "accept": [
-            "1901",
-            "nineteen oh one"
+            "chicago",
+            "chicago illinois"
           ],
           "choices": [
-            "1901",
-            "1899",
-            "1905",
-            "1910"
+            "Chicago",
+            "Kansas City",
+            "Marceline",
+            "Los Angeles"
           ],
-          "reveal": "The correct answer is... 1901! Walt was born in Chicago, grew up partly in Marceline, Missouri, and that small town Main Street shaped Disneyland forever.",
+          "reveal": "[cheering] Chicago! Walt was born in the Windy City before the family moved to Marceline.",
           "dailyDouble": true
         },
         {
@@ -537,7 +568,7 @@
             "The Band Concert",
             "Flowers and Trees"
           ],
-          "reveal": "The correct answer is The Wise Little Hen! [laughs] Donald pretended to have a tummy ache to get out of work. Some things never change.",
+          "reveal": "[impressed] The Wise Little Hen! Donald's first cartoon, 1934. He's been quacking ever since.",
           "dailyDouble": false
         }
       ]

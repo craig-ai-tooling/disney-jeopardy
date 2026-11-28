@@ -27,7 +27,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This horned god of mischief is Thor's adopted brother.",
+          "clue": "Name this Marvel character",
           "answer": "Loki",
           "accept": [
             "loki",
@@ -39,45 +39,22 @@
             "Odin",
             "Korg"
           ],
-          "reveal": "[laughs] The correct answer is Loki! He will be back. He's always back.",
-          "dailyDouble": false
+          "reveal": "[laughs] Loki! God of mischief, master of disguise, and the reason Thor has trust issues.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/avengers-assemble-101--who-s-who-200.jpg",
+            "source": {
+              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:Loki_Doomsday_Banner.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel Studios"
+            }
+          }
         },
         {
           "value": 400,
-          "clue": "Natasha Romanoff, a master spy, fights under this code name.",
-          "answer": "Black Widow",
-          "accept": [
-            "black widow"
-          ],
-          "choices": [
-            "Black Widow",
-            "Scarlet Witch",
-            "Wasp",
-            "Mockingbird"
-          ],
-          "reveal": "The correct answer is Black Widow! [excited] Red in her ledger, gold on this board.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Wanda Maximoff's spellcasting hero name.",
-          "answer": "Scarlet Witch",
-          "accept": [
-            "scarlet witch",
-            "the scarlet witch"
-          ],
-          "choices": [
-            "Scarlet Witch",
-            "Enchantress",
-            "Black Widow",
-            "Captain Marvel"
-          ],
-          "reveal": "[dramatically] The correct answer is the Scarlet Witch! Chaos magic, wonderful hair.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "This walking tree of very few words protects the galaxy with his friends.",
+          "clue": "Name this Guardian of the Galaxy",
           "answer": "Groot",
           "accept": [
             "groot",
@@ -89,8 +66,61 @@
             "Drax",
             "Mantis"
           ],
-          "reveal": "The correct answer is Groot! [chuckles] I am Chet.",
+          "reveal": "[deep voice] I am Groot. [normal] That means Groot. That's all it ever means. Sort of.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/avengers-assemble-101--who-s-who-400.jpg",
+            "source": {
+              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:Groot_Promo_Art_Decor.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel Studios"
+            }
+          }
+        },
+        {
+          "value": 600,
+          "clue": "Natasha Romanoff, a master spy, fights under this code name.",
+          "answer": "Black Widow",
+          "accept": [
+            "black widow"
+          ],
+          "choices": [
+            "Black Widow",
+            "Scarlet Witch",
+            "Wasp",
+            "Mockingbird"
+          ],
+          "reveal": "[impressed] Black Widow! Natasha can take down a room full of bad guys without messing up her hair.",
           "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Name this hero",
+          "answer": "Scarlet Witch",
+          "accept": [
+            "scarlet witch",
+            "the scarlet witch"
+          ],
+          "choices": [
+            "Scarlet Witch",
+            "Enchantress",
+            "Black Widow",
+            "Captain Marvel"
+          ],
+          "reveal": "[gasps] The Scarlet Witch! One of the most powerful Avengers. Do not, I repeat, do not make her mad.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/avengers-assemble-101--who-s-who-800.jpg",
+            "source": {
+              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:The_Scarlet_Witch_Promo.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel Studios"
+            }
+          }
         },
         {
           "value": 1000,
@@ -106,7 +136,7 @@
             "Black Cat",
             "Ironheart"
           ],
-          "reveal": "[excited] The correct answer is Black Panther! Wakanda's brightest mind becomes its protector.",
+          "reveal": "[cheering] Black Panther! Shuri stepped up and wore the suit. Wakanda forever!",
           "dailyDouble": false
         }
       ]
@@ -138,7 +168,7 @@
             "Iron Man",
             "Hawkeye"
           ],
-          "reveal": "[excited] The correct answer is Spider-Man! Thwip thwip.",
+          "reveal": "[laughs] Spider-Man! Your friendly neighborhood wall-crawler. Mind the webs on the way out.",
           "dailyDouble": false
         },
         {
@@ -157,7 +187,7 @@
             "Yellowjacket",
             "The Wasp"
           ],
-          "reveal": "The correct answer is Ant-Man! [laughs] Small hero, huge heart.",
+          "reveal": "[chuckles] Ant-Man! Small hero, big heart, even bigger snack budget.",
           "dailyDouble": false
         },
         {
@@ -174,7 +204,7 @@
             "Star-Lord",
             "Drax"
           ],
-          "reveal": "[excited] The correct answer is Rocket! Do not call him a trash panda.",
+          "reveal": "[laughs] Rocket! He's not a raccoon, and he'll tell you that. Loudly.",
           "dailyDouble": false
         },
         {
@@ -193,7 +223,7 @@
             "The Ancient One",
             "Doctor Doom"
           ],
-          "reveal": "The correct answer is Doctor Strange! [chuckles] Still technically a doctor.",
+          "reveal": "[spooky] Doctor Strange! From scalpels to spells. Sorcerer Supreme, and he still needs a cape to pick his outfits.",
           "dailyDouble": false
         },
         {
@@ -211,7 +241,7 @@
             "Nighthawk",
             "Night Thrasher"
           ],
-          "reveal": "[dramatically] The correct answer is Moon Knight! Marc, Steven, and a very bossy bird skull.",
+          "reveal": "[impressed] Moon Knight! Marc Spector, the fist of Khonshu. Glow-in-the-dark bandages, very fashionable.",
           "dailyDouble": false
         }
       ]
@@ -242,7 +272,7 @@
             "Black Widow",
             "Thor"
           ],
-          "reveal": "[excited] The correct answer is Iron Man! Hot rod red and gold. Very flashy.",
+          "reveal": "[excited] Iron Man! Red and gold, flashy and bold. Tony would want me to say he looks great.",
           "dailyDouble": false,
           "palette": [
             "#b11f24",
@@ -265,7 +295,7 @@
             "Captain America",
             "Black Panther"
           ],
-          "reveal": "The correct answer is the Hulk! [laughs] Green skin, purple stretchy pants.",
+          "reveal": "[laughs] Hulk! Green skin, purple pants. Those pants are the real superheroes. They never rip.",
           "dailyDouble": false,
           "palette": [
             "#4ea83b",
@@ -289,7 +319,7 @@
             "Thor",
             "Hulk"
           ],
-          "reveal": "[excited] The correct answer is Black Panther! Black vibranium with that purple kinetic glow.",
+          "reveal": "[impressed] Black Panther! Black with purple vibranium glow. Sleek, stylish, and claw-some.",
           "dailyDouble": false,
           "palette": [
             "#141416",
@@ -311,7 +341,7 @@
             "Spider-Man",
             "Iron Man"
           ],
-          "reveal": "The correct answer is Captain Marvel! [excited] Red, navy, and that golden star.",
+          "reveal": "[cheering] Captain Marvel! Red, blue and gold, faster than a photon. Higher, further, faster!",
           "dailyDouble": false,
           "palette": [
             "#d81f2a",
@@ -333,7 +363,7 @@
             "She-Hulk",
             "Thor"
           ],
-          "reveal": "[dramatically] The correct answer is Loki! Green, gold and black. Mischief has a dress code.",
+          "reveal": "[chuckles] Loki! Green and gold, the colors of a guy who absolutely stole your parking spot.",
           "dailyDouble": false,
           "palette": [
             "#1f5f2e",
@@ -370,7 +400,7 @@
             "Spider-Man",
             "Thor"
           ],
-          "reveal": "[excited] The correct answer is Iron Man! The Iron Man Experience opened in 2017.",
+          "reveal": "[excited] Iron Man! Hong Kong's Iron Man Experience lets you fly with Tony. Seatbelts strongly encouraged.",
           "dailyDouble": false
         },
         {
@@ -388,7 +418,7 @@
             "Mantis",
             "Black Widow"
           ],
-          "reveal": "The correct answer is the Wasp! [excited] Tiny wings, big zap.",
+          "reveal": "[laughs] The Wasp! She and Ant-Man fight robots side by side, and she flies. Show-off.",
           "dailyDouble": false
         },
         {
@@ -405,24 +435,26 @@
             "Hero Night Out",
             "Super Sail Day"
           ],
-          "reveal": "[excited] The correct answer is Marvel Day at Sea! Heroes on deck, villains overboard.",
+          "reveal": "[cheering] Marvel Day at Sea! Heroes on deck, fireworks at night, and nobody gets seasick. Except Bruce.",
           "dailyDouble": true
         },
         {
           "value": 800,
-          "clue": "Because of an old theme park deal, many Marvel heroes appear at a rival resort in this state instead of at Walt Disney World.",
-          "answer": "Florida",
+          "clue": "Marvel heroes can't appear at Walt Disney World because this rival Orlando resort already has Marvel Super Hero Island.",
+          "answer": "Universal Orlando",
           "accept": [
-            "florida",
-            "orlando"
+            "universal orlando",
+            "universal",
+            "universal studios",
+            "islands of adventure"
           ],
           "choices": [
-            "Florida",
-            "California",
-            "Texas",
-            "Georgia"
+            "Universal Orlando",
+            "SeaWorld Orlando",
+            "Busch Gardens",
+            "Six Flags"
           ],
-          "reveal": "The correct answer is Florida! [chuckles] That's why Orlando's Disney heroes are mostly Guardians.",
+          "reveal": "[laughs] Universal Orlando! An old deal keeps those heroes up the road.",
           "dailyDouble": false
         },
         {
@@ -439,7 +471,7 @@
             "Oscorp",
             "Roxxon"
           ],
-          "reveal": "[excited] The correct answer is Stark Industries! Tony's old factory became a hero campus.",
+          "reveal": "[impressed] Stark Industries! Avengers Campus is built on an old Stark site. Tony leaves no lot unused.",
           "dailyDouble": false
         }
       ]
@@ -468,26 +500,23 @@
             "Thor",
             "Captain America: The First Avenger"
           ],
-          "reveal": "[excited] The correct answer is Iron Man! And just like that, a universe was born.",
+          "reveal": "[cheering] Iron Man! 2008, the movie that started it all. I am Iron Man, and you are a winner!",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "In the first Avengers movie, the team battles an alien army in this big city.",
-          "answer": "New York City",
+          "clue": "Thor and his family come from this golden realm.",
+          "answer": "Asgard",
           "accept": [
-            "new york",
-            "new york city",
-            "nyc",
-            "manhattan"
+            "asgard"
           ],
           "choices": [
-            "New York City",
-            "Washington, D.C.",
-            "London",
-            "Sokovia"
+            "Asgard",
+            "Jotunheim",
+            "Midgard",
+            "Xandar"
           ],
-          "reveal": "The correct answer is New York City! [laughs] Then they all went out for shawarma.",
+          "reveal": "[laughs] Asgard! Golden halls, rainbow bridge, and a very dramatic family.",
           "dailyDouble": false
         },
         {
@@ -505,23 +534,24 @@
             "A.I.M.",
             "S.W.O.R.D."
           ],
-          "reveal": "[excited] The correct answer is S.H.I.E.L.D.! Lots of secrets, lots of periods.",
+          "reveal": "[whispers] S.H.I.E.L.D.! Strategic Homeland Intervention, Enforcement and Logistics Division. Try saying that three times fast.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Thor and his family come from this golden realm.",
-          "answer": "Asgard",
+          "clue": "In the first Avengers movie, Loki leads an invading army of these aliens through a portal over New York.",
+          "answer": "The Chitauri",
           "accept": [
-            "asgard"
+            "chitauri",
+            "the chitauri"
           ],
           "choices": [
-            "Asgard",
-            "Jotunheim",
-            "Midgard",
-            "Xandar"
+            "The Chitauri",
+            "The Kree",
+            "The Skrulls",
+            "The Dark Elves"
           ],
-          "reveal": "The correct answer is Asgard! [dramatically] Shiny palace, rainbow bridge.",
+          "reveal": "[gasps] The Chitauri! Big space worms, flying chariots, and then the Avengers got shawarma.",
           "dailyDouble": false
         },
         {
@@ -539,7 +569,7 @@
             "50",
             "100"
           ],
-          "reveal": "[excited] The correct answer is about seventy! Talk about a long nap.",
+          "reveal": "[chuckles] About 70 years in the ice! Cap missed a lot. Like the whole internet.",
           "dailyDouble": false
         }
       ]

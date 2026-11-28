@@ -39,7 +39,7 @@
             "Ub Iwerks",
             "Marty Sklar"
           ],
-          "reveal": "The correct answer is Walt Disney! [laughs] Tom Hanks even grew the moustache. Commitment!",
+          "reveal": "[laughs] Walt Disney! Tom Hanks with a moustache and a twinkle. Two-time Oscar winner plays the man with thirty-two Oscars.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Maria von Trapp",
             "Eglantine Price"
           ],
-          "reveal": "The correct answer is Mary Poppins! Practically perfect in every way. [sarcastic] Unlike Mrs. Travers's mood.",
+          "reveal": "[singing] Mary Poppins! Practically perfect in every way. Unlike my singing.",
           "dailyDouble": false
         },
         {
@@ -76,7 +76,7 @@
             "The Jonas Brothers",
             "The Warner Brothers"
           ],
-          "reveal": "The correct answer is the Sherman Brothers! Richard and Robert also wrote It's a Small World. [whispers] Sorry, now it's stuck in your head.",
+          "reveal": "[excited] The Sherman Brothers! Richard and Robert wrote a spoonful of hits. Supercalifragilistic hits.",
           "dailyDouble": false
         },
         {
@@ -92,26 +92,24 @@
             "Purple",
             "Yellow"
           ],
-          "reveal": "The correct answer is red! [gasps] No red at ALL. The Disney team had to get very creative.",
+          "reveal": "[gasps] Red! No red anywhere. Poor Walt had to fight her for every red flower.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Paul Giamatti plays Ralph, the cheerful Los Angeles worker with this job who drives Travers around.",
-          "answer": "Chauffeur",
+          "clue": "Saving Mr. Banks, the 2013 film about the making of Mary Poppins, was directed by this filmmaker.",
+          "answer": "John Lee Hancock",
           "accept": [
-            "chauffeur",
-            "driver",
-            "limo driver",
-            "her driver"
+            "john lee hancock",
+            "hancock"
           ],
           "choices": [
-            "Chauffeur",
-            "Butler",
-            "Bellhop",
-            "Doorman"
+            "John Lee Hancock",
+            "Rob Marshall",
+            "Ron Howard",
+            "Bill Condon"
           ],
-          "reveal": "The correct answer is chauffeur! [chuckles] Ralph is the only person in Hollywood who gets a smile out of her.",
+          "reveal": "[impressed] John Lee Hancock! He also directed The Blind Side and The Founder. Superfan points secured.",
           "dailyDouble": false
         }
       ]
@@ -141,7 +139,7 @@
             "Fans",
             "Tourists"
           ],
-          "reveal": "The correct answer is guests! [excited] Because you're not buying a ticket... you're visiting someone's home.",
+          "reveal": "[cheerful] Guests! Every visitor's a guest at Disney. Please wipe your feet on the welcome mat.",
           "dailyDouble": false
         },
         {
@@ -159,7 +157,7 @@
             "Team members",
             "Show staff"
           ],
-          "reveal": "The correct answer is cast members! Every single one of them, from the ride operator to the street sweeper.",
+          "reveal": "[laughs] Cast members! Everyone's in the show, even the folks sweeping popcorn.",
           "dailyDouble": false
         },
         {
@@ -176,7 +174,7 @@
             "Outfits",
             "Garments"
           ],
-          "reveal": "The correct answer is costumes! [laughs] Even if your costume is a polo shirt and a name tag.",
+          "reveal": "[chuckles] Costumes! Even a parking attendant is in costume. It's showbiz, baby.",
           "dailyDouble": false
         },
         {
@@ -193,25 +191,26 @@
             "Beige",
             "Brown"
           ],
-          "reveal": "The correct answer is green! Go Away Green. [whispers] If you've never noticed it... it's working.",
+          "reveal": "[whispers] Go Away Green! You never noticed it, did you? That means it works.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Disney's rules for cast member hair, makeup and grooming are called The Disney this.",
-          "answer": "Look",
+          "clue": "In cast member radio lingo, a ride that breaks down is '101.' This code means it's back up and running.",
+          "answer": "102",
           "accept": [
-            "look",
-            "the disney look",
-            "disney look"
+            "102",
+            "one oh two",
+            "one zero two",
+            "one hundred two"
           ],
           "choices": [
-            "Look",
-            "Style",
-            "Image",
-            "Way"
+            "102",
+            "201",
+            "111",
+            "10-4"
           ],
-          "reveal": "The correct answer is Look! The Disney Look. [chuckles] And yes, it has been updated over the years, so relax.",
+          "reveal": "[impressed] 102! The ride's back up. Cue the cheers from the queue.",
           "dailyDouble": false
         }
       ]
@@ -229,7 +228,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Look closely! Three circles hidden in this shop door make a secret shape fans hunt for all over the parks. What's it called?",
+          "clue": "Which secret shape hides in this shop door?",
           "answer": "Hidden Mickey",
           "accept": [
             "hidden mickey",
@@ -242,7 +241,7 @@
             "Magic Mark",
             "Lucky Ears"
           ],
-          "reveal": "The correct answer is a Hidden Mickey! [excited] Once you start finding them, you'll NEVER stop.",
+          "reveal": "[excited] A Hidden Mickey! Three circles, one famous mouse, and a whole lot of fans pointing at doors.",
           "media": {
             "type": "image",
             "file": "media/backstage-pass--behind-the-berm-200.jpg",
@@ -252,7 +251,8 @@
               "author": "UpstateNYer"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -269,7 +269,7 @@
             "Projection mapping",
             "Black light"
           ],
-          "reveal": "The correct answer is Pepper's ghost! It's a stage trick from the 1860s. [mischievously] Ghosts have been reflecting on their lives for a LONG time.",
+          "reveal": "[spooky] Pepper's ghost! An old stage trick with angled glass. The ballroom ghosts are really just reflections. Shh.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, 16:9, cinematic lighting, rich saturated colour, no people, no characters, no logos, no text or lettering. A dim Victorian ballroom seen from a high balcony, faint translucent glowing figures of light dancing above the floor, a giant sheet of glass angled in the foreground catching reflections.",
@@ -293,7 +293,7 @@
             "Levee",
             "Hedge"
           ],
-          "reveal": "The correct answer is the berm! Walt wanted guests to forget the real world. [chuckles] And the train rides on top of it.",
+          "reveal": "[chuckles] The berm! Walt didn't want you seeing the real world. No traffic, just magic.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, 16:9, cinematic lighting, rich saturated colour, no people, no characters, no logos, no text or lettering. A tall grassy embankment covered with trees and shrubs, a small steam railroad track running along its top, seen from inside a sunny park.",
@@ -316,7 +316,7 @@
             "Aroma Cannon",
             "Sniffotron"
           ],
-          "reveal": "The correct answer is the Smellitzer! [laughs] Ever wonder why you suddenly crave cookies on Main Street? Now you know.",
+          "reveal": "[laughs] The Smellitzer! It shoots smells. Vanilla on Main Street, burning wood in Spaceship Earth. Sniff sniff.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, 16:9, cinematic lighting, rich saturated colour, no people, no characters, no logos, no text or lettering. A small brass cannon-shaped device hidden in leafy bushes, puffing a soft swirl of glowing mist toward a cobblestone street with a bakery window.",
@@ -339,7 +339,7 @@
             "PAVE",
             "TUBE"
           ],
-          "reveal": "The correct answer is AVAC! Garbage zooms through the tubes at around 60 miles per hour. [gasps] Faster than some rides!",
+          "reveal": "[impressed] AVAC! Trash zooms away underground at about sixty miles an hour. Fastest ride in the park.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, 16:9, cinematic lighting, rich saturated colour, no people, no characters, no logos, no text or lettering. A clean industrial tunnel with large silver pneumatic tubes curving along the ceiling, pressure gauges and valves, soft blue utility lighting.",
@@ -375,7 +375,7 @@
             "Lollipops",
             "Taffy"
           ],
-          "reveal": "The correct answer is chewing gum! [laughs] Walt did not want to scrape it off his streets.",
+          "reveal": "[laughs] Chewing gum! Walt didn't want it stuck on his sidewalks. Or his shoes.",
           "dailyDouble": false
         },
         {
@@ -393,7 +393,7 @@
             "Four",
             "Zero"
           ],
-          "reveal": "The correct answer is two! The famous Disney point. [chuckles] Some say it started because one finger can seem rude in some cultures.",
+          "reveal": "[chuckles] Two fingers! Or an open palm. One-finger pointing is a big no-no.",
           "dailyDouble": false
         },
         {
@@ -412,7 +412,7 @@
             "Their favorite ride",
             "Their job title"
           ],
-          "reveal": "The correct answer is their hometown! It's a great conversation starter. [excited] Oh, you're from Ohio TOO?",
+          "reveal": "[cheerful] Their hometown! Say hi to the cast member from Ohio. They'll love it.",
           "dailyDouble": false
         },
         {
@@ -431,7 +431,7 @@
             "Underpasses",
             "Subways"
           ],
-          "reveal": "The correct answer is the utilidors! [whispers] Technically they're at ground level, and the park is built on top. Sneaky.",
+          "reveal": "[whispers] Utilidors! Secret tunnels so a cowboy is never seen walking through Tomorrowland.",
           "dailyDouble": false
         },
         {
@@ -450,7 +450,7 @@
             "21",
             "13"
           ],
-          "reveal": "[dramatic pause] The correct answer is 33! Club 33. [sighs] And no, I have NOT been invited. Yet.",
+          "reveal": "[impressed] Club 33! Named after its address, 33 Royal Street. Very exclusive. Very fancy.",
           "dailyDouble": false
         }
       ]
@@ -480,12 +480,12 @@
             "Showtime",
             "Center stage"
           ],
-          "reveal": "The correct answer is onstage! [chuckles] And everything you can't see? Backstage. Just like a theater.",
+          "reveal": "[excited] Onstage! Everything guests see is part of the show. Smile, you're in it.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Walt used this hot-dog nickname for a big landmark, like a castle, that pulls guests down the street.",
+          "clue": "Walt's hot-dog nickname for a landmark like this?",
           "answer": "Wienie",
           "accept": [
             "wienie",
@@ -498,8 +498,18 @@
             "Beacon",
             "Topper"
           ],
-          "reveal": "The correct answer is wienie! [laughs] Walt said it works like waving a hot dog in front of a puppy.",
-          "dailyDouble": false
+          "reveal": "[laughs] A wienie! Walt loved a good landmark. And probably a good hot dog.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/backstage-pass--imagineering-insiders-400.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Cinderella_Castle_January_2021.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Backattaxk251"
+            }
+          }
         },
         {
           "value": 600,
@@ -516,7 +526,7 @@
             "Disney Design Lab",
             "Mickey Mouse Park Company"
           ],
-          "reveal": "The correct answer is WED Enterprises! W, E, D for Walter Elias Disney.",
+          "reveal": "[impressed] WED Enterprises! Walter Elias Disney. Initials so nice, they built a company on them.",
           "dailyDouble": false
         },
         {
@@ -534,7 +544,7 @@
             "Joe Rohde",
             "Tony Baxter"
           ],
-          "reveal": "The correct answer is Marty Sklar! [excited] Rule number one? Know your audience. Rule number two? Wear your guests' shoes.",
+          "reveal": "[cheering] Marty Sklar! Mickey's Ten Commandments of design. Number one: know your audience. Hi, audience!",
           "dailyDouble": true
         },
         {
@@ -551,7 +561,7 @@
             "Card Walker",
             "Bill Evans"
           ],
-          "reveal": "The correct answer is Van France! He trained the very first Disneyland cast. [chuckles] Before that, nobody knew what a wienie was.",
+          "reveal": "[gasps] Van France! He started Disney University and taught new cast members the Disney way since 1955.",
           "dailyDouble": false
         }
       ]
