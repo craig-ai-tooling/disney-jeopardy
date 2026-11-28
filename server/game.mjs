@@ -310,12 +310,19 @@ export class Room {
     this.broadcast();
   }
 
-  // The reading timer starts once the clip is on its way to the TV, so a slow clip can't open buzzers early.
+  // The reading timer starts once the clip is on its way to the TV and lasts as long as the clip, so the
+  // read bar on screen runs out exactly when the buzzers open.
   readClue(text, tag, fn) {
     this.clearTimer();
     const phase = this.phase, clue = this.clue;
-    Promise.resolve(this.say(hype(text), true, tag)).then(() => {
-      if (this.phase === phase && this.clue === clue && !this.timer) this.setTimer(this.readMs(text), fn);
+    Promise.resolve(this.say(hype(text), true, tag)).then((url) => {
+      if (this.phase !== phase || this.clue !== clue || this.timer) return;
+      const clip = this.rooms.voice.durationMs?.(url) || 0;
+      if (clue) clue.readByClip = clip > 0;
+      // If the TV is still speaking when the bar runs out (slow download or buffering), hold up to 1.5s for it.
+      const done = () => { if (clue?.readByClip && !clue.spoke) { this.setTimer(1500, fn); this.deadline = 0; return this.broadcast(); } fn(); };
+      this.setTimer(clip ? clip + 400 + (clue?.q.media?.type === 'video' ? 4000 : 0) : this.readMs(text), done);
+      this.broadcast();
     });
   }
 
@@ -341,6 +348,9 @@ export class Room {
     if ((this.phase === 'intro' && seq === 'intro') || (this.phase === 'categories' && seq === `cat:${this.catIdx}`)) return this.setTimer(900, () => this.advance());
     if (this.phase === 'reveal' && !this.ruling && this.clue && seq === `rev-${this.clue.seq}`) return this.autoNext(2500, () => this.afterReveal());
     if (this.phase !== 'reading' || !this.clue || (seq && seq !== this.clue.seq)) return;
+    // With a timed clip the bar decides; the TV's end-of-speech report only opens buzzers if the bar is done.
+    this.clue.spoke = true;
+    if (this.clue.readByClip && this.timer && this.deadline - now() > 300) return;
     this.clearTimer();
     if (this.dd) return this.startAnswer(this.players.get(this.dd.pid));
     this.openBuzzers();
@@ -664,7 +674,7 @@ export class Room {
     const v = this.rooms.voice;
     const msg = { t: 'say', text: plain(text), tag: tag || null };
     const voiced = this.settings.voice && this.settings.narration !== 'off';
-    const send = (url) => this.sendTo(this.tv, { ...msg, url: voiced ? url : null });
+    const send = (url) => { this.sendTo(this.tv, { ...msg, url: voiced ? url : null }); return voiced ? url : null; };
     const ready = voiced ? v.cached(text, voiceId) : null;
     if (ready || !voiced || v.disabled) return send(ready);
     // Wait for a fresh clip; if ElevenLabs never delivers, the TV shows the line as a subtitle only.
