@@ -53,6 +53,8 @@ test('full game: lobby -> clues -> final -> podium', { timeout: 60000 }, async (
     }
     for (let i = 0; i < 40 && tv.players.length < 2; i++) await sleep(50);
     assert.equal(tv.players.length, 2);
+    sends.Ana({ t: 'settings', settings: { narration: 'full', mode: 'mixed' } });
+    await sleep(50);
     sends.Ana({ t: 'start' });
     const t0 = Date.now();
     while (tv.phase !== 'podium' && Date.now() - t0 < 50000) {

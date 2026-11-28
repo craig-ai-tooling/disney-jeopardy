@@ -30,6 +30,14 @@ button:disabled { opacity: .45; }
 .choices button { text-align: left; font-size: 19px; padding: 16px; }
 .choices button.out { opacity: .3; text-decoration: line-through; }
 .mic { background: linear-gradient(#ff8a8a, #e02020); color: #fff; box-shadow: 0 4px 0 #700; font-size: 22px; padding: 22px; }
+.ansrow { display: flex; gap: 8px; align-items: stretch; }
+.ansrow input { flex: 1; min-width: 0; }
+.mic.small { flex: none; width: 64px; padding: 0; font-size: 26px; display: grid; place-items: center; }
+.mic.busy { opacity: .7; }
+.mic.arming, #submit.arming { opacity: .6; }
+.micask .row button, .tip { font-size: 15px; }
+.tip { text-align: left; line-height: 1.35; }
+.buzzer.early { animation: shake .35s; border-color: #ff4040; }
 .mic.rec { animation: pulse .6s infinite; background: linear-gradient(#fff, #ffb0b0); color: #c00; }
 .timer { height: 8px; background: var(--gold); transform-origin: left; border-radius: 4px; margin: 6px 0; }
 .big { font-size: 22px; text-align: center; font-weight: 900; margin: 10px 0; }
