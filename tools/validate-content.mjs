@@ -79,7 +79,7 @@ function checkBoard(f, b) {
       if (['picture', 'zoom', 'video'].includes(cat.format) && !c.media) err(f, `${cw}: ${cat.format} needs media`);
       // Picture-only clue: the image IS the clue, shown nearly full-screen; the clue text is just a short caption.
       if (c.format !== undefined && !FORMATS.includes(c.format)) err(f, `${cw}: format must be one of ${FORMATS}`);
-      if ((c.format || cat.format) === 'picture') pictures++;
+      if ((c.format || cat.format) === 'picture' && c.media?.type === 'image') pictures++;
       if (c.format === 'picture') {
         if (c.media?.type !== 'image') err(f, `${cw}: picture-only clue needs an image`);
         else if (!c.media.source) warn(f, `${cw}: picture-only clue should use real artwork (media.source)`);
