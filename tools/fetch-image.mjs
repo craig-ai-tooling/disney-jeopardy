@@ -46,20 +46,24 @@ if (!info.license || !info.author) { console.error('need --license and --author 
 
 const res = await fetch(info.image, { headers: { 'user-agent': UA } });
 if (!res.ok) throw new Error(`download failed ${res.status} ${info.image}`);
-const tmp = path.join(os.tmpdir(), `dj-fetch-${process.pid}`);
+const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'dj-fetch-'));
+const tmp = path.join(tmpDir, 'orig');
 fs.writeFileSync(tmp, Buffer.from(await res.arrayBuffer()));
+// Normalise orientation first so --crop fractions refer to the image as displayed.
+const upright = path.join(tmpDir, 'upright.png');
+execFileSync('convert', [`${tmp}[0]`, '-auto-orient', '-background', 'white', '-flatten', upright]);
 
-const args = [`${tmp}[0]`, '-auto-orient', '-background', 'white', '-flatten'];
+const args = [upright];
 if (opt.crop) {
   const [x, y, w, h] = opt.crop.split(',').map(Number);
   if ([x, y, w, h].some((n) => !(n >= 0 && n <= 1)) || !w || !h) throw new Error('--crop wants fractions x,y,w,h');
-  const [W, H] = execFileSync('identify', ['-format', '%w %h', `${tmp}[0]`]).toString().split(' ').map(Number);
+  const [W, H] = execFileSync('identify', ['-format', '%w %h', upright]).toString().split(' ').map(Number);
   args.push('-crop', `${Math.round(w * W)}x${Math.round(h * H)}+${Math.round(x * W)}+${Math.round(y * H)}`, '+repage');
 }
 const max = Number(opt.max || 1600);
 args.push('-resize', `${max}x${max}>`, ...(opt.im ? opt.im.split(' ') : []), '-strip', '-interlace', 'JPEG', '-quality', String(opt.quality || 82), path.join(root, 'content', out));
 execFileSync('convert', args);
-fs.rmSync(tmp);
+fs.rmSync(tmpDir, { recursive: true });
 const size = fs.statSync(path.join(root, 'content', out)).size;
 const dims = execFileSync('identify', ['-format', '%wx%h', path.join(root, 'content', out)]).toString();
 console.error(`wrote content/${out} ${dims} ${(size / 1024).toFixed(0)} KB`);
