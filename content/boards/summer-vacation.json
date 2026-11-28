@@ -536,19 +536,18 @@
         },
         {
           "value": 800,
-          "clue": "In 1977, Herbie the Love Bug raced in this Monaco city.",
-          "answer": "Monte Carlo",
+          "clue": "In The Princess Diaries, Mia Thermopolis learns she's heir to the throne of this small European kingdom.",
+          "answer": "Genovia",
           "accept": [
-            "monte carlo",
-            "monaco"
+            "genovia"
           ],
           "choices": [
-            "Monte Carlo",
-            "Nice",
-            "Cannes",
-            "Saint-Tropez"
+            "Genovia",
+            "Maldonia",
+            "Corona",
+            "Arendelle"
           ],
-          "reveal": "[chuckles] Herbie Goes to Monte Carlo, and falls in love with a blue car.",
+          "reveal": "[royal voice] Genovia! Famous for pears and for Julie Andrews.",
           "dailyDouble": false
         },
         {
