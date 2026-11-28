@@ -112,6 +112,8 @@ class Narrator(ctx: Context) {
         }
     }
 
+    fun mute(on: Boolean) { player.volume = if (on) 0f else 1f }
+
     private fun fallbackTimer() {
         player.stop()
         val m = current ?: return
