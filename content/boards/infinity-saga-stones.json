@@ -196,18 +196,19 @@
         },
         {
           "value": 1000,
-          "clue": "In the first Thor movie, the banished god crash-lands in this U.S. state.",
-          "answer": "New Mexico",
+          "clue": "In the first Thor movie, this archer makes his MCU debut, perched above Mjolnir's crater with a bow.",
+          "answer": "Hawkeye",
           "accept": [
-            "new mexico"
+            "hawkeye",
+            "clint barton"
           ],
           "choices": [
-            "New Mexico",
-            "Arizona",
-            "Nevada",
-            "Texas"
+            "Hawkeye",
+            "Black Widow",
+            "Falcon",
+            "War Machine"
           ],
-          "reveal": "[laughs] He walked into a pet store asking for a horse.",
+          "reveal": "[laughs] Jeremy Renner's cameo was so quick, you could blink and miss it.",
           "dailyDouble": false
         }
       ]
@@ -293,20 +294,18 @@
         },
         {
           "value": 1000,
-          "clue": "Thanos' fearsome adopted children are known by this group name.",
-          "answer": "The Black Order",
+          "clue": "Played by Tom Vaughan-Lawlor, this telekinetic Black Order member tortures Doctor Strange aboard his ship.",
+          "answer": "Ebony Maw",
           "accept": [
-            "black order",
-            "the black order",
-            "children of thanos"
+            "ebony maw"
           ],
           "choices": [
-            "The Black Order",
-            "The Dark Elves",
-            "The Chitauri",
-            "The Ravagers"
+            "Ebony Maw",
+            "Corvus Glaive",
+            "Cull Obsidian",
+            "Proxima Midnight"
           ],
-          "reveal": "[dramatically] Terrible family reunions.",
+          "reveal": "[laughs] He got blown out an airlock thanks to an Aliens reference from Peter Parker.",
           "dailyDouble": false
         }
       ]
@@ -474,18 +473,21 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Avengers Campus opened at Disney California Adventure in this year.",
-          "answer": "2021",
+          "clue": "At Avengers Campus, guests sling webs alongside this friendly neighborhood hero on WEB SLINGERS.",
+          "answer": "Spider-Man",
           "accept": [
-            "2021"
+            "spider-man",
+            "spiderman",
+            "spider man",
+            "peter parker"
           ],
           "choices": [
-            "2021",
-            "2019",
-            "2020",
-            "2023"
+            "Spider-Man",
+            "Ant-Man",
+            "Black Widow",
+            "Hawkeye"
           ],
-          "reveal": "[excited] Recruits finally reported for duty.",
+          "reveal": "[excited] Those Spider-Bots multiply fast, so aim for the glowing ones!",
           "dailyDouble": false
         },
         {

@@ -144,18 +144,19 @@
         },
         {
           "value": 400,
-          "clue": "The Incredible Hulk #1 smashed onto newsstands in this year.",
-          "answer": "1962",
+          "clue": "The Hulk's original 1962 solo series was canceled after only this many issues.",
+          "answer": "Six",
           "accept": [
-            "1962"
+            "six",
+            "6"
           ],
           "choices": [
-            "1962",
-            "1960",
-            "1964",
-            "1966"
+            "Six",
+            "Three",
+            "Ten",
+            "Twelve"
           ],
-          "reveal": "[excited] He was gray at first, by the way.",
+          "reveal": "[laughs] Hulk sad! He moved into Tales to Astonish until he got his own book back in 1968.",
           "dailyDouble": false
         },
         {
@@ -192,20 +193,21 @@
         },
         {
           "value": 1000,
-          "clue": "The Avengers #1 and The X-Men #1 share this cover-date month and year.",
-          "answer": "September 1963",
+          "clue": "The Avengers #1 lineup was Thor, Iron Man, the Hulk, Ant-Man and this heroine, who also named the team.",
+          "answer": "The Wasp",
           "accept": [
-            "september 1963",
-            "sept 1963",
-            "sep 1963"
+            "the wasp",
+            "wasp",
+            "janet van dyne",
+            "janet"
           ],
           "choices": [
-            "September 1963",
-            "March 1962",
-            "July 1964",
-            "November 1961"
+            "The Wasp",
+            "The Invisible Girl",
+            "Marvel Girl",
+            "The Scarlet Witch"
           ],
-          "reveal": "[excited] Two teams, one magical month.",
+          "reveal": "[excited] Janet van Dyne picked the name. Cap didn't thaw out and join until issue four!",
           "dailyDouble": false
         }
       ]
@@ -382,7 +384,7 @@
         },
         {
           "value": 600,
-          "clue": "Exposure to these during a rocket flight gave the Fantastic Four their powers. What were they? Pictured: a small 1960s style rocket ship flying through a storm of glowing colorful energy streaks in space.",
+          "clue": "Name the rays that gave the Fantastic Four their powers in space.",
           "answer": "Cosmic rays",
           "accept": [
             "cosmic rays",
@@ -405,7 +407,7 @@
         },
         {
           "value": 800,
-          "clue": "Tony Stark's first armor, built in captivity, was this color in his 1963 debut. Pictured: a bulky clunky iron suit of armor with rivets standing in a dim cave workshop full of scrap metal.",
+          "clue": "Tony's 1963 debut armor: name its original color.",
           "answer": "Gray",
           "accept": [
             "gray",
@@ -427,7 +429,7 @@
         },
         {
           "value": 1000,
-          "clue": "In Thor's 1962 debut, Dr. Donald Blake transforms by striking this on the ground. What is it? Pictured: a gnarled old wooden walking stick lying on the floor of a dark Norwegian sea cave.",
+          "clue": "Don Blake strikes this to become Thor. Name it.",
           "answer": "A walking stick",
           "accept": [
             "walking stick",
@@ -467,18 +469,20 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disney's deal to acquire Marvel Entertainment was announced in this year.",
-          "answer": "2009",
+          "clue": "Years before Disney bought Marvel, Spider-Man's movie rights had been sold to this studio.",
+          "answer": "Sony Pictures",
           "accept": [
-            "2009"
+            "sony pictures",
+            "sony",
+            "columbia pictures"
           ],
           "choices": [
-            "2009",
-            "2006",
-            "2012",
-            "2015"
+            "Sony Pictures",
+            "Universal Pictures",
+            "20th Century Fox",
+            "Paramount Pictures"
           ],
-          "reveal": "[excited] The House of Mouse met the House of Ideas.",
+          "reveal": "[chuckles] That's why Spidey needed a special deal to swing into the MCU.",
           "dailyDouble": false
         },
         {

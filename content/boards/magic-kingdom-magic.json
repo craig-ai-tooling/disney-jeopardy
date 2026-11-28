@@ -79,23 +79,7 @@
         },
         {
           "value": 800,
-          "clue": "Disney's Cinderella premiered in this year, helping rescue the studio's finances after World War Two.",
-          "answer": "1950",
-          "accept": [
-            "1950"
-          ],
-          "choices": [
-            "1950",
-            "1937",
-            "1959",
-            "1946"
-          ],
-          "reveal": "Cinderella was a smash hit, and the studio's bank account got its own happily ever after.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
-          "clue": "Cinderella's loyal horse, who the Fairy Godmother turns into a coachman, is named this.",
+          "clue": "Cinderella's loyal horse, whom the Fairy Godmother turns into a coachman, is named this.",
           "answer": "Major",
           "accept": [
             "major"
@@ -106,7 +90,24 @@
             "Samson",
             "Khan"
           ],
-          "reveal": "[laughs] Bruno the dog becomes the footman. Pretty big promotion for both of them.",
+          "reveal": "[laughs] And Bruno the dog gets a promotion to footman. Not bad for one night's work!",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "This character actress voiced Cinderella's Fairy Godmother and, nine years later, the good fairy Flora.",
+          "answer": "Verna Felton",
+          "accept": [
+            "verna felton",
+            "felton"
+          ],
+          "choices": [
+            "Verna Felton",
+            "Eleanor Audley",
+            "Barbara Luddy",
+            "Kathryn Beaumont"
+          ],
+          "reveal": "[chuckles] She was also the Queen of Hearts and the elephant matriarch in Dumbo. Busy wand!",
           "dailyDouble": false
         }
       ]
@@ -461,18 +462,19 @@
         },
         {
           "value": 1000,
-          "clue": "Magic Kingdom's Space Mountain opened in this year, two years before Disneyland's version.",
-          "answer": "1975",
+          "clue": "Magic Kingdom's Space Mountain has two side-by-side coaster tracks named for these Greek letters.",
+          "answer": "Alpha and Omega",
           "accept": [
-            "1975"
+            "alpha and omega",
+            "alpha omega"
           ],
           "choices": [
-            "1975",
-            "1971",
-            "1977",
-            "1982"
+            "Alpha and Omega",
+            "Alpha and Beta",
+            "Delta and Sigma",
+            "Gamma and Omega"
           ],
-          "reveal": "Disneyland got its Space Mountain in 1977. Florida was first to the stars this time.",
+          "reveal": "[excited] Left track or right track, same pitch-black blast-off.",
           "dailyDouble": false
         }
       ]

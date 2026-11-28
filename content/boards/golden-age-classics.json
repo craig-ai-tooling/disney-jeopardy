@@ -327,28 +327,24 @@
         },
         {
           "value": 1000,
-          "clue": "Deep purple, a black cape with a blood red lining, a tall white collar, and a gold crown. Who wears it?",
-          "answer": "The Evil Queen",
+          "clue": "Faded lavender dress, a magenta shawl, and wild, frizzy gray hair. Who wears it?",
+          "answer": "Madam Mim",
           "accept": [
-            "evil queen",
-            "the evil queen",
-            "the queen",
-            "queen grimhilde",
-            "grimhilde"
+            "madam mim",
+            "mad madam mim"
           ],
           "choices": [
-            "The Evil Queen",
-            "Maleficent",
-            "Lady Tremaine",
-            "Madam Mim"
+            "Madam Mim",
+            "Witch Hazel",
+            "Madame Medusa",
+            "The Fairy Godmother"
           ],
-          "reveal": "From Snow White! [sighs] Maleficent fans, I know, I KNOW. But the high white collar and the red lining are pure Queen.",
+          "reveal": "[cackles] She lost the wizards' duel to Merlin, who beat her by turning into a germ.",
           "palette": [
-            "#5B2A86",
-            "#111111",
-            "#B22222",
-            "#FFFFFF",
-            "#D4AF37"
+            "#B48CC8",
+            "#C2187A",
+            "#A9A9A9",
+            "#6A3D8F"
           ],
           "dailyDouble": false
         }
@@ -554,18 +550,19 @@
         },
         {
           "value": 1000,
-          "clue": "In Dumbo, Mrs. Jumbo cradles her son through the bars of her circus wagon while this Oscar-nominated lullaby plays.",
-          "answer": "Baby Mine",
+          "clue": "In Cinderella, Ilene Woods overdubbed her own voice into a soap-bubble chorus while scrubbing the floor in this song.",
+          "answer": "Sing Sweet Nightingale",
           "accept": [
-            "baby mine"
+            "sing sweet nightingale",
+            "sweet nightingale"
           ],
           "choices": [
-            "Baby Mine",
-            "Casey Junior",
-            "Pink Elephants on Parade",
-            "When I See an Elephant Fly"
+            "Sing Sweet Nightingale",
+            "A Dream Is a Wish Your Heart Makes",
+            "So This Is Love",
+            "The Work Song"
           ],
-          "reveal": "[sighs] And if you didn't cry during that scene, please check your pulse. Mine is still recovering.",
+          "reveal": "[laughs] One of the first multitrack vocal tricks in a Disney film, and every bubble got its own Cinderella!",
           "dailyDouble": false
         }
       ],

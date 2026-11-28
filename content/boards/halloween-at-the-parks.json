@@ -203,18 +203,20 @@
         },
         {
           "value": 1000,
-          "clue": "Mickey's Not-So-Scary Halloween Party first haunted Magic Kingdom in this year, as a one-night event.",
-          "answer": "1995",
+          "clue": "From 2015 to 2019, the Sanderson Sisters headlined this stage show in front of Cinderella Castle during the party.",
+          "answer": "Hocus Pocus Villain Spelltacular",
           "accept": [
-            "1995"
+            "hocus pocus villain spelltacular",
+            "villain spelltacular",
+            "hocus pocus spelltacular"
           ],
           "choices": [
-            "1995",
-            "1983",
-            "1991",
-            "2001"
+            "Hocus Pocus Villain Spelltacular",
+            "Disney Villains Mix and Mingle",
+            "Halloween Screams",
+            "Mickey's Boo-to-You Parade"
           ],
-          "reveal": "Just one night, on Halloween itself. [excited] Now it runs for weeks, starting before summer is even over.",
+          "reveal": "[cackles] Winnie, Mary and Sarah brought along a few villain friends. Amok, amok, amok!",
           "dailyDouble": false
         }
       ]

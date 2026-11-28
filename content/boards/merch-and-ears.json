@@ -129,7 +129,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This classic black souvenir hat has two big round ears. Kids have worn them since the 1950s.",
+          "clue": "Name this classic souvenir hat.",
           "answer": "Mickey Mouse ears",
           "accept": [
             "mickey ears",
@@ -155,7 +155,7 @@
         },
         {
           "value": 400,
-          "clue": "This roomy long-sleeved shirt with arched lettering on the front is a huge Disney fan favorite. It's called this.",
+          "clue": "Name this roomy fan-favorite shirt.",
           "answer": "A spirit jersey",
           "accept": [
             "spirit jersey",
@@ -239,7 +239,7 @@
         },
         {
           "value": 1000,
-          "clue": "Before 1982, Disneyland's most thrilling rides needed this top-level ticket from a ticket book.",
+          "clue": "Name this top-tier Disneyland ride ticket, retired in 1982.",
           "answer": "The E-ticket",
           "accept": [
             "e-ticket",
@@ -400,18 +400,20 @@
         },
         {
           "value": 400,
-          "clue": "Official Disney pin trading began at Walt Disney World in this year, during the Millennium Celebration.",
-          "answer": "1999",
+          "clue": "Official Disney pin trading began at Walt Disney World as part of this celebration that kicked off in 1999.",
+          "answer": "The Millennium Celebration",
           "accept": [
-            "1999"
+            "millennium celebration",
+            "the millennium celebration",
+            "millennium"
           ],
           "choices": [
-            "1999",
-            "1987",
-            "1995",
-            "2005"
+            "The Millennium Celebration",
+            "The 25th Anniversary",
+            "100 Years of Magic",
+            "The Happiest Celebration on Earth"
           ],
-          "reveal": "[laughs] Pins went crazy for Y2K.",
+          "reveal": "[excited] Fifteen months of party at EPCOT, and the lanyards never went away.",
           "dailyDouble": false
         },
         {
