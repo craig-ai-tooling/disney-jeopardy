@@ -66,7 +66,10 @@ for (const b of boards) {
   });
 }
 
-if (argv.includes('--json')) { console.log(JSON.stringify(report, null, 2)); process.exit(0); }
+if (argv.includes('--json')) console.log(JSON.stringify(report, null, 2));
+else printText();
+
+function printText() {
 const flagged = report.flatMap((b) => b.cats.filter((c) => c.flags.length).map((c) => ({ b, c })));
 for (const b of report) {
   const fl = b.cats.filter((c) => c.flags.length || argv.includes('--all'));
@@ -77,3 +80,4 @@ for (const b of report) {
 }
 const n = report.length;
 console.log(`\n${n} boards: ${flagged.length}/${n * 5} categories flagged; picture-only clues ${report.reduce((s, b) => s + b.pictureOnly, 0)} (boards with >=2: ${report.filter((b) => b.pictureOnly >= 2).length}); full picture categories ${report.filter((b) => b.pictureCategory).length}; old-style reveals ${report.reduce((s, b) => s + b.oldReveals, 0)}`);
+}
