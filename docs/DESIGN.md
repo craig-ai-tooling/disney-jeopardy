@@ -54,7 +54,8 @@ Real Inside the Magic transcripts are in docs/research/*.txt (style + example cl
     "answer": "Canonical short answer",
     "accept": ["lowercase alternates for typed answers"],
     "choices": ["correct answer (== answer)", "3 plausible wrong answers of the same type"],
-    "reveal": "Host line after reveal: 'The correct answer is X.' + short fun fact / joke (<= 220 chars)",
+    "reveal": "Chet's quip after the reveal: names the answer once + a fun fact / joke (<= 220 chars). Never start with 'The correct answer is' (the server cheers the answer first when someone gets it)",
+    "format": "picture",                  // optional, clue-level: picture-only clue (see below)
     "media": {"type":"image|video", "prompt":"prompt for ORIGINAL AI artwork (no logos/real characters/text)", "file":"media/<board-id>--<category-id>-<value>.jpg|.mp4"},  // optional
     "palette": ["#hex", ...],             // format=palette only: 4-6 outfit colours
     "quote": "short iconic line (<=15 words) read by a voice actor",  // format=quote only
@@ -67,4 +68,16 @@ Real Inside the Magic transcripts are in docs/research/*.txt (style + example cl
 ## Real photos (Wikimedia Commons)
 Picture clues about real places (parks, attractions, castles, hotels, landmarks) may use a freely licensed photo from Wikimedia Commons instead of a prompt:
 `"media": {"type":"image","file":"media/<board-id>--<category-id>-<value>.jpg","source":{"url":"https://commons.wikimedia.org/wiki/File:...","license":"CC BY-SA 4.0","author":"..."}}`
-Download it, resize to max 1280px wide JPEG quality ~80 (< 300 KB), and commit it at that path. Only CC0/CC BY/CC BY-SA/public-domain files. Never use movie stills, posters or copyrighted character art; use an AI prompt (original art: objects, scenes, silhouettes, settings) for film clues.
+Download it, resize to max 1280px wide JPEG quality ~80 (< 300 KB), and commit it at that path. Commons files must be CC0/CC BY/CC BY-SA/public domain. Recognition clues about films, characters and comics may use real artwork (film stills, character art, posters, comic covers) from Fandom, TMDB or official Disney/Marvel sites with `"license": "Copyrighted; used under fair use"`. Always download and commit the file (no hotlinking).
+`node tools/fetch-image.mjs <File: page URL> media/<board>--<cat>-<value>.jpg [--crop x,y,w,h]` downloads, crops (fractions of the original), resizes to <= 1600px JPEG and prints the `media` block with `source` filled in.
+
+## Difficulty ramp
+Within every category $200 is something most fans get and $1000 is genuinely hard for the board's `difficulty` tier (easy: kids/casual, medium: regular fans, hard: big fans, superfan: deep cuts).
+Harder rows use deeper facts (release years, voice actors, ride details, comics trivia, background characters) and closer multiple-choice distractors (same type, same era, same film).
+The Daily Double sits on a $600-$1000 clue. `node tools/reorder.mjs <board> <cat> 400,200,600,1000,800` re-orders a category and renames its media files to the new values.
+`node tools/difficulty-report.mjs [--board id] [--all]` flags categories whose ramp looks flat by rough heuristics (answer fame in the bank, deep-fact keywords, distractor closeness) and counts picture-only clues; treat it as a hint, not a judge.
+
+## Picture-only clues (`"format": "picture"` on the clue)
+The image IS the clue and is shown nearly full-screen on TV; `clue` is a short caption (<= 80 chars) like "Name this character", "Which attraction is this?" or "Name this film from one frame".
+The image alone must identify the answer, and no title text, logo or signage may give it away. Difficulty comes from the crop: full frame at $200, tight crop / partial / unusual angle at $800-$1000.
+Every board has at least 2-3 picture-only clues; about 1 in 4 boards has a whole picture category (`format: "picture"` on the category and on all 5 clues), e.g. Name That Character, Frame Game, Where in the World Showcase, Cover Story.
