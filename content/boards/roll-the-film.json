@@ -647,16 +647,17 @@
         },
         {
           "value": 800,
-          "clue": "Disney got Oswald back from NBCUniversal in this year, in a trade that sent sportscaster Al Michaels to NBC.",
-          "answer": "2006",
+          "clue": "In 2006 Disney got Oswald back from NBCUniversal by letting this Monday Night Football announcer leave ESPN for NBC.",
+          "answer": "Al Michaels",
           "accept": [
-            "2006"
+            "al michaels",
+            "michaels"
           ],
           "choices": [
-            "2006",
-            "2009",
-            "2003",
-            "2012"
+            "Al Michaels",
+            "John Madden",
+            "Bob Costas",
+            "Jim Nantz"
           ],
           "reveal": "[laughs] One rabbit for one sportscaster! The lucky rabbit came home 78 years after Walt lost him.",
           "dailyDouble": true
