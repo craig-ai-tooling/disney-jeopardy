@@ -225,6 +225,7 @@ body.camside #app { padding-right: 13vw; }
 .clue.picture { padding-top: 3.6vw; padding-bottom: 4.6vw; }
 .clue .media.picture, .clue .media.picture img { max-height: 60vh; max-width: 86vw; }
 .clue .media.picture img { object-fit: contain; }
+.clue.picture:has(.choices) .media.picture, .clue.picture:has(.choices) .media.picture img { max-height: 36vh; }
 .clue.picture .text { font-size: 2vw; }
 .clue .media video.clip { width: 70vw; max-height: 56vh; background: #000; }
 /* pick zoom */
