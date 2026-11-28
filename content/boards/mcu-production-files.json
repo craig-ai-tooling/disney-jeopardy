@@ -27,39 +27,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The director of Iron Man also plays Tony's driver, Happy Hogan.",
-          "answer": "Jon Favreau",
-          "accept": [
-            "jon favreau",
-            "favreau"
-          ],
-          "choices": [
-            "Jon Favreau",
-            "Joss Whedon",
-            "Kevin Feige",
-            "James Gunn"
-          ],
-          "reveal": "[excited] The correct answer is Jon Favreau! Director, actor, and head of security.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
-          "clue": "Before Don Cheadle, this actor played James Rhodes in the first Iron Man.",
-          "answer": "Terrence Howard",
-          "accept": [
-            "terrence howard"
-          ],
-          "choices": [
-            "Terrence Howard",
-            "Anthony Mackie",
-            "Idris Elba",
-            "Djimon Hounsou"
-          ],
-          "reveal": "The correct answer is Terrence Howard! [chuckles] Rhodey's first tour of duty.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
           "clue": "Edward Norton played Bruce Banner in this 2008 film.",
           "answer": "The Incredible Hulk",
           "accept": [
@@ -72,27 +39,28 @@
             "Iron Man",
             "The Avengers"
           ],
-          "reveal": "[excited] The correct answer is The Incredible Hulk! The MCU's second movie.",
+          "reveal": "[excited] The MCU's second movie.",
           "dailyDouble": false
         },
         {
-          "value": 800,
-          "clue": "Carol Danvers' Kree mentor Yon-Rogg is played by this actor.",
-          "answer": "Jude Law",
+          "value": 400,
+          "clue": "The director of Iron Man also plays Tony's driver, Happy Hogan.",
+          "answer": "Jon Favreau",
           "accept": [
-            "jude law"
+            "jon favreau",
+            "favreau"
           ],
           "choices": [
-            "Jude Law",
-            "Ben Mendelsohn",
-            "Lee Pace",
-            "Clark Gregg"
+            "Jon Favreau",
+            "Joss Whedon",
+            "Kevin Feige",
+            "James Gunn"
           ],
-          "reveal": "The correct answer is Jude Law! [dramatically] Charming, until he wasn't.",
+          "reveal": "[excited] Director, actor, and head of security.",
           "dailyDouble": false
         },
         {
-          "value": 1000,
+          "value": 600,
           "clue": "This actor voiced J.A.R.V.I.S. before playing Vision.",
           "answer": "Paul Bettany",
           "accept": [
@@ -105,7 +73,39 @@
             "Paul Rudd",
             "Benedict Wong"
           ],
-          "reveal": "[excited] The correct answer is Paul Bettany! From voice in the walls to cape and forehead stone.",
+          "reveal": "[excited] From voice in the walls to cape and forehead stone.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Before Don Cheadle, this actor played James Rhodes in the first Iron Man.",
+          "answer": "Terrence Howard",
+          "accept": [
+            "terrence howard"
+          ],
+          "choices": [
+            "Terrence Howard",
+            "Anthony Mackie",
+            "Idris Elba",
+            "Djimon Hounsou"
+          ],
+          "reveal": "[chuckles] Rhodey's first tour of duty.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "Carol Danvers' Kree mentor Yon-Rogg is played by this actor.",
+          "answer": "Jude Law",
+          "accept": [
+            "jude law"
+          ],
+          "choices": [
+            "Jude Law",
+            "Ben Mendelsohn",
+            "Lee Pace",
+            "Clark Gregg"
+          ],
+          "reveal": "[dramatically] Charming, until he wasn't.",
           "dailyDouble": false
         }
       ]
@@ -135,7 +135,7 @@
             "Victoria Alonso",
             "Ike Perlmutter"
           ],
-          "reveal": "[excited] The correct answer is Kevin Feige! The man with the master plan and the baseball cap.",
+          "reveal": "[excited] The man with the master plan and the baseball cap.",
           "dailyDouble": false
         },
         {
@@ -156,7 +156,7 @@
             "The Coen brothers",
             "The Wachowskis"
           ],
-          "reveal": "The correct answer is the Russo brothers! [excited] Four of the biggest MCU chapters.",
+          "reveal": "[excited] Four of the biggest MCU chapters.",
           "dailyDouble": false
         },
         {
@@ -173,7 +173,7 @@
             "Ryan Coogler",
             "Jon Watts"
           ],
-          "reveal": "[laughs] The correct answer is Taika Waititi! He directs, and he's made of rocks.",
+          "reveal": "[laughs] He directs, and he's made of rocks.",
           "dailyDouble": false
         },
         {
@@ -191,7 +191,7 @@
             "Jane Campion",
             "Nia DaCosta"
           ],
-          "reveal": "The correct answer is Chloé Zhao! [warmly] Lots of real sunsets in that film.",
+          "reveal": "[warmly] Lots of real sunsets in that film.",
           "dailyDouble": false
         },
         {
@@ -208,7 +208,7 @@
             "Anna Boden",
             "Chloe Zhao"
           ],
-          "reveal": "[excited] The correct answer is Nia DaCosta! Three heroes, one very busy director.",
+          "reveal": "[excited] Three heroes, one very busy director.",
           "dailyDouble": false
         }
       ]
@@ -237,7 +237,7 @@
             "Best Actor",
             "Best Visual Effects"
           ],
-          "reveal": "[excited] The correct answer is Best Picture! History-making, Wakanda style.",
+          "reveal": "[excited] History-making, Wakanda style.",
           "dailyDouble": false
         },
         {
@@ -254,23 +254,26 @@
             "Two",
             "Five"
           ],
-          "reveal": "The correct answer is three! [excited] Costume design, production design and original score.",
+          "reveal": "[excited] Costume design, production design and original score.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Avengers: Endgame's run as the highest-grossing film ever ended when an Avatar re-release passed it in this year.",
-          "answer": "2021",
+          "clue": "This composer won the Oscar for Black Panther's score.",
+          "answer": "Ludwig Goransson",
           "accept": [
-            "2021"
+            "ludwig goransson",
+            "ludwig göransson",
+            "goransson",
+            "göransson"
           ],
           "choices": [
-            "2021",
-            "2020",
-            "2022",
-            "2023"
+            "Ludwig Goransson",
+            "Michael Giacchino",
+            "Alan Silvestri",
+            "Brian Tyler"
           ],
-          "reveal": "[chuckles] The correct answer is 2021! Blue aliens beat purple aliens.",
+          "reveal": "[excited] Talking drums and a full orchestra.",
           "dailyDouble": false
         },
         {
@@ -288,26 +291,23 @@
             "Sandy Powell",
             "Jenny Beavan"
           ],
-          "reveal": "[excited] The correct answer is Ruth E. Carter! Two films, two golden statues.",
+          "reveal": "[excited] Two films, two golden statues.",
           "dailyDouble": true
         },
         {
           "value": 1000,
-          "clue": "This composer won the Oscar for Black Panther's score.",
-          "answer": "Ludwig Goransson",
+          "clue": "Avengers: Endgame's run as the highest-grossing film ever ended when an Avatar re-release passed it in this year.",
+          "answer": "2021",
           "accept": [
-            "ludwig goransson",
-            "ludwig göransson",
-            "goransson",
-            "göransson"
+            "2021"
           ],
           "choices": [
-            "Ludwig Goransson",
-            "Michael Giacchino",
-            "Alan Silvestri",
-            "Brian Tyler"
+            "2021",
+            "2020",
+            "2022",
+            "2023"
           ],
-          "reveal": "The correct answer is Ludwig Göransson! [excited] Talking drums and a full orchestra.",
+          "reveal": "[chuckles] Blue aliens beat purple aliens.",
           "dailyDouble": false
         }
       ]
@@ -337,7 +337,7 @@
             "Tesseract core",
             "Pym disc"
           ],
-          "reveal": "[excited] The correct answer is the arc reactor! Proof that Tony Stark has a heart.",
+          "reveal": "[excited] Proof that Tony Stark has a heart.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -347,7 +347,7 @@
         },
         {
           "value": 400,
-          "clue": "These let Scott Lang shrink and grow. Name them.",
+          "clue": "Name these vials.",
           "answer": "Pym Particles",
           "accept": [
             "pym particles",
@@ -359,7 +359,7 @@
             "Vita-Rays",
             "Gamma particles"
           ],
-          "reveal": "The correct answer is Pym Particles! [laughs] Do not drink the vial.",
+          "reveal": "[laughs] Do not drink the vial.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -369,11 +369,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Drinking from this glowing plant grants the power of the Black Panther. Name it.",
+          "clue": "Name this glowing plant.",
           "answer": "Heart-Shaped Herb",
           "accept": [
             "heart-shaped herb",
@@ -386,7 +387,7 @@
             "Vibranium Bloom",
             "Moonflower"
           ],
-          "reveal": "[warmly] The correct answer is the Heart-Shaped Herb! Grown in vibranium-rich soil.",
+          "reveal": "[warmly] Grown in vibranium-rich soil.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -396,7 +397,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
@@ -413,7 +415,7 @@
             "Natasha Romanoff",
             "Maria Hill"
           ],
-          "reveal": "[softly] The correct answer is Peggy Carter. He finally got that dance.",
+          "reveal": "[softly] He finally got that dance.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -423,7 +425,7 @@
         },
         {
           "value": 1000,
-          "clue": "Sorcerers slip this onto their fingers to open spinning portals. Name it.",
+          "clue": "Name this sorcerer's tool.",
           "answer": "Sling ring",
           "accept": [
             "sling ring",
@@ -436,7 +438,7 @@
             "Ten Rings",
             "Wand of Watoomb"
           ],
-          "reveal": "The correct answer is a sling ring! [chuckles] Don't lose it in Antarctica.",
+          "reveal": "[chuckles] Don't lose it in Antarctica.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -446,7 +448,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -463,6 +466,38 @@
       "clues": [
         {
           "value": 200,
+          "clue": "Thor: Ragnarok and Thor: Love and Thunder were both filmed in this country.",
+          "answer": "Australia",
+          "accept": [
+            "australia"
+          ],
+          "choices": [
+            "Australia",
+            "New Zealand",
+            "Iceland",
+            "Ireland"
+          ],
+          "reveal": "[chuckles] Asgard has very nice beaches.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "clue": "Civil War's German airport battle was largely filmed at the airport of this U.S. city.",
+          "answer": "Atlanta",
+          "accept": [
+            "atlanta"
+          ],
+          "choices": [
+            "Atlanta",
+            "Chicago",
+            "Dallas",
+            "Denver"
+          ],
+          "reveal": "[laughs] Giant-Man did not have a boarding pass.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "Many MCU films have been shot at this Atlanta-area studio, formerly called Pinewood Atlanta.",
           "answer": "Trilith Studios",
           "accept": [
@@ -476,27 +511,27 @@
             "Fox Studios Australia",
             "Leavesden Studios"
           ],
-          "reveal": "[excited] The correct answer is Trilith Studios! Hollywood of the South.",
+          "reveal": "[excited] Hollywood of the South.",
           "dailyDouble": false
         },
         {
-          "value": 400,
-          "clue": "Thor: Ragnarok and Thor: Love and Thunder were both filmed in this country.",
-          "answer": "Australia",
+          "value": 800,
+          "clue": "Doctor Strange's Kamar-Taj street scenes were filmed in this Nepalese city.",
+          "answer": "Kathmandu",
           "accept": [
-            "australia"
+            "kathmandu"
           ],
           "choices": [
-            "Australia",
-            "New Zealand",
-            "Iceland",
-            "Ireland"
+            "Kathmandu",
+            "Lhasa",
+            "Thimphu",
+            "Pokhara"
           ],
-          "reveal": "The correct answer is Australia! [chuckles] Asgard has very nice beaches.",
+          "reveal": "[excited] Ancient streets, mystic arts.",
           "dailyDouble": false
         },
         {
-          "value": 600,
+          "value": 1000,
           "clue": "Age of Ultron's Sokovia scenes were filmed partly in this Italian alpine region.",
           "answer": "Aosta Valley",
           "accept": [
@@ -511,39 +546,7 @@
             "Lombardy",
             "Sicily"
           ],
-          "reveal": "[excited] The correct answer is the Aosta Valley! Lovely mountains, briefly airborne.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Civil War's German airport battle was largely filmed at the airport of this U.S. city.",
-          "answer": "Atlanta",
-          "accept": [
-            "atlanta"
-          ],
-          "choices": [
-            "Atlanta",
-            "Chicago",
-            "Dallas",
-            "Denver"
-          ],
-          "reveal": "The correct answer is Atlanta! [laughs] Giant-Man did not have a boarding pass.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
-          "clue": "Doctor Strange's Kamar-Taj street scenes were filmed in this Nepalese city.",
-          "answer": "Kathmandu",
-          "accept": [
-            "kathmandu"
-          ],
-          "choices": [
-            "Kathmandu",
-            "Lhasa",
-            "Thimphu",
-            "Pokhara"
-          ],
-          "reveal": "[excited] The correct answer is Kathmandu! Ancient streets, mystic arts.",
+          "reveal": "[excited] Lovely mountains, briefly airborne.",
           "dailyDouble": false
         }
       ]

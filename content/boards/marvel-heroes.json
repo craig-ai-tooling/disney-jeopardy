@@ -27,6 +27,24 @@
       "clues": [
         {
           "value": 200,
+          "clue": "The Marvel Cinematic Universe began in 2008 with this film starring Robert Downey Jr.",
+          "answer": "Iron Man",
+          "accept": [
+            "iron man",
+            "iron man 1",
+            "ironman"
+          ],
+          "choices": [
+            "Iron Man",
+            "The Incredible Hulk",
+            "Captain America: The First Avenger",
+            "Thor"
+          ],
+          "reveal": "[chuckles] 'I am Iron Man' was improvised, and it changed movies forever.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
           "clue": "Thor's mighty hammer goes by this name.",
           "answer": "Mjolnir",
           "accept": [
@@ -40,11 +58,11 @@
             "Gungnir",
             "Jarnbjorn"
           ],
-          "reveal": "[excited] The correct answer is Mjolnir! Only the worthy can lift it. [laughs] Sorry, Tony.",
+          "reveal": "[excited] Only the worthy can lift it. [laughs] Sorry, Tony.",
           "dailyDouble": false
         },
         {
-          "value": 400,
+          "value": 600,
           "clue": "Thanos hunts down all six of these to complete his gauntlet.",
           "answer": "The Infinity Stones",
           "accept": [
@@ -59,25 +77,7 @@
             "The Ten Rings",
             "The Kyber Stones"
           ],
-          "reveal": "The correct answer is the Infinity Stones! Space, Mind, Reality, Power, Time and Soul. Collect them all... but please don't.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "The Marvel Cinematic Universe began in 2008 with this film starring Robert Downey Jr.",
-          "answer": "Iron Man",
-          "accept": [
-            "iron man",
-            "iron man 1",
-            "ironman"
-          ],
-          "choices": [
-            "Iron Man",
-            "The Incredible Hulk",
-            "Captain America: The First Avenger",
-            "Thor"
-          ],
-          "reveal": "The correct answer is Iron Man! [chuckles] 'I am Iron Man' was improvised, and it changed movies forever.",
+          "reveal": "Space, Mind, Reality, Power, Time and Soul. Collect them all... but please don't.",
           "dailyDouble": false
         },
         {
@@ -95,7 +95,7 @@
             "The Multiverse",
             "The Nexus"
           ],
-          "reveal": "The correct answer is the Quantum Realm! [laughs] Scott Lang got stuck there for five years and it felt like five hours.",
+          "reveal": "[laughs] Scott Lang got stuck there for five years and it felt like five hours.",
           "dailyDouble": false
         },
         {
@@ -112,7 +112,7 @@
             "Xandar",
             "Sakaar"
           ],
-          "reveal": "[sighs] The correct answer is Vormir. A soul for a soul. Still not over it.",
+          "reveal": "[sighs] A soul for a soul. Still not over it.",
           "dailyDouble": false
         }
       ]
@@ -144,7 +144,7 @@
             "Iron Spider",
             "Hawkeye"
           ],
-          "reveal": "[excited] The correct answer is Spider-Man! Your friendly neighborhood one, of course.",
+          "reveal": "[excited] Your friendly neighborhood one, of course.",
           "dailyDouble": false
         },
         {
@@ -162,7 +162,7 @@
             "Abomination",
             "Groot"
           ],
-          "reveal": "The correct answer is the Hulk! [chuckles] That's my secret, Cap. I'm always angry.",
+          "reveal": "[chuckles] That's my secret, Cap. I'm always angry.",
           "dailyDouble": false
         },
         {
@@ -179,7 +179,7 @@
             "War Machine",
             "Falcon"
           ],
-          "reveal": "The correct answer is Black Panther! Wakanda forever!",
+          "reveal": "Wakanda forever!",
           "dailyDouble": false
         },
         {
@@ -196,7 +196,7 @@
             "The Hornet",
             "Firefly"
           ],
-          "reveal": "The correct answer is the Wasp! She got her name in the title of Ant-Man and the Wasp, and her own wings.",
+          "reveal": "She got her name in the title of Ant-Man and the Wasp, and her own wings.",
           "dailyDouble": false
         },
         {
@@ -213,7 +213,7 @@
             "Speed",
             "Makkari"
           ],
-          "reveal": "The correct answer is Quicksilver! [gasps] You didn't see that coming? Neither did he.",
+          "reveal": "[gasps] You didn't see that coming? Neither did he.",
           "dailyDouble": false
         }
       ]
@@ -244,7 +244,7 @@
             "Winter Soldier",
             "Thor"
           ],
-          "reveal": "[excited] The correct answer is Captain America! That shield is made of vibranium, and he throws it like a frisbee.",
+          "reveal": "[excited] That shield is made of vibranium, and he throws it like a frisbee.",
           "media": {
             "type": "image",
             "file": "media/marvel-heroes--hero-gear-200.jpg",
@@ -254,7 +254,8 @@
               "author": "Marvel Studios"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -271,7 +272,7 @@
             "Vision",
             "Ultron"
           ],
-          "reveal": "The correct answer is Iron Man! That glowing arc reactor kept Tony's heart going. Proof that Tony Stark has a heart.",
+          "reveal": "That glowing arc reactor kept Tony's heart going. Proof that Tony Stark has a heart.",
           "media": {
             "type": "image",
             "file": "media/marvel-heroes--hero-gear-400.jpg",
@@ -281,7 +282,8 @@
               "author": "Marvel Studios"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
@@ -297,7 +299,7 @@
             "Loki",
             "Thor"
           ],
-          "reveal": "The correct answer is Thanos! The Infinity Gauntlet. [whispers] Please keep your fingers apart.",
+          "reveal": "The Infinity Gauntlet. [whispers] Please keep your fingers apart.",
           "media": {
             "type": "image",
             "file": "media/marvel-heroes--hero-gear-600.jpg",
@@ -307,7 +309,8 @@
               "author": "Marvel Studios"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -325,7 +328,7 @@
             "The Ancient One",
             "Scarlet Witch"
           ],
-          "reveal": "The correct answer is Doctor Strange! The Eye of Agamotto held the Time Stone. [chuckles] Dormammu, I've come to bargain.",
+          "reveal": "The Eye of Agamotto held the Time Stone. [chuckles] Dormammu, I've come to bargain.",
           "media": {
             "type": "image",
             "file": "media/marvel-heroes--hero-gear-800.jpg",
@@ -335,7 +338,8 @@
               "author": "Marvel Studios"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -351,13 +355,18 @@
             "Odin",
             "Heimdall"
           ],
-          "reveal": "The correct answer is Loki! Those golden horns are pure mischief. [laughs] Even his helmet is dramatic.",
+          "reveal": "Those golden horns are pure mischief. [laughs] Even his helmet is dramatic.",
           "media": {
             "type": "image",
-            "prompt": "A golden helmet with two long curved horns sitting on a green velvet cushion in an Asgard-style throne room, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
+            "source": {
+              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:Loki%27s_Helmet_Thor_Ragnarok.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            },
             "file": "media/marvel-heroes--hero-gear-1000.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -389,7 +398,7 @@
             "Spider-Man",
             "Doctor Strange"
           ],
-          "reveal": "The correct answer is Ant-Man! Try the Quantum Pretzel. It's enormous. [laughs] Science!",
+          "reveal": "Try the Quantum Pretzel. It's enormous. [laughs] Science!",
           "media": {
             "type": "image",
             "file": "media/marvel-heroes--campus-life-200.jpg",
@@ -416,7 +425,7 @@
             "Milano",
             "Benatar"
           ],
-          "reveal": "The correct answer is the Quinjet! The Avengers' ride of choice. Parking up there must be a nightmare.",
+          "reveal": "The Avengers' ride of choice. Parking up there must be a nightmare.",
           "media": {
             "type": "image",
             "file": "media/marvel-heroes--campus-life-400.jpg",
@@ -444,7 +453,7 @@
             "Tokyo Disneyland",
             "Disneyland Paris"
           ],
-          "reveal": "The correct answer is Hong Kong Disneyland! Tony Stark flies you over the real Hong Kong skyline. [excited] Very cool.",
+          "reveal": "Tony Stark flies you over the real Hong Kong skyline. [excited] Very cool.",
           "media": {
             "type": "image",
             "file": "media/marvel-heroes--campus-life-600.jpg",
@@ -470,7 +479,7 @@
             "Thor",
             "Falcon"
           ],
-          "reveal": "The correct answer is Captain Marvel! Avengers Assemble: Flight Force opened in 2022 on the old Aerosmith coaster track. Higher, further, faster!",
+          "reveal": "Avengers Assemble: Flight Force opened in 2022 on the old Aerosmith coaster track. Higher, further, faster!",
           "media": {
             "type": "image",
             "file": "media/marvel-heroes--campus-life-800.jpg",
@@ -498,7 +507,7 @@
             "Pixar Pier",
             "Toy Story Land"
           ],
-          "reveal": "[gasps] The correct answer is a bug's land! It closed in 2018 so the Avengers could move in. [chuckles] Turns out heroes squash bugs.",
+          "reveal": "[gasps] It closed in 2018 so the Avengers could move in. [chuckles] Turns out heroes squash bugs.",
           "media": {
             "type": "image",
             "file": "media/marvel-heroes--campus-life-1000.jpg",
@@ -537,24 +546,24 @@
             "Steve Ditko",
             "Kevin Feige"
           ],
-          "reveal": "[excited] The correct answer is Stan Lee! Excelsior! His cameos were a treasure hunt in every film.",
+          "reveal": "[excited] Excelsior! His cameos were a treasure hunt in every film.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Disney bought Marvel Entertainment in this year.",
-          "answer": "2009",
+          "clue": "This 2014 Oscar winner was the first Walt Disney Animation film based on a Marvel comic.",
+          "answer": "Big Hero 6",
           "accept": [
-            "2009",
-            "two thousand nine"
+            "big hero 6",
+            "big hero six"
           ],
           "choices": [
-            "2009",
-            "2012",
-            "2006",
-            "2004"
+            "Big Hero 6",
+            "Bolt",
+            "Wreck-It Ralph",
+            "Zootopia"
           ],
-          "reveal": "The correct answer is 2009! About four billion dollars. [laughs] Pretty good deal in hindsight.",
+          "reveal": "Baymax is technically a Marvel hero. [laughs] Fist bump. Ba-la-la-la.",
           "dailyDouble": false
         },
         {
@@ -573,24 +582,24 @@
             "Temporal Vigilance Alliance",
             "Timeline Verification Authority"
           ],
-          "reveal": "The correct answer is the Time Variance Authority! For all time. Always. [chuckles] And Miss Minutes keeps it cheerful.",
+          "reveal": "For all time. Always. [chuckles] And Miss Minutes keeps it cheerful.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "This 2014 Oscar winner was the first Walt Disney Animation film based on a Marvel comic.",
-          "answer": "Big Hero 6",
+          "clue": "Disney bought Marvel Entertainment in this year.",
+          "answer": "2009",
           "accept": [
-            "big hero 6",
-            "big hero six"
+            "2009",
+            "two thousand nine"
           ],
           "choices": [
-            "Big Hero 6",
-            "Bolt",
-            "Wreck-It Ralph",
-            "Zootopia"
+            "2009",
+            "2012",
+            "2006",
+            "2004"
           ],
-          "reveal": "The correct answer is Big Hero 6! Baymax is technically a Marvel hero. [laughs] Fist bump. Ba-la-la-la.",
+          "reveal": "About four billion dollars. [laughs] Pretty good deal in hindsight.",
           "dailyDouble": false
         },
         {
@@ -608,7 +617,7 @@
             "A.I.M.",
             "The Hand"
           ],
-          "reveal": "The correct answer is the Ten Rings! Fans waited 13 years before Shang-Chi revealed their leader. Talk about a long setup.",
+          "reveal": "Fans waited 13 years before Shang-Chi revealed their leader. Talk about a long setup.",
           "dailyDouble": false
         }
       ]

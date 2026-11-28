@@ -39,7 +39,7 @@
             "Cabbage",
             "Squash"
           ],
-          "reveal": "The correct answer is a pumpkin! [chuckles] Great for coaches, pies and Halloween. Very versatile vegetable.",
+          "reveal": "[chuckles] Great for coaches, pies and Halloween. Very versatile vegetable.",
           "dailyDouble": false
         },
         {
@@ -57,7 +57,7 @@
             "Ten o'clock",
             "One o'clock"
           ],
-          "reveal": "The correct answer is midnight! [dramatic] Bong, bong, bong. Cinderella was the original Cinderella story about curfews.",
+          "reveal": "[dramatic] Bong, bong, bong. Cinderella was the original Cinderella story about curfews.",
           "dailyDouble": false
         },
         {
@@ -74,7 +74,7 @@
             "Drizella and Lucinda",
             "Javotte and Anastasia"
           ],
-          "reveal": "The correct answer is Anastasia and Drizella! [sarcastic] Two left feet, two sour attitudes, zero glass slippers.",
+          "reveal": "[sarcastic] Two left feet, two sour attitudes, zero glass slippers.",
           "dailyDouble": false
         },
         {
@@ -90,7 +90,7 @@
             "1959",
             "1946"
           ],
-          "reveal": "The correct answer is 1950! Cinderella was a smash hit, and the studio's bank account got its own happily ever after.",
+          "reveal": "Cinderella was a smash hit, and the studio's bank account got its own happily ever after.",
           "dailyDouble": false
         },
         {
@@ -106,7 +106,7 @@
             "Samson",
             "Khan"
           ],
-          "reveal": "The correct answer is Major! [laughs] Bruno the dog becomes the footman. Pretty big promotion for both of them.",
+          "reveal": "[laughs] Bruno the dog becomes the footman. Pretty big promotion for both of them.",
           "dailyDouble": false
         }
       ]
@@ -138,7 +138,7 @@
             "Hollywood Boulevard",
             "Buena Vista Street"
           ],
-          "reveal": "The correct answer is Main Street, U.S.A.! [whispers] Look up at the upstairs windows, they honor the people who built Disney.",
+          "reveal": "[whispers] Look up at the upstairs windows, they honor the people who built Disney.",
           "dailyDouble": false
         },
         {
@@ -154,7 +154,7 @@
             "Adventureland",
             "Discoveryland"
           ],
-          "reveal": "The correct answer is Tomorrowland! [dramatic pause] The future that never was, but always will be. Deep, right?",
+          "reveal": "[dramatic pause] The future that never was, but always will be. Deep, right?",
           "dailyDouble": false
         },
         {
@@ -170,7 +170,7 @@
             "New Orleans Square",
             "Liberty Square"
           ],
-          "reveal": "The correct answer is Adventureland! [mischievously] At Disneyland the pirates live in New Orleans Square instead. Sneaky pirates.",
+          "reveal": "[mischievously] At Disneyland the pirates live in New Orleans Square instead. Sneaky pirates.",
           "dailyDouble": true
         },
         {
@@ -186,24 +186,23 @@
             "Fantasyland",
             "New Orleans Square"
           ],
-          "reveal": "The correct answer is Liberty Square! [chuckles] Its Mansion is in a Hudson River Valley style. The ghosts love a good colonial vibe.",
+          "reveal": "[chuckles] Its Mansion is in a Hudson River Valley style. The ghosts love a good colonial vibe.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Above Tomorrowland, guests take a slow elevated tour on the Tomorrowland Transit Authority this.",
-          "answer": "PeopleMover",
+          "clue": "Added to Magic Kingdom in 2012, this Fantasyland area is home to Dumbo and The Barnstormer.",
+          "answer": "Storybook Circus",
           "accept": [
-            "peoplemover",
-            "people mover"
+            "storybook circus"
           ],
           "choices": [
-            "PeopleMover",
-            "Skyway",
-            "Monorail",
-            "Speedway"
+            "Storybook Circus",
+            "Toontown Fair",
+            "Storybook Land",
+            "Mickey's Birthdayland"
           ],
-          "reveal": "The correct answer is PeopleMover! It's the most relaxing ride in the park, and it even peeks inside Space Mountain.",
+          "reveal": "[laughs] It replaced Mickey's Toontown Fair, and Goofy got a circus-stunt makeover. Peanuts, anyone?",
           "dailyDouble": false
         }
       ]
@@ -233,7 +232,7 @@
             "Beast's Castle",
             "Arendelle Castle"
           ],
-          "reveal": "[excited] The correct answer is Cinderella Castle! It's about 189 feet tall, and it's a little taller than it looks thanks to forced perspective.",
+          "reveal": "[excited] It's about 189 feet tall, and it's a little taller than it looks thanks to forced perspective.",
           "media": {
             "type": "image",
             "file": "media/magic-kingdom-magic--zoomed-in-magic-200.jpg",
@@ -261,7 +260,7 @@
             "Prince Charming Regal Carrousel",
             "Astro Orbiter"
           ],
-          "reveal": "The correct answer is the Mad Tea Party! [laughs] Spin the wheel in the middle as hard as you dare. Lunch afterward is not recommended.",
+          "reveal": "[laughs] Spin the wheel in the middle as hard as you dare. Lunch afterward is not recommended.",
           "media": {
             "type": "image",
             "file": "media/magic-kingdom-magic--zoomed-in-magic-400.jpg",
@@ -287,7 +286,7 @@
             "Tower of Terror",
             "Seven Dwarfs Mine Train"
           ],
-          "reveal": "The correct answer is the Haunted Mansion! [whispers] Nine hundred ninety-nine happy haunts, but there's always room for one more.",
+          "reveal": "[whispers] Nine hundred ninety-nine happy haunts, but there's always room for one more.",
           "media": {
             "type": "image",
             "file": "media/magic-kingdom-magic--zoomed-in-magic-600.jpg",
@@ -313,7 +312,7 @@
             "Walt Disney's Enchanted Tiki Room",
             "Swiss Family Treehouse"
           ],
-          "reveal": "The correct answer is the Jungle Cruise! [mischievously] Home of the worst puns on Earth. I'm a fan, obviously.",
+          "reveal": "[mischievously] Home of the worst puns on Earth. I'm a fan, obviously.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up, original painterly digital illustration, no people, no characters, no logos, no text. A small striped-canopy riverboat with a rusty tin roof and a rope-wrapped wheel, gliding down a muddy jungle river past huge leaves and a wooden dock with crates.",
@@ -337,7 +336,7 @@
             "Astro Orbiter",
             "Dumbo the Flying Elephant"
           ],
-          "reveal": "The correct answer is Prince Charming Regal Carrousel! Its horses were hand carved in 1917, and it has been turning in Fantasyland since 1971.",
+          "reveal": "Its horses were hand carved in 1917, and it has been turning in Fantasyland since 1971.",
           "media": {
             "type": "image",
             "file": "media/magic-kingdom-magic--zoomed-in-magic-1000.jpg",
@@ -364,7 +363,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This indoor coaster rockets through the dark like you're flying through outer space.",
+          "clue": "Name this mountain.",
           "answer": "Space Mountain",
           "accept": [
             "space mountain"
@@ -375,12 +374,22 @@
             "Hyperspace Mountain",
             "TRON Lightcycle Run"
           ],
-          "reveal": "The correct answer is Space Mountain! [excited] Hold on tight, the stars are closer than they look.",
-          "dailyDouble": false
+          "reveal": "[excited] Hold on tight, the stars are closer than they look.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Magic_Kingdom_Space_Mountain.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Benjamin D. Esham (bdesham)"
+            },
+            "file": "media/magic-kingdom-magic--mountain-range-200.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This Fantasyland coaster's mine cars pass a sparkling diamond mine full of singing workers.",
+          "clue": "Name this Fantasyland coaster.",
           "answer": "Seven Dwarfs Mine Train",
           "accept": [
             "seven dwarfs mine train",
@@ -393,12 +402,22 @@
             "Barnstormer",
             "Matterhorn Bobsleds"
           ],
-          "reveal": "The correct answer is the Seven Dwarfs Mine Train! The cars swing side to side. Heigh-ho, heigh-ho!",
-          "dailyDouble": false
+          "reveal": "The cars swing side to side. Heigh-ho, heigh-ho!",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Seven_Dwarfs_Mine_Train.jpg",
+              "license": "CC BY-SA 2.0",
+              "author": "Josh Hallett from Winter Haven, FL, USA"
+            },
+            "file": "media/magic-kingdom-magic--mountain-range-400.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "This Frontierland coaster calls itself the wildest ride in the wilderness.",
+          "clue": "Name this mountain.",
           "answer": "Big Thunder Mountain Railroad",
           "accept": [
             "big thunder mountain railroad",
@@ -411,8 +430,18 @@
             "Expedition Everest",
             "Grizzly River Run"
           ],
-          "reveal": "The correct answer is Big Thunder Mountain Railroad! [sarcastic] A runaway mine train, and no one is driving. Totally fine.",
-          "dailyDouble": false
+          "reveal": "[sarcastic] A runaway mine train, and no one is driving. Totally fine.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Big_Thunder_Mountain_Railroad_2.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "AmaryllisGardener"
+            },
+            "file": "media/magic-kingdom-magic--mountain-range-600.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 800,
@@ -427,7 +456,7 @@
             "Kali River Rapids",
             "Big Thunder Mountain"
           ],
-          "reveal": "The correct answer is Splash Mountain! [laughs] Tiana kept the big drop, so yes, you're still going to get soaked.",
+          "reveal": "[laughs] Tiana kept the big drop, so yes, you're still going to get soaked.",
           "dailyDouble": false
         },
         {
@@ -443,7 +472,7 @@
             "1977",
             "1982"
           ],
-          "reveal": "The correct answer is 1975! Disneyland got its Space Mountain in 1977. Florida was first to the stars this time.",
+          "reveal": "Disneyland got its Space Mountain in 1977. Florida was first to the stars this time.",
           "dailyDouble": false
         }
       ]
@@ -474,7 +503,7 @@
             "Pumpkin coach",
             "Hot-air balloon"
           ],
-          "reveal": "The correct answer is the magic carpet! [laughs] A whole new world, with no seat belts.",
+          "reveal": "[laughs] A whole new world, with no seat belts.",
           "dailyDouble": false
         },
         {
@@ -492,7 +521,7 @@
             "Magic lamp",
             "Enchanted rose"
           ],
-          "reveal": "The correct answer is the Magic Mirror! [whispers] Never ask a question you don't want answered honestly.",
+          "reveal": "[whispers] Never ask a question you don't want answered honestly.",
           "dailyDouble": false
         },
         {
@@ -510,7 +539,7 @@
             "Night on Bald Mountain",
             "Dance of the Hours"
           ],
-          "reveal": "The correct answer is The Sorcerer's Apprentice! Mickey learned the hard way. Never skip your chores with magic.",
+          "reveal": "Mickey learned the hard way. Never skip your chores with magic.",
           "dailyDouble": false
         },
         {
@@ -529,7 +558,7 @@
             "16th",
             "25th"
           ],
-          "reveal": "The correct answer is his 21st birthday! [dramatic] If he can't learn to love by then, he stays a beast forever. No pressure.",
+          "reveal": "[dramatic] If he can't learn to love by then, he stays a beast forever. No pressure.",
           "dailyDouble": false
         },
         {
@@ -545,7 +574,7 @@
             "Zarnak",
             "Hocus Pocus"
           ],
-          "reveal": "The correct answer is Yen Sid! [excited] Spell it backward and you get Disney. Even the wizards love Walt.",
+          "reveal": "[excited] Spell it backward and you get Disney. Even the wizards love Walt.",
           "dailyDouble": false
         }
       ]

@@ -38,7 +38,7 @@
             "Ultron",
             "Kang"
           ],
-          "reveal": "[dramatically] The correct answer is Thanos! Perfectly balanced, as all answers should be.",
+          "reveal": "[dramatically] Perfectly balanced, as all answers should be.",
           "dailyDouble": false
         },
         {
@@ -54,28 +54,11 @@
             "J.A.R.V.I.S.",
             "Ego"
           ],
-          "reveal": "The correct answer is Ultron! [chuckles] Never let a robot read the news.",
+          "reveal": "[chuckles] Never let a robot read the news.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In Black Panther, Killmonger's Wakandan birth name is this.",
-          "answer": "N'Jadaka",
-          "accept": [
-            "n'jadaka",
-            "njadaka"
-          ],
-          "choices": [
-            "N'Jadaka",
-            "N'Jobu",
-            "M'Baku",
-            "W'Kabi"
-          ],
-          "reveal": "[excited] The correct answer is N'Jadaka! N'Jobu was his father.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Ego, Star-Lord's father, is a living one of these.",
           "answer": "Planet",
           "accept": [
@@ -89,11 +72,11 @@
             "Moon",
             "Comet"
           ],
-          "reveal": "The correct answer is a planet! [laughs] Dad jokes on a cosmic scale.",
+          "reveal": "[laughs] Dad jokes on a cosmic scale.",
           "dailyDouble": false
         },
         {
-          "value": 1000,
+          "value": 800,
           "clue": "Thor: Ragnarok's goddess of death, Hela, is this relation to Thor.",
           "answer": "Older sister",
           "accept": [
@@ -107,7 +90,24 @@
             "Aunt",
             "Mother"
           ],
-          "reveal": "[dramatically] The correct answer is his older sister! Family secrets, Asgard style.",
+          "reveal": "[dramatically] Family secrets, Asgard style.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "In Black Panther, Killmonger's Wakandan birth name is this.",
+          "answer": "N'Jadaka",
+          "accept": [
+            "n'jadaka",
+            "njadaka"
+          ],
+          "choices": [
+            "N'Jadaka",
+            "N'Jobu",
+            "M'Baku",
+            "W'Kabi"
+          ],
+          "reveal": "[excited] N'Jobu was his father.",
           "dailyDouble": false
         }
       ]
@@ -125,6 +125,23 @@
       "clues": [
         {
           "value": 200,
+          "clue": "This black alien symbiote with a white spider emblem became one of Spidey's fiercest foes.",
+          "answer": "Venom",
+          "accept": [
+            "venom",
+            "eddie brock"
+          ],
+          "choices": [
+            "Venom",
+            "Carnage",
+            "Toxin",
+            "Morbius"
+          ],
+          "reveal": "[excited] We are... the correct answer.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
           "clue": "This masked monarch of Latveria is the Fantastic Four's greatest enemy.",
           "answer": "Doctor Doom",
           "accept": [
@@ -140,11 +157,11 @@
             "Annihilus",
             "Galactus"
           ],
-          "reveal": "[dramatically] The correct answer is Doctor Doom! He refers to himself in the third person. Doom approves.",
+          "reveal": "[dramatically] He refers to himself in the third person. Doom approves.",
           "dailyDouble": false
         },
         {
-          "value": 400,
+          "value": 600,
           "clue": "This planet-eating cosmic giant sends the Silver Surfer ahead as his herald.",
           "answer": "Galactus",
           "accept": [
@@ -156,24 +173,7 @@
             "Thanos",
             "Knull"
           ],
-          "reveal": "The correct answer is Galactus! [chuckles] He's always hungry.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "This black alien symbiote with a white spider emblem became one of Spidey's fiercest foes.",
-          "answer": "Venom",
-          "accept": [
-            "venom",
-            "eddie brock"
-          ],
-          "choices": [
-            "Venom",
-            "Carnage",
-            "Toxin",
-            "Morbius"
-          ],
-          "reveal": "[excited] The correct answer is Venom! We are... the correct answer.",
+          "reveal": "[chuckles] He's always hungry.",
           "dailyDouble": false
         },
         {
@@ -190,7 +190,7 @@
             "Felton",
             "Frost"
           ],
-          "reveal": "The correct answer is Fisk! [dramatically] Big suit, bigger temper.",
+          "reveal": "[dramatically] Big suit, bigger temper.",
           "dailyDouble": false
         },
         {
@@ -208,7 +208,7 @@
             "The Thinker",
             "Egghead"
           ],
-          "reveal": "[excited] The correct answer is the Leader! He's very smart, and he wants you to know it.",
+          "reveal": "[excited] He's very smart, and he wants you to know it.",
           "dailyDouble": false
         }
       ]
@@ -237,7 +237,7 @@
             "Kang",
             "Proxima Midnight"
           ],
-          "reveal": "[dramatically] The correct answer is Thanos! And then Tony snapped back.",
+          "reveal": "[dramatically] And then Tony snapped back.",
           "dailyDouble": false,
           "quote": "I am inevitable."
         },
@@ -254,7 +254,7 @@
             "Malekith",
             "The Grandmaster"
           ],
-          "reveal": "The correct answer is Loki! [chuckles] Glorious purpose, questionable plans.",
+          "reveal": "[chuckles] Glorious purpose, questionable plans.",
           "dailyDouble": false,
           "quote": "I am burdened with glorious purpose."
         },
@@ -271,7 +271,7 @@
             "The Ten Rings",
             "The Hand"
           ],
-          "reveal": "[dramatically] The correct answer is HYDRA! Cut off one head, two more appear.",
+          "reveal": "[dramatically] Cut off one head, two more appear.",
           "dailyDouble": false,
           "quote": "Cut off one head, two more shall take its place."
         },
@@ -288,7 +288,7 @@
             "Whiplash",
             "The Mandarin"
           ],
-          "reveal": "The correct answer is Ultron! [laughs] A Pinocchio reference, very Disney of him.",
+          "reveal": "[laughs] A Pinocchio reference, very Disney of him.",
           "dailyDouble": false,
           "quote": "There are no strings on me."
         },
@@ -305,7 +305,7 @@
             "Shuma-Gorath",
             "Mordo"
           ],
-          "reveal": "[excited] The correct answer is Dormammu! The most annoying time loop in history.",
+          "reveal": "[excited] The most annoying time loop in history.",
           "dailyDouble": false,
           "quote": "I've come to bargain."
         }
@@ -324,7 +324,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This garish palace rules a trash planet. Name the planet.",
+          "clue": "Name this trash planet.",
           "answer": "Sakaar",
           "accept": [
             "sakaar"
@@ -335,7 +335,7 @@
             "Titan",
             "Contraxia"
           ],
-          "reveal": "[excited] The correct answer is Sakaar! The Grandmaster's party planet.",
+          "reveal": "[excited] The Grandmaster's party planet.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -345,11 +345,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This mining town is built inside a giant floating head. Name it.",
+          "clue": "Name this mining town in a giant head.",
           "answer": "Knowhere",
           "accept": [
             "knowhere"
@@ -360,7 +361,7 @@
             "Sakaar",
             "Contraxia"
           ],
-          "reveal": "The correct answer is Knowhere! [chuckles] The Collector's favorite neighborhood.",
+          "reveal": "[chuckles] The Collector's favorite neighborhood.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -370,7 +371,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -388,7 +390,7 @@
             "Red Skull",
             "Mephisto"
           ],
-          "reveal": "[dramatically] The correct answer is Doctor Doom! Latveria's tourism board is very strict.",
+          "reveal": "[dramatically] Latveria's tourism board is very strict.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -413,7 +415,7 @@
             "Vanaheim",
             "Svartalfheim"
           ],
-          "reveal": "The correct answer is Jotunheim! [shivers] Land of the Frost Giants.",
+          "reveal": "[shivers] Land of the Frost Giants.",
           "dailyDouble": true,
           "media": {
             "type": "image",
@@ -438,7 +440,7 @@
             "Lemuria",
             "Genosha"
           ],
-          "reveal": "[excited] The correct answer is Talokan! Inspired by Mesoamerican history.",
+          "reveal": "[excited] Inspired by Mesoamerican history.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -478,28 +480,43 @@
             "Ego",
             "Ronan"
           ],
-          "reveal": "[excited] The correct answer is the Collector! He should have read the return policy.",
+          "reveal": "[excited] He should have read the return policy.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "On Cosmic Rewind, the Guardians race to stop a world-eating Celestial known as this, the Searcher.",
-          "answer": "Eson",
+          "clue": "The Iron Man Experience sends riders soaring over the skyline of this city.",
+          "answer": "Hong Kong",
           "accept": [
-            "eson",
-            "eson the searcher"
+            "hong kong"
           ],
           "choices": [
-            "Eson",
-            "Arishem",
-            "Tiamut",
-            "Ego"
+            "Hong Kong",
+            "Tokyo",
+            "Shanghai",
+            "Singapore"
           ],
-          "reveal": "The correct answer is Eson the Searcher! [excited] Big, hungry, rewindable.",
+          "reveal": "[excited] Victoria Harbour never looked so armored.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "This copycat villain from the Black Widow film has stalked the grounds of Avengers Campus.",
+          "answer": "Taskmaster",
+          "accept": [
+            "taskmaster"
+          ],
+          "choices": [
+            "Taskmaster",
+            "Crossbones",
+            "Batroc",
+            "Ghost"
+          ],
+          "reveal": "[dramatically] Watch closely, they learn your moves.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "In Hong Kong's Nano Battle!, riders blast swarm bots sent by this HYDRA scientist.",
           "answer": "Arnim Zola",
           "accept": [
@@ -512,39 +529,24 @@
             "Baron Zemo",
             "Doctor Faustus"
           ],
-          "reveal": "[dramatically] The correct answer is Arnim Zola! Tiny bots, big lab coat.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "The Iron Man Experience sends riders soaring over the skyline of this city.",
-          "answer": "Hong Kong",
-          "accept": [
-            "hong kong"
-          ],
-          "choices": [
-            "Hong Kong",
-            "Tokyo",
-            "Shanghai",
-            "Singapore"
-          ],
-          "reveal": "The correct answer is Hong Kong! [excited] Victoria Harbour never looked so armored.",
+          "reveal": "[dramatically] Tiny bots, big lab coat.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "This copycat villain from the Black Widow film has stalked the grounds of Avengers Campus.",
-          "answer": "Taskmaster",
+          "clue": "On Cosmic Rewind, the Guardians race to stop a world-eating Celestial known as this, the Searcher.",
+          "answer": "Eson",
           "accept": [
-            "taskmaster"
+            "eson",
+            "eson the searcher"
           ],
           "choices": [
-            "Taskmaster",
-            "Crossbones",
-            "Batroc",
-            "Ghost"
+            "Eson",
+            "Arishem",
+            "Tiamut",
+            "Ego"
           ],
-          "reveal": "[dramatically] The correct answer is Taskmaster! Watch closely, they learn your moves.",
+          "reveal": "The Searcher! [excited] Big, hungry, rewindable.",
           "dailyDouble": false
         }
       ]

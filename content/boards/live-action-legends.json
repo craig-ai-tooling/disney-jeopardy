@@ -41,7 +41,7 @@
             "A balloon",
             "A broomstick"
           ],
-          "reveal": "The correct answer is an umbrella! And it has a talking parrot head handle. [laughs] Way better than an airplane, and no baggage fees.",
+          "reveal": "And it has a talking parrot head handle. [laughs] Way better than an airplane, and no baggage fees.",
           "dailyDouble": false
         },
         {
@@ -58,7 +58,7 @@
             "Gene Kelly",
             "Bob Hope"
           ],
-          "reveal": "The correct answer is Dick Van Dyke! [chuckles] He also played old Mr. Dawes Senior in a second role. And yes... about that accent.",
+          "reveal": "[chuckles] He also played old Mr. Dawes Senior in a second role. And yes... about that accent.",
           "dailyDouble": false
         },
         {
@@ -77,7 +77,7 @@
             "Feed the Birds",
             "Jolly Holiday"
           ],
-          "reveal": "The correct answer is Supercalifragilisticexpialidocious! [laughs] Try saying it backwards. Dociousaliexpilistic... you know what, never mind.",
+          "reveal": "[laughs] Try saying it backwards. Dociousaliexpilistic... you know what, never mind.",
           "dailyDouble": false
         },
         {
@@ -97,7 +97,7 @@
             "A penny",
             "A shilling"
           ],
-          "reveal": "The correct answer is tuppence! [sighs] Walt Disney said Feed the Birds was his favorite song. The Sherman Brothers played it for him on Friday afternoons.",
+          "reveal": "[sighs] Walt Disney said Feed the Birds was his favorite song. The Sherman Brothers played it for him on Friday afternoons.",
           "dailyDouble": false
         },
         {
@@ -114,7 +114,7 @@
             "Rather inclined to giggle",
             "Supercalifragilistic in every way"
           ],
-          "reveal": "The correct answer is practically perfect in every way! [mischievously] Michael's said extremely stubborn and suspicious. Accurate, honestly.",
+          "reveal": "[mischievously] Michael's said extremely stubborn and suspicious. Accurate, honestly.",
           "dailyDouble": false
         }
       ]
@@ -147,7 +147,7 @@
             "Turn invisible",
             "Travel back in time"
           ],
-          "reveal": "The correct answer is switch bodies! [laughs] Suddenly Mom has to go to high school and the kid has to go to work. Nobody wins.",
+          "reveal": "[laughs] Suddenly Mom has to go to high school and the kid has to go to work. Nobody wins.",
           "dailyDouble": false
         },
         {
@@ -166,7 +166,7 @@
             "Sharon",
             "Holly"
           ],
-          "reveal": "The correct answer is Hallie! Annie is the proper Londoner, Hallie the California girl. [chuckles] And they're both Lindsay Lohan.",
+          "reveal": "Annie is the proper Londoner, Hallie the California girl. [chuckles] And they're both Lindsay Lohan.",
           "dailyDouble": false
         },
         {
@@ -183,7 +183,7 @@
             "Camp Kikiwaka",
             "Camp Rock"
           ],
-          "reveal": "The correct answer is Camp Walden! [mischievously] They pull pranks, they go to isolation, they find out they're sisters. Classic camp.",
+          "reveal": "[mischievously] They pull pranks, they go to isolation, they find out they're sisters. Classic camp.",
           "dailyDouble": false
         },
         {
@@ -201,7 +201,7 @@
             "Julie Andrews",
             "Patty Duke"
           ],
-          "reveal": "The correct answer is Hayley Mills! [excited] And she sang Let's Get Together too. Double the twins, double the fun.",
+          "reveal": "[excited] And she sang Let's Get Together too. Double the twins, double the fun.",
           "dailyDouble": false
         },
         {
@@ -219,7 +219,7 @@
             "Brooke Shields",
             "Tatum O'Neal"
           ],
-          "reveal": "The correct answer is Jodie Foster! [gasps] Her mom was Barbara Harris. Then in 2003, Lindsay Lohan and Jamie Lee Curtis swapped again.",
+          "reveal": "[gasps] Her mom was Barbara Harris. Then in 2003, Lindsay Lohan and Jamie Lee Curtis swapped again.",
           "dailyDouble": true
         }
       ]
@@ -248,7 +248,7 @@
             "Twitches",
             "The Haunted Mansion"
           ],
-          "reveal": "The correct answer is Hocus Pocus! [mischievously] Never light the black flame candle. Especially not in Salem. Especially not on Halloween.",
+          "reveal": "[mischievously] Never light the black flame candle. Especially not in Salem. Especially not on Halloween.",
           "media": {
             "type": "image",
             "prompt": "A spooky colonial Salem cottage at night on Halloween, a bubbling iron cauldron, a stitched leather spell book with a strange eye on the cover, and a single black candle with an eerie green flame, original artwork, no people, no characters, no text, no logos",
@@ -258,7 +258,7 @@
         },
         {
           "value": 400,
-          "clue": "Name the Disney live-action film this scene evokes.",
+          "clue": "Name the film from one frame.",
           "answer": "Enchanted",
           "accept": [
             "enchanted"
@@ -269,7 +269,7 @@
             "The Princess Diaries",
             "Into the Woods"
           ],
-          "reveal": "The correct answer is Enchanted! [laughs] A storybook well that drops you into Times Square. Worst commute ever.",
+          "reveal": "[laughs] A storybook well that drops you into Times Square. Worst commute ever.",
           "media": {
             "type": "image",
             "file": "media/live-action-legends--prop-department-400.jpg",
@@ -279,11 +279,12 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Name the Disney live-action film this scene evokes.",
+          "clue": "Name the film from one frame.",
           "answer": "Bedknobs and Broomsticks",
           "accept": [
             "bedknobs and broomsticks",
@@ -296,7 +297,7 @@
             "Pete's Dragon",
             "The Love Bug"
           ],
-          "reveal": "The correct answer is Bedknobs and Broomsticks! [excited] A flying brass bed and an apprentice witch. Substitutiary locomotion!",
+          "reveal": "[excited] A flying brass bed and an apprentice witch. Substitutiary locomotion!",
           "media": {
             "type": "image",
             "file": "media/live-action-legends--prop-department-600.jpg",
@@ -306,7 +307,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -321,7 +323,7 @@
             "The Black Hole",
             "WarGames"
           ],
-          "reveal": "The correct answer is Tron! [gasps] 1982, and one of the first movies to use computer graphics in a big way. Ride its light cycle coaster at Magic Kingdom.",
+          "reveal": "[gasps] 1982, and one of the first movies to use computer graphics in a big way. Ride its light cycle coaster at Magic Kingdom.",
           "media": {
             "type": "image",
             "prompt": "An endless glowing digital landscape of neon blue grid lines, a glowing disc spinning in mid-air and a sleek light-trail motorcycle streak across black space, original artwork, no people, no characters, no text, no logos",
@@ -345,7 +347,7 @@
             "The Love Bug",
             "Pollyanna"
           ],
-          "reveal": "The correct answer is The Absent-Minded Professor! [laughs] Flying rubber and a flying Model T. It was remade in 1997 as Flubber.",
+          "reveal": "[laughs] Flying rubber and a flying Model T. It was remade in 1997 as Flubber.",
           "media": {
             "type": "image",
             "prompt": "A cluttered 1960s college science lab with a bubbling beaker of bouncy green goo, a basketball floating mid-air, and a black vintage Model T car flying over a small-town college at night, original artwork, no people, no characters, no text, no logos",
@@ -380,7 +382,7 @@
             "Haunted Mansion",
             "It's a Small World"
           ],
-          "reveal": "The correct answer is Pirates of the Caribbean! [laughs] It was the last ride Walt Disney personally worked on. Yo ho, yo ho!",
+          "reveal": "[laughs] It was the last ride Walt Disney personally worked on. Yo ho, yo ho!",
           "dailyDouble": false
         },
         {
@@ -397,7 +399,7 @@
             "Keira Knightley",
             "Anne Hathaway"
           ],
-          "reveal": "The correct answer is Emily Blunt! [chuckles] Bonus: Dwayne Johnson told the classic skipper puns. The backside of water, people!",
+          "reveal": "[chuckles] Bonus: Dwayne Johnson told the classic skipper puns. The backside of water, people!",
           "dailyDouble": false
         },
         {
@@ -414,7 +416,7 @@
             "Steve Martin",
             "Jim Carrey"
           ],
-          "reveal": "The correct answer is Eddie Murphy! [mischievously] Another movie followed in 2023. The mansion has 999 happy haunts, and room for one more.",
+          "reveal": "[mischievously] Another movie followed in 2023. The mansion has 999 happy haunts, and room for one more.",
           "dailyDouble": false
         },
         {
@@ -431,7 +433,7 @@
             "The Jamboree",
             "Big Al"
           ],
-          "reveal": "The correct answer is The Country Bears! [laughs] Not exactly a box office smash. But Big Al still has fans.",
+          "reveal": "[laughs] Not exactly a box office smash. But Big Al still has fans.",
           "dailyDouble": false
         },
         {
@@ -448,7 +450,7 @@
             "Bill Paxton",
             "Michael Keaton"
           ],
-          "reveal": "The correct answer is Steve Guttenberg! [gasps] It aired on The Wonderful World of Disney, three years after the Florida ride opened in 1994. Going... DOWN!",
+          "reveal": "[gasps] It aired on The Wonderful World of Disney, three years after the Florida ride opened in 1994. Going... DOWN!",
           "dailyDouble": false
         }
       ]
@@ -481,7 +483,7 @@
             "Paris",
             "Los Angeles"
           ],
-          "reveal": "The correct answer is New York City! [laughs] She wanders into Times Square in a gigantic wedding dress. Somehow nobody blinks.",
+          "reveal": "[laughs] She wanders into Times Square in a gigantic wedding dress. Somehow nobody blinks.",
           "dailyDouble": false
         },
         {
@@ -498,11 +500,27 @@
             "Queen Anne's Revenge",
             "The Interceptor"
           ],
-          "reveal": "The correct answer is the Black Pearl! [mischievously] The fastest ship in the Caribbean... when Jack can actually keep it.",
+          "reveal": "[mischievously] The fastest ship in the Caribbean... when Jack can actually keep it.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "In The Princess Diaries, Mia Thermopolis learns she is heir to the throne of this European country.",
+          "answer": "Genovia",
+          "accept": [
+            "genovia"
+          ],
+          "choices": [
+            "Genovia",
+            "Andalasia",
+            "Corona",
+            "Arendelle"
+          ],
+          "reveal": "[chuckles] Her grandmother, the queen, is played by Julie Andrews. Mary Poppins herself, giving princess lessons.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "In Enchanted, Giselle cleans a messy apartment with pigeons, rats and cockroaches while singing this.",
           "answer": "Happy Working Song",
           "accept": [
@@ -515,23 +533,7 @@
             "That's How You Know",
             "True Love's Kiss"
           ],
-          "reveal": "The correct answer is Happy Working Song! [laughs] A loving parody of Whistle While You Work, but with New York wildlife. Ew. Adorable, but ew.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "In The Princess Diaries, Mia Thermopolis learns she is heir to the throne of this European country.",
-          "answer": "Genovia",
-          "accept": [
-            "genovia"
-          ],
-          "choices": [
-            "Genovia",
-            "Andalasia",
-            "Corona",
-            "Arendelle"
-          ],
-          "reveal": "The correct answer is Genovia! [chuckles] Her grandmother, the queen, is played by Julie Andrews. Mary Poppins herself, giving princess lessons.",
+          "reveal": "[laughs] A loving parody of Whistle While You Work, but with New York wildlife. Ew. Adorable, but ew.",
           "dailyDouble": false
         },
         {
@@ -548,7 +550,7 @@
             "Meryl Streep",
             "Anjelica Huston"
           ],
-          "reveal": "The correct answer is Susan Sarandon! [excited] She ends the film as a giant dragon on top of the Woolworth Building. As one does.",
+          "reveal": "[excited] She ends the film as a giant dragon on top of the Woolworth Building. As one does.",
           "dailyDouble": false
         }
       ]

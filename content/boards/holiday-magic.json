@@ -27,24 +27,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Mickey's Christmas Carol, Mickey Mouse plays this kind-hearted, underpaid clerk",
-          "answer": "Bob Cratchit",
-          "accept": [
-            "bob cratchit",
-            "cratchit",
-            "bob"
-          ],
-          "choices": [
-            "Bob Cratchit",
-            "Ebenezer Scrooge",
-            "Jacob Marley",
-            "Fred"
-          ],
-          "reveal": "The correct answer is Bob Cratchit. Scrooge even scolds him for using one extra lump of coal. [sighs] Brrr.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
           "clue": "Fittingly, this famously rich and stingy Disney duck plays Ebenezer Scrooge",
           "answer": "Scrooge McDuck",
           "accept": [
@@ -58,7 +40,25 @@
             "Ludwig Von Drake",
             "Daisy Duck"
           ],
-          "reveal": "The correct answer is Scrooge McDuck. [laughs] Talk about typecasting! His name literally came from the original Dickens story.",
+          "reveal": "[laughs] Talk about typecasting! His name literally came from the original Dickens story.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "clue": "In Mickey's Christmas Carol, Mickey Mouse plays this kind-hearted, underpaid clerk",
+          "answer": "Bob Cratchit",
+          "accept": [
+            "bob cratchit",
+            "cratchit",
+            "bob"
+          ],
+          "choices": [
+            "Bob Cratchit",
+            "Ebenezer Scrooge",
+            "Jacob Marley",
+            "Fred"
+          ],
+          "reveal": "Scrooge even scolds him for using one extra lump of coal. [sighs] Brrr.",
           "dailyDouble": false
         },
         {
@@ -75,7 +75,7 @@
             "Fezziwig",
             "Tiny Tim"
           ],
-          "reveal": "The correct answer is Jacob Marley. Goofy as a clumsy, chain-rattling ghost is peak Goofy. [laughs] Gawrsh!",
+          "reveal": "Goofy as a clumsy, chain-rattling ghost is peak Goofy. [laughs] Gawrsh!",
           "dailyDouble": false
         },
         {
@@ -94,7 +94,7 @@
             "The Ghost of Christmas Yet to Come",
             "The Ghost of Jacob Marley"
           ],
-          "reveal": "The correct answer is the Ghost of Christmas Past. The Ghost of Christmas Present is Willie the Giant, and Yet to Come is none other than... [dramatic pause] Pete.",
+          "reveal": "The Ghost of Christmas Present is Willie the Giant, and Yet to Come is none other than... [dramatic pause] Pete.",
           "dailyDouble": true
         },
         {
@@ -111,7 +111,7 @@
             "Make Mine Music",
             "The Three Caballeros"
           ],
-          "reveal": "The correct answer is Fun and Fancy Free. Willie can turn into anything he wants, even a pink bunny. [chuckles] He would be AMAZING at a holiday party.",
+          "reveal": "Willie can turn into anything he wants, even a pink bunny. [chuckles] He would be AMAZING at a holiday party.",
           "dailyDouble": false
         }
       ]
@@ -140,7 +140,7 @@
             "Marshmallow",
             "Kristoff"
           ],
-          "reveal": "The correct answer is Olaf. Fun fact: that short played in theaters before Pixar's Coco. [laughs] A snowman opening for a skeleton party!",
+          "reveal": "Fun fact: that short played in theaters before Pixar's Coco. [laughs] A snowman opening for a skeleton party!",
           "dailyDouble": false
         },
         {
@@ -156,7 +156,7 @@
             "Chevy Chase",
             "Martin Short"
           ],
-          "reveal": "The correct answer is Tim Allen, who is also the voice of Buzz Lightyear. [excited] Santa AND a space ranger. Not bad for one resume.",
+          "reveal": ", who is also the voice of Buzz Lightyear. [excited] Santa AND a space ranger. Not bad for one resume.",
           "dailyDouble": false
         },
         {
@@ -175,7 +175,7 @@
             "A hamster",
             "A goldfish"
           ],
-          "reveal": "The correct answer is a puppy, named Buster. Mrs. Potato Head also shows up that morning, so Mr. Potato Head had a VERY merry Christmas. [chuckles]",
+          "reveal": ", named Buster. Mrs. Potato Head also shows up that morning, so Mr. Potato Head had a VERY merry Christmas. [chuckles]",
           "dailyDouble": false
         },
         {
@@ -191,7 +191,7 @@
             "Curtis",
             "Quintin"
           ],
-          "reveal": "The correct answer is Bernard. Elves in that movie are centuries old, which explains how he's so good at bossing around a grown man. [laughs]",
+          "reveal": "Elves in that movie are centuries old, which explains how he's so good at bossing around a grown man. [laughs]",
           "dailyDouble": false
         },
         {
@@ -210,7 +210,7 @@
             "Figaro and Cleo",
             "Max and P.J."
           ],
-          "reveal": "The correct answer is Chip 'n' Dale. Pluto spends the whole cartoon trying to evict them. [whispers] Spoiler... chipmunks always win.",
+          "reveal": "Pluto spends the whole cartoon trying to evict them. [whispers] Spoiler... chipmunks always win.",
           "dailyDouble": false
         }
       ]
@@ -240,7 +240,7 @@
             "Olaf",
             "Rapunzel"
           ],
-          "reveal": "The correct answer is Elsa. The cold never bothered her anyway, but it definitely bothers my heating bill. [sighs]",
+          "reveal": "The cold never bothered her anyway, but it definitely bothers my heating bill. [sighs]",
           "quote": "The cold never bothered me anyway.",
           "dailyDouble": false
         },
@@ -257,7 +257,7 @@
             "Olaf",
             "Oaken"
           ],
-          "reveal": "The correct answer is Kristoff, singing to Sven. [chuckles] Grammatically questionable... emotionally accurate.",
+          "reveal": ", singing to Sven. [chuckles] Grammatically questionable... emotionally accurate.",
           "quote": "Reindeers are better than people.",
           "dailyDouble": false
         },
@@ -276,7 +276,7 @@
             "The Mayor",
             "Dr. Finkelstein"
           ],
-          "reveal": "The correct answer is Jack Skellington, the Pumpkin King. [excited] His speaking voice is Chris Sarandon and his singing voice is composer Danny Elfman.",
+          "reveal": ", the Pumpkin King. [excited] His speaking voice is Chris Sarandon and his singing voice is composer Danny Elfman.",
           "quote": "Eureka! This year, Christmas will be ours!",
           "dailyDouble": false
         },
@@ -295,7 +295,7 @@
             "Harry",
             "Old Man Marley"
           ],
-          "reveal": "The correct answer is Kevin McCallister from Home Alone, now part of the Disney family thanks to 20th Century Studios. [mischievously] Keep the change, ya filthy animal.",
+          "reveal": "From Home Alone, now part of the Disney family thanks to 20th Century Studios. [mischievously] Keep the change, ya filthy animal.",
           "quote": "I made my family disappear!",
           "dailyDouble": false
         },
@@ -313,7 +313,7 @@
             "Mrs. Claus",
             "Comet"
           ],
-          "reveal": "The correct answer is Judy the elf from The Santa Clause. She also makes a mean cup of hot cocoa. [laughs] Believing is tasting!",
+          "reveal": "From The Santa Clause. She also makes a mean cup of hot cocoa. [laughs] Believing is tasting!",
           "quote": "Seeing isn't believing. Believing is seeing.",
           "dailyDouble": false
         }
@@ -344,7 +344,7 @@
             "Winter",
             "Jolly"
           ],
-          "reveal": "The correct answer is Christmas. Mickey's Very Merry Christmas Party, complete with parade, fireworks and plenty of free cookies. [excited] Yum!",
+          "reveal": "Mickey's Very Merry Christmas Party, complete with parade, fireworks and plenty of free cookies. [excited] Yum!",
           "dailyDouble": false
         },
         {
@@ -362,7 +362,7 @@
             "Seasons",
             "Arts"
           ],
-          "reveal": "The correct answer is the Festival of the Holidays. [laughs] Eating your way around the world is basically a winter sport.",
+          "reveal": "[laughs] Eating your way around the world is basically a winter sport.",
           "dailyDouble": false
         },
         {
@@ -379,12 +379,12 @@
             "Santa's Safari",
             "Merry Mekong"
           ],
-          "reveal": "The correct answer is the Jingle Cruise. Same terrible puns, now with tinsel. [chuckles] My kind of ride.",
+          "reveal": "Same terrible puns, now with tinsel. [chuckles] My kind of ride.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Every holiday season, Disneyland's Haunted Mansion gets a makeover themed to this Tim Burton-produced film",
+          "clue": "This holiday overlay is themed to which film?",
           "answer": "The Nightmare Before Christmas",
           "accept": [
             "the nightmare before christmas",
@@ -397,7 +397,7 @@
             "Frankenweenie",
             "Beetlejuice"
           ],
-          "reveal": "The correct answer is The Nightmare Before Christmas. Haunted Mansion Holiday has been scaring up seasonal cheer since 2001, complete with a GIANT gingerbread house.",
+          "reveal": "Haunted Mansion Holiday has been scaring up seasonal cheer since 2001, complete with a GIANT gingerbread house.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -407,7 +407,8 @@
               "license": "CC BY 2.0",
               "author": "HarshLight from San Jose, CA, USA"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -424,7 +425,7 @@
             "Joy to the World",
             "A Christmas Fantasy"
           ],
-          "reveal": "The correct answer is the Candlelight Processional. Stars like Cary Grant and James Earl Jones have narrated over the years. [gasps] Chills!",
+          "reveal": "Stars like Cary Grant and James Earl Jones have narrated over the years. [gasps] Chills!",
           "dailyDouble": false
         }
       ]
@@ -442,7 +443,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Toy Story 2, this trusty horse becomes Woody's loyal steed",
+          "clue": "Name this trusty steed.",
           "answer": "Bullseye",
           "accept": [
             "bullseye",
@@ -455,12 +456,22 @@
             "Trixie",
             "Rex"
           ],
-          "reveal": "The correct answer is Bullseye. He acts more like a puppy than a horse, which is adorable... [chuckles] and also a little confusing.",
-          "dailyDouble": false
+          "reveal": "He acts more like a puppy than a horse, which is adorable... [chuckles] and also a little confusing.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Bullseye-Woody-Jessie-Toy-Story-2.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            },
+            "file": "media/holiday-magic--santas-workshop-200.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "In Toy Story 3, this pink, strawberry-scented teddy bear rules Sunnyside Daycare",
+          "clue": "Name this strawberry-scented bear.",
           "answer": "Lotso",
           "accept": [
             "lotso",
@@ -474,8 +485,18 @@
             "Ken",
             "Stretch"
           ],
-          "reveal": "The correct answer is Lots-o'-Huggin' Bear, voiced by Ned Beatty. [sarcastic] He smells like strawberries and acts like a grumpy landlord.",
-          "dailyDouble": false
+          "reveal": "[sarcastic] He smells like strawberries and acts like a grumpy landlord.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Lotso.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            },
+            "file": "media/holiday-magic--santas-workshop-400.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -492,27 +513,11 @@
             "Second Chance Antiques",
             "Toys R Us"
           ],
-          "reveal": "The correct answer is Al's Toy Barn. Al is so cheap he dresses up as a chicken for his own commercials. [laughs] Bawk bawk.",
+          "reveal": "Al is so cheap he dresses up as a chicken for his own commercials. [laughs] Bawk bawk.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In Toy Story 4, Bo Peep's three-headed sheep are named Billy, Goat and this",
-          "answer": "Gruff",
-          "accept": [
-            "gruff"
-          ],
-          "choices": [
-            "Gruff",
-            "Buck",
-            "Fluffy",
-            "Clover"
-          ],
-          "reveal": "The correct answer is Gruff. Billy, Goat and Gruff, a sheep named after a goat fairy tale. [chuckles] Pixar loves a good pun as much as I do.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "In Toy Story 2, Al plans to sell the Woody's Roundup collection to a toy museum in this country",
           "answer": "Japan",
           "accept": [
@@ -524,7 +529,23 @@
             "England",
             "Canada"
           ],
-          "reveal": "The correct answer is Japan, to the Konishi Toy Museum in Tokyo. Stinky Pete wanted to go so badly he'd rather live in a museum than a kid's room.",
+          "reveal": ", to the Konishi Toy Museum in Tokyo. Stinky Pete wanted to go so badly he'd rather live in a museum than a kid's room.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "In Toy Story 4, Bo Peep's three-headed sheep are named Billy, Goat and this",
+          "answer": "Gruff",
+          "accept": [
+            "gruff"
+          ],
+          "choices": [
+            "Gruff",
+            "Buck",
+            "Fluffy",
+            "Clover"
+          ],
+          "reveal": "Billy, Goat and Gruff, a sheep named after a goat fairy tale. [chuckles] Pixar loves a good pun as much as I do.",
           "dailyDouble": false
         }
       ]

@@ -40,7 +40,7 @@
             "A deer",
             "A goblet"
           ],
-          "reveal": "[chuckles] The correct answer is an arrow! He goes looking for an arrow and finds a wizard. Talk about a lucky trip to the woods.",
+          "reveal": "[chuckles] He goes looking for an arrow and finds a wizard. Talk about a lucky trip to the woods.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Paris",
             "Atlantis"
           ],
-          "reveal": "[laughs] The correct answer is Bermuda! He comes back in shorts and sunglasses. Honestly, the man earned a vacation.",
+          "reveal": "[laughs] He comes back in shorts and sunglasses. Honestly, the man earned a vacation.",
           "dailyDouble": false
         },
         {
@@ -75,7 +75,7 @@
             "A bird, a frog and a squirrel",
             "A squirrel, a fish and a dog"
           ],
-          "reveal": "The correct answer is a fish, a squirrel and a bird! [sighs] And poor little girl squirrel never got over it. Merlin, you owe her a card.",
+          "reveal": "[sighs] And poor little girl squirrel never got over it. Merlin, you owe her a card.",
           "dailyDouble": false
         },
         {
@@ -91,7 +91,7 @@
             "Martin",
             "Mervin"
           ],
-          "reveal": "[laughs] The correct answer is Marvin! Make yourself at home, Marvin. If I got a name that wrong, I'd turn into a fish too.",
+          "reveal": "[laughs] Make yourself at home, Marvin. If I got a name that wrong, I'd turn into a fish too.",
           "dailyDouble": true
         },
         {
@@ -110,7 +110,7 @@
             "Wartinfectiosis",
             "Mimsneezalitis"
           ],
-          "reveal": "The correct answer is malignalitaloptereosis! Try saying that three times fast. [whispers] I can't even say it once.",
+          "reveal": "Try saying that three times fast. [whispers] I can't even say it once.",
           "dailyDouble": false
         }
       ]
@@ -140,44 +140,11 @@
             "Guido",
             "Fillmore"
           ],
-          "reveal": "[laughs] The correct answer is Mater! He's the world's best backwards driver and the world's worst at keeping quiet near sleeping tractors.",
+          "reveal": "[laughs] He's the world's best backwards driver and the world's worst at keeping quiet near sleeping tractors.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Three dairy cows try to save the Patch of Heaven farm in this 2004 film, with songs by Alan Menken.",
-          "answer": "Home on the Range",
-          "accept": [
-            "home on the range"
-          ],
-          "choices": [
-            "Home on the Range",
-            "Brother Bear",
-            "Chicken Little",
-            "The Fox and the Hound"
-          ],
-          "reveal": "The correct answer is Home on the Range! [chuckles] It's the Disney movie everybody forgets, which makes it perfect for a game show.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Butch, Nash and Ramsey are T. rex ranchers herding longhorns in this Pixar film.",
-          "answer": "The Good Dinosaur",
-          "accept": [
-            "the good dinosaur",
-            "good dinosaur"
-          ],
-          "choices": [
-            "The Good Dinosaur",
-            "Toy Story",
-            "Cars 3",
-            "Elemental"
-          ],
-          "reveal": "[excited] The correct answer is The Good Dinosaur! Dinosaur cowboys. Somebody at Pixar had a really great Tuesday.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "He doesn't own a single cow, but this man has been the voice of Goofy since 1987, and his last name is a farm job.",
           "answer": "Bill Farmer",
           "accept": [
@@ -190,7 +157,40 @@
             "Jim Cummings",
             "Bill Rancher"
           ],
-          "reveal": "[laughs] The correct answer is Bill Farmer! Gawrsh. He's been Goofy for over three decades, and his name is the best part of this category.",
+          "reveal": "[laughs] Gawrsh. He's been Goofy for over three decades, and his name is the best part of this category.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "Three dairy cows try to save the Patch of Heaven farm in this 2004 film, with songs by Alan Menken.",
+          "answer": "Home on the Range",
+          "accept": [
+            "home on the range"
+          ],
+          "choices": [
+            "Home on the Range",
+            "Brother Bear",
+            "Chicken Little",
+            "The Fox and the Hound"
+          ],
+          "reveal": "[chuckles] It's the Disney movie everybody forgets, which makes it perfect for a game show.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Butch, Nash and Ramsey are T. rex ranchers herding longhorns in this Pixar film.",
+          "answer": "The Good Dinosaur",
+          "accept": [
+            "the good dinosaur",
+            "good dinosaur"
+          ],
+          "choices": [
+            "The Good Dinosaur",
+            "Toy Story",
+            "Cars 3",
+            "Elemental"
+          ],
+          "reveal": "[excited] Dinosaur cowboys. Somebody at Pixar had a really great Tuesday.",
           "dailyDouble": false
         },
         {
@@ -206,7 +206,7 @@
             "Verdana",
             "Glowroot"
           ],
-          "reveal": "The correct answer is Pando! And spoiler alert, farming it turns out to be a really bad idea for a very big turtle.",
+          "reveal": "And spoiler alert, farming it turns out to be a really bad idea for a very big turtle.",
           "dailyDouble": false
         }
       ]
@@ -236,7 +236,7 @@
             "Zurg",
             "Rex"
           ],
-          "reveal": "[excited] The correct answer is Buzz Lightyear! Falling with style since 1995.",
+          "reveal": "[excited] Falling with style since 1995.",
           "quote": "To infinity and beyond!",
           "dailyDouble": false
         },
@@ -253,7 +253,7 @@
             "Sven",
             "Anna"
           ],
-          "reveal": "[sighs] The correct answer is Olaf! The only snowman who would happily melt for a friend. Somebody get him a fan.",
+          "reveal": "[sighs] The only snowman who would happily melt for a friend. Somebody get him a fan.",
           "quote": "Some people are worth melting for.",
           "dailyDouble": false
         },
@@ -271,7 +271,7 @@
             "Moana",
             "Boo"
           ],
-          "reveal": "[chuckles] The correct answer is Lilo! Ohana means family, and family means even a blue alien gets a hug.",
+          "reveal": "[chuckles] Ohana means family, and family means even a blue alien gets a hug.",
           "quote": "Ohana means family. Family means nobody gets left behind.",
           "dailyDouble": false
         },
@@ -290,7 +290,7 @@
             "Miguel",
             "Chicharron"
           ],
-          "reveal": "[gasps] The correct answer is Hector! And his partner Ernesto did not take it well. At all. Poison is not a breakup strategy.",
+          "reveal": "[gasps] And his partner Ernesto did not take it well. At all. Poison is not a breakup strategy.",
           "quote": "I'm going home, Ernesto. Hate me if you want.",
           "dailyDouble": false
         },
@@ -307,7 +307,7 @@
             "Dim",
             "Francis"
           ],
-          "reveal": "[laughs] The correct answer is Heimlich! His wings are about the size of a postage stamp, but hey, a dream is a dream.",
+          "reveal": "[laughs] His wings are about the size of a postage stamp, but hey, a dream is a dream.",
           "quote": "I'm a beautiful butterfly!",
           "dailyDouble": false
         }
@@ -326,7 +326,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This water park's giant surf pool sits below a shrimp boat stuck on top of Mount Mayday. Name the water park.",
+          "clue": "Name this water park.",
           "answer": "Typhoon Lagoon",
           "accept": [
             "typhoon lagoon",
@@ -338,7 +338,7 @@
             "River Country",
             "Aquatopia"
           ],
-          "reveal": "[excited] The correct answer is Typhoon Lagoon! The boat is Miss Tilly, and she blows water every half hour. [laughs] Rude, but refreshing.",
+          "reveal": "[excited] The boat is Miss Tilly, and she blows water every half hour. [laughs] Rude, but refreshing.",
           "media": {
             "type": "image",
             "file": "media/itm-classics-1--beat-the-heat-200.jpg",
@@ -348,11 +348,12 @@
               "author": "elisfkc from Orlando, FL, United States"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This air-conditioned EPCOT pavilion is home to Soarin' and Living with the Land. Name it.",
+          "clue": "Name this EPCOT pavilion.",
           "answer": "The Land",
           "accept": [
             "the land",
@@ -365,21 +366,22 @@
             "Imagination!",
             "Wonders of Life"
           ],
-          "reveal": "The correct answer is The Land! Grab a seat at the Garden Grill, which slowly rotates while you eat. [chuckles] Dinner and a ride.",
+          "reveal": "Grab a seat at the Garden Grill, which slowly rotates while you eat. [chuckles] Dinner and a ride.",
           "media": {
             "type": "image",
-            "file": "media/itm-classics-1--beat-the-heat-400.jpg",
             "source": {
-              "url": "https://commons.wikimedia.org/wiki/File:TheLandatEpcot.JPG",
-              "license": "CC BY-SA 3.0",
-              "author": "UpstateNYer"
-            }
+              "url": "https://commons.wikimedia.org/wiki/File:The_Land_entrance.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Michael Rivera"
+            },
+            "file": "media/itm-classics-1--beat-the-heat-400.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Sit in the first rows of this Hollywood Studios amphitheater and you may get splashed during this nighttime show.",
+          "clue": "Which nighttime show splashes this stage?",
           "answer": "Fantasmic!",
           "accept": [
             "fantasmic",
@@ -391,7 +393,7 @@
             "Wonderful World of Animation",
             "Beauty and the Beast Live"
           ],
-          "reveal": "[excited] The correct answer is Fantasmic! The Hollywood Hills Amphitheater is not in Hollywood, but the dragon definitely is on fire.",
+          "reveal": "[excited] The Hollywood Hills Amphitheater is not in Hollywood, but the dragon definitely is on fire.",
           "media": {
             "type": "image",
             "file": "media/itm-classics-1--beat-the-heat-600.jpg",
@@ -401,37 +403,39 @@
               "author": "Whitenep"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "This shady Animal Kingdom theater hosted Tarzan Rocks! before Finding Nemo: The Musical arrived in 2007. Name the venue.",
-          "answer": "Theater in the Wild",
+          "clue": "Name this water park.",
+          "answer": "Blizzard Beach",
           "accept": [
-            "theater in the wild",
-            "theatre in the wild"
+            "blizzard beach",
+            "disney's blizzard beach"
           ],
           "choices": [
-            "Theater in the Wild",
-            "Festival of the Lion King Theater",
-            "Harambe Theatre",
-            "Hyperion Theater"
+            "Blizzard Beach",
+            "Typhoon Lagoon",
+            "River Country",
+            "Volcano Bay"
           ],
-          "reveal": "The correct answer is Theater in the Wild! Swim on over and enjoy some air conditioning with your fish.",
+          "reveal": "[laughs] Legend says a freak Florida snowstorm built a ski resort, then it melted into a water park. Summit Plummet drops 120 feet!",
           "media": {
             "type": "image",
-            "file": "media/itm-classics-1--beat-the-heat-800.jpg",
             "source": {
-              "url": "https://commons.wikimedia.org/wiki/File:Finding_Nemo_The_Musical_at_Animal_Kingdom.JPG",
+              "url": "https://commons.wikimedia.org/wiki/File:Summit_Plummet.jpg",
               "license": "Public domain",
-              "author": "Malpass93"
-            }
+              "author": "User:Dr latino999"
+            },
+            "file": "media/itm-classics-1--beat-the-heat-800.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "This often-forgotten EPCOT building between Test Track and Mexico is a cool spot for events and festivals. Name it.",
+          "clue": "Name this often-forgotten EPCOT building.",
           "answer": "Odyssey Pavilion",
           "accept": [
             "odyssey",
@@ -444,7 +448,7 @@
             "CommuniCore",
             "Horizons"
           ],
-          "reveal": "[whispers] The correct answer is the Odyssey Pavilion! It opened in 1982 as a restaurant, and these days it's EPCOT's best-kept indoor secret.",
+          "reveal": "[whispers] It opened in 1982 as a restaurant, and these days it's EPCOT's best-kept indoor secret.",
           "media": {
             "type": "image",
             "file": "media/itm-classics-1--beat-the-heat-1000.jpg",
@@ -454,7 +458,8 @@
               "author": "Jedi94"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -482,7 +487,7 @@
             "Enchanted",
             "Tangled"
           ],
-          "reveal": "The correct answer is Cinderella! One glass slipper, left behind at midnight. Worst lost-and-found case in history.",
+          "reveal": "One glass slipper, left behind at midnight. Worst lost-and-found case in history.",
           "media": {
             "type": "image",
             "file": "media/itm-classics-1--extreme-close-up-200.jpg",
@@ -507,7 +512,7 @@
             "Snow White and the Seven Dwarfs",
             "Frozen"
           ],
-          "reveal": "The correct answer is Beauty and the Beast! When that last petal falls, it's game over. [whispers] No pressure.",
+          "reveal": "When that last petal falls, it's game over. [whispers] No pressure.",
           "media": {
             "type": "image",
             "file": "media/itm-classics-1--extreme-close-up-400.jpg",
@@ -532,7 +537,7 @@
             "Raya and the Last Dragon",
             "Encanto"
           ],
-          "reveal": "[excited] The correct answer is Moana! It's the heart of Te Fiti, and you're welcome. [laughs] Sorry, wrong demigod.",
+          "reveal": "[excited] It's the heart of Te Fiti, and you're welcome. [laughs] Sorry, wrong demigod.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of a smooth glowing green pounamu stone with a spiral carved into it, resting on dark ocean sand with sparkling water Original illustration, 16:9, rich saturated colors, cinematic lighting, no people, no characters, no text, no logos.",
@@ -553,7 +558,7 @@
             "A Bug's Life",
             "Hercules"
           ],
-          "reveal": "[gasps] The correct answer is Aladdin! The golden scarab leads to the Cave of Wonders. Touch nothing but the lamp!",
+          "reveal": "[gasps] The golden scarab leads to the Cave of Wonders. Touch nothing but the lamp!",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of a golden scarab beetle amulet split into two halves with glowing red eyes, desert sand blowing past at night Original illustration, 16:9, rich saturated colors, cinematic lighting, no people, no characters, no text, no logos.",
@@ -575,7 +580,7 @@
             "Frozen II",
             "Atlantis: The Lost Empire"
           ],
-          "reveal": "The correct answer is Raya and the Last Dragon! The Dragon Gem broke into five pieces, and everyone fought over them. [sighs] Classic group project.",
+          "reveal": "The Dragon Gem broke into five pieces, and everyone fought over them. [sighs] Classic group project.",
           "media": {
             "type": "image",
             "file": "media/itm-classics-1--extreme-close-up-1000.jpg",

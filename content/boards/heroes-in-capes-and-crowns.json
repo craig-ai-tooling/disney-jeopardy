@@ -40,7 +40,7 @@
             "Genovia",
             "Sokovia"
           ],
-          "reveal": "[cheerful] The correct answer is Wakanda! Wakanda forever! Go ahead, cross those arms. I'll wait.",
+          "reveal": "[cheerful] Wakanda forever! Go ahead, cross those arms. I'll wait.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Uru",
             "Kryptonite"
           ],
-          "reveal": "The correct answer is vibranium! [chuckles] Captain America's shield is made of it too. Kryptonite is from a whole other comic universe.",
+          "reveal": "[chuckles] Captain America's shield is made of it too. Kryptonite is from a whole other comic universe.",
           "dailyDouble": false
         },
         {
@@ -75,12 +75,12 @@
             "The sun drop",
             "The golden lotus"
           ],
-          "reveal": "The correct answer is the heart-shaped herb! [whispers] Not recommended for salads. Side effects include superpowers.",
+          "reveal": "[whispers] Not recommended for salads. Side effects include superpowers.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Challengers fight for Wakanda's throne in ritual combat at this cliffside location.",
+          "clue": "Name this ritual battleground.",
           "answer": "Warrior Falls",
           "accept": [
             "warrior falls"
@@ -91,8 +91,18 @@
             "Jabari Gorge",
             "Golden City Falls"
           ],
-          "reveal": "The correct answer is Warrior Falls! [gasps] Nothing says job interview like fighting on the edge of a waterfall.",
-          "dailyDouble": true
+          "reveal": "[gasps] Nothing says job interview like fighting on the edge of a waterfall.",
+          "dailyDouble": true,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:Wakanda%27s_Warrior_Falls.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            },
+            "file": "media/heroes-in-capes-and-crowns--king-of-wakanda-800.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -110,7 +120,7 @@
             "Michael Giacchino",
             "Hans Zimmer"
           ],
-          "reveal": "[impressed] The correct answer is Ludwig Göransson! He traveled to Senegal and South Africa to research the music. Royal-level homework.",
+          "reveal": "[impressed] He traveled to Senegal and South Africa to research the music. Royal-level homework.",
           "dailyDouble": false
         }
       ]
@@ -139,7 +149,7 @@
             "Odin",
             "Heimdall"
           ],
-          "reveal": "The correct answer is Thor! [laughs] Prince, Avenger, and owner of the most stylish hammer in the galaxy.",
+          "reveal": "[laughs] Prince, Avenger, and owner of the most stylish hammer in the galaxy.",
           "dailyDouble": false
         },
         {
@@ -157,12 +167,12 @@
             "Kay",
             "Lancelot"
           ],
-          "reveal": "The correct answer is Arthur! [cheerful] From kitchen scullery boy to King of England in one tug. Best career move ever.",
+          "reveal": "[cheerful] From kitchen scullery boy to King of England in one tug. Best career move ever.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "This warrior princess of Heart travels Kumandra to find the last dragon, Sisu.",
+          "clue": "Name this warrior princess.",
           "answer": "Raya",
           "accept": [
             "raya",
@@ -174,12 +184,22 @@
             "Virana",
             "Kida"
           ],
-          "reveal": "The correct answer is Raya! [excited] Princess, warrior AND a world-class trust-issues haver. Relatable.",
-          "dailyDouble": false
+          "reveal": "[excited] Princess, warrior AND a world-class trust-issues haver. Relatable.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Raya.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            },
+            "file": "media/heroes-in-capes-and-crowns--super-royals-600.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "In Black Panther: Wakanda Forever, this underwater king rules the hidden kingdom of Talokan.",
+          "clue": "Name this underwater king.",
           "answer": "Namor",
           "accept": [
             "namor",
@@ -191,8 +211,18 @@
             "Triton",
             "Aquaman"
           ],
-          "reveal": "The correct answer is Namor! [dramatic pause] Feathered serpent god to his people. Ankle wings to the rest of us.",
-          "dailyDouble": false
+          "reveal": "[dramatic pause] Feathered serpent god to his people. Ankle wings to the rest of us.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:Namor.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            },
+            "file": "media/heroes-in-capes-and-crowns--super-royals-800.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -207,7 +237,7 @@
             "Bor",
             "Ymir"
           ],
-          "reveal": "[impressed] The correct answer is Laufey! [sarcastic] Family reunions in Asgard are just a LITTLE awkward.",
+          "reveal": "[sarcastic] Family reunions in Asgard are just a LITTLE awkward.",
           "dailyDouble": false
         }
       ]
@@ -236,7 +266,7 @@
             "Belle",
             "Snow White"
           ],
-          "reveal": "The correct answer is Cinderella! [laughs] Glass shoes. Dancing until midnight. Absolutely zero arch support.",
+          "reveal": "[laughs] Glass shoes. Dancing until midnight. Absolutely zero arch support.",
           "media": {
             "type": "image",
             "file": "media/heroes-in-capes-and-crowns--crown-jewels-200.jpg",
@@ -261,7 +291,7 @@
             "Te Ka",
             "Gramma Tala"
           ],
-          "reveal": "The correct answer is Moana! [cheerful] The heart of Te Fiti. Strictly speaking, she's returning it, not keeping it. Very hero of her.",
+          "reveal": "[cheerful] The heart of Te Fiti. Strictly speaking, she's returning it, not keeping it. Very hero of her.",
           "media": {
             "type": "image",
             "file": "media/heroes-in-capes-and-crowns--crown-jewels-400.jpg",
@@ -287,7 +317,7 @@
             "Achilles",
             "Jason"
           ],
-          "reveal": "The correct answer is Hercules! [excited] That lightning bolt medallion proves he's the son of Zeus. Go the distance, buddy!",
+          "reveal": "[excited] That lightning bolt medallion proves he's the son of Zeus. Go the distance, buddy!",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of a round golden medallion stamped with a lightning bolt, hanging from a leather cord on a Greek marble column, golden clouds behind, no people or characters",
@@ -309,7 +339,7 @@
             "Mushu",
             "Mei"
           ],
-          "reveal": "The correct answer is Mulan! [whispers] The Emperor gave her his crest and the villain's sword, so the world knows what she did for China.",
+          "reveal": "[whispers] The Emperor gave her his crest and the villain's sword, so the world knows what she did for China.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of a carved jade-and-gold imperial pendant on a red silk cord lying beside a curved sword on a lacquered table, cherry blossom petals scattered, no people or characters",
@@ -332,7 +362,7 @@
             "Helga",
             "Raya"
           ],
-          "reveal": "[gasps] The correct answer is Kida! The Atlantean crystal. Princess of Atlantis, ancient lore expert, and fantastic swimmer.",
+          "reveal": "[gasps] The Atlantean crystal. Princess of Atlantis, ancient lore expert, and fantastic swimmer.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of a glowing blue crystal pendant on a cord, floating above ancient carved stone glyphs in a dark underwater city, beams of light around it, no people or characters",
@@ -367,7 +397,7 @@
             "Fairy Godmother's Salon",
             "Castle Couture"
           ],
-          "reveal": "The correct answer is Bibbidi Bobbidi Boutique! [excited] Walk in a kid, walk out a royal. Glitter will be found in your car for YEARS.",
+          "reveal": "[excited] Walk in a kid, walk out a royal. Glitter will be found in your car for YEARS.",
           "dailyDouble": false
         },
         {
@@ -385,7 +415,7 @@
             "Test Track",
             "Mission: SPACE"
           ],
-          "reveal": "The correct answer is Cosmic Rewind! [laughs] It opened in 2022 and became one of the longest enclosed coasters in the world. Awesome Mix not included.",
+          "reveal": "[laughs] It opened in 2022 and became one of the longest enclosed coasters in the world. Awesome Mix not included.",
           "dailyDouble": false
         },
         {
@@ -402,7 +432,7 @@
             "Stark Food Lab",
             "Quantum Cafe"
           ],
-          "reveal": "The correct answer is Pym Test Kitchen! [chuckles] Giant pretzels, teeny-tiny snacks. Ant-Man would be proud.",
+          "reveal": "[chuckles] Giant pretzels, teeny-tiny snacks. Ant-Man would be proud.",
           "dailyDouble": false
         },
         {
@@ -419,7 +449,7 @@
             "Stave Church Gallery",
             "Princess Fairytale Hall"
           ],
-          "reveal": "The correct answer is Royal Sommerhus! [cheerful] Even queens need a vacation home. Elsa keeps the air conditioning very, VERY cold.",
+          "reveal": "[cheerful] Even queens need a vacation home. Elsa keeps the air conditioning very, VERY cold.",
           "dailyDouble": false
         },
         {
@@ -437,7 +467,7 @@
             "Spider-Man W.E.B. Adventure",
             "Rock 'n' Roller Coaster"
           ],
-          "reveal": "[impressed] The correct answer is Avengers Assemble: Flight Force! It replaced the old Rock 'n' Roller Coaster in 2022. True nerds knew.",
+          "reveal": "[impressed] It replaced the old Rock 'n' Roller Coaster in 2022. True nerds knew.",
           "dailyDouble": false
         }
       ]
@@ -466,11 +496,29 @@
             "Poseidon",
             "Apollo"
           ],
-          "reveal": "The correct answer is Zeus! [laughs] Throws lightning, rules Olympus, still gets lost looking for his son's baby pictures.",
+          "reveal": "[laughs] Throws lightning, rules Olympus, still gets lost looking for his son's baby pictures.",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "In the Kingdom Hearts video games, Donald and Goofy serve this king.",
+          "answer": "King Mickey",
+          "accept": [
+            "king mickey",
+            "mickey",
+            "mickey mouse"
+          ],
+          "choices": [
+            "King Mickey",
+            "King Triton",
+            "King Louie",
+            "King Hubert"
+          ],
+          "reveal": "[excited] Mouse, monarch, keyblade master. Not bad for a guy in red shorts.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "Prince Naveen comes to New Orleans from this faraway kingdom.",
           "answer": "Maldonia",
           "accept": [
@@ -482,11 +530,11 @@
             "Arendelle",
             "Agrabah"
           ],
-          "reveal": "The correct answer is Maldonia! [chuckles] A prince with no money, a ukulele, and a frog problem.",
+          "reveal": "[chuckles] A prince with no money, a ukulele, and a frog problem.",
           "dailyDouble": false
         },
         {
-          "value": 600,
+          "value": 800,
           "clue": "Elsa gives Kristoff this official royal title at the end of Frozen.",
           "answer": "Official Arendelle Ice Master and Deliverer",
           "accept": [
@@ -501,25 +549,7 @@
             "Keeper of the Northern Ice",
             "Arendelle Ice Guard"
           ],
-          "reveal": "The correct answer is Official Arendelle Ice Master and Deliverer! [laughs] He got a new sled AND a title. Best sled upgrade ever.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "In the Kingdom Hearts video games, Donald and Goofy serve this king.",
-          "answer": "King Mickey",
-          "accept": [
-            "king mickey",
-            "mickey",
-            "mickey mouse"
-          ],
-          "choices": [
-            "King Mickey",
-            "King Triton",
-            "King Louie",
-            "King Hubert"
-          ],
-          "reveal": "The correct answer is King Mickey! [excited] Mouse, monarch, keyblade master. Not bad for a guy in red shorts.",
+          "reveal": "[laughs] He got a new sled AND a title. Best sled upgrade ever.",
           "dailyDouble": false
         },
         {
@@ -535,7 +565,7 @@
             "The Incredibles",
             "Mighty Med"
           ],
-          "reveal": "[impressed] The correct answer is Sky High! Hero or sidekick? Lunch table drama has never been so super.",
+          "reveal": "[impressed] Hero or sidekick? Lunch table drama has never been so super.",
           "dailyDouble": false
         }
       ]

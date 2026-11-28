@@ -39,7 +39,7 @@
             "Power Stone",
             "Reality Stone"
           ],
-          "reveal": "[excited] The correct answer is the Space Stone! Blue cube, big trouble.",
+          "reveal": "[excited] Blue cube, big trouble.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Time Stone",
             "Space Stone"
           ],
-          "reveal": "The correct answer is the Mind Stone! [warmly] A synthezoid with a heart of gold. Well, yellow.",
+          "reveal": "[warmly] A synthezoid with a heart of gold. Well, yellow.",
           "dailyDouble": false
         },
         {
@@ -73,7 +73,7 @@
             "Soul Stone",
             "Power Stone"
           ],
-          "reveal": "[excited] The correct answer is the Time Stone! Dormammu, I've come to bargain.",
+          "reveal": "[excited] Dormammu, I've come to bargain.",
           "dailyDouble": false
         },
         {
@@ -90,7 +90,7 @@
             "Mind Stone",
             "Space Stone"
           ],
-          "reveal": "The correct answer is the Reality Stone! [dramatically] Red, gooey and very bad for Jane.",
+          "reveal": "[dramatically] Red, gooey and very bad for Jane.",
           "dailyDouble": false
         },
         {
@@ -106,7 +106,7 @@
             "Titan",
             "Xandar"
           ],
-          "reveal": "[softly] The correct answer is Vormir. A soul for a soul. Chet needs a moment.",
+          "reveal": "[softly] A soul for a soul. Chet needs a moment.",
           "dailyDouble": false
         }
       ]
@@ -137,7 +137,7 @@
             "Arnim Zola",
             "Crossbones"
           ],
-          "reveal": "[dramatically] The correct answer is the Red Skull! Not a skincare success story.",
+          "reveal": "[dramatically] Not a skincare success story.",
           "dailyDouble": false
         },
         {
@@ -155,44 +155,11 @@
             "Sharon Carter",
             "Christine Everhart"
           ],
-          "reveal": "The correct answer is Pepper Potts! [excited] The real boss of Stark Industries.",
+          "reveal": "[excited] The real boss of Stark Industries.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In The Incredible Hulk, soldier Emil Blonsky transforms into this monster.",
-          "answer": "Abomination",
-          "accept": [
-            "abomination",
-            "the abomination"
-          ],
-          "choices": [
-            "Abomination",
-            "The Leader",
-            "Wendigo",
-            "Absorbing Man"
-          ],
-          "reveal": "[excited] The correct answer is the Abomination! He comes back years later in She-Hulk, very calm.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "In the first Thor movie, the banished god crash-lands in this U.S. state.",
-          "answer": "New Mexico",
-          "accept": [
-            "new mexico"
-          ],
-          "choices": [
-            "New Mexico",
-            "Arizona",
-            "Nevada",
-            "Texas"
-          ],
-          "reveal": "The correct answer is New Mexico! [laughs] He walked into a pet store asking for a horse.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "Agent Coulson, the S.H.I.E.L.D. agent who connected Phase One, has this first name.",
           "answer": "Phil",
           "accept": [
@@ -207,7 +174,40 @@
             "Jasper",
             "Grant"
           ],
-          "reveal": "[warmly] The correct answer is Phil! Agent Coulson, collector of vintage trading cards.",
+          "reveal": "[warmly] Agent Coulson, collector of vintage trading cards.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "In The Incredible Hulk, soldier Emil Blonsky transforms into this monster.",
+          "answer": "Abomination",
+          "accept": [
+            "abomination",
+            "the abomination"
+          ],
+          "choices": [
+            "Abomination",
+            "The Leader",
+            "Wendigo",
+            "Absorbing Man"
+          ],
+          "reveal": "[excited] He comes back years later in She-Hulk, very calm.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "In the first Thor movie, the banished god crash-lands in this U.S. state.",
+          "answer": "New Mexico",
+          "accept": [
+            "new mexico"
+          ],
+          "choices": [
+            "New Mexico",
+            "Arizona",
+            "Nevada",
+            "Texas"
+          ],
+          "reveal": "[laughs] He walked into a pet store asking for a horse.",
           "dailyDouble": false
         }
       ]
@@ -236,63 +236,11 @@
             "Sakaar",
             "Vormir"
           ],
-          "reveal": "[dramatically] The correct answer is Titan! Lovely place, if you like rubble.",
+          "reveal": "[dramatically] Lovely place, if you like rubble.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "In Avengers: Endgame, the heroes travel through time by way of this tiny realm.",
-          "answer": "Quantum Realm",
-          "accept": [
-            "quantum realm",
-            "the quantum realm"
-          ],
-          "choices": [
-            "Quantum Realm",
-            "Dark Dimension",
-            "Mirror Dimension",
-            "Negative Zone"
-          ],
-          "reveal": "[excited] The correct answer is the Quantum Realm! A sandwich van saved the universe.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Thor forges this new axe at Nidavellir in Infinity War.",
-          "answer": "Stormbreaker",
-          "accept": [
-            "stormbreaker",
-            "storm breaker"
-          ],
-          "choices": [
-            "Stormbreaker",
-            "Jarnbjorn",
-            "Gungnir",
-            "Mjolnir"
-          ],
-          "reveal": "The correct answer is Stormbreaker! [excited] Bring me Thanos!",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Thanos' fearsome adopted children are known by this group name.",
-          "answer": "The Black Order",
-          "accept": [
-            "black order",
-            "the black order",
-            "children of thanos"
-          ],
-          "choices": [
-            "The Black Order",
-            "The Dark Elves",
-            "The Chitauri",
-            "The Ravagers"
-          ],
-          "reveal": "[dramatically] The correct answer is the Black Order! Terrible family reunions.",
-          "dailyDouble": true
-        },
-        {
-          "value": 1000,
           "clue": "This many years pass between the Snap and the Avengers' time heist in Endgame.",
           "answer": "Five",
           "accept": [
@@ -306,7 +254,59 @@
             "Ten",
             "One"
           ],
-          "reveal": "The correct answer is five years! [chuckles] Long enough for Scott to miss a lot.",
+          "reveal": "Years! [chuckles] Long enough for Scott to miss a lot.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "In Avengers: Endgame, the heroes travel through time by way of this tiny realm.",
+          "answer": "Quantum Realm",
+          "accept": [
+            "quantum realm",
+            "the quantum realm"
+          ],
+          "choices": [
+            "Quantum Realm",
+            "Dark Dimension",
+            "Mirror Dimension",
+            "Negative Zone"
+          ],
+          "reveal": "[excited] A sandwich van saved the universe.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Thor forges this new axe at Nidavellir in Infinity War.",
+          "answer": "Stormbreaker",
+          "accept": [
+            "stormbreaker",
+            "storm breaker"
+          ],
+          "choices": [
+            "Stormbreaker",
+            "Jarnbjorn",
+            "Gungnir",
+            "Mjolnir"
+          ],
+          "reveal": "[excited] Bring me Thanos!",
+          "dailyDouble": true
+        },
+        {
+          "value": 1000,
+          "clue": "Thanos' fearsome adopted children are known by this group name.",
+          "answer": "The Black Order",
+          "accept": [
+            "black order",
+            "the black order",
+            "children of thanos"
+          ],
+          "choices": [
+            "The Black Order",
+            "The Dark Elves",
+            "The Chitauri",
+            "The Ravagers"
+          ],
+          "reveal": "[dramatically] Terrible family reunions.",
           "dailyDouble": false
         }
       ]
@@ -324,7 +324,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This glowing object carries the Space Stone. Name it.",
+          "clue": "Name this glowing cube.",
           "answer": "Tesseract",
           "accept": [
             "tesseract",
@@ -337,7 +337,7 @@
             "The Aether",
             "Casket of Ancient Winters"
           ],
-          "reveal": "[excited] The correct answer is the Tesseract! Handle with oven mitts.",
+          "reveal": "[excited] Handle with oven mitts.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -347,11 +347,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Which trickster swung this staff in The Avengers?",
+          "clue": "Whose scepter is this?",
           "answer": "Loki",
           "accept": [
             "loki",
@@ -363,7 +364,7 @@
             "Ultron",
             "Ronan"
           ],
-          "reveal": "The correct answer is Loki! [dramatically] Kneel before him. Or don't.",
+          "reveal": "[dramatically] Kneel before him. Or don't.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -373,7 +374,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -390,7 +392,7 @@
             "Wand of Watoomb",
             "Casket of Ancient Winters"
           ],
-          "reveal": "[excited] The correct answer is the Eye of Agamotto! It holds the Time Stone and looks fabulous.",
+          "reveal": "[excited] It holds the Time Stone and looks fabulous.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -400,11 +402,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Star-Lord swipes this metal sphere in Guardians of the Galaxy. Which Infinity Stone hides inside?",
+          "clue": "Which Infinity Stone hides inside this orb?",
           "answer": "Power Stone",
           "accept": [
             "power stone",
@@ -416,7 +419,7 @@
             "Reality Stone",
             "Mind Stone"
           ],
-          "reveal": "The correct answer is the Power Stone! [laughs] And he danced the whole time.",
+          "reveal": "[laughs] And he danced the whole time.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -426,11 +429,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Studios"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "This swirling crimson substance from Thor: The Dark World is called this. Pictured: swirling dark red liquid smoke twisting through the air inside an ancient stone chamber.",
+          "clue": "Name this crimson substance.",
           "answer": "Aether",
           "accept": [
             "aether",
@@ -442,13 +446,18 @@
             "Uru",
             "Bifrost"
           ],
-          "reveal": "[dramatically] The correct answer is the Aether! Dark Elves, darker plot.",
+          "reveal": "[dramatically] Dark Elves, darker plot.",
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "Swirling dark red liquid smoke twisting through the air inside an ancient stone chamber, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
+            "source": {
+              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:JaneFoster-Aether.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            },
             "file": "media/infinity-saga-stones--gem-gallery-1000.jpg"
-          }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -465,6 +474,22 @@
       "clues": [
         {
           "value": 200,
+          "clue": "Avengers Campus opened at Disney California Adventure in this year.",
+          "answer": "2021",
+          "accept": [
+            "2021"
+          ],
+          "choices": [
+            "2021",
+            "2019",
+            "2020",
+            "2023"
+          ],
+          "reveal": "[excited] Recruits finally reported for duty.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
           "clue": "Doctor Strange performs mystic arts at this temple-like spot in Avengers Campus.",
           "answer": "Ancient Sanctum",
           "accept": [
@@ -477,11 +502,11 @@
             "Mirror Dimension",
             "Tower of Mystics"
           ],
-          "reveal": "[excited] The correct answer is the Ancient Sanctum! Sparks, spells and a touch of drama.",
+          "reveal": "[excited] Sparks, spells and a touch of drama.",
           "dailyDouble": false
         },
         {
-          "value": 400,
+          "value": 600,
           "clue": "The queue for EPCOT's Cosmic Rewind is a gallery celebrating this planet, home of the Nova Corps.",
           "answer": "Xandar",
           "accept": [
@@ -493,23 +518,7 @@
             "Ego",
             "Sakaar"
           ],
-          "reveal": "The correct answer is Xandar! [excited] The Wonders of Xandar pavilion, very educational.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Avengers Campus opened at Disney California Adventure in this year.",
-          "answer": "2021",
-          "accept": [
-            "2021"
-          ],
-          "choices": [
-            "2021",
-            "2019",
-            "2020",
-            "2023"
-          ],
-          "reveal": "[excited] The correct answer is 2021! Recruits finally reported for duty.",
+          "reveal": "[excited] The Wonders of Xandar pavilion, very educational.",
           "dailyDouble": false
         },
         {
@@ -525,7 +534,7 @@
             "Stark Supper Club",
             "Quantum Cafe"
           ],
-          "reveal": "The correct answer is Worlds of Marvel! [chuckles] Dinner and a battle.",
+          "reveal": "[chuckles] Dinner and a battle.",
           "dailyDouble": false
         },
         {
@@ -543,7 +552,7 @@
             "Infinity",
             "Multiverse"
           ],
-          "reveal": "[excited] The correct answer is Quantum Encounter! Ant-Man shrinks, the dessert doesn't.",
+          "reveal": "[excited] Encounter! Ant-Man shrinks, the dessert doesn't.",
           "dailyDouble": false
         }
       ]

@@ -40,7 +40,7 @@
             "Spellman",
             "Salem"
           ],
-          "reveal": "[cackles] The correct answer is Sanderson! The Sanderson sisters, played by Bette Midler, Kathy Najimy and Sarah Jessica Parker. Run, Amok, amok!",
+          "reveal": "[cackles] The Sanderson sisters, played by Bette Midler, Kathy Najimy and Sarah Jessica Parker. Run, Amok, amok!",
           "dailyDouble": false
         },
         {
@@ -59,7 +59,7 @@
             "A toad",
             "A bat"
           ],
-          "reveal": "The correct answer is a black cat. [sighs] Three hundred years of guarding a house with no snacks. That's the REAL curse.",
+          "reveal": "[sighs] Three hundred years of guarding a house with no snacks. That's the REAL curse.",
           "dailyDouble": false
         },
         {
@@ -76,7 +76,7 @@
             "Sleepy Hollow",
             "Plymouth"
           ],
-          "reveal": "The correct answer is Salem, Massachusetts. Fans still visit Max's house there every October. Just... don't light any candles, okay?",
+          "reveal": ", Massachusetts. Fans still visit Max's house there every October. Just... don't light any candles, okay?",
           "dailyDouble": false
         },
         {
@@ -94,7 +94,7 @@
             "The Midnight Candle",
             "The Moon Candle"
           ],
-          "reveal": "The correct answer is the Black Flame Candle. [gasps] Max, buddy, ONE rule. Don't light the spooky candle. One rule!",
+          "reveal": "[gasps] Max, buddy, ONE rule. Don't light the spooky candle. One rule!",
           "dailyDouble": false
         },
         {
@@ -110,7 +110,7 @@
             "Ron Perlman",
             "Tim Curry"
           ],
-          "reveal": "The correct answer is Doug Jones, who also played the Faun in Pan's Labyrinth. Billy's mouth was sewn shut, so his best acting was all in the eyebrows. [chuckles]",
+          "reveal": ", who also played the Faun in Pan's Labyrinth. Billy's mouth was sewn shut, so his best acting was all in the eyebrows. [chuckles]",
           "dailyDouble": false
         }
       ]
@@ -141,7 +141,7 @@
             "Poodles",
             "Corgis"
           ],
-          "reveal": "The correct answer is Dalmatians! [sarcastic] Cruella, sweetie, have you tried a nice sweater? Way fewer puppies involved.",
+          "reveal": "[sarcastic] Cruella, sweetie, have you tried a nice sweater? Way fewer puppies involved.",
           "dailyDouble": false
         },
         {
@@ -157,7 +157,7 @@
             "Ursula",
             "Lady Tremaine"
           ],
-          "reveal": "The correct answer is Maleficent. All because she didn't get an invite to a christening. Lesson learned: ALWAYS invite the fairy with horns.",
+          "reveal": "All because she didn't get an invite to a christening. Lesson learned: ALWAYS invite the fairy with horns.",
           "dailyDouble": false
         },
         {
@@ -177,12 +177,12 @@
             "Lawrence",
             "Big Daddy La Bouff"
           ],
-          "reveal": "The correct answer is Dr. Facilier, the Shadow Man, voiced by Keith David. [chuckles] His shadow honestly has more personality than most people I know.",
+          "reveal": ", the Shadow Man, voiced by Keith David. [chuckles] His shadow honestly has more personality than most people I know.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Hades sends this pair of bumbling, shape-shifting imp minions to get rid of baby Hercules",
+          "clue": "Name this pair of Hades' minions.",
           "answer": "Pain and Panic",
           "accept": [
             "pain and panic",
@@ -194,8 +194,18 @@
             "Jasper and Horace",
             "Shenzi and Banzai"
           ],
-          "reveal": "The correct answer is Pain and Panic! [laughs] Pain was voiced by Bobcat Goldthwait and Panic by Matt Frewer. Not exactly employees of the month.",
-          "dailyDouble": true
+          "reveal": "[laughs] Pain was voiced by Bobcat Goldthwait and Panic by Matt Frewer. Not exactly employees of the month.",
+          "dailyDouble": true,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Pain-Panic-Hades.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            },
+            "file": "media/halloween-spooktacular--villains-after-dark-800.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -213,7 +223,7 @@
             "Melody Time",
             "Make Mine Music"
           ],
-          "reveal": "The correct answer is The Adventures of Ichabod and Mr. Toad. Bing Crosby narrates the Sleepy Hollow half, and yes... that pumpkin STILL scares me.",
+          "reveal": "Bing Crosby narrates the Sleepy Hollow half, and yes... that pumpkin STILL scares me.",
           "dailyDouble": false
         }
       ]
@@ -244,7 +254,7 @@
             "Corpse Bride",
             "Frankenweenie"
           ],
-          "reveal": "The correct answer is The Nightmare Before Christmas! That curly hill under the full moon is where the Pumpkin King sings his heart out.",
+          "reveal": "That curly hill under the full moon is where the Pumpkin King sings his heart out.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -268,7 +278,7 @@
             "Toy Story",
             "Ralph Breaks the Internet"
           ],
-          "reveal": "The correct answer is Monsters, Inc. Every one of those doors leads to a kid's bedroom. [whispers] Check your closet tonight.",
+          "reveal": "Every one of those doors leads to a kid's bedroom. [whispers] Check your closet tonight.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -293,7 +303,7 @@
             "Tangled",
             "Beauty and the Beast"
           ],
-          "reveal": "The correct answer is Sleeping Beauty. Touch the spindle of a spinning wheel... and it's lights out. [yawns] Honestly, I could use the nap.",
+          "reveal": "Touch the spindle of a spinning wheel... and it's lights out. [yawns] Honestly, I could use the nap.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -314,7 +324,7 @@
             "Fantasia",
             "The Black Cauldron"
           ],
-          "reveal": "The correct answer is Hercules! That's the swirling River Styx in the Underworld. [dramatic pause] Swimming is NOT recommended.",
+          "reveal": "That's the swirling River Styx in the Underworld. [dramatic pause] Swimming is NOT recommended.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -340,7 +350,7 @@
             "The Sword in the Stone",
             "Fantasia 2000"
           ],
-          "reveal": "The correct answer is Fantasia, from the Night on Bald Mountain sequence. [gasps] Then Ave Maria washes all that spooky away. Talk about a mood swing!",
+          "reveal": ", from the Night on Bald Mountain sequence. [gasps] Then Ave Maria washes all that spooky away. Talk about a mood swing!",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -379,7 +389,7 @@
             "Phantom Manor",
             "Mystic Manor"
           ],
-          "reveal": "The correct answer is the Haunted Mansion! [mischievously] There's always room for one more. Any volunteers?",
+          "reveal": "[mischievously] There's always room for one more. Any volunteers?",
           "dailyDouble": false
         },
         {
@@ -396,7 +406,7 @@
             "Alfred Hitchcock Presents",
             "Tales from the Crypt"
           ],
-          "reveal": "The correct answer is The Twilight Zone. You've just crossed over into the Hollywood Tower Hotel. [laughs] Hope you like elevators... a LOT.",
+          "reveal": "You've just crossed over into the Hollywood Tower Hotel. [laughs] Hope you like elevators... a LOT.",
           "dailyDouble": false
         },
         {
@@ -413,7 +423,7 @@
             "Esmeralda",
             "Constance"
           ],
-          "reveal": "The correct answer is Madame Leota. Her face belonged to Imagineer Leota Toombs. Talk about getting a-head in your career. [chuckles]",
+          "reveal": "Her face belonged to Imagineer Leota Toombs. Talk about getting a-head in your career. [chuckles]",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -435,7 +445,7 @@
             "The Caretaker",
             "Constance Hatchaway"
           ],
-          "reveal": "The correct answer is the Hatbox Ghost! His head pops between his shoulders and the hatbox. [excited] After 46 years, he's BACK, and he's in Magic Kingdom now too.",
+          "reveal": "His head pops between his shoulders and the hatbox. [excited] After 46 years, he's BACK, and he's in Magic Kingdom now too.",
           "dailyDouble": false
         },
         {
@@ -451,7 +461,7 @@
             "Ravenswood Manor",
             "Thunder Mesa Mansion"
           ],
-          "reveal": "The correct answer is Phantom Manor. [dramatic pause] Instead of a happy wedding, there's a phantom who will NOT let the bride get married. Rude.",
+          "reveal": "[dramatic pause] Instead of a happy wedding, there's a phantom who will NOT let the bride get married. Rude.",
           "dailyDouble": false
         }
       ]
@@ -483,12 +493,12 @@
             "Dreams",
             "Tears"
           ],
-          "reveal": "The correct answer is screams! [excited] By the end, they learn laughter is ten times more powerful. Ha ha, power bill paid.",
+          "reveal": "[excited] By the end, they learn laughter is ten times more powerful. Ha ha, power bill paid.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Sulley's best friend and scare assistant is this one-eyed green monster",
+          "clue": "Name this monster.",
           "answer": "Mike Wazowski",
           "accept": [
             "mike wazowski",
@@ -501,12 +511,22 @@
             "George Sanderson",
             "Fungus"
           ],
-          "reveal": "The correct answer is Mike Wazowski, voiced by Billy Crystal. Put that thing back where it came from, or so help me!",
-          "dailyDouble": false
+          "reveal": ", voiced by Billy Crystal. Put that thing back where it came from, or so help me!",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Mike_Wazowski.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            },
+            "file": "media/halloween-spooktacular--monster-mash-400.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "This sneaky, color-changing lizard monster is Sulley's bitter scaring rival",
+          "clue": "Name this monster.",
           "answer": "Randall Boggs",
           "accept": [
             "randall boggs",
@@ -518,8 +538,18 @@
             "Johnny Worthington",
             "Fungus"
           ],
-          "reveal": "The correct answer is Randall Boggs, voiced by Steve Buscemi. [sarcastic] Nothing says trustworthy like a guy who can turn invisible.",
-          "dailyDouble": false
+          "reveal": ", voiced by Steve Buscemi. [sarcastic] Nothing says trustworthy like a guy who can turn invisible.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Randall_Boggs.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            },
+            "file": "media/halloween-spooktacular--monster-mash-600.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 800,
@@ -537,7 +567,7 @@
             "Dean Hardscrabble",
             "Jerry"
           ],
-          "reveal": "The correct answer is Henry J. Waternoose the Third. Five eyes and he STILL didn't see the twist coming. [chuckles]",
+          "reveal": "The Third. Five eyes and he STILL didn't see the twist coming. [chuckles]",
           "dailyDouble": false
         },
         {
@@ -555,7 +585,7 @@
             "Python Nu Kappa",
             "Jaws Theta Chi"
           ],
-          "reveal": "The correct answer is Oozma Kappa! [laughs] Oozma Kappa, also known as O K. Not great, not terrible, just... O K.",
+          "reveal": "[laughs] Oozma Kappa, also known as O K. Not great, not terrible, just... O K.",
           "dailyDouble": false
         }
       ]

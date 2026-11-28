@@ -29,23 +29,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Toy Story 2, greedy Al plans to sell Woody to a toy museum in this country.",
-          "answer": "Japan",
-          "accept": [
-            "japan",
-            "tokyo"
-          ],
-          "choices": [
-            "Japan",
-            "Germany",
-            "England",
-            "Canada"
-          ],
-          "reveal": "[excited] The correct answer is Japan! Woody was headed to a museum in Tokyo. [laughs] Not without Andy!",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
           "clue": "Woody's Roundup gang includes Jessie, Stinky Pete and this loyal horse.",
           "answer": "Bullseye",
           "accept": [
@@ -59,29 +42,28 @@
             "Trixie",
             "Rex"
           ],
-          "reveal": "The correct answer is Bullseye! [chuckles] Ride like the wind, Bullseye!",
+          "reveal": "[chuckles] Ride like the wind, Bullseye!",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "clue": "In Toy Story 2, greedy Al plans to sell Woody to a toy museum in this country.",
+          "answer": "Japan",
+          "accept": [
+            "japan",
+            "tokyo"
+          ],
+          "choices": [
+            "Japan",
+            "Germany",
+            "England",
+            "Canada"
+          ],
+          "reveal": "[excited] Woody was headed to a museum in Tokyo. [laughs] Not without Andy!",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In Toy Story, Buzz Lightyear first learns he's a toy when he sees a TV ad for this toy store.",
-          "answer": "Al's Toy Barn",
-          "accept": [
-            "al's toy barn",
-            "als toy barn",
-            "toy barn"
-          ],
-          "choices": [
-            "Al's Toy Barn",
-            "Pizza Planet",
-            "Toys R Us",
-            "Second Chance Antiques"
-          ],
-          "reveal": "[gasps] The correct answer is Al's Toy Barn! [laughs] Not a flying toy. A falling-with-style toy.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Lotso, the bear in charge of Sunnyside Daycare in Toy Story 3, smells like this fruit.",
           "answer": "Strawberries",
           "accept": [
@@ -94,7 +76,25 @@
             "Cherries",
             "Grapes"
           ],
-          "reveal": "The correct answer is strawberries! [whispers] Sweet smell, sour bear. Don't trust him.",
+          "reveal": "[whispers] Sweet smell, sour bear. Don't trust him.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "In Toy Story 2, the owner of this toy store stars in its TV ads wearing a chicken suit.",
+          "answer": "Al's Toy Barn",
+          "accept": [
+            "al's toy barn",
+            "als toy barn",
+            "toy barn"
+          ],
+          "choices": [
+            "Al's Toy Barn",
+            "Pizza Planet",
+            "Toys R Us",
+            "Second Chance Antiques"
+          ],
+          "reveal": "[laughs] Not a flying toy. A falling-with-style toy.",
           "dailyDouble": false
         },
         {
@@ -111,7 +111,7 @@
             "Grandma's Attic",
             "Bo's Peep Shop"
           ],
-          "reveal": "[impressed] The correct answer is Second Chance Antiques! That's where the creepy dummies live. True Toy Story nerd points!",
+          "reveal": "[impressed] That's where the creepy dummies live. True Toy Story nerd points!",
           "dailyDouble": false
         }
       ]
@@ -145,7 +145,7 @@
             "A Mad Hatter hat",
             "A bucket hat"
           ],
-          "reveal": "[excited] The correct answer is Mickey Mouse ears! [laughs] Ears up, everybody!",
+          "reveal": "[laughs] Ears up, everybody!",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -168,7 +168,7 @@
             "A varsity tee",
             "A sports jersey"
           ],
-          "reveal": "The correct answer is a spirit jersey! [chuckles] Comfy, colorful and in about a hundred shades.",
+          "reveal": "[chuckles] Comfy, colorful and in about a hundred shades.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -178,7 +178,7 @@
         },
         {
           "value": 600,
-          "clue": "This wearable band, introduced at Walt Disney World in 2013, can be your park ticket and hotel room key.",
+          "clue": "Name this wearable.",
           "answer": "MagicBand",
           "accept": [
             "magicband",
@@ -192,7 +192,7 @@
             "PixieBand",
             "Mouse Bracelet"
           ],
-          "reveal": "[excited] The correct answer is MagicBand! Tap and go. [laughs] It's magic on your wrist.",
+          "reveal": "[excited] Tap and go. [laughs] It's magic on your wrist.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -202,11 +202,12 @@
               "license": "CC BY-SA 2.0",
               "author": "elisfkc from Orlando, FL, United States"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "These crank machines squash a coin into an oval souvenir with a picture on it. Name the souvenir.",
+          "clue": "Name these souvenirs.",
           "answer": "Pressed pennies",
           "accept": [
             "pressed pennies",
@@ -223,13 +224,18 @@
             "Wooden nickels",
             "Collector tokens"
           ],
-          "reveal": "The correct answer is pressed pennies! [chuckles] Fifty cents plus a penny. The best cheap souvenir in the park.",
+          "reveal": "[chuckles] Fifty cents plus a penny. The best cheap souvenir in the park.",
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "An old-fashioned brass penny-pressing machine with a big crank handle, and a few stretched oval copper coins scattered on a velvet tray Original artwork, no people, no characters, no text, no logos.",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Enlongatedcoins.jpg",
+              "license": "Public domain",
+              "author": "J. Van Meter (talk)"
+            },
             "file": "media/merch-and-ears--souvenir-silhouettes-800.jpg"
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -248,7 +254,7 @@
             "The C-ticket",
             "The Z-ticket"
           ],
-          "reveal": "[impressed] The correct answer is the E-ticket! It's why people still call a great ride an E-ticket ride. True Disney nerd points!",
+          "reveal": "[impressed] It's why people still call a great ride an E-ticket ride. True Disney nerd points!",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -284,7 +290,7 @@
             "Disneyland",
             "Mickey's Clubhouse"
           ],
-          "reveal": "[excited] The correct answer is The Mickey Mouse Club! M-I-C, see you real soon! [laughs] It debuted in 1955.",
+          "reveal": "[excited] M-I-C, see you real soon! [laughs] It debuted in 1955.",
           "dailyDouble": false
         },
         {
@@ -304,7 +310,7 @@
             "A flower",
             "A star"
           ],
-          "reveal": "The correct answer is a bow! [chuckles] Polka dots are optional, but highly recommended.",
+          "reveal": "[chuckles] Polka dots are optional, but highly recommended.",
           "dailyDouble": false
         },
         {
@@ -324,7 +330,7 @@
             "Your hometown",
             "Your favorite ride"
           ],
-          "reveal": "The correct answer is your name! [laughs] That way nobody steals your ears.",
+          "reveal": "[laughs] That way nobody steals your ears.",
           "dailyDouble": false
         },
         {
@@ -342,7 +348,7 @@
             "Lumiere ears",
             "Electric ears"
           ],
-          "reveal": "[gasps] The correct answer is Glow with the Show ears! The ears change color with the music. [laughs] Very futuristic.",
+          "reveal": "[gasps] The ears change color with the music. [laughs] Very futuristic.",
           "dailyDouble": false
         },
         {
@@ -358,7 +364,7 @@
             "Ub Iwerks",
             "Ward Kimball"
           ],
-          "reveal": "[impressed] The correct answer is Roy Williams! He was a Disney animator and storyman. True Disney nerd points!",
+          "reveal": "[impressed] He was a Disney animator and storyman. True Disney nerd points!",
           "dailyDouble": true
         }
       ]
@@ -389,7 +395,7 @@
             "A bandana",
             "A belt"
           ],
-          "reveal": "[excited] The correct answer is a lanyard! [chuckles] Just ask a cast member to see their pins.",
+          "reveal": "[chuckles] Just ask a cast member to see their pins.",
           "dailyDouble": false
         },
         {
@@ -405,7 +411,7 @@
             "1995",
             "2005"
           ],
-          "reveal": "The correct answer is 1999! [laughs] Pins went crazy for Y2K.",
+          "reveal": "[laughs] Pins went crazy for Y2K.",
           "dailyDouble": false
         },
         {
@@ -424,7 +430,7 @@
             "Secret Mickey pins",
             "Lucky Mickey pins"
           ],
-          "reveal": "The correct answer is Hidden Mickey pins! [whispers] Look for the little Mickey head icon.",
+          "reveal": "[whispers] Look for the little Mickey head icon.",
           "dailyDouble": false
         },
         {
@@ -444,7 +450,7 @@
             "Clunkers",
             "Rattlers"
           ],
-          "reveal": "[gasps] The correct answer is scrappers! [sighs] Watch out for weird colors and messy edges.",
+          "reveal": "[sighs] Watch out for weird colors and messy edges.",
           "dailyDouble": false
         },
         {
@@ -463,7 +469,7 @@
             "Toast pattern",
             "Biscuit pattern"
           ],
-          "reveal": "[impressed] The correct answer is a waffle pattern! It's a sign the pin is official. True pin-trader points!",
+          "reveal": "[impressed] It's a sign the pin is official. True pin-trader points!",
           "dailyDouble": false
         }
       ]
@@ -492,7 +498,7 @@
             "Mickey's Mart",
             "Disney Megastore"
           ],
-          "reveal": "[excited] The correct answer is World of Disney! [laughs] Bring an extra bag. Or three.",
+          "reveal": "[laughs] Bring an extra bag. Or three.",
           "dailyDouble": false
         },
         {
@@ -509,11 +515,43 @@
             "Kate Spade",
             "Coach"
           ],
-          "reveal": "The correct answer is Loungefly! [chuckles] Fans collect them like trading pins.",
+          "reveal": "[chuckles] Fans collect them like trading pins.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "In 2024, a popcorn bucket of this little purple dragon from Epcot became a viral, hard-to-get souvenir.",
+          "answer": "Figment",
+          "accept": [
+            "figment"
+          ],
+          "choices": [
+            "Figment",
+            "Elliott",
+            "Spike",
+            "Mushu"
+          ],
+          "reveal": "[laughs] One little spark, and a lot of internet memes. Fans waited hours.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "In 2017, this shiny pinkish metallic color became a huge Disney merch trend, appearing on Minnie ears and more.",
+          "answer": "Rose gold",
+          "accept": [
+            "rose gold"
+          ],
+          "choices": [
+            "Rose gold",
+            "Millennial pink",
+            "Champagne",
+            "Copper"
+          ],
+          "reveal": "[chuckles] Rose gold ears were everywhere. True fashionista points!",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
           "clue": "The very first Disney Store opened in 1987 inside a shopping mall in this Southern California city.",
           "answer": "Glendale",
           "accept": [
@@ -527,39 +565,7 @@
             "Burbank",
             "Pasadena"
           ],
-          "reveal": "[gasps] The correct answer is Glendale! The Glendale Galleria. [laughs] Right near Walt Disney Imagineering's headquarters.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "In 2024, a popcorn bucket of this little purple dragon from Epcot became a viral, hard-to-get souvenir.",
-          "answer": "Figment",
-          "accept": [
-            "figment"
-          ],
-          "choices": [
-            "Figment",
-            "Elliott",
-            "Spike",
-            "Mushu"
-          ],
-          "reveal": "The correct answer is Figment! [laughs] One little spark, and a lot of internet memes. Fans waited hours.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
-          "clue": "In 2017, this shiny pinkish metallic color became a huge Disney merch trend, appearing on Minnie ears and more.",
-          "answer": "Rose gold",
-          "accept": [
-            "rose gold"
-          ],
-          "choices": [
-            "Rose gold",
-            "Millennial pink",
-            "Champagne",
-            "Copper"
-          ],
-          "reveal": "[impressed] The correct answer is rose gold! [chuckles] Rose gold ears were everywhere. True fashionista points!",
+          "reveal": "[gasps] The Glendale Galleria. [laughs] Right near Walt Disney Imagineering's headquarters.",
           "dailyDouble": false
         }
       ]

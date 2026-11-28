@@ -39,7 +39,7 @@
             "100",
             "3"
           ],
-          "reveal": "The correct answer is 10! [laughs] Hiro rates being bumped by a robot a zero.",
+          "reveal": "[laughs] Hiro rates being bumped by a robot a zero.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Wasabi",
             "Callaghan"
           ],
-          "reveal": "The correct answer is Tadashi! [sighs] His motto: look for a new angle.",
+          "reveal": "[sighs] His motto: look for a new angle.",
           "dailyDouble": false
         },
         {
@@ -75,7 +75,7 @@
             "Megabots",
             "Mini-mechs"
           ],
-          "reveal": "The correct answer is microbots! The only limit is your imagination. And your villain's.",
+          "reveal": "The only limit is your imagination. And your villain's.",
           "dailyDouble": false
         },
         {
@@ -91,7 +91,7 @@
             "Honey Lemon",
             "Fred"
           ],
-          "reveal": "The correct answer is Wasabi! [chuckles] He has a place for everything, and everything in its place.",
+          "reveal": "[chuckles] He has a place for everything, and everything in its place.",
           "dailyDouble": false
         },
         {
@@ -108,7 +108,7 @@
             "Wasabi",
             "Go Go"
           ],
-          "reveal": "The correct answer is Fred! [gasps] Turns out Fred's dad is a retired superhero. Of course he is.",
+          "reveal": "[gasps] Turns out Fred's dad is a retired superhero. Of course he is.",
           "dailyDouble": false
         }
       ]
@@ -137,7 +137,7 @@
             "Gaston",
             "Monsieur D'Arque"
           ],
-          "reveal": "The correct answer is Maurice! [laughs] His wood-chopping machine only explodes sometimes.",
+          "reveal": "[laughs] His wood-chopping machine only explodes sometimes.",
           "dailyDouble": false
         },
         {
@@ -154,7 +154,7 @@
             "Never give up",
             "To infinity and beyond"
           ],
-          "reveal": "The correct answer is keep moving forward! The film ends with Walt's real quote on screen.",
+          "reveal": "The film ends with Walt's real quote on screen.",
           "dailyDouble": false
         },
         {
@@ -173,7 +173,7 @@
             "Bud",
             "Gaston"
           ],
-          "reveal": "The correct answer is Goob! He stayed awake once, and missed the catch of his life.",
+          "reveal": "He stayed awake once, and missed the catch of his life.",
           "dailyDouble": false
         },
         {
@@ -191,7 +191,7 @@
             "Hilldale College",
             "Dexter Riley College"
           ],
-          "reveal": "The correct answer is Medfield College! The same school from the 1961 original. Bounce on over!",
+          "reveal": "The same school from the 1961 original. Bounce on over!",
           "dailyDouble": false
         },
         {
@@ -208,7 +208,7 @@
             "Kurt Russell",
             "Dick Van Dyke"
           ],
-          "reveal": "The correct answer is Fred MacMurray! He drove a flying Model T to prove flubber works.",
+          "reveal": "He drove a flying Model T to prove flubber works.",
           "dailyDouble": false
         }
       ]
@@ -237,7 +237,7 @@
             "Inspector Gadget",
             "Meet the Robinsons"
           ],
-          "reveal": "The correct answer is Flubber! Flying rubber. It bounces higher every time.",
+          "reveal": "Flying rubber. It bounces higher every time.",
           "media": {
             "type": "image",
             "prompt": "A glass laboratory beaker overflowing with bouncing, glossy lime green goo, splats of green goo on a chalkboard, a basketball floating in the air nearby Original artwork, no people, no characters, no text, no logos.",
@@ -259,7 +259,7 @@
             "The Shaggy Dog",
             "Inspector Gadget"
           ],
-          "reveal": "The correct answer is Honey, I Shrunk the Kids! [laughs] Wayne Szalinski's shrink ray, plus one stray baseball.",
+          "reveal": "[laughs] Wayne Szalinski's shrink ray, plus one stray baseball.",
           "media": {
             "type": "image",
             "prompt": "A homemade laser shrink machine in a messy suburban attic, a big metal ray emitter on a tripod, a broken window, a baseball on the floor Original artwork, no people, no characters, no text, no logos.",
@@ -280,7 +280,7 @@
             "Tangled",
             "Pinocchio"
           ],
-          "reveal": "The correct answer is Beauty and the Beast! Maurice's wood chopper, a real crowd pleaser at the fair.",
+          "reveal": "Maurice's wood chopper, a real crowd pleaser at the fair.",
           "media": {
             "type": "image",
             "prompt": "A rickety steam-powered wood-chopping contraption in a French village cottage cellar, with pipes, a bellows, an axe arm and a stack of split logs Original artwork, no people, no characters, no text, no logos.",
@@ -301,7 +301,7 @@
             "Treasure Planet",
             "Big Hero 6"
           ],
-          "reveal": "The correct answer is Meet the Robinsons! [excited] A time machine, built by a kid, borrowed by a guy in a bowler hat.",
+          "reveal": "[excited] A time machine, built by a kid, borrowed by a guy in a bowler hat.",
           "media": {
             "type": "image",
             "prompt": "A sleek, rounded hover-car time machine with a bubble canopy floating above a futuristic city of colorful towers and tubes, swirling time vortex behind it Original artwork, no people, no characters, no text, no logos.",
@@ -311,7 +311,7 @@
         },
         {
           "value": 1000,
-          "clue": "This invention comes from which Disney movie?",
+          "clue": "Name the film from this frame.",
           "answer": "20,000 Leagues Under the Sea",
           "accept": [
             "20,000 leagues under the sea",
@@ -324,7 +324,7 @@
             "Atlantis: The Lost Empire",
             "In Search of the Castaways"
           ],
-          "reveal": "The correct answer is 20,000 Leagues Under the Sea! Captain Nemo's Nautilus, from 1954. [gasps] Watch out for the giant squid.",
+          "reveal": "Captain Nemo's Nautilus, from 1954. [gasps] Watch out for the giant squid.",
           "media": {
             "type": "image",
             "file": "media/inventors-and-science--inventors-workbench-1000.jpg",
@@ -334,7 +334,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -364,7 +365,7 @@
             "Pirates",
             "Scientists"
           ],
-          "reveal": "The correct answer is astronauts! [excited] Mission Control, we have a snack break.",
+          "reveal": "[excited] Mission Control, we have a snack break.",
           "dailyDouble": false
         },
         {
@@ -383,7 +384,7 @@
             "The Land",
             "Wonders of Life"
           ],
-          "reveal": "The correct answer is the Imagination! pavilion. It ran there from 1994 to 2010.",
+          "reveal": "Pavilion. It ran there from 1994 to 2010.",
           "dailyDouble": false
         },
         {
@@ -400,7 +401,7 @@
             "Glass",
             "Concrete"
           ],
-          "reveal": "The correct answer is plastic! [laughs] When they tore it down, the wrecking ball bounced right off.",
+          "reveal": "[laughs] When they tore it down, the wrecking ball bounced right off.",
           "dailyDouble": false
         },
         {
@@ -418,7 +419,7 @@
             "Hydraulic lifts",
             "Linear motors"
           ],
-          "reveal": "The correct answer is centrifuges! [gasps] That's why there's a green team and an orange team.",
+          "reveal": "[gasps] That's why there's a green team and an orange team.",
           "dailyDouble": false
         },
         {
@@ -437,7 +438,7 @@
             "A blood cell",
             "A virus"
           ],
-          "reveal": "The correct answer is an atom! Riders passed through a snowflake and into the atom itself.",
+          "reveal": "Riders passed through a snowflake and into the atom itself.",
           "dailyDouble": true
         }
       ]
@@ -455,7 +456,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This chicken inventor is Duckburg's resident genius in DuckTales.",
+          "clue": "Name this Duckburg inventor.",
           "answer": "Gyro Gearloose",
           "accept": [
             "gyro gearloose",
@@ -467,8 +468,18 @@
             "Launchpad McQuack",
             "Ludwig Von Drake"
           ],
-          "reveal": "The correct answer is Gyro Gearloose! [chuckles] His inventions work perfectly, about half the time.",
-          "dailyDouble": false
+          "reveal": "[chuckles] His inventions work perfectly, about half the time.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:DT2017_Gyro_Gearloose.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            },
+            "file": "media/inventors-and-science--duckburg-brainiacs-200.jpg"
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -485,7 +496,7 @@
             "Sparky",
             "Gizmo"
           ],
-          "reveal": "The correct answer is Little Helper! Small, silent and smarter than most of us.",
+          "reveal": "Small, silent and smarter than most of us.",
           "dailyDouble": false
         },
         {
@@ -502,7 +513,7 @@
             "Darkwing Duck",
             "The Rocket Duck"
           ],
-          "reveal": "The correct answer is Gizmoduck! [laughs] Blathering blatherskite!",
+          "reveal": "[laughs] Blathering blatherskite!",
           "dailyDouble": false
         },
         {
@@ -520,7 +531,7 @@
             "Scrooge McDuck",
             "Gladstone Gander"
           ],
-          "reveal": "The correct answer is Ludwig Von Drake! He debuted on Walt Disney's Wonderful World of Color.",
+          "reveal": "He debuted on Walt Disney's Wonderful World of Color.",
           "dailyDouble": false
         },
         {
@@ -537,7 +548,7 @@
             "Floyd Gottfredson",
             "Al Taliaferro"
           ],
-          "reveal": "The correct answer is Carl Barks! The Good Duck Artist also created Scrooge McDuck and Duckburg.",
+          "reveal": "The Good Duck Artist also created Scrooge McDuck and Duckburg.",
           "dailyDouble": false
         }
       ]
