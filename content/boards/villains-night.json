@@ -38,7 +38,7 @@
             "Lady Tremaine",
             "Mother Gothel"
           ],
-          "reveal": "[excited] The correct answer is Maleficent. Lesson learned, kids: always invite the evil fairy. It saves everyone sixteen years of trouble.",
+          "reveal": "[excited] Lesson learned, kids: always invite the evil fairy. It saves everyone sixteen years of trouble.",
           "dailyDouble": false
         },
         {
@@ -57,7 +57,7 @@
             "A rose thorn",
             "A knitting needle"
           ],
-          "reveal": "The correct answer is a spinning wheel. [laughs] King Stefan had every one in the kingdom burned, which honestly seems like a lot of work for one bad party.",
+          "reveal": "[laughs] King Stefan had every one in the kingdom burned, which honestly seems like a lot of work for one bad party.",
           "dailyDouble": false
         },
         {
@@ -74,7 +74,7 @@
             "Wild Rose",
             "Little Rose"
           ],
-          "reveal": "The correct answer is Briar Rose. Sixteen years in a cottage with no magic allowed. Have you seen that birthday cake? [gasps] Yikes.",
+          "reveal": "Sixteen years in a cottage with no magic allowed. Have you seen that birthday cake? [gasps] Yikes.",
           "dailyDouble": false
         },
         {
@@ -90,7 +90,7 @@
             "Maximus",
             "Khan"
           ],
-          "reveal": "The correct answer is Samson. Phillip took those carrots back after a dunk in the creek. [sarcastic] Rude! Philippe, Maximus and Khan are horses from other films.",
+          "reveal": "Phillip took those carrots back after a dunk in the creek. [sarcastic] Rude! Philippe, Maximus and Khan are horses from other films.",
           "dailyDouble": false
         },
         {
@@ -110,7 +110,7 @@
             "Igor Stravinsky",
             "Sergei Prokofiev"
           ],
-          "reveal": "The correct answer is Tchaikovsky. Once Upon a Dream is built on a waltz from his 1890 ballet. Not bad for a guy who never got a Disney Plus residual.",
+          "reveal": "Once Upon a Dream is built on a waltz from his 1890 ballet. Not bad for a guy who never got a Disney Plus residual.",
           "dailyDouble": false
         }
       ]
@@ -142,11 +142,29 @@
             "Madame Medusa",
             "Lady Tremaine"
           ],
-          "reveal": "[excited] The correct answer is Cruella de Vil. If she doesn't scare you, no evil thing will. And that driving? Absolutely villainous.",
+          "reveal": "[excited] If she doesn't scare you, no evil thing will. And that driving? Absolutely villainous.",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "Judge Claude Frollo is the villain of this 1996 Disney animated film.",
+          "answer": "The Hunchback of Notre Dame",
+          "accept": [
+            "hunchback of notre dame",
+            "the hunchback of notre dame",
+            "hunchback"
+          ],
+          "choices": [
+            "The Hunchback of Notre Dame",
+            "Pocahontas",
+            "Hercules",
+            "Tarzan"
+          ],
+          "reveal": "[chuckles] His song Hellfire is maybe the darkest villain number Disney ever made. Not exactly a lullaby.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "Jafar's final wish makes him the most powerful being on Earth, one of these, which sadly comes with a lamp.",
           "answer": "A genie",
           "accept": [
@@ -159,11 +177,11 @@
             "A sorcerer",
             "A cobra"
           ],
-          "reveal": "The correct answer is a genie. Phenomenal cosmic powers, itty bitty living space. [laughs] Iago gets dragged in too, poor guy.",
+          "reveal": "Phenomenal cosmic powers, itty bitty living space. [laughs] Iago gets dragged in too, poor guy.",
           "dailyDouble": false
         },
         {
-          "value": 600,
+          "value": 800,
           "clue": "This smooth-talking voodoo man in The Princess and the Frog has friends on the other side.",
           "answer": "Dr. Facilier",
           "accept": [
@@ -179,30 +197,12 @@
             "Ratigan",
             "Shere Khan"
           ],
-          "reveal": "The correct answer is... Dr. Facilier, also known as the Shadow Man. Pro tip: never shake hands with a guy whose shadow moves on its own.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Judge Claude Frollo is the villain of this 1996 Disney animated film.",
-          "answer": "The Hunchback of Notre Dame",
-          "accept": [
-            "hunchback of notre dame",
-            "the hunchback of notre dame",
-            "hunchback"
-          ],
-          "choices": [
-            "The Hunchback of Notre Dame",
-            "Pocahontas",
-            "Hercules",
-            "Tarzan"
-          ],
-          "reveal": "The correct answer is The Hunchback of Notre Dame. [chuckles] His song Hellfire is maybe the darkest villain number Disney ever made. Not exactly a cupcake.",
+          "reveal": "Also known as the Shadow Man. Pro tip: never shake hands with a guy whose shadow moves on its own.",
           "dailyDouble": true
         },
         {
           "value": 1000,
-          "clue": "This skeletal villain hunts for the title object in Disney's 1985 film The Black Cauldron.",
+          "clue": "Name this villain.",
           "answer": "The Horned King",
           "accept": [
             "horned king",
@@ -214,8 +214,18 @@
             "The Headless Horseman",
             "Ratigan"
           ],
-          "reveal": "The correct answer is the Horned King, voiced by John Hurt. The film was so dark it was the first Disney animated feature rated PG.",
-          "dailyDouble": false
+          "reveal": "Voiced by John Hurt. The film was so dark it was the first Disney animated feature rated PG.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/villains-night--bad-to-the-bone-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Horned_King.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -245,7 +255,7 @@
             "Yzma",
             "Madam Mim"
           ],
-          "reveal": "[excited] The correct answer is Ursula. Lavender skin, black gown, golden shell necklace. Ariel's voice is in there somewhere.",
+          "reveal": "[excited] Lavender skin, black gown, golden shell necklace. Ariel's voice is in there somewhere.",
           "palette": [
             "#121016",
             "#b08bd6",
@@ -268,7 +278,7 @@
             "Dr. Facilier",
             "Ratcliffe"
           ],
-          "reveal": "The correct answer is Jafar. [laughs] Black and crimson robes and a turban so tall it needs its own zip code.",
+          "reveal": "[laughs] Black and crimson robes and a turban so tall it needs its own zip code.",
           "palette": [
             "#18141a",
             "#9e1b22",
@@ -290,7 +300,7 @@
             "Clayton",
             "Captain Hook"
           ],
-          "reveal": "The correct answer is... Gaston. Red tunic, yellow collar, black tights, brown boots. He uses antlers in all of his decorating.",
+          "reveal": "Red tunic, yellow collar, black tights, brown boots. He uses antlers in all of his decorating.",
           "palette": [
             "#b8222a",
             "#e8b62f",
@@ -312,7 +322,7 @@
             "Pain",
             "Chernabog"
           ],
-          "reveal": "The correct answer is Hades. [chuckles] Grey skin, a black toga and hair made of blue fire. When he gets mad, that blue turns orange real fast.",
+          "reveal": "[chuckles] Grey skin, a black toga and hair made of blue fire. When he gets mad, that blue turns orange real fast.",
           "palette": [
             "#8e9aaf",
             "#1fa2ff",
@@ -336,7 +346,7 @@
             "Governor Ratcliffe",
             "Prince John"
           ],
-          "reveal": "The correct answer is Captain Hook. Red coat with gold trim, a white cravat and rose colored pants. Tick tock, that was a tough one.",
+          "reveal": "Red coat with gold trim, a white cravat and rose colored pants. Tick tock, that was a tough one.",
           "palette": [
             "#b3202a",
             "#d4a537",
@@ -361,7 +371,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Doom Buggies carry you through this spooky Liberty Square attraction at Magic Kingdom.",
+          "clue": "Which attraction is this?",
           "answer": "The Haunted Mansion",
           "accept": [
             "haunted mansion",
@@ -373,8 +383,18 @@
             "Pirates of the Caribbean",
             "Phantom Manor"
           ],
-          "reveal": "[excited] The correct answer is the Haunted Mansion. Welcome, foolish mortals. Please keep your hands, arms and ectoplasm inside the buggy.",
-          "dailyDouble": false
+          "reveal": "[excited] Welcome, foolish mortals. Please keep your hands, arms and ectoplasm inside the buggy.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/villains-night--grim-grinning-ghosts-200.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Haunted_Mansion,_Disneyland,_CA.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Elisa.rolle"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -391,7 +411,7 @@
             "666",
             "13"
           ],
-          "reveal": "The correct answer is 999 happy haunts. There is always room for a thousand. Any volunteers? No? [laughs] Okay.",
+          "reveal": "Happy haunts. There is always room for a thousand. Any volunteers? No? [laughs] Okay.",
           "dailyDouble": false
         },
         {
@@ -408,7 +428,7 @@
             "Little Leota",
             "Madame Medusa"
           ],
-          "reveal": "The correct answer is... Madame Leota. Rap on a table, it's time to respond. Little Leota says goodbye at the end of the ride.",
+          "reveal": "Rap on a table, it's time to respond. Little Leota says goodbye at the end of the ride.",
           "dailyDouble": false
         },
         {
@@ -424,7 +444,7 @@
             "Haunted Mansion Holiday",
             "Thunder Mesa Mansion"
           ],
-          "reveal": "The correct answer is Phantom Manor, overlooking the town of Thunder Mesa. [chuckles] Mystic Manor is the Hong Kong cousin with no ghosts at all.",
+          "reveal": "Overlooking the town of Thunder Mesa. [chuckles] Mystic Manor is the Hong Kong cousin with no ghosts at all.",
           "dailyDouble": false
         },
         {
@@ -441,7 +461,7 @@
             "Ezra",
             "The Ghost Host"
           ],
-          "reveal": "The correct answer is the Hatbox Ghost. His head trick did not work well in 1969, so he disappeared for 46 years. Talk about a long coffee break.",
+          "reveal": "His head trick did not work well in 1969, so he disappeared for 46 years. Talk about a long coffee break.",
           "dailyDouble": false
         }
       ]
@@ -475,7 +495,7 @@
             "Lady Tremaine",
             "Queen of Hearts"
           ],
-          "reveal": "[excited] The correct answer is the Evil Queen from Snow White. Fun fact, she never says mirror mirror. It is magic mirror. Don't let anyone tell you otherwise.",
+          "reveal": "[excited] From Snow White. Fun fact, she never says mirror mirror. It is magic mirror. Don't let anyone tell you otherwise.",
           "quote": "Magic mirror on the wall, who is the fairest one of all?",
           "dailyDouble": false
         },
@@ -493,7 +513,7 @@
             "Lady Tremaine",
             "Madam Mim"
           ],
-          "reveal": "The correct answer is the Queen of Hearts from Alice in Wonderland. [laughs] Painting the roses red sounds like a lot less work than losing your head.",
+          "reveal": "From Alice in Wonderland. [laughs] Painting the roses red sounds like a lot less work than losing your head.",
           "quote": "Off with their heads!",
           "dailyDouble": false
         },
@@ -510,7 +530,7 @@
             "Shere Khan",
             "Prince John"
           ],
-          "reveal": "The correct answer is Scar, voiced by Jeremy Irons. [sighs] Saddest two seconds in Disney history, and you all know exactly which scene I mean.",
+          "reveal": "Voiced by Jeremy Irons. [sighs] Saddest two seconds in Disney history, and you all know exactly which scene I mean.",
           "quote": "Long live the king.",
           "dailyDouble": false
         },
@@ -527,7 +547,7 @@
             "Madam Mim",
             "Mother Gothel"
           ],
-          "reveal": "The correct answer is Yzma from The Emperor's New Groove. [dramatic] Wrong lever! Why do we even have that lever?",
+          "reveal": "From The Emperor's New Groove. [dramatic] Wrong lever! Why do we even have that lever?",
           "quote": "Pull the lever, Kronk!",
           "dailyDouble": false
         },
@@ -544,7 +564,7 @@
             "General Li",
             "The Emperor"
           ],
-          "reveal": "The correct answer is Shan Yu, the Hun leader from Mulan. The answer was one, by the way. One man. [sighs] Grim stuff.",
+          "reveal": "The Hun leader from Mulan. The answer was one, by the way. One man. [sighs] Grim stuff.",
           "quote": "How many men does it take to deliver a message?",
           "dailyDouble": false
         }

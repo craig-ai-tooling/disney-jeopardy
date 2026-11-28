@@ -39,7 +39,7 @@
             "Angel",
             "Havok"
           ],
-          "reveal": "[excited] The correct answer is Beast! Big vocabulary, bigger feet.",
+          "reveal": "[excited] Big vocabulary, bigger feet.",
           "dailyDouble": false
         },
         {
@@ -57,7 +57,7 @@
             "Daredevil",
             "The Avengers"
           ],
-          "reveal": "The correct answer is The Incredible Hulk! [chuckles] He picked a fight with the biggest guy around.",
+          "reveal": "[chuckles] He picked a fight with the biggest guy around.",
           "dailyDouble": false
         },
         {
@@ -75,7 +75,7 @@
             "Ursa Major",
             "Darkstar"
           ],
-          "reveal": "[excited] The correct answer is Colossus! Organic steel, gentle soul.",
+          "reveal": "[excited] Organic steel, gentle soul.",
           "dailyDouble": false
         },
         {
@@ -92,7 +92,7 @@
             "Len Wein",
             "Jonathan Hickman"
           ],
-          "reveal": "The correct answer is Chris Claremont! [excited] The architect of modern mutant drama.",
+          "reveal": "[excited] The architect of modern mutant drama.",
           "dailyDouble": false
         },
         {
@@ -108,7 +108,7 @@
             "Madripoor",
             "Utopia"
           ],
-          "reveal": "[excited] The correct answer is Krakoa! The island that once tried to eat the X-Men.",
+          "reveal": "[excited] The island that once tried to eat the X-Men.",
           "dailyDouble": false
         }
       ]
@@ -139,7 +139,7 @@
             "Fall of the Mutants",
             "Inferno"
           ],
-          "reveal": "[softly] The correct answer is the Dark Phoenix Saga. Comics' greatest tragedy, many say.",
+          "reveal": "[softly] Comics' greatest tragedy, many say.",
           "dailyDouble": false
         },
         {
@@ -155,7 +155,7 @@
             "House of M",
             "Messiah Complex"
           ],
-          "reveal": "The correct answer is Days of Future Past! [dramatically] Later a movie, of course.",
+          "reveal": "[dramatically] Later a movie, of course.",
           "dailyDouble": false
         },
         {
@@ -172,7 +172,7 @@
             "Onslaught",
             "Age of X"
           ],
-          "reveal": "[excited] The correct answer is Age of Apocalypse! Every X-title got a makeover.",
+          "reveal": "[excited] Every X-title got a makeover.",
           "dailyDouble": true
         },
         {
@@ -188,7 +188,7 @@
             "Avengers Disassembled",
             "Schism"
           ],
-          "reveal": "[dramatically] The correct answer is House of M! Three words, millions powerless.",
+          "reveal": "[dramatically] Three words, millions powerless.",
           "dailyDouble": false
         },
         {
@@ -206,7 +206,7 @@
             "Bolivar Trask",
             "Cameron Hodge"
           ],
-          "reveal": "The correct answer is William Stryker! [dramatically] A chilling villain with a pulpit.",
+          "reveal": "[dramatically] A chilling villain with a pulpit.",
           "dailyDouble": false
         }
       ]
@@ -224,7 +224,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which original X-Man gets around like this?",
+          "clue": "Name this original X-Man.",
           "answer": "Iceman",
           "accept": [
             "iceman",
@@ -236,7 +236,7 @@
             "Cyclops",
             "Angel"
           ],
-          "reveal": "[excited] The correct answer is Iceman! [chuckles] Chill. Very chill.",
+          "reveal": "[chuckles] Chill. Very chill.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -246,11 +246,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Warren Worthington III flies with these. Name his hero.",
+          "clue": "Name this winged X-Man.",
           "answer": "Angel",
           "accept": [
             "angel",
@@ -262,7 +263,7 @@
             "Beast",
             "Havok"
           ],
-          "reveal": "The correct answer is Angel! [warmly] Rich, handsome, and feathery.",
+          "reveal": "[warmly] Rich, handsome, and feathery.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -272,11 +273,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "The X-Men's classic jet, like this one, is nicknamed this.",
+          "clue": "What's the nickname of this X-Men jet?",
           "answer": "The Blackbird",
           "accept": [
             "blackbird",
@@ -290,7 +292,7 @@
             "The Starjammer",
             "The Velocity"
           ],
-          "reveal": "[excited] The correct answer is the Blackbird! Inspired by a real spy plane.",
+          "reveal": "[excited] Inspired by a real spy plane.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -300,11 +302,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "This Irish mutant, a longtime X-Men mentor, unleashes this. Give his code name.",
+          "clue": "This Irish X-Man unleashes a sonic scream. Name him.",
           "answer": "Banshee",
           "accept": [
             "banshee",
@@ -316,7 +319,7 @@
             "Dazzler",
             "Black Bolt"
           ],
-          "reveal": "The correct answer is Banshee! [dramatically] Earplugs recommended.",
+          "reveal": "[dramatically] Earplugs recommended.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -326,11 +329,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "This telepathic ninja's power shows as a glowing image like this. Name her.",
+          "clue": "Name this telepathic ninja.",
           "answer": "Psylocke",
           "accept": [
             "psylocke",
@@ -342,7 +346,7 @@
             "Emma Frost",
             "Mirage"
           ],
-          "reveal": "[excited] The correct answer is Psylocke! A psychic knife and a lot of style.",
+          "reveal": "[excited] A psychic knife and a lot of style.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -352,7 +356,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -380,7 +385,7 @@
             "2003",
             "2006"
           ],
-          "reveal": "[excited] The correct answer is 2000! Black leather, big hair, millennium vibes.",
+          "reveal": "[excited] Black leather, big hair, millennium vibes.",
           "dailyDouble": false
         },
         {
@@ -396,7 +401,7 @@
             "Weapon X",
             "Wolverine: Origins"
           ],
-          "reveal": "[softly] The correct answer is Logan. Bring tissues.",
+          "reveal": "[softly] Bring tissues.",
           "dailyDouble": false
         },
         {
@@ -414,7 +419,7 @@
             "Armor",
             "Pixie"
           ],
-          "reveal": "The correct answer is X-23! [excited] Same claws, smaller hero.",
+          "reveal": "[excited] Same claws, smaller hero.",
           "dailyDouble": false
         },
         {
@@ -431,7 +436,7 @@
             "Berlin Airlift",
             "Suez Crisis"
           ],
-          "reveal": "[dramatically] The correct answer is the Cuban Missile Crisis! With mutants helping, sort of.",
+          "reveal": "[dramatically] With mutants helping, sort of.",
           "dailyDouble": false
         },
         {
@@ -449,7 +454,7 @@
             "Sony Pictures",
             "Lionsgate"
           ],
-          "reveal": "The correct answer is 20th Century Studios! [chuckles] It took a long time to arrive.",
+          "reveal": "[chuckles] It took a long time to arrive.",
           "dailyDouble": false
         }
       ]
@@ -480,7 +485,7 @@
             "Kurt Wagner",
             "Warren Worthington"
           ],
-          "reveal": "[warmly] The correct answer is Jean Grey! The Jean Grey School for Higher Learning.",
+          "reveal": "[warmly] The Jean Grey School for Higher Learning.",
           "dailyDouble": false
         },
         {
@@ -496,7 +501,7 @@
             "Fin Fang Foom",
             "Devil Dinosaur"
           ],
-          "reveal": "[excited] The correct answer is Lockheed! Tiny, fiery, extremely loyal.",
+          "reveal": "[excited] Tiny, fiery, extremely loyal.",
           "dailyDouble": false
         },
         {
@@ -513,7 +518,7 @@
             "Callisto",
             "Selene"
           ],
-          "reveal": "The correct answer is Lilandra! [warmly] Long-distance relationships, cosmic edition.",
+          "reveal": "[warmly] Long-distance relationships, cosmic edition.",
           "dailyDouble": false
         },
         {
@@ -530,7 +535,7 @@
             "Raza",
             "Ch'od"
           ],
-          "reveal": "[excited] The correct answer is Corsair! Dad was a space pirate. Of course he was.",
+          "reveal": "[excited] Dad was a space pirate. Of course he was.",
           "dailyDouble": false
         },
         {
@@ -547,7 +552,7 @@
             "Silver Fox",
             "Jean Grey"
           ],
-          "reveal": "[softly] The correct answer is Mariko Yashida. A love story from Claremont and Miller.",
+          "reveal": "[softly] A love story from Claremont and Miller.",
           "dailyDouble": false
         }
       ]

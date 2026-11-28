@@ -42,7 +42,7 @@
             "A lily",
             "A daisy"
           ],
-          "reveal": "The correct answer is a rose! When the last petal falls, the spell is permanent. [sarcastic] No pressure, Beast.",
+          "reveal": "When the last petal falls, the spell is permanent. [sarcastic] No pressure, Beast.",
           "dailyDouble": false
         },
         {
@@ -58,7 +58,7 @@
             "Jacques",
             "Henri"
           ],
-          "reveal": "The correct answer is Maurice! Philippe is the horse, by the way. [laughs] The horse is the one with common sense.",
+          "reveal": "Philippe is the horse, by the way. [laughs] The horse is the one with common sense.",
           "dailyDouble": false
         },
         {
@@ -76,7 +76,7 @@
             "The rose garden",
             "The West Wing"
           ],
-          "reveal": "The correct answer is the library! Honestly, the GREATEST gift in Disney history. Sorry, glass slippers.",
+          "reveal": "Honestly, the GREATEST gift in Disney history. Sorry, glass slippers.",
           "dailyDouble": false
         },
         {
@@ -97,7 +97,7 @@
             "His 25th",
             "His 30th"
           ],
-          "reveal": "The correct answer is his 21st year! Which means, do the math, the Beast was about eleven when that spell hit. [sighs] Rough childhood.",
+          "reveal": "Year! Which means, do the math, the Beast was about eleven when that spell hit. [sighs] Rough childhood.",
           "dailyDouble": true
         },
         {
@@ -113,7 +113,7 @@
             "Best Original Screenplay",
             "Best Actor"
           ],
-          "reveal": "The correct answer is Best Picture! [dramatic pause] It lost to The Silence of the Lambs. Talk about a Beauty and a Beast of a race.",
+          "reveal": "[dramatic pause] It lost to The Silence of the Lambs. Talk about a Beauty and a Beast of a race.",
           "dailyDouble": false
         }
       ]
@@ -143,12 +143,12 @@
             "Clarabelle Cow",
             "Clara Cluck"
           ],
-          "reveal": "The correct answer is Minnie Mouse! Together since 1928. Hollywood's longest-running couple, and they still hold hands. [sighs]",
+          "reveal": "Together since 1928. Hollywood's longest-running couple, and they still hold hands. [sighs]",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "In Tangled, Rapunzel falls for this smooth-talking thief with a famous smolder.",
+          "clue": "Name this charming thief.",
           "answer": "Flynn Rider",
           "accept": [
             "flynn",
@@ -162,8 +162,18 @@
             "Prince Naveen",
             "Kristoff"
           ],
-          "reveal": "The correct answer is Flynn Rider, also known as Eugene Fitzherbert! [laughs] Frying pans... who knew? Turns out they're the key to romance.",
-          "dailyDouble": false
+          "reveal": "Also known as Eugene Fitzherbert! [laughs] Frying pans... who knew? Turns out they're the key to romance.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/true-love--love-is-an-open-door-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Flynn_Rider.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -179,12 +189,12 @@
             "Holley Shiftwell",
             "Cruz Ramirez"
           ],
-          "reveal": "The correct answer is Sally Carrera! She's a 2002 Porsche 911. [chuckles] Lightning really knows how to pick them.",
+          "reveal": "She's a 2002 Porsche 911. [chuckles] Lightning really knows how to pick them.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In 1973's Robin Hood, Robin is head over tail for this lovely vixen.",
+          "clue": "Name this leading lady.",
           "answer": "Maid Marian",
           "accept": [
             "maid marian",
@@ -196,8 +206,18 @@
             "Vixey",
             "Duchess"
           ],
-          "reveal": "The correct answer is Maid Marian! Her lady-in-waiting, Lady Kluck, is the real MVP of that film. Go KLUCK!",
-          "dailyDouble": false
+          "reveal": "Her lady-in-waiting, Lady Kluck, is the real MVP of that film. Go KLUCK!",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/true-love--love-is-an-open-door-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Maid_Marian_(Robin_Hood).jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -214,7 +234,7 @@
             "Agustín",
             "Félix"
           ],
-          "reveal": "The correct answer is Mariano! Bruno predicted he'd marry Isabela, but in the end he ends up with Dolores. [whispers] We don't talk about it... but we're happy for them.",
+          "reveal": "Bruno predicted he'd marry Isabela, but in the end he ends up with Dolores. [whispers] We don't talk about it... but we're happy for them.",
           "dailyDouble": false
         }
       ]
@@ -243,7 +263,7 @@
             "Anna",
             "Sven"
           ],
-          "reveal": "The correct answer is Olaf! He said it while practically melting next to the fire for Anna. [laughs] Put a snowman on your Valentine's card.",
+          "reveal": "He said it while practically melting next to the fire for Anna. [laughs] Put a snowman on your Valentine's card.",
           "quote": "Some people are worth melting for.",
           "dailyDouble": false
         },
@@ -261,7 +281,7 @@
             "Lando Calrissian",
             "Poe Dameron"
           ],
-          "reveal": "The correct answer is Han Solo! Leia says I love you, Han says I know. [chuckles] The coolest, most frustrating answer in galaxy history.",
+          "reveal": "Leia says I love you, Han says I know. [chuckles] The coolest, most frustrating answer in galaxy history.",
           "quote": "I know.",
           "dailyDouble": false
         },
@@ -279,7 +299,7 @@
             "Russell",
             "Kevin"
           ],
-          "reveal": "The correct answer is Ellie! That last page of her Adventure Book still gets me every single time. [sighs] Somebody pass the tissues.",
+          "reveal": "That last page of her Adventure Book still gets me every single time. [sighs] Somebody pass the tissues.",
           "quote": "Thanks for the adventure. Now go have a new one!",
           "dailyDouble": false
         },
@@ -297,7 +317,7 @@
             "Phil",
             "Calliope"
           ],
-          "reveal": "The correct answer is Megara! Meg to her friends. She won't say she's in love, but we ALL know the truth.",
+          "reveal": "Meg to her friends. She won't say she's in love, but we ALL know the truth.",
           "quote": "I'm a damsel. I'm in distress. I can handle this. Have a nice day.",
           "dailyDouble": false
         },
@@ -314,7 +334,7 @@
             "Kocoum",
             "Thomas"
           ],
-          "reveal": "The correct answer is John Smith! He said it to Pocahontas while held captive. Mel Gibson did the voice, and the swooning, apparently. [laughs]",
+          "reveal": "He said it to Pocahontas while held captive. Mel Gibson did the voice, and the swooning, apparently. [laughs]",
           "quote": "I'd rather die tomorrow than live a hundred years without knowing you.",
           "dailyDouble": false
         }
@@ -344,7 +364,7 @@
             "Fantasmic!",
             "Enchantment"
           ],
-          "reveal": "The correct answer is Happily Ever After! It's back lighting up Cinderella Castle. [excited] Grab your sweetheart and a good viewing spot.",
+          "reveal": "It's back lighting up Cinderella Castle. [excited] Grab your sweetheart and a good viewing spot.",
           "dailyDouble": false
         },
         {
@@ -363,12 +383,12 @@
             "The Plaza Restaurant",
             "The Crystal Palace"
           ],
-          "reveal": "The correct answer is Tony's Town Square Restaurant! [sighs] Bella notte. Sharing one noodle is optional, but highly encouraged.",
+          "reveal": "[sighs] Bella notte. Sharing one noodle is optional, but highly encouraged.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Couples say I do at this Walt Disney World venue, where a big window behind the altar frames a view of Cinderella Castle.",
+          "clue": "Name this Walt Disney World wedding venue.",
           "answer": "Disney's Wedding Pavilion",
           "accept": [
             "wedding pavilion",
@@ -381,8 +401,18 @@
             "Happily Ever After Hall",
             "The Enchanted Chapel"
           ],
-          "reveal": "The correct answer is Disney's Wedding Pavilion, near the Grand Floridian! Something old, something new, something borrowed, something MICKEY.",
-          "dailyDouble": false
+          "reveal": "Near the Grand Floridian! Something old, something new, something borrowed, something MICKEY.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/true-love--love-at-the-parks-600.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Grand_Floridian_Wedding_Pavilion_(43797262195).jpg",
+              "license": "CC BY 2.0",
+              "author": "Frank Phillips"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
@@ -398,7 +428,7 @@
             "Little Leota",
             "The Hatbox Ghost"
           ],
-          "reveal": "The correct answer is Constance Hatchaway! [mischievously] Till death do us part, and she means it. Hold onto your head when you ride by.",
+          "reveal": "[mischievously] Till death do us part, and she means it. Hold onto your head when you ride by.",
           "dailyDouble": false
         },
         {
@@ -417,7 +447,7 @@
             "The Emporium",
             "City Hall"
           ],
-          "reveal": "The correct answer is the Fire Station! Cast members keep that lamp lit to remind everyone that Walt is still in the park, in spirit. [sighs]",
+          "reveal": "Cast members keep that lamp lit to remind everyone that Walt is still in the park, in spirit. [sighs]",
           "dailyDouble": false
         }
       ]
@@ -446,7 +476,7 @@
             "Chip Ship",
             "Rose Clothes"
           ],
-          "reveal": "The correct answer is Beast Feast! Which, to be fair, is exactly what Be Our Guest is all about. [laughs]",
+          "reveal": "Which, to be fair, is exactly what Be Our Guest is all about. [laughs]",
           "dailyDouble": false
         },
         {
@@ -462,7 +492,7 @@
             "Rider Glider",
             "Smolder Shoulder"
           ],
-          "reveal": "The correct answer is Flynn Grin! Although, let's be honest, he'd prefer you call it... [dramatic pause] the smolder.",
+          "reveal": "Although, let's be honest, he'd prefer you call it... [dramatic pause] the smolder.",
           "dailyDouble": false
         },
         {
@@ -478,7 +508,7 @@
             "EVE Cuff",
             "AUTO Glove"
           ],
-          "reveal": "The correct answer is EVE Sleeve! [chuckles] Handy for hiding a plasma cannon... or the lightbulb WALL-E gave her.",
+          "reveal": "[chuckles] Handy for hiding a plasma cannon... or the lightbulb WALL-E gave her.",
           "dailyDouble": false
         },
         {
@@ -495,7 +525,7 @@
             "Mushu Crew",
             "Khan Clan"
           ],
-          "reveal": "The correct answer is Shang Gang! Yao, Ling and Chien-Po would definitely be card-carrying members.",
+          "reveal": "Yao, Ling and Chien-Po would definitely be card-carrying members.",
           "dailyDouble": false
         },
         {
@@ -511,7 +541,7 @@
             "Gusteau Plateau",
             "Skinner Dinner"
           ],
-          "reveal": "The correct answer is Colette Roulette! Spin the wheel, and whatever it lands on, [laughs] Colette will still tell you to keep your station clean.",
+          "reveal": "Spin the wheel, and whatever it lands on, [laughs] Colette will still tell you to keep your station clean.",
           "dailyDouble": false
         }
       ]

@@ -39,7 +39,7 @@
             "A ladybug",
             "A beetle"
           ],
-          "reveal": "The correct answer is an ant! [chuckles] He's tiny, he's clumsy, and he invented a harvester that wrecks the food offering. Hero material.",
+          "reveal": "[chuckles] He's tiny, he's clumsy, and he invented a harvester that wrecks the food offering. Hero material.",
           "dailyDouble": false
         },
         {
@@ -55,29 +55,11 @@
             "Thumper",
             "Heimlich"
           ],
-          "reveal": "The correct answer is Hopper! [whispers] He's one of Pixar's scariest villains, because he knows the ants outnumber him 100 to 1.",
+          "reveal": "[whispers] He's one of Pixar's scariest villains, because he knows the ants outnumber him 100 to 1.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "The ants' young royal, who becomes queen by the end of the film, is named this.",
-          "answer": "Princess Atta",
-          "accept": [
-            "atta",
-            "princess atta",
-            "queen atta"
-          ],
-          "choices": [
-            "Princess Atta",
-            "Princess Dot",
-            "Rosie",
-            "Gypsy"
-          ],
-          "reveal": "The correct answer is Princess Atta! Her little sister Dot is the one who believes in Flik from the start. [chuckles] Little sisters always know.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "To scare off the grasshoppers, Flik and the circus bugs build a fake one of these.",
           "answer": "A bird",
           "accept": [
@@ -91,7 +73,25 @@
             "A frog",
             "A lizard"
           ],
-          "reveal": "The correct answer is a bird! Grasshoppers are terrified of birds. [laughs] Until it catches fire. Oops.",
+          "reveal": "Grasshoppers are terrified of birds. [laughs] Until it catches fire. Oops.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "The ants' young royal, who becomes queen by the end of the film, is named this.",
+          "answer": "Princess Atta",
+          "accept": [
+            "atta",
+            "princess atta",
+            "queen atta"
+          ],
+          "choices": [
+            "Princess Atta",
+            "Princess Dot",
+            "Rosie",
+            "Gypsy"
+          ],
+          "reveal": "Her little sister Dot is the one who believes in Flik from the start. [chuckles] Little sisters always know.",
           "dailyDouble": false
         },
         {
@@ -109,7 +109,7 @@
             "Manny",
             "Mr. Soil"
           ],
-          "reveal": "[excited] The correct answer is P.T. Flea! A pun on P.T. Barnum. He fires his whole troupe, and they turn into heroes. [chuckles] Talk about a career change.",
+          "reveal": "[excited] A pun on P.T. Barnum. He fires his whole troupe, and they turn into heroes. [chuckles] Talk about a career change.",
           "dailyDouble": false
         }
       ]
@@ -140,27 +140,11 @@
             "King Candy",
             "Sergeant Calhoun"
           ],
-          "reveal": "The correct answer is Wreck-It Ralph! [chuckles] I'm bad, and that's good. I will never be good, and that's not bad.",
+          "reveal": "[chuckles] I'm bad, and that's good. I will never be good, and that's not bad.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "This little bird in a 2005 Disney film says the sky is falling. Nobody believes him, but he's sort of right.",
-          "answer": "Chicken Little",
-          "accept": [
-            "chicken little"
-          ],
-          "choices": [
-            "Chicken Little",
-            "Henny Penny",
-            "Foxy Loxy",
-            "Turkey Lurkey"
-          ],
-          "reveal": "The correct answer is Chicken Little! It was an alien spaceship. [laughs] So, technically, the sky was falling. Vindicated.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
           "clue": "In Zootopia, she becomes the city's first bunny police officer.",
           "answer": "Judy Hopps",
           "accept": [
@@ -174,7 +158,23 @@
             "Bellwether",
             "Gazelle"
           ],
-          "reveal": "The correct answer is Judy Hopps! Everyone told her bunnies can't be cops. [excited] Then she cracked the biggest case in Zootopia!",
+          "reveal": "Everyone told her bunnies can't be cops. [excited] Then she cracked the biggest case in Zootopia!",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "This little bird in a 2005 Disney film says the sky is falling. Nobody believes him, but he's sort of right.",
+          "answer": "Chicken Little",
+          "accept": [
+            "chicken little"
+          ],
+          "choices": [
+            "Chicken Little",
+            "Henny Penny",
+            "Foxy Loxy",
+            "Turkey Lurkey"
+          ],
+          "reveal": "It was an alien spaceship. [laughs] So, technically, the sky was falling. Vindicated.",
           "dailyDouble": false
         },
         {
@@ -191,7 +191,7 @@
             "Olivia",
             "Fidget"
           ],
-          "reveal": "The correct answer is Basil of Baker Street! He lives under Sherlock Holmes. [chuckles] Literally, in the basement.",
+          "reveal": "Of Baker Street! He lives under Sherlock Holmes. [chuckles] Literally, in the basement.",
           "dailyDouble": false
         },
         {
@@ -207,7 +207,7 @@
             "Eilonwy",
             "Fflewddur"
           ],
-          "reveal": "[excited] The correct answer is Taran! An assistant pig-keeper who saves the world. [laughs] Talk about a resume booster.",
+          "reveal": "[excited] An assistant pig-keeper who saves the world. [laughs] Talk about a resume booster.",
           "dailyDouble": false
         }
       ]
@@ -238,7 +238,7 @@
             "M-O",
             "Johnny 5"
           ],
-          "reveal": "The correct answer is WALL-E! A trash-compacting robot keeps a tiny plant in an old boot, and saves all of humanity. [sighs] Plants are hard to keep alive.",
+          "reveal": "A trash-compacting robot keeps a tiny plant in an old boot, and saves all of humanity. [sighs] Plants are hard to keep alive.",
           "media": {
             "type": "image",
             "file": "media/unlikely-heroes--zoom-to-the-rescue-200.jpg",
@@ -248,7 +248,8 @@
               "author": "Disney/Pixar"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -263,7 +264,7 @@
             "Timothy Q. Mouse",
             "Pegasus"
           ],
-          "reveal": "The correct answer is Dumbo! The crows gave him a magic feather, but it turns out the magic was in his ears all along. [chuckles] What a twist.",
+          "reveal": "The crows gave him a magic feather, but it turns out the magic was in his ears all along. [chuckles] What a twist.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, 4:3, no people, no characters, no logos, no text or lettering. A single glossy black crow feather drifting through the air above a red-and-white striped circus tent, a tiny round peanut on the ground.",
@@ -273,7 +274,7 @@
         },
         {
           "value": 600,
-          "clue": "Name the unlikely hero linked to this object.",
+          "clue": "Name this unlikely hero.",
           "answer": "Remy",
           "accept": [
             "remy",
@@ -285,7 +286,7 @@
             "Linguini",
             "Basil"
           ],
-          "reveal": "The correct answer is Remy! A rat who can cook. [laughs] Health inspectors everywhere hate this movie.",
+          "reveal": "A rat who can cook. [laughs] Health inspectors everywhere hate this movie.",
           "media": {
             "type": "image",
             "file": "media/unlikely-heroes--zoom-to-the-rescue-600.jpg",
@@ -295,7 +296,8 @@
               "author": "Disney/Pixar"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -310,7 +312,7 @@
             "Dug",
             "Tramp"
           ],
-          "reveal": "The correct answer is Bolt! A TV-star dog who thinks he has superpowers learns he's an ordinary pup who's a hero anyway. [chuckles] Just a really good boy.",
+          "reveal": "A TV-star dog who thinks he has superpowers learns he's an ordinary pup who's a hero anyway. [chuckles] Just a really good boy.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, 4:3, no people, no characters, no logos, no text or lettering. A white dog collar with a painted black lightning bolt lying on a Hollywood soundstage floor beside a squeaky toy carrot, spotlights and camera rigs.",
@@ -332,7 +334,7 @@
             "Lyle Rourke",
             "Indiana Jones"
           ],
-          "reveal": "[excited] The correct answer is Milo Thatch! A linguist with a dusty journal leads the way to Atlantis. [laughs] Turns out reading IS a superpower.",
+          "reveal": "[excited] A linguist with a dusty journal leads the way to Atlantis. [laughs] Turns out reading IS a superpower.",
           "media": {
             "type": "image",
             "file": "media/unlikely-heroes--zoom-to-the-rescue-1000.jpg",
@@ -342,7 +344,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -373,11 +376,29 @@
             "Tomorrowland Speedway",
             "Space Mountain"
           ],
-          "reveal": "The correct answer is Buzz Lightyear's Space Ranger Spin! [laughs] My score proves I am NOT a space ranger.",
+          "reveal": "[laughs] My score proves I am NOT a space ranger.",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "In 2025, a new 3D show starring Judy Hopps and Nick Wilde opened in the Tree of Life. It's based on this film.",
+          "answer": "Zootopia",
+          "accept": [
+            "zootopia",
+            "zootopia better zoogether",
+            "zootopia: better zoogether!"
+          ],
+          "choices": [
+            "Zootopia",
+            "Robin Hood",
+            "Sing",
+            "The Lion King"
+          ],
+          "reveal": "[excited] The show is called Zootopia: Better Zoogether, and it opened in November 2025. Bunny cops, assemble!",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "This little circus engine from Dumbo puffs I think I can up a hill, and gives his name to a Disneyland train ride.",
           "answer": "Casey Jr.",
           "accept": [
@@ -392,11 +413,11 @@
             "Lilly Belle",
             "The Little Engine That Could"
           ],
-          "reveal": "The correct answer is Casey Jr.! [excited] The Casey Jr. Circus Train has been chugging around Fantasyland since 1955. I think I can, I think I can!",
+          "reveal": "[excited] The Casey Jr. Circus Train has been chugging around Fantasyland since 1955. I think I can, I think I can!",
           "dailyDouble": false
         },
         {
-          "value": 600,
+          "value": 800,
           "clue": "Flik starred in this 3D show inside Animal Kingdom's Tree of Life from 1998 until it closed in 2025.",
           "answer": "It's Tough to Be a Bug!",
           "accept": [
@@ -410,25 +431,7 @@
             "Honey, I Shrunk the Audience",
             "Flik's Flyers"
           ],
-          "reveal": "The correct answer is It's Tough to Be a Bug! [laughs] The stink bug. The seats that poke you. Classic theme park chaos.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "In 2025, a new 3D show starring Judy Hopps and Nick Wilde opened in the Tree of Life. It's based on this film.",
-          "answer": "Zootopia",
-          "accept": [
-            "zootopia",
-            "zootopia better zoogether",
-            "zootopia: better zoogether!"
-          ],
-          "choices": [
-            "Zootopia",
-            "Robin Hood",
-            "Sing",
-            "The Lion King"
-          ],
-          "reveal": "[excited] The correct answer is Zootopia! The show is called Zootopia: Better Zoogether, and it opened in November 2025. Bunny cops, assemble!",
+          "reveal": "[laughs] The stink bug. The seats that poke you. Classic theme park chaos.",
           "dailyDouble": false
         },
         {
@@ -446,7 +449,7 @@
             "Hong Kong Disneyland",
             "Shanghai Disneyland"
           ],
-          "reveal": "The correct answer is Disneyland Paris! [chuckles] Magic Kingdom never got one. Pinocchio is a little wooden boy with a very exclusive travel schedule.",
+          "reveal": "[chuckles] Magic Kingdom never got one. Pinocchio is a little wooden boy with a very exclusive travel schedule.",
           "dailyDouble": false
         }
       ]
@@ -475,7 +478,7 @@
             "The Band Concert",
             "Mickey's Revue"
           ],
-          "reveal": "The correct answer is Steamboat Willie! [excited] One of the first cartoons with synchronised sound. The mouse that started it all.",
+          "reveal": "[excited] One of the first cartoons with synchronised sound. The mouse that started it all.",
           "dailyDouble": false
         },
         {
@@ -492,11 +495,28 @@
             "Penny",
             "Olivia"
           ],
-          "reveal": "The correct answer is Miss Bianca! [chuckles] Elegant, brave, and great in a crisis. Bernard is the nervous one.",
+          "reveal": "[chuckles] Elegant, brave, and great in a crisis. Bernard is the nervous one.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "In The Great Mouse Detective, Basil's archenemy, who insists he's a big mouse, is named this.",
+          "answer": "Professor Ratigan",
+          "accept": [
+            "ratigan",
+            "professor ratigan"
+          ],
+          "choices": [
+            "Professor Ratigan",
+            "Fidget",
+            "Moriarty",
+            "Mr. Snoops"
+          ],
+          "reveal": "Voiced by Vincent Price. [whispers] And whatever you do, don't call him a rat.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "The Rescue Aid Society holds its meetings secretly in the basement of this New York building.",
           "answer": "The United Nations",
           "accept": [
@@ -512,24 +532,7 @@
             "The Statue of Liberty",
             "Grand Central Terminal"
           ],
-          "reveal": "The correct answer is the United Nations! The mice have their own UN, right underneath the human one. [laughs] With better snacks, probably.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "In The Great Mouse Detective, Basil's archenemy, who insists he's a big mouse, is named this.",
-          "answer": "Professor Ratigan",
-          "accept": [
-            "ratigan",
-            "professor ratigan"
-          ],
-          "choices": [
-            "Professor Ratigan",
-            "Fidget",
-            "Moriarty",
-            "Mr. Snoops"
-          ],
-          "reveal": "The correct answer is Professor Ratigan! Voiced by Vincent Price. [whispers] And whatever you do, don't call him a rat.",
+          "reveal": "The mice have their own UN, right underneath the human one. [laughs] With better snacks, probably.",
           "dailyDouble": false
         },
         {
@@ -545,7 +548,7 @@
             "Marahute",
             "Waldo"
           ],
-          "reveal": "[excited] The correct answer is Wilbur! Orville and Wilbur, named for the Wright brothers, the first in flight. [laughs] Airline humour.",
+          "reveal": "[excited] Orville and Wilbur, named for the Wright brothers, the first in flight. [laughs] Airline humour.",
           "dailyDouble": true
         }
       ]

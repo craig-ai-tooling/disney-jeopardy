@@ -38,12 +38,12 @@
             "Jambo Bwana",
             "Circle of Life"
           ],
-          "reveal": "[excited] The correct answer is Hakuna Matata. It means no worries for the rest of your days. It is a problem-free philosophy.",
+          "reveal": "[excited] It means no worries for the rest of your days. It is a problem-free philosophy.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Name the song that plays as the animals gather at Pride Rock in the opening scene, like the moment pictured.",
+          "clue": "Name the song that plays in this moment.",
           "answer": "Circle of Life",
           "accept": [
             "circle of life",
@@ -55,7 +55,7 @@
             "I Just Can't Wait to Be King",
             "Can You Feel the Love Tonight"
           ],
-          "reveal": "The correct answer is Circle of Life, sung by Carmen Twillie with Lebo M on that famous opening chant. [sighs happily] Goosebumps... every single time.",
+          "reveal": "Sung by Carmen Twillie with Lebo M on that famous opening chant. [sighs happily] Goosebumps... every single time.",
           "media": {
             "type": "image",
             "file": "media/wild-kingdom--long-live-the-king-400.jpg",
@@ -65,26 +65,11 @@
               "author": "Walt Disney Pictures"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Simba's mother, the queen of the Pride Lands, has this name.",
-          "answer": "Sarabi",
-          "accept": [
-            "sarabi"
-          ],
-          "choices": [
-            "Sarabi",
-            "Sarafina",
-            "Nala",
-            "Kiara"
-          ],
-          "reveal": "The correct answer is... Sarabi. Sarafina is Nala's mom, and Kiara is Simba's daughter in the sequel. So many lions, so many names.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Scar sings this villain song to the hyenas while they goose-step past him.",
           "answer": "Be Prepared",
           "accept": [
@@ -96,7 +81,23 @@
             "Hellfire",
             "Poor Unfortunate Souls"
           ],
-          "reveal": "The correct answer is Be Prepared. [chuckles] Jeremy Irons threw out his voice during recording, so Jim Cummings finished the final verse.",
+          "reveal": "[chuckles] Jeremy Irons threw out his voice during recording, so Jim Cummings finished the final verse.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Simba's mother, the queen of the Pride Lands, has this name.",
+          "answer": "Sarabi",
+          "accept": [
+            "sarabi"
+          ],
+          "choices": [
+            "Sarabi",
+            "Sarafina",
+            "Nala",
+            "Kiara"
+          ],
+          "reveal": "Sarafina is Nala's mom, and Kiara is Simba's daughter in the sequel. So many lions, so many names.",
           "dailyDouble": false
         },
         {
@@ -112,7 +113,7 @@
             "The Lion Prince",
             "Kingdom of Lions"
           ],
-          "reveal": "The correct answer is King of the Jungle. Then someone pointed out lions live on the savanna, not in the jungle. [laughs] Oops.",
+          "reveal": "Then someone pointed out lions live on the savanna, not in the jungle. [laughs] Oops.",
           "dailyDouble": false
         }
       ]
@@ -142,7 +143,7 @@
             "An elk",
             "A horse"
           ],
-          "reveal": "[excited] The correct answer is a reindeer. Reindeers are better than people. Kristoff said so, and Sven agreed.",
+          "reveal": "[excited] Reindeers are better than people. Kristoff said so, and Sven agreed.",
           "dailyDouble": false
         },
         {
@@ -159,7 +160,7 @@
             "An iguana",
             "A frog"
           ],
-          "reveal": "The correct answer is a chameleon. He turns pink when he's mad. [laughs] Not exactly intimidating, Pascal.",
+          "reveal": "He turns pink when he's mad. [laughs] Not exactly intimidating, Pascal.",
           "dailyDouble": false
         },
         {
@@ -176,7 +177,7 @@
             "A finch",
             "A sparrow"
           ],
-          "reveal": "The correct answer is... a hummingbird. Small bird, big attitude. He and Meeko the raccoon bicker the whole film.",
+          "reveal": "Small bird, big attitude. He and Meeko the raccoon bicker the whole film.",
           "dailyDouble": false
         },
         {
@@ -193,7 +194,7 @@
             "A jaguar",
             "A lynx"
           ],
-          "reveal": "The correct answer is a cheetah. [chuckles] The fastest land animal, and he spends his whole shift sitting at a desk. Relatable.",
+          "reveal": "[chuckles] The fastest land animal, and he spends his whole shift sitting at a desk. Relatable.",
           "dailyDouble": true
         },
         {
@@ -211,7 +212,7 @@
             "A vole",
             "A mole"
           ],
-          "reveal": "The correct answer is an arctic shrew. His big bodyguards are polar bears. Do not ice him, and definitely do not laugh.",
+          "reveal": "His big bodyguards are polar bears. Do not ice him, and definitely do not laugh.",
           "dailyDouble": false
         }
       ]
@@ -240,7 +241,7 @@
             "Bagheera zoo",
             "Balloon zoo"
           ],
-          "reveal": "[excited] The correct answer is Baloo zoo. He would not last a day. He would be out looking for the bare necessities.",
+          "reveal": "[excited] He would not last a day. He would be out looking for the bare necessities.",
           "dailyDouble": false
         },
         {
@@ -256,7 +257,7 @@
             "Timothy jumbo",
             "Bumbo jumbo"
           ],
-          "reveal": "The correct answer is Dumbo jumbo. Bonus fact, his mother is named Mrs. Jumbo. [laughs] So it really runs in the family.",
+          "reveal": "Bonus fact, his mother is named Mrs. Jumbo. [laughs] So it really runs in the family.",
           "dailyDouble": false
         },
         {
@@ -273,7 +274,7 @@
             "Pumbaa mambo",
             "Rafiki tiki"
           ],
-          "reveal": "The correct answer is... Pumbaa rumba. The rumba is all about swaying your hips, and Pumbaa was BUILT for it.",
+          "reveal": "The rumba is all about swaying your hips, and Pumbaa was BUILT for it.",
           "dailyDouble": false
         },
         {
@@ -289,7 +290,7 @@
             "Shere spa",
             "Hiss spa"
           ],
-          "reveal": "The correct answer is Kaa spa. Trust in me, just relax. Then he tries to eat you. [sarcastic] Five stars, would not recommend.",
+          "reveal": "Trust in me, just relax. Then he tries to eat you. [sarcastic] Five stars, would not recommend.",
           "dailyDouble": false
         },
         {
@@ -306,7 +307,7 @@
             "Kaa kiss",
             "Triss kiss"
           ],
-          "reveal": "The correct answer is Hiss kiss, as in Sir Hiss, voiced by Terry-Thomas. Prince John would never. He is too busy sucking his thumb.",
+          "reveal": "As in Sir Hiss, voiced by Terry-Thomas. Prince John would never. He is too busy sucking his thumb.",
           "dailyDouble": false
         }
       ]
@@ -324,7 +325,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This giant artificial tree at the heart of Animal Kingdom has more than 300 animals carved into it.",
+          "clue": "Which park icon is this?",
           "answer": "The Tree of Life",
           "accept": [
             "tree of life",
@@ -336,12 +337,22 @@
             "The Great Banyan",
             "Pride Rock"
           ],
-          "reveal": "[excited] The correct answer is the Tree of Life. It stands 145 feet tall. Try to spot all the animals and you'll be there until closing.",
-          "dailyDouble": false
+          "reveal": "[excited] It stands 145 feet tall. Try to spot all the animals and you'll be there until closing.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/wild-kingdom--party-animal-kingdom-200.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Tree_of_Life,_Disney%27s_Animal_Kingdom.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Jedi94"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "On this coaster, you race up a mountain, go BACKWARD in the dark and meet the Yeti.",
+          "clue": "Which attraction is this?",
           "answer": "Expedition Everest",
           "accept": [
             "expedition everest",
@@ -353,8 +364,18 @@
             "Matterhorn Bobsleds",
             "Kali River Rapids"
           ],
-          "reveal": "The correct answer is Expedition Everest, Legend of the Forbidden Mountain. The Yeti says hello. [laughs] Loudly.",
-          "dailyDouble": false
+          "reveal": "Legend of the Forbidden Mountain. The Yeti says hello. [laughs] Loudly.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/wild-kingdom--party-animal-kingdom-400.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Expedition_Everest.jpg",
+              "license": "CC BY-SA 4.0",
+              "author": "Benjamin D. Esham (bdesham)"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -371,7 +392,7 @@
             "Serengeti Safari",
             "Jungle Cruise"
           ],
-          "reveal": "The correct answer is... Kilimanjaro Safaris. Every ride is different, because the animals don't follow a script. Unlike me.",
+          "reveal": "Every ride is different, because the animals don't follow a script. Unlike me.",
           "dailyDouble": false
         },
         {
@@ -388,7 +409,7 @@
             "1999",
             "2001"
           ],
-          "reveal": "The correct answer is 1998, on April 22nd. Earth Day, naturally. [laughs] Get it? Naturally?",
+          "reveal": "On April 22nd. Earth Day, naturally. [laughs] Get it? Naturally?",
           "dailyDouble": false
         },
         {
@@ -405,7 +426,7 @@
             "Discovery Island Trails",
             "Wild Africa Trek"
           ],
-          "reveal": "The correct answer is Gorilla Falls Exploration Trail. It was renamed Pangani in 1998, just months after opening, and switched back in 2016.",
+          "reveal": "It was renamed Pangani in 1998, just months after opening, and switched back in 2016.",
           "dailyDouble": false
         }
       ]
@@ -434,46 +455,12 @@
             "Dante",
             "Bolt"
           ],
-          "reveal": "The correct answer is Dug, the talking golden retriever from Up. [excited] SQUIRREL! [clears throat] Sorry, where was I?",
+          "reveal": "The talking golden retriever from Up. [excited] SQUIRREL! [clears throat] Sorry, where was I?",
           "quote": "My name is Dug. I have just met you, and I love you.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Which animal character said this?",
-          "answer": "Thumper",
-          "accept": [
-            "thumper"
-          ],
-          "choices": [
-            "Thumper",
-            "Flower",
-            "Bambi",
-            "Friend Owl"
-          ],
-          "reveal": "The correct answer is Thumper from Bambi, quoting his dad. [laughs] Honestly, solid advice for the comment section.",
-          "quote": "If you can't say something nice, don't say nothing at all.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Which animal character said this?",
-          "answer": "Mushu",
-          "accept": [
-            "mushu"
-          ],
-          "choices": [
-            "Mushu",
-            "Cri-Kee",
-            "Sisu",
-            "Elliott"
-          ],
-          "reveal": "The correct answer is... Mushu, voiced by Eddie Murphy in Mulan. Dishonor on you, dishonor on your cow!",
-          "quote": "Dishonor! Dishonor on your whole family!",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Which animal character said this?",
           "answer": "Stitch",
           "accept": [
@@ -486,9 +473,43 @@
             "Pleakley",
             "Angel"
           ],
-          "reveal": "The correct answer is Stitch, Experiment 626, voiced by director Chris Sanders. [chuckles] Little and broken, but still good. Ohana means family.",
+          "reveal": "Experiment 626, voiced by director Chris Sanders. [chuckles] Little and broken, but still good. Ohana means family.",
           "dailyDouble": false,
           "quote": "This is my family. I found it, all on my own."
+        },
+        {
+          "value": 600,
+          "clue": "Which animal character said this?",
+          "answer": "Thumper",
+          "accept": [
+            "thumper"
+          ],
+          "choices": [
+            "Thumper",
+            "Flower",
+            "Bambi",
+            "Friend Owl"
+          ],
+          "reveal": "From Bambi, quoting his dad. [laughs] Honestly, solid advice for the comment section.",
+          "quote": "If you can't say something nice, don't say nothing at all.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Which animal character said this?",
+          "answer": "Mushu",
+          "accept": [
+            "mushu"
+          ],
+          "choices": [
+            "Mushu",
+            "Cri-Kee",
+            "Sisu",
+            "Elliott"
+          ],
+          "reveal": "Voiced by Eddie Murphy in Mulan. Dishonor on you, dishonor on your cow!",
+          "quote": "Dishonor! Dishonor on your whole family!",
+          "dailyDouble": false
         },
         {
           "value": 1000,
@@ -504,7 +525,7 @@
             "Bellwether",
             "Mr. Big"
           ],
-          "reveal": "The correct answer is Chief Bogo, the Cape buffalo, who then tells Judy to let it go. Idris Elba with the Frozen burn.",
+          "reveal": "The Cape buffalo, who then tells Judy to let it go. Idris Elba with the Frozen burn.",
           "quote": "Life isn't some cartoon musical where you sing a little song.",
           "dailyDouble": false
         }

@@ -36,7 +36,7 @@
             "Gabby Gabby",
             "Barbie"
           ],
-          "reveal": "The correct answer is Jessie! [excited] Yodel-ay-hee-HOO! That one was a gimme, partner.",
+          "reveal": "[excited] Yodel-ay-hee-HOO! That one was a gimme, partner.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "The 1940s",
             "The 1970s"
           ],
-          "reveal": "The correct answer is the 1950s! [chuckles] Black and white TV, sock hops... and one very wobbly marionette sheriff.",
+          "reveal": "[chuckles] Black and white TV, sock hops... and one very wobbly marionette sheriff.",
           "dailyDouble": false
         },
         {
@@ -72,7 +72,7 @@
             "I Will Go Sailing No More",
             "Strange Things"
           ],
-          "reveal": "The correct answer is When She Loved Me. [sighs] Excuse me... I've got something in my eye. Both eyes. Every time.",
+          "reveal": "[sighs] Excuse me... I've got something in my eye. Both eyes. Every time.",
           "dailyDouble": false
         },
         {
@@ -88,7 +88,7 @@
             "Bonnie",
             "Hannah"
           ],
-          "reveal": "The correct answer is Emily! [sighs] Poor Jessie. And Molly is Andy's little sister, if you were tempted.",
+          "reveal": "[sighs] Poor Jessie. And Molly is Andy's little sister, if you were tempted.",
           "dailyDouble": false
         },
         {
@@ -105,7 +105,7 @@
             "Tin Toy",
             "Knick Knack"
           ],
-          "reveal": "The correct answer is Geri's Game! [mischievously] He beat himself at chess, then moved on to toy repair. A man of many talents.",
+          "reveal": "[mischievously] He beat himself at chess, then moved on to toy repair. A man of many talents.",
           "dailyDouble": true
         }
       ],
@@ -137,46 +137,11 @@
             "Pigs",
             "Goats"
           ],
-          "reveal": "The correct answer is cows! [laughs] Udderly brave. I'm sorry. Not sorry.",
+          "reveal": "[laughs] Udderly brave. I'm sorry. Not sorry.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "In Home on the Range, show-off Buck is this kind of animal.",
-          "answer": "A horse",
-          "accept": [
-            "horse",
-            "a horse",
-            "stallion"
-          ],
-          "choices": [
-            "A horse",
-            "A mule",
-            "A donkey",
-            "A bull"
-          ],
-          "reveal": "The correct answer is a horse! Buck is a stallion who REALLY wants to be a hero. Relatable.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "This yodeling cattle rustler hypnotizes whole herds in Home on the Range.",
-          "answer": "Alameda Slim",
-          "accept": [
-            "alameda slim",
-            "slim"
-          ],
-          "choices": [
-            "Alameda Slim",
-            "Rico",
-            "Lucky Jack",
-            "Buck"
-          ],
-          "reveal": "The correct answer is Alameda Slim! [mischievously] Rico's the bounty hunter, Lucky Jack's the rabbit... and Slim's the one with the yodel.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Fess Parker's 1950s Disney frontier hero set off a national craze for raccoon-skin caps.",
           "answer": "Davy Crockett",
           "accept": [
@@ -190,7 +155,42 @@
             "Pecos Bill",
             "Johnny Appleseed"
           ],
-          "reveal": "The correct answer is Davy Crockett! King of the Wild Frontier. [chuckles] Fess Parker played Daniel Boone later, on TV, which is the trap here.",
+          "reveal": "King of the Wild Frontier. [chuckles] Fess Parker played Daniel Boone later, on TV, which is the trap here.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "In Home on the Range, show-off Buck is this kind of animal.",
+          "answer": "A horse",
+          "accept": [
+            "horse",
+            "a horse",
+            "stallion"
+          ],
+          "choices": [
+            "A horse",
+            "A mule",
+            "A donkey",
+            "A bull"
+          ],
+          "reveal": "Buck is a stallion who REALLY wants to be a hero. Relatable.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "This yodeling cattle rustler hypnotizes whole herds in Home on the Range.",
+          "answer": "Alameda Slim",
+          "accept": [
+            "alameda slim",
+            "slim"
+          ],
+          "choices": [
+            "Alameda Slim",
+            "Rico",
+            "Lucky Jack",
+            "Buck"
+          ],
+          "reveal": "[mischievously] Rico's the bounty hunter, Lucky Jack's the rabbit... and Slim's the one with the yodel.",
           "dailyDouble": false
         },
         {
@@ -207,7 +207,7 @@
             "Thunder",
             "Buck"
           ],
-          "reveal": "The correct answer is Widowmaker! [dramatic pause] Scariest horse name in Disney history. I'd walk.",
+          "reveal": "[dramatic pause] Scariest horse name in Disney history. I'd walk.",
           "dailyDouble": false
         }
       ],
@@ -236,7 +236,7 @@
             "Up",
             "Bolt"
           ],
-          "reveal": "The correct answer is Toy Story! [excited] There's a snake in my boot... and points in your pocket.",
+          "reveal": "[excited] There's a snake in my boot... and points in your pocket.",
           "media": {
             "type": "image",
             "prompt": "A child's bedroom floor at night: a small red cowboy hat, a tin sheriff star, a toy pull-string ring and a little rocket-shaped night light, wallpaper of blue sky and clouds. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -257,7 +257,7 @@
             "Chicken Little",
             "The Fox and the Hound"
           ],
-          "reveal": "The correct answer is Home on the Range! [chuckles] Little farm, big heart, three very determined cows.",
+          "reveal": "[chuckles] Little farm, big heart, three very determined cows.",
           "media": {
             "type": "image",
             "prompt": "A tiny dairy farm called home under a huge prairie sky: three copper cowbells hanging on a fence, a milk pail, a red barn and desert mesas glowing at sunset. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -267,7 +267,7 @@
         },
         {
           "value": 600,
-          "clue": "Name the Disney Pixar film this picture evokes.",
+          "clue": "Name the Pixar film this motel comes from.",
           "answer": "Cars",
           "accept": [
             "cars"
@@ -278,7 +278,7 @@
             "Wreck-It Ralph",
             "Up"
           ],
-          "reveal": "The correct answer is Cars! [excited] Ka-chow! That desert motel made of traffic cones gave it away.",
+          "reveal": "[excited] Ka-chow! That desert motel made of traffic cones gave it away.",
           "media": {
             "type": "image",
             "file": "media/wild-west--frontier-snapshots-600.jpg",
@@ -288,7 +288,8 @@
               "author": "Disney/Pixar"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -304,7 +305,7 @@
             "Hidalgo",
             "National Treasure"
           ],
-          "reveal": "The correct answer is The Lone Ranger! Hi-yo, Silver! [chuckles] Johnny Depp played Tonto in the 2013 version.",
+          "reveal": "Hi-yo, Silver! [chuckles] Johnny Depp played Tonto in the 2013 version.",
           "media": {
             "type": "image",
             "prompt": "A single silver bullet resting on a railroad tie beside a black cloth eye mask, a steam locomotive rushing past in the dusty background at sunset. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -325,7 +326,7 @@
             "Make Mine Music",
             "Saludos Amigos"
           ],
-          "reveal": "The correct answer is Melody Time! [laughs] Home of Pecos Bill, who lassoed a cyclone. Big nerd points!",
+          "reveal": "[laughs] Home of Pecos Bill, who lassoed a cyclone. Big nerd points!",
           "media": {
             "type": "image",
             "prompt": "A giant swirling tornado over a Texas desert with a lasso rope looped around it, cactus and tumbleweeds flying, painted in bold 1940s mid-century style. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -348,7 +349,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Hold onto your hats! Name this runaway mine train coaster in Magic Kingdom's Frontierland.",
+          "clue": "Which attraction is this?",
           "answer": "Big Thunder Mountain Railroad",
           "accept": [
             "big thunder",
@@ -361,7 +362,7 @@
             "Space Mountain",
             "Expedition Everest"
           ],
-          "reveal": "The correct answer is Big Thunder Mountain Railroad! [laughs] The wildest ride in the wilderness, and those red rocks never get old.",
+          "reveal": "[laughs] The wildest ride in the wilderness, and those red rocks never get old.",
           "media": {
             "type": "image",
             "source": {
@@ -371,11 +372,12 @@
             },
             "file": "media/wild-west--frontierland-photo-op-200.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This paddle-wheel steamboat has cruised Disneyland's Rivers of America since 1955. Name the boat.",
+          "clue": "Name this Frontierland vessel.",
           "answer": "Mark Twain Riverboat",
           "accept": [
             "mark twain",
@@ -388,7 +390,7 @@
             "Sailing Ship Columbia",
             "Molly Brown"
           ],
-          "reveal": "The correct answer is the Mark Twain Riverboat! [chuckles] Liberty Belle is the paddle-wheeler at Magic Kingdom, if you were tempted.",
+          "reveal": "[chuckles] Liberty Belle is the paddle-wheeler at Magic Kingdom, if you were tempted.",
           "media": {
             "type": "image",
             "source": {
@@ -398,7 +400,8 @@
             },
             "file": "media/wild-west--frontierland-photo-op-400.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
@@ -416,24 +419,25 @@
             "Cosmic Ray's Starlight Cafe",
             "Columbia Harbour House"
           ],
-          "reveal": "The correct answer is Pecos Bill Tall Tale Inn and Cafe! [excited] Pecos Bill would lasso a whole plate of nachos, partner.",
+          "reveal": "[excited] Pecos Bill would lasso a whole plate of nachos, partner.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Disneyland's Golden Horseshoe Revue ran in this Frontierland saloon from 1955 to 1986, setting a long-running stage show record.",
-          "answer": "The Golden Horseshoe",
+          "clue": "In 2007, Disneyland's version of this Frontierland island was rethemed as Pirate's Lair.",
+          "answer": "Tom Sawyer Island",
           "accept": [
-            "golden horseshoe",
-            "the golden horseshoe"
+            "tom sawyer island",
+            "tom sawyer's island",
+            "tom sawyers island"
           ],
           "choices": [
-            "The Golden Horseshoe",
-            "The Diamond Horseshoe",
-            "The Silver Spur",
-            "The Lucky Nugget"
+            "Tom Sawyer Island",
+            "Treasure Island",
+            "Castaway Cay",
+            "Discovery Island"
           ],
-          "reveal": "The correct answer is the Golden Horseshoe! [chuckles] Over thirty years of can-can kicks. My knees hurt just thinking about it.",
+          "reveal": "[arr] Captain Jack moved in and the rafts never looked back.",
           "dailyDouble": false
         },
         {
@@ -449,7 +453,7 @@
             "Thunder Mesa",
             "Radiator Springs"
           ],
-          "reveal": "The correct answer is Tumbleweed! [mischievously] Rainbow Ridge is Disneyland's mining town. TRUE Big Thunder nerds knew that one.",
+          "reveal": "[mischievously] Rainbow Ridge is Disneyland's mining town. TRUE Big Thunder nerds knew that one.",
           "dailyDouble": false
         }
       ],
@@ -479,7 +483,7 @@
             "Prince John",
             "Friar Tuck"
           ],
-          "reveal": "The correct answer is Robin Hood! [laughs] Oo-de-lally, that was an easy one.",
+          "reveal": "[laughs] Oo-de-lally, that was an easy one.",
           "dailyDouble": false
         },
         {
@@ -497,30 +501,11 @@
             "Captain Barbossa",
             "Long John Silver"
           ],
-          "reveal": "The correct answer is Captain Hook! [whispers] Tick-tock, tick-tock... that croc is STILL hungry.",
+          "reveal": "[whispers] Tick-tock, tick-tock... that croc is STILL hungry.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "WANTED: a pair of identical red-haired thieving brothers who were Flynn Rider's old partners in crime.",
-          "answer": "The Stabbington Brothers",
-          "accept": [
-            "stabbington brothers",
-            "the stabbingtons",
-            "stabbingtons",
-            "stabbington"
-          ],
-          "choices": [
-            "The Stabbington Brothers",
-            "The Weasel Brothers",
-            "The Beagle Boys",
-            "The Snuggly Duckling Gang"
-          ],
-          "reveal": "The correct answer is the Stabbington Brothers! [whispers] Two identical scowls, one big grudge against Flynn. Creepy.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "WANTED: this big, bad cat who has menaced Mickey since 1928's Steamboat Willie.",
           "answer": "Pete",
           "accept": [
@@ -535,7 +520,26 @@
             "The Big Bad Wolf",
             "Ratigan"
           ],
-          "reveal": "The correct answer is Pete! [chuckles] He's actually older than Mickey. Rude AND senior.",
+          "reveal": "[chuckles] He's actually older than Mickey. Rude AND senior.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "WANTED: a pair of identical red-haired thieving brothers who were Flynn Rider's old partners in crime.",
+          "answer": "The Stabbington Brothers",
+          "accept": [
+            "stabbington brothers",
+            "the stabbingtons",
+            "stabbingtons",
+            "stabbington"
+          ],
+          "choices": [
+            "The Stabbington Brothers",
+            "The Weasel Brothers",
+            "The Beagle Boys",
+            "The Snuggly Duckling Gang"
+          ],
+          "reveal": "[whispers] Two identical scowls, one big grudge against Flynn. Creepy.",
           "dailyDouble": false
         },
         {
@@ -553,7 +557,7 @@
             "Black Bart",
             "Two-Gun Pete"
           ],
-          "reveal": "The correct answer is One-Eyed Bart! [laughs] With One-Eyed Betty and their attack dogs with built-in force fields. Dr. Porkchop is Hamm's villain.",
+          "reveal": "[laughs] With One-Eyed Betty and their attack dogs with built-in force fields. Dr. Porkchop is Hamm's villain.",
           "dailyDouble": false
         }
       ],

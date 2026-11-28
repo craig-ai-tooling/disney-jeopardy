@@ -39,7 +39,7 @@
             "Sven",
             "Oaken"
           ],
-          "reveal": "The correct answer is Olaf! The only snowman in history whose life goal is to stand next to a campfire. [laughs]",
+          "reveal": "The only snowman in history whose life goal is to stand next to a campfire. [laughs]",
           "dailyDouble": false
         },
         {
@@ -56,12 +56,12 @@
             "Weselton",
             "The Southern Isles"
           ],
-          "reveal": "The correct answer is Arendelle. Great fjords, lovely castle, occasional surprise blizzard in July.",
+          "reveal": "Great fjords, lovely castle, occasional surprise blizzard in July.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "This trading post owner offers a big summer blowout, plus a sauna, to Anna and Kristoff.",
+          "clue": "Name this Frozen shopkeeper.",
           "answer": "Oaken",
           "accept": [
             "oaken",
@@ -73,8 +73,18 @@
             "Kai",
             "Bulda"
           ],
-          "reveal": "The correct answer is Oaken, of Wandering Oaken's Trading Post. [chuckles] Hoo hoo! Don't forget to visit the sauna on your way out.",
-          "dailyDouble": false
+          "reveal": "Of Wandering Oaken's Trading Post. [chuckles] Hoo hoo! Don't forget to visit the sauna on your way out.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/weather-and-seasons--frozen-forecast-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Oaken.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
@@ -91,7 +101,7 @@
             "Seven",
             "Ten"
           ],
-          "reveal": "The correct answer is twelve! Three of them pretended he was invisible for two years. [mischievously] Honestly... they may have been onto something.",
+          "reveal": "Three of them pretended he was invisible for two years. [mischievously] Honestly... they may have been onto something.",
           "dailyDouble": false
         },
         {
@@ -107,7 +117,7 @@
             "Once Upon a Snowman",
             "Olaf's Present"
           ],
-          "reveal": "The correct answer is Frozen Fever! [laughs] A cold that literally makes more cold. Somebody get that queen some soup.",
+          "reveal": "[laughs] A cold that literally makes more cold. Somebody get that queen some soup.",
           "dailyDouble": false
         }
       ]
@@ -138,7 +148,7 @@
             "Hail",
             "Fog"
           ],
-          "reveal": "The correct answer is wind! Happy WINDS-day, everybody! [laughs] Poor Piglet. Very small animal, very big breeze.",
+          "reveal": "Happy WINDS-day, everybody! [laughs] Poor Piglet. Very small animal, very big breeze.",
           "dailyDouble": false
         },
         {
@@ -155,7 +165,7 @@
             "A landslide",
             "An earthquake"
           ],
-          "reveal": "The correct answer is an avalanche. One rocket, one mountain, one VERY bad day for Shan Yu.",
+          "reveal": "One rocket, one mountain, one VERY bad day for Shan Yu.",
           "dailyDouble": false
         },
         {
@@ -172,7 +182,7 @@
             "Looking for Romance",
             "Rain, Rain, Rain Came Down Down Down"
           ],
-          "reveal": "The correct answer is Little April Shower. [sighs] Drip, drip, drop! Easily the most relaxing thunderstorm ever put on film.",
+          "reveal": "[sighs] Drip, drip, drop! Easily the most relaxing thunderstorm ever put on film.",
           "dailyDouble": false
         },
         {
@@ -190,7 +200,7 @@
             "The Rite of Spring",
             "Dance of the Hours"
           ],
-          "reveal": "The correct answer is The Nutcracker Suite! [chuckles] Funny thing, there is no actual nutcracker in it. Just fairies doing the seasons' paperwork.",
+          "reveal": "[chuckles] Funny thing, there is no actual nutcracker in it. Just fairies doing the seasons' paperwork.",
           "dailyDouble": false
         },
         {
@@ -206,7 +216,7 @@
             "Day and Night",
             "Piper"
           ],
-          "reveal": "The correct answer is Partly Cloudy! Gus makes crocodiles, porcupines and rams. Peck deserves hazard pay... and a HELMET.",
+          "reveal": "Gus makes crocodiles, porcupines and rams. Peck deserves hazard pay... and a HELMET.",
           "dailyDouble": false
         }
       ]
@@ -235,7 +245,7 @@
             "Luca",
             "Onward"
           ],
-          "reveal": "The correct answer is Up! Ten thousand balloons and one very grumpy homeowner. [gasps] Squirrel!",
+          "reveal": "Ten thousand balloons and one very grumpy homeowner. [gasps] Squirrel!",
           "dailyDouble": false
         },
         {
@@ -251,7 +261,7 @@
             "Luca",
             "Lilo and Stitch"
           ],
-          "reveal": "The correct answer is Moana! Storms, a coconut pirate fleet and a demigod with a giant ego. [sarcastic] Just another day at sea.",
+          "reveal": "Storms, a coconut pirate fleet and a demigod with a giant ego. [sarcastic] Just another day at sea.",
           "dailyDouble": false
         },
         {
@@ -268,7 +278,7 @@
             "Encanto",
             "Strange World"
           ],
-          "reveal": "The correct answer is Raya and the Last Dragon! Sisu brings the rain... [laughs] and also a LOT of jokes.",
+          "reveal": "Sisu brings the rain... [laughs] and also a LOT of jokes.",
           "dailyDouble": false
         },
         {
@@ -284,7 +294,7 @@
             "Bao",
             "La Luna"
           ],
-          "reveal": "The correct answer is Lava! A volcano sings for love for a few million years. [sighs] Talk about a long-distance relationship.",
+          "reveal": "A volcano sings for love for a few million years. [sighs] Talk about a long-distance relationship.",
           "dailyDouble": false
         },
         {
@@ -301,7 +311,7 @@
             "Feast",
             "Day and Night"
           ],
-          "reveal": "The correct answer is The Blue Umbrella! The 2013 Pixar short where even the gutters and mailboxes have faces. [whispers] Rainy days were never so romantic.",
+          "reveal": "The 2013 Pixar short where even the gutters and mailboxes have faces. [whispers] Rainy days were never so romantic.",
           "dailyDouble": false
         }
       ]
@@ -319,23 +329,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This Walt Disney World water park's legend says a freak snowstorm built a Florida ski resort that quickly melted.",
-          "answer": "Blizzard Beach",
-          "accept": [
-            "blizzard beach",
-            "disney's blizzard beach"
-          ],
-          "choices": [
-            "Blizzard Beach",
-            "Typhoon Lagoon",
-            "River Country",
-            "Aulani"
-          ],
-          "reveal": "The correct answer is Blizzard Beach! A ski resort in Florida. What could possibly go wrong? [laughs] Answer: everything melted.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
           "clue": "At the Twilight Zone Tower of Terror, the Hollywood Tower Hotel's guests vanished one stormy 1939 night after the building was struck by this.",
           "answer": "Lightning",
           "accept": [
@@ -349,12 +342,29 @@
             "An earthquake",
             "A hailstorm"
           ],
-          "reveal": "The correct answer is lightning! Halloween night, 1939. [whispers] Housekeeping still has not found those five guests.",
+          "reveal": "Halloween night, 1939. [whispers] Housekeeping still has not found those five guests.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "clue": "This Walt Disney World water park's legend says a freak snowstorm built a Florida ski resort that quickly melted.",
+          "answer": "Blizzard Beach",
+          "accept": [
+            "blizzard beach",
+            "disney's blizzard beach"
+          ],
+          "choices": [
+            "Blizzard Beach",
+            "Typhoon Lagoon",
+            "River Country",
+            "Aulani"
+          ],
+          "reveal": "A ski resort in Florida. What could possibly go wrong? [laughs] Answer: everything melted.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "At Blizzard Beach, this 120-foot speed slide drops you off the top of Mount Gushmore.",
+          "clue": "Name this Blizzard Beach slide.",
           "answer": "Summit Plummet",
           "accept": [
             "summit plummet"
@@ -365,12 +375,22 @@
             "Crush 'n' Gusher",
             "Humunga Kowabunga"
           ],
-          "reveal": "The correct answer is Summit Plummet! [gasps] 120 feet STRAIGHT down. Pro tip: cross your ankles, hold on tight, and maybe scream a little.",
-          "dailyDouble": false
+          "reveal": "[gasps] 120 feet STRAIGHT down. Pro tip: cross your ankles, hold on tight, and maybe scream a little.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/weather-and-seasons--water-park-weather-600.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Summit_Plummet.jpg",
+              "license": "Public domain",
+              "author": "User:Dr latino999"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "At Typhoon Lagoon, the shrimp boat Miss Tilly sits stuck on top of this volcanic peak after a storm swept it there.",
+          "clue": "Name this mountain at Typhoon Lagoon.",
           "answer": "Mount Mayday",
           "accept": [
             "mount mayday",
@@ -383,8 +403,18 @@
             "Mount Splashmore",
             "Mount Typhoon"
           ],
-          "reveal": "[excited] The correct answer is Mount Mayday! Listen for Miss Tilly's whistle, it means a fresh set of big waves is rolling into the surf pool.",
-          "dailyDouble": true
+          "reveal": "[excited] Listen for Miss Tilly's whistle, it means a fresh set of big waves is rolling into the surf pool.",
+          "dailyDouble": true,
+          "media": {
+            "type": "image",
+            "file": "media/weather-and-seasons--water-park-weather-800.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Mount_Mayday_(17875664772).jpg",
+              "license": "CC BY 2.0",
+              "author": "Chad Sparkes from Kissimmee,Florida, United States"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -400,7 +430,7 @@
             "Slushy the Gator",
             "Chill Gator"
           ],
-          "reveal": "The correct answer is Ice Gator! He loved the melting ski slopes so much he took up water skiing. [chuckles] True Florida spirit.",
+          "reveal": "He loved the melting ski slopes so much he took up water skiing. [chuckles] True Florida spirit.",
           "dailyDouble": false
         }
       ]
@@ -429,7 +459,7 @@
             "Always",
             "At all"
           ],
-          "reveal": "The correct answer is anyway! [laughs] And if you didn't sing that out loud just now... you're lying.",
+          "reveal": "[laughs] And if you didn't sing that out loud just now... you're lying.",
           "dailyDouble": false
         },
         {
@@ -446,28 +476,11 @@
             "Stars tonight",
             "Sky so white"
           ],
-          "reveal": "The correct answer is the highest height! Thanks to Mr. Banks, who finally learned that wind is more fun than banking.",
+          "reveal": "Thanks to Mr. Banks, who finally learned that wind is more fun than banking.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Finish the lyric from Frozen: Do you want to build a snowman? Or ride our bike around the ...",
-          "answer": "Halls",
-          "accept": [
-            "halls",
-            "the halls"
-          ],
-          "choices": [
-            "Halls",
-            "Walls",
-            "Hall",
-            "Town"
-          ],
-          "reveal": "The correct answer is halls! Then she talks to the pictures on the walls. [sighs] Hang in there, Joan.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "Finish Olaf's lyric: Bees'll buzz, kids'll blow dandelion fuzz, and I'll be doing whatever snow does in ...",
           "answer": "Summer",
           "accept": [
@@ -480,7 +493,24 @@
             "July",
             "The spring"
           ],
-          "reveal": "The correct answer is summer! [mischievously] Spoiler alert for Olaf: snow in summer does exactly one thing, and it's called a puddle.",
+          "reveal": "[mischievously] Spoiler alert for Olaf: snow in summer does exactly one thing, and it's called a puddle.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Finish the lyric from Frozen: Do you want to build a snowman? Or ride our bike around the ...",
+          "answer": "Halls",
+          "accept": [
+            "halls",
+            "the halls"
+          ],
+          "choices": [
+            "Halls",
+            "Walls",
+            "Hall",
+            "Town"
+          ],
+          "reveal": "Then she talks to the pictures on the walls. [sighs] Hang in there, Joan.",
           "dailyDouble": false
         },
         {
@@ -498,7 +528,7 @@
             "Ripples",
             "Torrents"
           ],
-          "reveal": "The correct answer is rivulets! Till the river crept out of its bed and right into Piglet's. A Sherman Brothers CLASSIC.",
+          "reveal": "Till the river crept out of its bed and right into Piglet's. A Sherman Brothers CLASSIC.",
           "dailyDouble": false
         }
       ]

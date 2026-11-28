@@ -44,7 +44,7 @@
             "An airplane",
             "A race car"
           ],
-          "reveal": "The correct answer is a steamboat! [laughs] It is right there in the title, folks. Mickey whistles while he steers, and a legend is born.",
+          "reveal": "[laughs] It is right there in the title, folks. Mickey whistles while he steers, and a legend is born.",
           "dailyDouble": false
         },
         {
@@ -61,7 +61,7 @@
             "Daisy Duck",
             "Mortimer Mouse"
           ],
-          "reveal": "The correct answer is Minnie Mouse. She was there from the very beginning, and she has been stealing scenes ever since.",
+          "reveal": "She was there from the very beginning, and she has been stealing scenes ever since.",
           "dailyDouble": false
         },
         {
@@ -79,7 +79,7 @@
             "Laugh-O-Grams",
             "Looney Tunes"
           ],
-          "reveal": "[chuckles] The correct answer is Silly Symphonies. Dancing skeletons in 1929! Walt was doing spooky season before it was cool.",
+          "reveal": "[chuckles] Dancing skeletons in 1929! Walt was doing spooky season before it was cool.",
           "dailyDouble": false
         },
         {
@@ -97,7 +97,7 @@
             "Cinecolor",
             "Eastmancolor"
           ],
-          "reveal": "The correct answer is Technicolor. And Flowers and Trees won the very first Academy Award for an animated short. [excited] Trees, you love to see it.",
+          "reveal": "Flowers and Trees won the very first Academy Award for an animated short. [excited] Trees, you love to see it.",
           "dailyDouble": false
         },
         {
@@ -113,7 +113,7 @@
             "The Barn Dance",
             "The Karnival Kid"
           ],
-          "reveal": "[gasps] The correct answer is Plane Crazy! It was made first, but Steamboat Willie, with its synchronized sound, got released first. Talk about a plot twist.",
+          "reveal": "[gasps] It was made first, but Steamboat Willie, with its synchronized sound, got released first. Talk about a plot twist.",
           "dailyDouble": false
         }
       ]
@@ -143,7 +143,7 @@
             "Goofy",
             "Pluto"
           ],
-          "reveal": "The correct answer is Mickey Mouse. Walt voiced Mickey until 1947. [laughs] Hot dog!",
+          "reveal": "Walt voiced Mickey until 1947. [laughs] Hot dog!",
           "dailyDouble": false
         },
         {
@@ -160,7 +160,7 @@
             "Roger Rabbit",
             "Bucky O'Hare"
           ],
-          "reveal": "The correct answer is Oswald the Lucky Rabbit. Walt lost the rights to him, and that heartbreak led straight to a mouse. [sighs] Unlucky for Walt, lucky for us.",
+          "reveal": "The Lucky Rabbit. Walt lost the rights to him, and that heartbreak led straight to a mouse. [sighs] Unlucky for Walt, lucky for us.",
           "dailyDouble": false
         },
         {
@@ -180,7 +180,7 @@
             "Raymond Disney",
             "Elias Disney"
           ],
-          "reveal": "The correct answer is Roy O. Disney. Walt dreamed it, Roy figured out how to pay for it. [chuckles] Every family needs a Roy.",
+          "reveal": "Walt dreamed it, Roy figured out how to pay for it. [chuckles] Every family needs a Roy.",
           "dailyDouble": false
         },
         {
@@ -199,7 +199,7 @@
             "Hugh Harman",
             "Ollie Johnston"
           ],
-          "reveal": "The correct answer is Ub Iwerks! [excited] He reportedly drew around 700 drawings a day for Plane Crazy. My hand hurts just thinking about it.",
+          "reveal": "[excited] He reportedly drew around 700 drawings a day for Plane Crazy. My hand hurts just thinking about it.",
           "dailyDouble": false
         },
         {
@@ -216,7 +216,7 @@
             "Bob Costas",
             "Brent Musburger"
           ],
-          "reveal": "[laughs] The correct answer is Al Michaels! A rabbit traded for a play-by-play legend. Easily the weirdest trade in sports history.",
+          "reveal": "[laughs] A rabbit traded for a play-by-play legend. Easily the weirdest trade in sports history.",
           "dailyDouble": true
         }
       ]
@@ -234,7 +234,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This castle has stood at the end of Main Street, U.S.A. since Disneyland opened in 1955. Name it.",
+          "clue": "Which Disneyland landmark is this?",
           "answer": "Sleeping Beauty Castle",
           "accept": [
             "sleeping beauty castle",
@@ -247,7 +247,7 @@
             "Enchanted Storybook Castle",
             "Castle of Magical Dreams"
           ],
-          "reveal": "The correct answer is Sleeping Beauty Castle. And it has a real working drawbridge! [whispers] It has only been lowered twice.",
+          "reveal": "It has a real working drawbridge! [whispers] It has only been lowered twice.",
           "media": {
             "type": "image",
             "file": "media/walt-and-the-early-days--original-attractions-200.jpg",
@@ -257,11 +257,12 @@
               "author": "Tuxyso"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This paddle-wheeler has cruised the Rivers of America since 1955. Name it.",
+          "clue": "Name this Rivers of America vessel.",
           "answer": "Mark Twain Riverboat",
           "accept": [
             "mark twain riverboat",
@@ -275,7 +276,7 @@
             "Sailing Ship Columbia",
             "Delta Queen"
           ],
-          "reveal": "The correct answer is the Mark Twain Riverboat. Walt and Lillian kicked off their 30th anniversary party aboard it, four days before opening. [chuckles] Full steam ahead.",
+          "reveal": "Walt and Lillian kicked off their 30th anniversary party aboard it, four days before opening. [chuckles] Full steam ahead.",
           "media": {
             "type": "image",
             "file": "media/walt-and-the-early-days--original-attractions-400.jpg",
@@ -285,11 +286,12 @@
               "author": "Contributor19"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "This Fantasyland ride, with its jumping horses, has been spinning at Disneyland since 1955. Name it.",
+          "clue": "Name this Fantasyland ride.",
           "answer": "King Arthur Carrousel",
           "accept": [
             "king arthur carrousel",
@@ -304,7 +306,7 @@
             "Le Carrousel de Lancelot",
             "Dumbo the Flying Elephant"
           ],
-          "reveal": "The correct answer is King Arthur Carrousel. Walt loved watching his daughters ride carousels, and that is part of how Disneyland was born. [sighs] Sweet.",
+          "reveal": "Walt loved watching his daughters ride carousels, and that is part of how Disneyland was born. [sighs] Sweet.",
           "media": {
             "type": "image",
             "file": "media/walt-and-the-early-days--original-attractions-600.jpg",
@@ -314,11 +316,12 @@
               "author": "Benoît Prieur"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Tomorrowland guests have been driving these little cars since opening day in 1955. Name the attraction.",
+          "clue": "Name this Tomorrowland ride.",
           "answer": "Autopia",
           "accept": [
             "autopia",
@@ -331,7 +334,7 @@
             "Grand Prix Raceway",
             "Radiator Springs Racers"
           ],
-          "reveal": "[excited] The correct answer is Autopia! Back in 1955, kids got a taste of the brand new freeway life. Today it is the only ride where your little brother is allowed to drive.",
+          "reveal": "[excited] Back in 1955, kids got a taste of the brand new freeway life. Today it is the only ride where your little brother is allowed to drive.",
           "media": {
             "type": "image",
             "file": "media/walt-and-the-early-days--original-attractions-800.jpg",
@@ -341,22 +344,27 @@
               "author": "Randomgbear at English Wikipedia"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "This little Fantasyland train has chugged around Disneyland since the park's first summer of 1955. Its engine comes from what 1941 film?",
-          "answer": "Dumbo",
+          "clue": "Name this 1955 Fantasyland train ride.",
+          "answer": "Casey Jr. Circus Train",
           "accept": [
-            "dumbo"
+            "casey jr circus train",
+            "casey jr. circus train",
+            "casey junior circus train",
+            "casey jr",
+            "casey junior"
           ],
           "choices": [
-            "Dumbo",
-            "Pinocchio",
-            "Fantasia",
-            "The Reluctant Dragon"
+            "Casey Jr. Circus Train",
+            "Storybook Land Canal Boats",
+            "Disneyland Railroad",
+            "Mine Train Through Nature's Wonderland"
           ],
-          "reveal": "The correct answer is Dumbo! That is the Casey Junior Circus Train. [chuckles] I think I can, I think I can... name the movie.",
+          "reveal": "[chugging] I think I can, I think I can... and it has, since the summer of 1955.",
           "media": {
             "type": "image",
             "file": "media/walt-and-the-early-days--original-attractions-1000.jpg",
@@ -366,7 +374,8 @@
               "author": "Bytebear"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -396,7 +405,7 @@
             "Texas",
             "Arizona"
           ],
-          "reveal": "The correct answer is California! Florida got its turn in 1971. [laughs] Walt liked his parks the way he liked his oranges... sunny.",
+          "reveal": "Florida got its turn in 1971. [laughs] Walt liked his parks the way he liked his oranges... sunny.",
           "dailyDouble": false
         },
         {
@@ -413,28 +422,11 @@
             "The Land of Dreams",
             "Where Dreams Come True"
           ],
-          "reveal": "The correct answer is The Happiest Place on Earth. The Most Magical Place on Earth? That's Walt Disney World. [chuckles] Do not mix them up at a family reunion.",
+          "reveal": "The Most Magical Place on Earth? That's Walt Disney World. [chuckles] Do not mix them up at a family reunion.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Opening day was broadcast live on TV, and this future U.S. president was one of the hosts.",
-          "answer": "Ronald Reagan",
-          "accept": [
-            "ronald reagan",
-            "reagan"
-          ],
-          "choices": [
-            "Ronald Reagan",
-            "Richard Nixon",
-            "John F. Kennedy",
-            "Dwight Eisenhower"
-          ],
-          "reveal": "[gasps] The correct answer is Ronald Reagan! He co-hosted with Art Linkletter and Bob Cummings, and some 90 million viewers may have tuned in.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "On a scorching opening day, women's high heels sank into this freshly poured Main Street surface.",
           "answer": "Asphalt",
           "accept": [
@@ -449,7 +441,24 @@
             "Cobblestone",
             "Wet paint"
           ],
-          "reveal": "The correct answer is asphalt. [sighs] The day got nicknamed Black Sunday. Overcrowding, broken fountains, sticky streets. And yet... look at it now.",
+          "reveal": "[sighs] The day got nicknamed Black Sunday. Overcrowding, broken fountains, sticky streets. And yet... look at it now.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Opening day was broadcast live on TV, and this future U.S. president was one of the hosts.",
+          "answer": "Ronald Reagan",
+          "accept": [
+            "ronald reagan",
+            "reagan"
+          ],
+          "choices": [
+            "Ronald Reagan",
+            "Richard Nixon",
+            "John F. Kennedy",
+            "Dwight Eisenhower"
+          ],
+          "reveal": "[gasps] He co-hosted with Art Linkletter and Bob Cummings, and some 90 million viewers may have tuned in.",
           "dailyDouble": false
         },
         {
@@ -470,7 +479,7 @@
             "The Emporium",
             "Main Street Cinema"
           ],
-          "reveal": "The correct answer is the Fire Station. [whispers] When the lamp was on, cast members knew Walt was home. It still glows today.",
+          "reveal": "[whispers] When the lamp was on, cast members knew Walt was home. It still glows today.",
           "dailyDouble": false
         }
       ]
@@ -500,7 +509,7 @@
             "St. Louis",
             "Detroit"
           ],
-          "reveal": "The correct answer is Chicago! Walt was born there on December 5th, 1901. [excited] Deep dish and Disney, what a combo.",
+          "reveal": "Walt was born there on December 5th, 1901. [excited] Deep dish and Disney, what a combo.",
           "dailyDouble": false
         },
         {
@@ -516,7 +525,7 @@
             "Elmer",
             "Ernest"
           ],
-          "reveal": "The correct answer is Elias. Walter Elias Disney. [chuckles] Fancy.",
+          "reveal": "Walter Elias Disney. [chuckles] Fancy.",
           "dailyDouble": false
         },
         {
@@ -533,7 +542,7 @@
             "Independence",
             "Branson"
           ],
-          "reveal": "The correct answer is Marceline, Missouri. Walt said more things happened to him there than in any other town. [sighs] Heartwarming.",
+          "reveal": "Missouri. Walt said more things happened to him there than in any other town. [sighs] Heartwarming.",
           "dailyDouble": false
         },
         {
@@ -552,7 +561,7 @@
             "Lady Belle",
             "Lilly Ann"
           ],
-          "reveal": "[excited] The correct answer is Lilly Belle! And the name lives on in a fancy parlor car on the Disneyland Railroad. Choo choo!",
+          "reveal": "[excited] The name lives on in a fancy parlor car on the Disneyland Railroad. Choo choo!",
           "dailyDouble": false
         },
         {
@@ -570,7 +579,7 @@
             "12",
             "31"
           ],
-          "reveal": "The correct answer is 22! Add in his honorary awards and it goes even higher. [laughs] At some point you need a bigger shelf.",
+          "reveal": "Add in his honorary awards and it goes even higher. [laughs] At some point you need a bigger shelf.",
           "dailyDouble": false
         }
       ]

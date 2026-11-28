@@ -41,7 +41,7 @@
             "Davy Jones",
             "Will Turner"
           ],
-          "reveal": "The correct answer is CAPTAIN Jack Sparrow! [chuckles] He'd want me to say captain.",
+          "reveal": "[chuckles] He'd want me to say captain.",
           "dailyDouble": false
         },
         {
@@ -59,7 +59,7 @@
             "The Interceptor",
             "Queen Anne's Revenge"
           ],
-          "reveal": "The correct answer is the Black Pearl, the fastest ship in the Caribbean... allegedly.",
+          "reveal": "The fastest ship in the Caribbean... allegedly.",
           "dailyDouble": false
         },
         {
@@ -77,7 +77,7 @@
             "Zombies",
             "Sea monsters"
           ],
-          "reveal": "[gasps] The correct answer is skeletons! Moonlight shows them for what they really are. Spooky AND bony.",
+          "reveal": "[gasps] Moonlight shows them for what they really are. Spooky AND bony.",
           "dailyDouble": false
         },
         {
@@ -97,7 +97,7 @@
             "The way home",
             "The closest ship"
           ],
-          "reveal": "The correct answer is whatever you want most! [sighs] If only mine pointed to the nearest churro stand.",
+          "reveal": "[sighs] If only mine pointed to the nearest churro stand.",
           "dailyDouble": false
         },
         {
@@ -115,7 +115,7 @@
             "Isla Cruces",
             "Shipwreck Cove"
           ],
-          "reveal": "[dramatic pause] The correct answer is Isla de Muerta, the Island of the Dead! You found it, so you must have known already.",
+          "reveal": "[dramatic pause] The Island of the Dead! You found it, so you must have known already.",
           "dailyDouble": false
         }
       ]
@@ -145,7 +145,7 @@
             "Cave of Secrets",
             "Cave of Shadows"
           ],
-          "reveal": "The correct answer is the Cave of Wonders! [laughs] Rule one: touch nothing but the lamp.",
+          "reveal": "[laughs] Rule one: touch nothing but the lamp.",
           "dailyDouble": false
         },
         {
@@ -161,7 +161,7 @@
             "Tinker Bell",
             "Jane"
           ],
-          "reveal": "The correct answer is Tiger Lily! Hook wanted the hideout, but he got a crocodile instead.",
+          "reveal": "Hook wanted the hideout, but he got a crocodile instead.",
           "dailyDouble": false
         },
         {
@@ -181,7 +181,7 @@
             "The Leviathan Log",
             "The Atlantean Atlas"
           ],
-          "reveal": "The correct answer is the Shepherd's Journal! Talk about a page-turner.",
+          "reveal": "Talk about a page-turner.",
           "dailyDouble": false
         },
         {
@@ -200,7 +200,7 @@
             "The Blue Moon",
             "The Star of the Bayou"
           ],
-          "reveal": "The correct answer is the Devil's Eye! [chuckles] Penny hid it in her teddy bear. Smart kid.",
+          "reveal": "[chuckles] Penny hid it in her teddy bear. Smart kid.",
           "dailyDouble": true
         },
         {
@@ -219,7 +219,7 @@
             "A Goofy Movie",
             "The Return of Jafar"
           ],
-          "reveal": "[excited] The correct answer is DuckTales the Movie: Treasure of the Lost Lamp! Woo-oo!",
+          "reveal": "[excited] Woo-oo!",
           "dailyDouble": false
         }
       ]
@@ -237,7 +237,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoom out... which Disney film is hiding in this picture?",
+          "clue": "Name the film this treasure comes from.",
           "answer": "Cinderella",
           "accept": [
             "cinderella"
@@ -248,7 +248,7 @@
             "Snow White and the Seven Dwarfs",
             "Tangled"
           ],
-          "reveal": "The correct answer is Cinderella! [laughs] If the shoe fits... buzz in!",
+          "reveal": "[laughs] If the shoe fits... buzz in!",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -258,7 +258,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Walt Disney Pictures / Disney Television"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -273,7 +274,7 @@
             "Fantasia",
             "Dumbo"
           ],
-          "reveal": "The correct answer is Pinocchio! A real wooden head-scratcher.",
+          "reveal": "A real wooden head-scratcher.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -294,7 +295,7 @@
             "Brave",
             "Enchanted"
           ],
-          "reveal": "The correct answer is Tangled! Frying pans... who knew, right?",
+          "reveal": "Frying pans... who knew, right?",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -315,7 +316,7 @@
             "Wish",
             "Raya and the Last Dragon"
           ],
-          "reveal": "The correct answer is Encanto! [chuckles] We don't talk about how long that took you.",
+          "reveal": "[chuckles] We don't talk about how long that took you.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -325,7 +326,7 @@
         },
         {
           "value": 1000,
-          "clue": "Zoom out... which Disney film is hiding in this picture?",
+          "clue": "Name the film this treasure comes from.",
           "answer": "The Sword in the Stone",
           "accept": [
             "sword in the stone",
@@ -337,7 +338,7 @@
             "Robin Hood",
             "Sleeping Beauty"
           ],
-          "reveal": "[dramatic pause] The correct answer is The Sword in the Stone! Only the true king of trivia pulls that one out.",
+          "reveal": "[dramatic pause] Only the true king of trivia pulls that one out.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -347,7 +348,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Walt Disney Pictures / Disney Television"
             }
-          }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -378,12 +380,12 @@
             "Lucky Ears",
             "Tiny Tinks"
           ],
-          "reveal": "The correct answer is Hidden Mickeys! [whispers] There's probably one near you right now.",
+          "reveal": "[whispers] There's probably one near you right now.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "More than 300 animal carvings are hidden in the trunk of this Animal Kingdom icon",
+          "clue": "Over 300 animal carvings hide in this icon. Name it.",
           "answer": "The Tree of Life",
           "accept": [
             "tree of life",
@@ -395,7 +397,7 @@
             "The Great Banyan",
             "The Swiss Family Treehouse"
           ],
-          "reveal": "The correct answer is the Tree of Life! Look closely and you'll spot lions, eagles and more.",
+          "reveal": "Look closely and you'll spot lions, eagles and more.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -405,22 +407,25 @@
               "license": "CC BY-SA 4.0",
               "author": "Jedi94"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Magic Kingdom's Big Thunder Mountain Railroad races through this flooded old mining town",
-          "answer": "Tumbleweed",
+          "clue": "A members-only club with its own restaurant hides behind an unmarked door in Disneyland's New Orleans Square",
+          "answer": "Club 33",
           "accept": [
-            "tumbleweed"
+            "club 33",
+            "club thirty three",
+            "club thirty-three"
           ],
           "choices": [
-            "Tumbleweed",
-            "Rainbow Ridge",
-            "Thunder Mesa",
-            "Frontierland Junction"
+            "Club 33",
+            "Club 55",
+            "The 1955 Society",
+            "The Royal Street Club"
           ],
-          "reveal": "The correct answer is Tumbleweed! [laughs] Their rainmaker did his job a little TOO well.",
+          "reveal": "[mischievously] Very exclusive... and very, VERY secret.",
           "dailyDouble": false
         },
         {
@@ -438,25 +443,23 @@
             "Doom",
             "The Golden Idol"
           ],
-          "reveal": "The correct answer is the Temple of the Forbidden Eye! [gasps] Whatever you do, don't look into its eyes.",
+          "reveal": "[gasps] Whatever you do, don't look into its eyes.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "A members-only club with its own restaurant hides behind an unmarked door in Disneyland's New Orleans Square",
-          "answer": "Club 33",
+          "clue": "Magic Kingdom's Big Thunder Mountain Railroad races through this flooded old mining town",
+          "answer": "Tumbleweed",
           "accept": [
-            "club 33",
-            "club thirty three",
-            "club thirty-three"
+            "tumbleweed"
           ],
           "choices": [
-            "Club 33",
-            "Club 55",
-            "The 1955 Society",
-            "The Royal Street Club"
+            "Tumbleweed",
+            "Rainbow Ridge",
+            "Thunder Mesa",
+            "Frontierland Junction"
           ],
-          "reveal": "The correct answer is Club 33! [mischievously] Very exclusive... and very, VERY secret.",
+          "reveal": "[laughs] Their rainmaker did his job a little TOO well.",
           "dailyDouble": false
         }
       ]
@@ -487,44 +490,11 @@
             "Atlantica",
             "Motunui"
           ],
-          "reveal": "The correct answer is Neverland! Second star to the right and straight on till morning.",
+          "reveal": "Second star to the right and straight on till morning.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Ariel grows up in this undersea kingdom ruled by her father, King Triton",
-          "answer": "Atlantica",
-          "accept": [
-            "atlantica"
-          ],
-          "choices": [
-            "Atlantica",
-            "Atlantis",
-            "Coral Kingdom",
-            "Mer-topia"
-          ],
-          "reveal": "The correct answer is Atlantica! [excited] Life is the bubbles, under the sea!",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Lilo and Stitch live on this Hawaiian island",
-          "answer": "Kauai",
-          "accept": [
-            "kauai",
-            "kaua'i"
-          ],
-          "choices": [
-            "Kauai",
-            "Oahu",
-            "Maui",
-            "Molokai"
-          ],
-          "reveal": "The correct answer is Kauai, the Garden Isle! Ohana means family.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "In Hercules, Zeus and the other gods live on top of this mountain",
           "answer": "Mount Olympus",
           "accept": [
@@ -538,25 +508,59 @@
             "Mount Etna",
             "Mount Parnassus"
           ],
-          "reveal": "The correct answer is Mount Olympus! [laughs] Great view, terrible commute.",
+          "reveal": "[laughs] Great view, terrible commute.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "Ariel grows up in this undersea kingdom ruled by her father, King Triton",
+          "answer": "Atlantica",
+          "accept": [
+            "atlantica"
+          ],
+          "choices": [
+            "Atlantica",
+            "Atlantis",
+            "Coral Kingdom",
+            "Mer-topia"
+          ],
+          "reveal": "[excited] Life is the bubbles, under the sea!",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Lilo and Stitch live on this Hawaiian island",
+          "answer": "Kauai",
+          "accept": [
+            "kauai",
+            "kaua'i"
+          ],
+          "choices": [
+            "Kauai",
+            "Oahu",
+            "Maui",
+            "Molokai"
+          ],
+          "reveal": "The Garden Isle! Ohana means family.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "In Raya and the Last Dragon, the lands of Kumandra (Fang, Heart, Spine, Talon and Tail) are named after the parts of this",
-          "answer": "A dragon",
+          "clue": "In Treasure Planet, Jim Hawkins' mother runs this inn on the planet Montressor.",
+          "answer": "The Benbow Inn",
           "accept": [
-            "dragon",
-            "a dragon",
-            "the dragon"
+            "benbow inn",
+            "the benbow inn",
+            "benbow",
+            "admiral benbow inn"
           ],
           "choices": [
-            "A dragon",
-            "A tiger",
-            "A serpent",
-            "A phoenix"
+            "The Benbow Inn",
+            "The Spyglass Tavern",
+            "The Hispaniola Inn",
+            "The Crescentia Arms"
           ],
-          "reveal": "The correct answer is a dragon! The whole map is shaped like one. Sisu would be proud.",
+          "reveal": "[sighs] Pirates trashed it, of course. One-star review.",
           "dailyDouble": false
         }
       ]
