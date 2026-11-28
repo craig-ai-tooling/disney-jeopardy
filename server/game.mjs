@@ -181,7 +181,8 @@ export class Room {
     if (typeof s.negatives === 'boolean') this.settings.negatives = s.negatives;
     if (typeof s.voice === 'boolean') this.settings.voice = s.voice;
     if (typeof s.autoAdvance === 'boolean') this.settings.autoAdvance = s.autoAdvance;
-    if (NARRATION.includes(s.narration)) this.settings.narration = s.narration;
+    // The TV's voice switch and the narration level stay in step: None means voice off.
+    if (NARRATION.includes(s.narration)) { this.settings.narration = s.narration; this.settings.voice = s.narration !== 'off'; }
     else if (s.voice === true && this.settings.narration === 'off') this.settings.narration = 'light';
     if (s.host === 'draft' || HOSTS.some((h) => h.id === s.host)) this.settings.host = s.host;
     if ('moderator' in s) this.settings.moderator = this.players.has(s.moderator) ? s.moderator : null;

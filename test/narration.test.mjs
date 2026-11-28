@@ -40,6 +40,7 @@ test('light and off narration drop quips and intros', () => {
   r.applySettings({ narration: 'loud' });
   assert.equal(r.settings.narration, 'full');
   r.applySettings({ narration: 'off' });
+  assert.equal(r.settings.voice, false, 'None shows as voice off on the TV');
   r.applySettings({ voice: true });
   assert.equal(r.settings.narration, 'light', 'turning TV voice on undoes None');
 });
