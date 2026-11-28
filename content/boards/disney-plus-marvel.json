@@ -295,21 +295,20 @@
         },
         {
           "value": 1000,
-          "clue": "The animated What If...? is narrated by this cosmic observer.",
-          "answer": "The Watcher",
+          "clue": "Jeffrey Wright narrates What If...? as the Watcher. In its first episode, this agent becomes the first Avenger instead of Steve Rogers.",
+          "answer": "Peggy Carter",
           "accept": [
-            "the watcher",
-            "watcher",
-            "uatu",
-            "uatu the watcher"
+            "peggy carter",
+            "captain carter",
+            "agent carter"
           ],
           "choices": [
-            "The Watcher",
-            "The Collector",
-            "The Grandmaster",
-            "The Living Tribunal"
+            "Peggy Carter",
+            "Sharon Carter",
+            "Maria Hill",
+            "Natasha Romanoff"
           ],
-          "reveal": "[dramatically] The Watcher watches. He does not interfere. Usually.",
+          "reveal": "[excited] Captain Carter, shield and all! Hayley Atwell voiced her, of course.",
           "dailyDouble": false
         }
       ]
