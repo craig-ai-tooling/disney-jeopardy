@@ -29,7 +29,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Fans first called him Baby Yoda, but the little green foundling's real name is this.",
+          "clue": "Name this foundling. His real name, please!",
           "answer": "Grogu",
           "accept": [
             "grogu"
@@ -40,11 +40,38 @@
             "Gonk",
             "Nubs"
           ],
-          "reveal": "The correct answer is Grogu! [gasps] Those ears! That little sip of soup! Cutest thing in the galaxy.",
-          "dailyDouble": false
+          "reveal": "[gasps] Grogu! Those ears! That little sip of soup! Cutest thing in the galaxy.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/disney-plus-originals--this-is-the-way-200.jpg",
+            "source": {
+              "url": "https://starwars.fandom.com/wiki/File:Grogu-TheMandalorian.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Lucasfilm"
+            }
+          }
         },
         {
           "value": 400,
+          "clue": "This actor plays Din Djarin.",
+          "answer": "Pedro Pascal",
+          "accept": [
+            "pedro pascal",
+            "pascal"
+          ],
+          "choices": [
+            "Pedro Pascal",
+            "Oscar Isaac",
+            "Diego Luna",
+            "Giancarlo Esposito"
+          ],
+          "reveal": "[laughs] Pedro Pascal spends most of the show under a helmet, and still makes us cry.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "The Mandalorian's real name.",
           "answer": "Din Djarin",
           "accept": [
@@ -59,24 +86,7 @@
             "Cad Bane",
             "Paz Vizsla"
           ],
-          "reveal": "The correct answer is Din Djarin! [chuckles] Most folks just call him Mando. He's not much of a talker.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "This actor plays Din Djarin.",
-          "answer": "Pedro Pascal",
-          "accept": [
-            "pedro pascal",
-            "pascal"
-          ],
-          "choices": [
-            "Pedro Pascal",
-            "Oscar Isaac",
-            "Diego Luna",
-            "Giancarlo Esposito"
-          ],
-          "reveal": "The correct answer is Pedro Pascal! [laughs] He spends most of the show under a helmet, and still makes us cry.",
+          "reveal": "[chuckles] Most folks just call Din Djarin Mando. He's not much of a talker.",
           "dailyDouble": false
         },
         {
@@ -94,7 +104,7 @@
             "George Lucas",
             "J.J. Abrams"
           ],
-          "reveal": "The correct answer is Jon Favreau! [excited] Yes, the same guy who directed Iron Man and played Happy Hogan. Busy man.",
+          "reveal": "[excited] Jon Favreau also directed Iron Man and played Happy Hogan. Busy man.",
           "dailyDouble": false
         },
         {
@@ -114,7 +124,7 @@
             "John Williams",
             "Kevin Kiner"
           ],
-          "reveal": "[excited] The correct answer is Ludwig Goransson! He played a lot of that theme on a recorder. Yes, the instrument from music class.",
+          "reveal": "[excited] Ludwig Goransson played a lot of that theme on a recorder. Yes, the instrument from music class.",
           "dailyDouble": false
         }
       ]
@@ -146,7 +156,7 @@
             "The Owens Sisters",
             "The Weird Sisters"
           ],
-          "reveal": "[mischievously] The correct answer is the Sanderson Sisters! Winifred, Mary and Sarah. [laughs] Amok, amok, amok!",
+          "reveal": "[mischievously] Winifred, Mary and Sarah Sanderson. [laughs] Amok, amok, amok!",
           "dailyDouble": false
         },
         {
@@ -163,7 +173,7 @@
             "Sunnydale",
             "Stars Hollow"
           ],
-          "reveal": "The correct answer is Westview! [chuckles] Every decade of TV in one little town. And Agnes was behind it all along.",
+          "reveal": "[chuckles] Westview packs every decade of TV into one little town. And Agnes was behind it all along.",
           "dailyDouble": false
         },
         {
@@ -182,28 +192,11 @@
             "AIM",
             "SWORD"
           ],
-          "reveal": "The correct answer is the TVA, the Time Variance Authority! [laughs] Their mascot is a talking clock named Miss Minutes. Paperwork has never been so cute.",
+          "reveal": "[laughs] The TVA's mascot is a talking clock. Paperwork has never been so cute.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Hocus Pocus 2 premiered on Disney Plus in this year, 29 years after the original film.",
-          "answer": "2022",
-          "accept": [
-            "2022",
-            "twenty twenty two"
-          ],
-          "choices": [
-            "2022",
-            "2021",
-            "2023",
-            "2020"
-          ],
-          "reveal": "The correct answer is 2022! [excited] 1993 plus 29. The witches were back, and so was the black flame candle.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "This actor stars as Cassian Andor in the Star Wars series Andor.",
           "answer": "Diego Luna",
           "accept": [
@@ -216,7 +209,24 @@
             "Gael Garcia Bernal",
             "Pedro Pascal"
           ],
-          "reveal": "The correct answer is Diego Luna! [sighs] He first played Cassian in Rogue One back in 2016. Andor tells the story before that.",
+          "reveal": "[sighs] Diego Luna first played Cassian in Rogue One back in 2016. Andor tells the story before that.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "Hocus Pocus 2 premiered on Disney Plus in this year, 29 years after the original film.",
+          "answer": "2022",
+          "accept": [
+            "2022",
+            "twenty twenty two"
+          ],
+          "choices": [
+            "2022",
+            "2021",
+            "2023",
+            "2020"
+          ],
+          "reveal": "[excited] 1993 plus 29 makes 2022. The witches were back, and so was the black flame candle.",
           "dailyDouble": false
         }
       ]
@@ -247,7 +257,7 @@
             "Descendants",
             "Twitches"
           ],
-          "reveal": "[mischievously] The correct answer is Hocus Pocus 2! Light the black flame candle and the Sanderson Sisters come back. [laughs] Please don't try that at home.",
+          "reveal": "[mischievously] Light the black flame candle and the Sanderson Sisters come back for Hocus Pocus 2. [laughs] Please don't try that at home.",
           "media": {
             "type": "image",
             "prompt": "A tall black candle burning with an eerie pale flame in a dusty old Salem witch's cottage, a leathery spellbook with a single stitched eye clasp on a table, full moon in the window and fallen autumn leaves. Original illustration, no people, no recognizable characters, no text or logos.",
@@ -272,7 +282,7 @@
             "Descendants: The Rise of Red",
             "Big Shot"
           ],
-          "reveal": "The correct answer is High School Musical: The Musical: The Series! [laughs] Possibly the longest title ever. We're all in this together.",
+          "reveal": "[laughs] High School Musical: The Musical: The Series. Possibly the longest title ever.",
           "media": {
             "type": "image",
             "prompt": "An empty high school auditorium stage with red velvet curtains half open, a basketball resting under the spotlight beside a script and a pair of sneakers, school lockers visible through the side door. Original illustration, no people, no recognizable characters, no text or logos.",
@@ -293,7 +303,7 @@
             "Moon Knight",
             "Daredevil: Born Again"
           ],
-          "reveal": "The correct answer is Hawkeye! [chuckles] Trick arrows, snowy New York and Christmas. Superhero holiday cheer.",
+          "reveal": "[chuckles] Trick arrows, snowy New York and Christmas. Hawkeye is superhero holiday cheer.",
           "media": {
             "type": "image",
             "prompt": "A sleek purple archery bow and a quiver of high-tech trick arrows leaning against a decorated Christmas tree in a snowy New York apartment, an ice rink and city lights glowing through the window. Original illustration, no people, no recognizable characters, no text or logos.",
@@ -303,7 +313,7 @@
         },
         {
           "value": 800,
-          "clue": "Name the series.",
+          "clue": "Name this Disney+ series from one frame.",
           "answer": "WandaVision",
           "accept": [
             "wandavision",
@@ -315,7 +325,7 @@
             "Agatha All Along",
             "The Falcon and the Winter Soldier"
           ],
-          "reveal": "The correct answer is WandaVision! [gasps] A black-and-white sitcom living room slowly bleeding into color. Something is VERY wrong in that suburb.",
+          "reveal": "[gasps] A sitcom living room slowly bleeding into color. Something is VERY wrong in WandaVision's suburb.",
           "media": {
             "type": "image",
             "file": "media/disney-plus-originals--stream-scenes-800.jpg",
@@ -325,7 +335,8 @@
               "author": "Marvel Studios"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -341,7 +352,7 @@
             "Hercules",
             "Andor"
           ],
-          "reveal": "[excited] The correct answer is Percy Jackson and the Olympians! That's a bronze pen called Riptide that turns into a sword. Best school supply ever.",
+          "reveal": "[excited] That bronze pen is Riptide, and it turns into a sword. Percy Jackson has the best school supplies.",
           "media": {
             "type": "image",
             "prompt": "A bronze ballpoint pen glowing and morphing into a gleaming Greek bronze sword on the wooden dock of a summer camp lake, a lightning bolt crackling across a stormy sky and Greek columns on the shore. Original illustration, no people, no recognizable characters, no text or logos.",
@@ -379,7 +390,7 @@
             "Avengers Campus",
             "Pandora - The World of Avatar"
           ],
-          "reveal": "The correct answer is Star Wars: Galaxy's Edge! [laughs] Punch it, Chewie. Just maybe don't crash into the walls, like I did.",
+          "reveal": "[laughs] Punch it, Chewie! Just maybe don't crash into Galaxy's Edge's walls, like I did.",
           "dailyDouble": false
         },
         {
@@ -396,7 +407,7 @@
             "The Haunted Mansion",
             "Tomorrowland"
           ],
-          "reveal": "The correct answer is Jungle Cruise! [chuckles] It's loaded with ride puns. Just like this show. You're welcome.",
+          "reveal": "[chuckles] Jungle Cruise is loaded with ride puns. Just like this show. You're welcome.",
           "dailyDouble": false
         },
         {
@@ -414,7 +425,7 @@
             "Ride Wizards",
             "Mouseketeers"
           ],
-          "reveal": "The correct answer is Imagineers! [excited] Imagination plus engineering. Best job title on the planet.",
+          "reveal": "[excited] Imagination plus engineering makes Imagineers. Best job title on the planet.",
           "dailyDouble": false
         },
         {
@@ -432,7 +443,7 @@
             "The Enchanted Tiki Room",
             "Phantom Manor"
           ],
-          "reveal": "[laughs] The correct answer is The Haunted Mansion! Muppets Haunted Mansion. Nine hundred ninety nine happy haunts, and one very nervous Gonzo.",
+          "reveal": "[laughs] Nine hundred ninety nine happy haunts, and one very nervous Gonzo in the Haunted Mansion.",
           "dailyDouble": false
         },
         {
@@ -450,7 +461,7 @@
             "Abigail Disney",
             "Margaret Kerry"
           ],
-          "reveal": "[gasps] The correct answer is Leslie Iwerks! The granddaughter of the man who drew Mickey told the story of the people who built the parks. Full circle!",
+          "reveal": "[gasps] Leslie Iwerks, granddaughter of the man who drew Mickey, told the story of the people who built the parks. Full circle!",
           "dailyDouble": true
         }
       ]
@@ -480,7 +491,7 @@
             "2020",
             "2018"
           ],
-          "reveal": "The correct answer is 2019! [excited] November 12th, 2019. Sleep schedules have never been the same.",
+          "reveal": "[excited] November 12th, 2019. Sleep schedules have never been the same.",
           "dailyDouble": false
         },
         {
@@ -499,11 +510,27 @@
             "Animal Planet",
             "Smithsonian"
           ],
-          "reveal": "The correct answer is National Geographic! [chuckles] That famous yellow rectangle. Penguins, sharks and space, all one click away.",
+          "reveal": "[chuckles] National Geographic's famous yellow rectangle: penguins, sharks and space, all one click away.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "In July 2020, Disney Plus premiered the filmed stage version of this Broadway smash by Lin-Manuel Miranda.",
+          "answer": "Hamilton",
+          "accept": [
+            "hamilton"
+          ],
+          "choices": [
+            "Hamilton",
+            "In the Heights",
+            "Dear Evan Hansen",
+            "Wicked"
+          ],
+          "reveal": "[excited] Not throwing away my shot... Hamilton was worth the wait.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "This live-action remake, starring a real rescue dog, premiered on Disney Plus on launch day in 2019.",
           "answer": "Lady and the Tramp",
           "accept": [
@@ -516,23 +543,7 @@
             "Peter Pan & Wendy",
             "Mulan"
           ],
-          "reveal": "The correct answer is Lady and the Tramp! [laughs] The dog who played Tramp was a real shelter pup named Monte. Good boy!",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "In July 2020, Disney Plus premiered the filmed stage version of this Broadway smash by Lin-Manuel Miranda.",
-          "answer": "Hamilton",
-          "accept": [
-            "hamilton"
-          ],
-          "choices": [
-            "Hamilton",
-            "In the Heights",
-            "Dear Evan Hansen",
-            "Wicked"
-          ],
-          "reveal": "The correct answer is Hamilton! [excited] Not throwing away my shot... at this answer.",
+          "reveal": "[laughs] The dog who played Tramp was a real shelter pup named Monte. Good boy!",
           "dailyDouble": false
         },
         {
@@ -548,7 +559,7 @@
             "The Princess Switch",
             "Holidate"
           ],
-          "reveal": "The correct answer is Noelle! [chuckles] Santa retires, his son panics, and his daughter saves Christmas. Classic.",
+          "reveal": "[chuckles] In Noelle, Santa retires, his son panics, and his daughter saves Christmas. Classic.",
           "dailyDouble": false
         }
       ]
