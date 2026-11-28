@@ -41,28 +41,11 @@
             "Tears",
             "Dreams"
           ],
-          "reveal": "The correct answer is screams! [gasps] But by the end, they discover laughter is TEN times more powerful. Mike was born for that job.",
+          "reveal": "[gasps] But by the end, they discover laughter is TEN times more powerful. Mike was born for that job.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Mike Wazowski is head over heels for this snake-haired receptionist.",
-          "answer": "Celia",
-          "accept": [
-            "celia",
-            "celia mae"
-          ],
-          "choices": [
-            "Celia",
-            "Roz",
-            "Ms. Flint",
-            "Dean Hardscrabble"
-          ],
-          "reveal": "The correct answer is Celia! [laughs] Her hair literally hisses at you. Googley bear, I'm sorry.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
           "clue": "This purple, chameleon-like Scarer can blend into his surroundings and is Sulley's biggest rival.",
           "answer": "Randall Boggs",
           "accept": [
@@ -75,7 +58,24 @@
             "Fungus",
             "Needleman"
           ],
-          "reveal": "The correct answer is Randall Boggs! [sarcastic] Such a nice guy... who built a giant scream extractor. He ends up banished, getting whacked with a shovel.",
+          "reveal": "[sarcastic] Such a nice guy... who built a giant scream extractor. He ends up banished, getting whacked with a shovel.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "Mike Wazowski is head over heels for this snake-haired receptionist.",
+          "answer": "Celia",
+          "accept": [
+            "celia",
+            "celia mae"
+          ],
+          "choices": [
+            "Celia",
+            "Roz",
+            "Ms. Flint",
+            "Dean Hardscrabble"
+          ],
+          "reveal": "[laughs] Her hair literally hisses at you. Googley bear, I'm sorry.",
           "dailyDouble": false
         },
         {
@@ -95,7 +95,7 @@
             "Smitty",
             "Jerry"
           ],
-          "reveal": "The correct answer is Henry J. Waternoose! [dramatic pause] I'll kidnap a thousand children before I let this company die. Not exactly employee of the month.",
+          "reveal": "Waternoose! [dramatic pause] I'll kidnap a thousand children before I let this company die. Not exactly employee of the month.",
           "dailyDouble": false
         },
         {
@@ -114,7 +114,7 @@
             "A crayon",
             "A teddy bear"
           ],
-          "reveal": "The correct answer is a sock! [laughs] The Child Detection Agency tackles him and shaves him bald. Poor George. Twenty three nineteen! We have a twenty three nineteen!",
+          "reveal": "[laughs] The Child Detection Agency tackles him and shaves him bald. Poor George. Twenty three nineteen! We have a twenty three nineteen!",
           "dailyDouble": false
         }
       ]
@@ -147,7 +147,7 @@
             "221",
             "007"
           ],
-          "reveal": "The correct answer is six twenty-six! [chuckles] Experiment six twenty-five, Reuben, just wants to make sandwiches. Very relatable.",
+          "reveal": "[chuckles] Experiment six twenty-five, Reuben, just wants to make sandwiches. Very relatable.",
           "dailyDouble": false
         },
         {
@@ -165,12 +165,12 @@
             "Hungry",
             "Scared"
           ],
-          "reveal": "The correct answer is dry! [whispers] Which makes a rainy day in Portorosso VERY dangerous. Silenzio, Bruno!",
+          "reveal": "[whispers] Which makes a rainy day in Portorosso VERY dangerous. Silenzio, Bruno!",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In Moana, this fiery lava monster blocks the way to the island of Te Fiti.",
+          "clue": "Name this Disney creature",
           "answer": "Te Kā",
           "accept": [
             "te ka",
@@ -183,12 +183,22 @@
             "Te Fiti",
             "Kakamora"
           ],
-          "reveal": "The correct answer is Te Kā! [gasps] Plot twist: Te Kā IS Te Fiti, without her heart. Honestly, I'd be grumpy too.",
-          "dailyDouble": false
+          "reveal": "[gasps] Plot twist: Te Kā IS Te Fiti, without her heart. Honestly, I'd be grumpy too.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/monster-mash--creature-feature-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Te_K%C4%81_Moana.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "In Frozen, Elsa conjures up this giant snow monster bodyguard to chase Anna and Kristoff away.",
+          "clue": "Name this Disney creature",
           "answer": "Marshmallow",
           "accept": [
             "marshmallow"
@@ -199,12 +209,22 @@
             "Gale",
             "Bruni"
           ],
-          "reveal": "The correct answer is Marshmallow! [laughs] A terrifying ice giant... named after a fluffy campfire snack. VERY intimidating.",
-          "dailyDouble": false
+          "reveal": "[laughs] A terrifying ice giant... named after a fluffy campfire snack. VERY intimidating.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/monster-mash--creature-feature-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Marshmallow.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "In Fantasia's Night on Bald Mountain, this enormous winged demon summons ghosts from the graveyard.",
+          "clue": "Name this Disney creature from his silhouette",
           "answer": "Chernabog",
           "accept": [
             "chernabog",
@@ -217,8 +237,18 @@
             "Hades",
             "Mephisto"
           ],
-          "reveal": "The correct answer is Chernabog! [dramatic pause] Animated by the legendary Bill Tytla. Easily the most terrifying thing Disney has ever put on screen. Sweet dreams!",
-          "dailyDouble": true
+          "reveal": "[dramatic pause] Animated by the legendary Bill Tytla. Easily the most terrifying thing Disney has ever put on screen. Sweet dreams!",
+          "dailyDouble": true,
+          "media": {
+            "type": "image",
+            "file": "media/monster-mash--creature-feature-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Chernabog-walt-disney-characters-19629069-1280-768.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -247,7 +277,7 @@
             "Stitch Glitch",
             "Stitch Switch"
           ],
-          "reveal": "The correct answer is Stitch itch! [laughs] Somebody get that little blue guy some lotion.",
+          "reveal": "[laughs] Somebody get that little blue guy some lotion.",
           "dailyDouble": false
         },
         {
@@ -264,7 +294,7 @@
             "Beast Priest",
             "Beast East"
           ],
-          "reveal": "The correct answer is Beast feast! [excited] Lumiere would be THRILLED. Be our guest!",
+          "reveal": "[excited] Lumiere would be THRILLED. Be our guest!",
           "dailyDouble": false
         },
         {
@@ -281,7 +311,7 @@
             "Croc Rock",
             "Croc Lock"
           ],
-          "reveal": "The correct answer is croc clock! [chuckles] Tick tock, Captain. That alarm clock never gets snoozed.",
+          "reveal": "[chuckles] Tick tock, Captain. That alarm clock never gets snoozed.",
           "dailyDouble": false
         },
         {
@@ -297,7 +327,7 @@
             "Yeti Machete",
             "Sasquatch Spaghetti"
           ],
-          "reveal": "The correct answer is yeti spaghetti! [laughs] Abominable? Never. He's an excellent host. Lemon snow cone for dessert?",
+          "reveal": "[laughs] Abominable? Never. He's an excellent host. Lemon snow cone for dessert?",
           "dailyDouble": false
         },
         {
@@ -314,7 +344,7 @@
             "Zero Gyro",
             "Jack Snack"
           ],
-          "reveal": "The correct answer is Oogie Boogie hoagie! [sighs] Hold the bugs, please. He's literally made of them.",
+          "reveal": "[sighs] Hold the bugs, please. He's literally made of them.",
           "dailyDouble": false
         }
       ]
@@ -332,6 +362,24 @@
       "clues": [
         {
           "value": 200,
+          "clue": "At Disney's Hollywood Studios, this ride drops you down an elevator shaft in a haunted 1930s hotel.",
+          "answer": "Tower of Terror",
+          "accept": [
+            "tower of terror",
+            "the twilight zone tower of terror",
+            "twilight zone tower of terror"
+          ],
+          "choices": [
+            "Tower of Terror",
+            "Expedition Everest",
+            "Space Mountain",
+            "Slinky Dog Dash"
+          ],
+          "reveal": "[gasps] The drops are randomized, so you NEVER know what's coming. Check out is... never.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
           "clue": "Magic Kingdom's Haunted Mansion is said to be home to 999 of these.",
           "answer": "Happy haunts",
           "accept": [
@@ -347,25 +395,7 @@
             "Witches",
             "Skeletons"
           ],
-          "reveal": "The correct answer is happy haunts, or ghosts! [mischievously] There's always room for one more... any volunteers?",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
-          "clue": "At Disney's Hollywood Studios, this ride drops you down an elevator shaft in a haunted 1930s hotel.",
-          "answer": "Tower of Terror",
-          "accept": [
-            "tower of terror",
-            "the twilight zone tower of terror",
-            "twilight zone tower of terror"
-          ],
-          "choices": [
-            "Tower of Terror",
-            "Expedition Everest",
-            "Space Mountain",
-            "Slinky Dog Dash"
-          ],
-          "reveal": "The correct answer is The Twilight Zone Tower of Terror! [gasps] The drops are randomized, so you NEVER know what's coming. Check out is... never.",
+          "reveal": "[mischievously] There's always room for one more... any volunteers?",
           "dailyDouble": false
         },
         {
@@ -383,7 +413,7 @@
             "A snow dragon",
             "The Loch Ness Monster"
           ],
-          "reveal": "The correct answer is the yeti! [chuckles] The guardian of the mountain. The Monsters, Inc. yeti would never do that to you.",
+          "reveal": "[chuckles] The guardian of the mountain. The Monsters, Inc. yeti would never do that to you.",
           "dailyDouble": false
         },
         {
@@ -400,7 +430,7 @@
             "Little Leota",
             "Master Gracey"
           ],
-          "reveal": "The correct answer is Madame Leota! [dramatic pause] Serpents and spiders, tail of a rat... call in the spirits, wherever they're at. Little Leota says goodbye at the exit.",
+          "reveal": "[dramatic pause] Serpents and spiders, tail of a rat... call in the spirits, wherever they're at. Little Leota says goodbye at the exit.",
           "dailyDouble": false
         },
         {
@@ -416,7 +446,7 @@
             "George",
             "Ichabod"
           ],
-          "reveal": "The correct answer is Gus! [laughs] Ezra is the tall skinny one, Phineas has the top hat, and Gus drags his ball and chain. Beware of hitchhiking ghosts!",
+          "reveal": "[laughs] Ezra is the tall skinny one, Phineas has the top hat, and Gus drags his ball and chain. Beware of hitchhiking ghosts!",
           "dailyDouble": false
         }
       ]
@@ -445,11 +475,27 @@
             "Grim Grinning Ghosts",
             "Thriller"
           ],
-          "reveal": "The correct answer is This Is Halloween! [mischievously] Boys and girls of every age, wouldn't you like to see something strange?",
+          "reveal": "[mischievously] Boys and girls of every age, wouldn't you like to see something strange?",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "Moana's glam crab Tamatoa shows off his treasure-covered shell in this song.",
+          "answer": "Shiny",
+          "accept": [
+            "shiny"
+          ],
+          "choices": [
+            "Shiny",
+            "You're Welcome",
+            "Where You Are",
+            "Know Who You Are"
+          ],
+          "reveal": "[sarcastic] He's a humble crab... said nobody ever. Jemaine Clement's David Bowie vibes are unmatched.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "The singing busts in the Haunted Mansion's graveyard perform this spooky tune.",
           "answer": "Grim Grinning Ghosts",
           "accept": [
@@ -461,11 +507,11 @@
             "Yo Ho, A Pirate's Life for Me",
             "Be Our Guest"
           ],
-          "reveal": "The correct answer is Grim Grinning Ghosts! [laughs] The grim grinning ghosts come out to socialize. Thurl Ravenscroft is one of those singing busts, by the way.",
+          "reveal": "[laughs] The grim grinning ghosts come out to socialize. Thurl Ravenscroft is one of those singing busts, by the way.",
           "dailyDouble": false
         },
         {
-          "value": 600,
+          "value": 800,
           "clue": "In Beauty and the Beast, Gaston leads the villagers to storm the castle singing this song.",
           "answer": "The Mob Song",
           "accept": [
@@ -479,23 +525,7 @@
             "Belle",
             "Something There"
           ],
-          "reveal": "The correct answer is The Mob Song! [dramatic pause] Kill the Beast! Easily the darkest sing-along in the Disney canon.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Moana's glam crab Tamatoa shows off his treasure-covered shell in this song.",
-          "answer": "Shiny",
-          "accept": [
-            "shiny"
-          ],
-          "choices": [
-            "Shiny",
-            "You're Welcome",
-            "Where You Are",
-            "Know Who You Are"
-          ],
-          "reveal": "The correct answer is Shiny! [sarcastic] He's a humble crab... said nobody ever. Jemaine Clement's David Bowie vibes are unmatched.",
+          "reveal": "[dramatic pause] Kill the Beast! Easily the darkest sing-along in the Disney canon.",
           "dailyDouble": false
         },
         {
@@ -512,7 +542,7 @@
             "The Band Concert",
             "The Old Mill"
           ],
-          "reveal": "The correct answer is The Skeleton Dance! [chuckles] Ninety plus years later, still the original spooky scary skeletons. Ub Iwerks animated most of it himself.",
+          "reveal": "[chuckles] Ninety plus years later, still the original spooky scary skeletons. Ub Iwerks animated most of it himself.",
           "dailyDouble": false
         }
       ]

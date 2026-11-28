@@ -43,7 +43,7 @@
             "A balloon",
             "A carpetbag"
           ],
-          "reveal": "The correct answer is an umbrella! [laughs] And hers has a talking parrot head handle. Mine just flips inside out.",
+          "reveal": "[laughs] And hers has a talking parrot head handle. Mine just flips inside out.",
           "dailyDouble": false
         },
         {
@@ -64,7 +64,7 @@
             "A storybook",
             "A mirror"
           ],
-          "reveal": "The correct answer is a chalk drawing! [excited] Bert's sidewalk art had dancing penguins. Mine has a lopsided sun.",
+          "reveal": "[excited] Bert's sidewalk art had dancing penguins. Mine has a lopsided sun.",
           "dailyDouble": false
         },
         {
@@ -81,7 +81,7 @@
             "Let's Go Fly a Kite",
             "A Man Has Dreams"
           ],
-          "reveal": "The correct answer is Feed the Birds! [sighs] Walt would ask Richard Sherman to play it for him on Friday afternoons. Tuppence well spent.",
+          "reveal": "[sighs] Walt would ask Richard Sherman to play it for him on Friday afternoons. Tuppence well spent.",
           "dailyDouble": false
         },
         {
@@ -100,7 +100,7 @@
             "Mr. Dawes",
             "Uncle Albert"
           ],
-          "reveal": "The correct answer is George Banks! [chuckles] He went from bank work to kite work. Honestly, a promotion.",
+          "reveal": "[chuckles] He went from bank work to kite work. Honestly, a promotion.",
           "dailyDouble": false
         },
         {
@@ -120,7 +120,7 @@
             "Beatrix Potter",
             "A. A. Milne"
           ],
-          "reveal": "The correct answer is P. L. Travers! [sarcastic] She hated the animated penguins. Who hates PENGUINS?",
+          "reveal": "L. Travers! [sarcastic] She hated the animated penguins. Who hates PENGUINS?",
           "dailyDouble": false
         }
       ]
@@ -149,7 +149,7 @@
             "Coco",
             "Vivo"
           ],
-          "reveal": "The correct answer is Encanto! [laughs] We don't talk about Bruno... except all the time, constantly, at every party.",
+          "reveal": "[laughs] We don't talk about Bruno... except all the time, constantly, at every party.",
           "dailyDouble": false
         },
         {
@@ -166,7 +166,7 @@
             "Elton John",
             "Alan Menken"
           ],
-          "reveal": "The correct answer is Randy Newman! [chuckles] That gravelly voice is basically a warm hug in song form.",
+          "reveal": "[chuckles] That gravelly voice is basically a warm hug in song form.",
           "dailyDouble": false
         },
         {
@@ -182,7 +182,7 @@
             "Brother Bear",
             "The Lion King"
           ],
-          "reveal": "The correct answer is Tarzan! [excited] And it won the Oscar. Phil even re-recorded the songs in several languages.",
+          "reveal": "[excited] And it won the Oscar. Phil even re-recorded the songs in several languages.",
           "dailyDouble": false
         },
         {
@@ -199,7 +199,7 @@
             "Stephen Schwartz",
             "David Zippel"
           ],
-          "reveal": "The correct answer is Howard Ashman! [sighs] Beauty and the Beast is dedicated to him. To our friend Howard, who gave a mermaid her voice.",
+          "reveal": "[sighs] Beauty and the Beast is dedicated to him. To our friend Howard, who gave a mermaid her voice.",
           "dailyDouble": false
         },
         {
@@ -216,7 +216,7 @@
             "Ten",
             "Five"
           ],
-          "reveal": "[gasps] The correct answer is EIGHT! More Oscars than any other living person. He needs a bigger shelf.",
+          "reveal": "[gasps] More Oscars than any other living person. He needs a bigger shelf.",
           "dailyDouble": true
         }
       ]
@@ -245,7 +245,7 @@
             "Roo",
             "Eeyore"
           ],
-          "reveal": "The correct answer is Tigger! [excited] Bouncy, trouncy, flouncy, pouncy... fun, fun, fun, fun, FUN!",
+          "reveal": "[excited] Bouncy, trouncy, flouncy, pouncy... fun, fun, fun, fun, FUN!",
           "dailyDouble": false
         },
         {
@@ -263,7 +263,7 @@
             "Shere Khan",
             "Colonel Hathi"
           ],
-          "reveal": "The correct answer is King Louie! [chuckles] He just wanted the secret of man's red fire. Relatable, honestly.",
+          "reveal": "[chuckles] He just wanted the secret of man's red fire. Relatable, honestly.",
           "dailyDouble": false
         },
         {
@@ -280,7 +280,7 @@
             "The Absent-Minded Professor",
             "Herbie Rides Again"
           ],
-          "reveal": "The correct answer is Chitty Chitty Bang Bang! [laughs] A car that flies AND floats. My car makes a weird noise when I turn left.",
+          "reveal": "[laughs] A car that flies AND floats. My car makes a weird noise when I turn left.",
           "dailyDouble": false
         },
         {
@@ -296,7 +296,7 @@
             "Spike",
             "Dreamfinder"
           ],
-          "reveal": "The correct answer is Figment! [excited] One little spark of inspiration... and one purple dragon who lives rent free in our heads.",
+          "reveal": "[excited] One little spark of inspiration... and one purple dragon who lives rent free in our heads.",
           "dailyDouble": false
         },
         {
@@ -314,7 +314,7 @@
             "The Kennedy Center Honors",
             "The Congressional Gold Medal"
           ],
-          "reveal": "The correct answer is the National Medal of Arts! [whispers] Presented at the White House. Not bad for a couple of guys who rhymed tuppence.",
+          "reveal": "[whispers] Presented at the White House. Not bad for a couple of guys who rhymed tuppence.",
           "dailyDouble": false
         }
       ]
@@ -323,7 +323,7 @@
       "id": "picture-the-song",
       "title": "Picture the Song",
       "kind": "media",
-      "intro": "[excited] I'm showing you a scene inspired by a famous Disney song. You name that tune! Bonus points if you sing it. [laughs] Please don't sing it.",
+      "intro": "[excited] I'm showing you a real frame from a famous Disney musical number. You name that tune! [laughs] Please don't sing it.",
       "art": {
         "prompt": "A giant open storybook whose pages burst into musical scenes: a coral reef, floating lanterns, swirling leaves and dancing teacups, all connected by a ribbon of golden music notes, 16:9, original artwork, no text, no logos, no characters, no people",
         "file": "media/musical-madness--picture-the-song.jpg"
@@ -332,28 +332,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the Disney song this scene illustrates.",
-          "answer": "Under the Sea",
-          "accept": [
-            "under the sea"
-          ],
-          "choices": [
-            "Under the Sea",
-            "Part of Your World",
-            "Kiss the Girl",
-            "Les Poissons"
-          ],
-          "reveal": "The correct answer is Under the Sea! [laughs] Darling, it's better, down where it's wetter. Take it from me.",
-          "media": {
-            "type": "image",
-            "prompt": "A bright coral reef concert with seashell drums, a conch-shell horn, a kelp harp, a clam-shell xylophone and streams of bubbles in turquoise water, no people, no text, no logos, no copyrighted characters",
-            "file": "media/musical-madness--picture-the-song-200.jpg"
-          },
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
-          "clue": "Name the Disney song this enchanted dinner scene illustrates.",
+          "clue": "Name the song from this scene",
           "answer": "Be Our Guest",
           "accept": [
             "be our guest"
@@ -364,17 +343,22 @@
             "Human Again",
             "Gaston"
           ],
-          "reveal": "The correct answer is Be Our Guest! [chuckles] Try the grey stuff. It's delicious. Don't believe me? Ask the dishes.",
+          "reveal": "[chuckles] Try the grey stuff. It's delicious. Don't believe me? Ask the dishes.",
           "media": {
             "type": "image",
-            "prompt": "An elegant candlelit castle dining hall where plates, napkins, teacups and silverware dance in the air above a long table, champagne fountain and fireworks of light, no people, no text, no logos, no copyrighted characters",
-            "file": "media/musical-madness--picture-the-song-400.jpg"
+            "file": "media/musical-madness--picture-the-song-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Be_Our_Guest.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
-          "value": 600,
-          "clue": "Name the Disney song this floating-lantern scene illustrates.",
+          "value": 400,
+          "clue": "Name the song from this scene",
           "answer": "I See the Light",
           "accept": [
             "i see the light"
@@ -385,17 +369,22 @@
             "Mother Knows Best",
             "I've Got a Dream"
           ],
-          "reveal": "The correct answer is I See the Light! [sighs] Thousands of floating lanterns. Romance level: MAXIMUM.",
+          "reveal": "[sighs] Thousands of floating lanterns. Romance level: MAXIMUM.",
           "media": {
             "type": "image",
-            "prompt": "Thousands of glowing paper lanterns rising over a calm lake at night near a hilltop kingdom, with a small wooden rowboat drifting on the water, no people, no text, no logos, no copyrighted characters",
-            "file": "media/musical-madness--picture-the-song-600.jpg"
+            "file": "media/musical-madness--picture-the-song-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:I_See_the_Light.PNG",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
-          "value": 800,
-          "clue": "Name the Disney song this swirling autumn scene illustrates.",
+          "value": 600,
+          "clue": "Name the song from this scene",
           "answer": "Colors of the Wind",
           "accept": [
             "colors of the wind",
@@ -407,17 +396,49 @@
             "Savages",
             "Listen with Your Heart"
           ],
-          "reveal": "The correct answer is Colors of the Wind! It won the Oscar for Alan Menken and Stephen Schwartz. [whispers] Can you paint with all the colors?",
+          "reveal": "It won the Oscar for Alan Menken and Stephen Schwartz. [whispers] Can you paint with all the colors?",
           "media": {
             "type": "image",
-            "prompt": "A rainbow of swirling autumn leaves carried by the wind over a waterfall cliff and a forest river in early America, a silver moon and a howling wolf silhouette on a ridge, no people, no text, no logos, no copyrighted characters",
-            "file": "media/musical-madness--picture-the-song-800.jpg"
+            "file": "media/musical-madness--picture-the-song-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Colors_of_the_Wind.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
+        },
+        {
+          "value": 800,
+          "clue": "Name the song from this scene",
+          "answer": "Bella Notte",
+          "accept": [
+            "bella notte",
+            "bella note"
+          ],
+          "choices": [
+            "Bella Notte",
+            "He's a Tramp",
+            "La La Lu",
+            "The Siamese Cat Song"
+          ],
+          "reveal": "[sighs] Tony and Joe serenade, one meatball gets nudged, and a whole generation of dogs learns how to share. [whispers] Bella notte indeed.",
+          "media": {
+            "type": "image",
+            "file": "media/musical-madness--picture-the-song-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Lady_and_Tramp_spaghetti_kiss.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "Name the Disney song this surreal dream scene illustrates.",
+          "clue": "Name the song from this scene",
           "answer": "Pink Elephants on Parade",
           "accept": [
             "pink elephants on parade",
@@ -429,13 +450,18 @@
             "When I See an Elephant Fly",
             "Baby Mine"
           ],
-          "reveal": "[gasps] The correct answer is Pink Elephants on Parade! From Dumbo, 1941. Still the trippiest four minutes in Disney history.",
+          "reveal": "[gasps] From Dumbo, 1941. Still the trippiest four minutes in Disney history.",
           "media": {
             "type": "image",
-            "prompt": "A surreal pitch-black dreamscape with translucent glowing pink elephants made of soap bubbles marching in a line, playing trumpets and drums, swirling psychedelic colors, no people, no text, no logos, no copyrighted characters",
-            "file": "media/musical-madness--picture-the-song-1000.jpg"
+            "file": "media/musical-madness--picture-the-song-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Pink_Elephants.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -465,7 +491,7 @@
             "Possums",
             "Beavers"
           ],
-          "reveal": "The correct answer is bears! [laughs] Big Al has been off key since 1971 and we LOVE him for it.",
+          "reveal": "[laughs] Big Al has been off key since 1971 and we LOVE him for it.",
           "dailyDouble": false
         },
         {
@@ -482,47 +508,11 @@
             "The Citizens of Main Street",
             "The Vibe Setters"
           ],
-          "reveal": "The correct answer is the Dapper Dans! [excited] They sing, they tap, and they ride a four-person bicycle. Showoffs.",
+          "reveal": "[excited] They sing, they tap, and they ride a four-person bicycle. Showoffs.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In this Fantasyland 3D show, Donald Duck borrows Mickey's sorcerer hat and gets swept through famous Disney songs.",
-          "answer": "Mickey's PhilharMagic",
-          "accept": [
-            "mickey's philharmagic",
-            "mickeys philharmagic",
-            "philharmagic"
-          ],
-          "choices": [
-            "Mickey's PhilharMagic",
-            "Fantasmic!",
-            "Mickey's Magical Music World",
-            "Fantasia Gardens"
-          ],
-          "reveal": "The correct answer is Mickey's PhilharMagic! [laughs] Donald should NEVER be trusted with a magic hat.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "The bouncy synthesizer tune Baroque Hoedown is the theme of this nighttime parade that first rolled at Disneyland in 1972.",
-          "answer": "Main Street Electrical Parade",
-          "accept": [
-            "main street electrical parade",
-            "the main street electrical parade",
-            "electrical parade"
-          ],
-          "choices": [
-            "Main Street Electrical Parade",
-            "Paint the Night",
-            "SpectroMagic",
-            "Disney Festival of Fantasy Parade"
-          ],
-          "reveal": "The correct answer is the Main Street Electrical Parade! [whispers] Ladies and gentlemen, boys and girls...",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "Film composer Jerry Goldsmith, famous for Star Trek, wrote the soaring score for this hang-gliding attraction, which first flew in 2001.",
           "answer": "Soarin'",
           "accept": [
@@ -537,7 +527,43 @@
             "Test Track",
             "Peter Pan's Flight"
           ],
-          "reveal": "The correct answer is Soarin'! [sighs] He reportedly cried after his first ride. Me too, but that was the orange smell.",
+          "reveal": "[sighs] He reportedly cried after his first ride. Me too, but that was the orange smell.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "In this Fantasyland 3D show, Donald Duck borrows Mickey's sorcerer hat and gets swept through famous Disney songs.",
+          "answer": "Mickey's PhilharMagic",
+          "accept": [
+            "mickey's philharmagic",
+            "mickeys philharmagic",
+            "philharmagic"
+          ],
+          "choices": [
+            "Mickey's PhilharMagic",
+            "Fantasmic!",
+            "Mickey's Magical Music World",
+            "Fantasia Gardens"
+          ],
+          "reveal": "[laughs] Donald should NEVER be trusted with a magic hat.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "The bouncy synthesizer tune Baroque Hoedown is the theme of this nighttime parade that first rolled at Disneyland in 1972.",
+          "answer": "Main Street Electrical Parade",
+          "accept": [
+            "main street electrical parade",
+            "the main street electrical parade",
+            "electrical parade"
+          ],
+          "choices": [
+            "Main Street Electrical Parade",
+            "Paint the Night",
+            "SpectroMagic",
+            "Disney Festival of Fantasy Parade"
+          ],
+          "reveal": "[whispers] Ladies and gentlemen, boys and girls...",
           "dailyDouble": false
         }
       ]
