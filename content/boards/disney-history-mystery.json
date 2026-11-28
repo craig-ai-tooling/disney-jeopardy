@@ -19,7 +19,7 @@
       "id": "founding-years",
       "title": "Founding Years",
       "kind": "theme",
-      "intro": "[excited] Calendars out! Every answer in this one is a year from Disney history. [chuckles] No time machine needed.",
+      "intro": "[excited] Calendars out! Every clue in this one comes with a year from Disney history. [chuckles] You just tell me what happened.",
       "format": "text",
       "art": {
         "prompt": "A stack of old calendar pages blowing in the wind over a vintage film camera, an antique clock and a small model castle, sepia glow Original illustration, 16:9, rich saturated colors, cinematic lighting, no people, no characters, no text, no logos.",
@@ -28,82 +28,91 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Walt and Roy Disney founded the Disney Brothers Cartoon Studio on October 16 of this year.",
-          "answer": "1923",
+          "clue": "On July 17, 1955, Walt Disney opened this park in Anaheim, California.",
+          "answer": "Disneyland",
           "accept": [
-            "1923"
+            "disneyland",
+            "disneyland park"
           ],
           "choices": [
-            "1923",
-            "1928",
-            "1919",
-            "1937"
+            "Disneyland",
+            "Magic Kingdom",
+            "Disney California Adventure",
+            "EPCOT"
           ],
-          "reveal": "[excited] 1923 is the year it all started, which is why Disney threw itself a hundredth birthday in 2023.",
+          "reveal": "[cheerful] Opening day was hot, crowded, and a little chaotic. Walt loved it anyway.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Disneyland opened in Anaheim on July 17 of this year.",
-          "answer": "1955",
+          "clue": "In October 1971, this park opened as the very first theme park at Walt Disney World.",
+          "answer": "Magic Kingdom",
           "accept": [
-            "1955"
+            "magic kingdom",
+            "the magic kingdom",
+            "magic kingdom park"
           ],
           "choices": [
-            "1955",
-            "1950",
-            "1960",
-            "1971"
+            "Magic Kingdom",
+            "EPCOT Center",
+            "Disney's Animal Kingdom",
+            "Disney-MGM Studios"
           ],
-          "reveal": "[laughs] Disneyland's opening day in 1955 was such a mess that staff called it Black Sunday. It got better.",
+          "reveal": "[excited] Cinderella Castle has been welcoming Florida guests ever since. Sadly, Walt didn't live to see it.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Snow White and the Seven Dwarfs premiered in December of this year.",
-          "answer": "1937",
+          "clue": "On October 16, 1923, Walt and Roy started their company under this original name.",
+          "answer": "Disney Brothers Cartoon Studio",
           "accept": [
-            "1937"
+            "disney brothers cartoon studio",
+            "disney brothers studio",
+            "disney brothers cartoon studios"
           ],
           "choices": [
-            "1937",
-            "1928",
-            "1940",
-            "1950"
+            "Disney Brothers Cartoon Studio",
+            "Laugh-O-Gram Studio",
+            "Walt Disney Productions",
+            "Hyperion Studios"
           ],
-          "reveal": "[excited] Critics called it Disney's Folly. Then Snow White became the hit of 1937.",
+          "reveal": "[chuckles] Two brothers and a tiny office in Los Angeles. Not bad for a start-up.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "EPCOT Center opened at Walt Disney World on October 1 of this year.",
-          "answer": "1982",
+          "clue": "On October 1, 1982, this became the second theme park to open at Walt Disney World.",
+          "answer": "EPCOT Center",
           "accept": [
-            "1982"
+            "epcot center",
+            "epcot"
           ],
           "choices": [
-            "1982",
-            "1971",
-            "1979",
-            "1989"
+            "EPCOT Center",
+            "Disney-MGM Studios",
+            "Disney's Animal Kingdom",
+            "Pleasure Island"
           ],
-          "reveal": "[chuckles] EPCOT Center opened in 1982, exactly eleven years to the day after Magic Kingdom.",
+          "reveal": "[excited] Future World and World Showcase, all in one giant golf ball of a park.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Walt Disney Productions first sold its stock to the public in this year, to help pay for big projects.",
-          "answer": "1940",
+          "clue": "In 1989, Walt Disney World opened its third theme park under this original name.",
+          "answer": "Disney-MGM Studios",
           "accept": [
-            "1940"
+            "disney-mgm studios",
+            "disney mgm studios",
+            "mgm studios",
+            "disney-mgm"
           ],
           "choices": [
-            "1940",
-            "1955",
-            "1928",
-            "1966"
+            "Disney-MGM Studios",
+            "Typhoon Lagoon",
+            "Pleasure Island",
+            "Discovery Island"
           ],
-          "reveal": "[excited] Big debts, bigger dreams: Disney went public in 1940 to keep the pencils moving.",
+          "reveal": "[impressed] It became Disney's Hollywood Studios in 2008. Typhoon Lagoon and Pleasure Island opened in 1989 too, so nice try.",
           "dailyDouble": false
         }
       ]

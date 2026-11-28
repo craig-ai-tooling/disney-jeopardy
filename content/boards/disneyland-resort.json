@@ -149,19 +149,18 @@
         },
         {
           "value": 400,
-          "clue": "In what year did Disneyland first open its gates?",
-          "answer": "1955",
+          "clue": "When Disneyland opened in 1955, it had Main Street, Adventureland, Frontierland, Fantasyland, and this land.",
+          "answer": "Tomorrowland",
           "accept": [
-            "1955",
-            "nineteen fifty five"
+            "tomorrowland"
           ],
           "choices": [
-            "1955",
-            "1950",
-            "1960",
-            "1971"
+            "Tomorrowland",
+            "New Orleans Square",
+            "Critter Country",
+            "Mickey's Toontown"
           ],
-          "reveal": "[excited] July 17th, 1955, to be exact. Happy birthday, Disneyland!",
+          "reveal": "[excited] Tomorrowland imagined the far-off future of... 1986. Close enough.",
           "dailyDouble": false
         },
         {
@@ -571,19 +570,19 @@
         },
         {
           "value": 1000,
-          "clue": "The castle drawbridge has only been lowered twice: on opening day in 1955 and in what year, when a new Fantasyland debuted?",
-          "answer": "1983",
+          "clue": "The castle drawbridge was lowered in 1983 for New Fantasyland, which added this dark ride based on a 1940 film.",
+          "answer": "Pinocchio's Daring Journey",
           "accept": [
-            "1983",
-            "nineteen eighty three"
+            "pinocchio's daring journey",
+            "pinocchios daring journey"
           ],
           "choices": [
-            "1983",
-            "1971",
-            "1995",
-            "2005"
+            "Pinocchio's Daring Journey",
+            "Snow White's Enchanted Wish",
+            "Alice in Wonderland",
+            "Peter Pan's Flight"
           ],
-          "reveal": "[mischievously] 1983, for the New Fantasyland. If you saw it, you are an elite Disney nerd and I salute you.",
+          "reveal": "[impressed] When you wish upon a star, you get a deep-cut nerd point. Pleasure Island included.",
           "dailyDouble": false
         }
       ]

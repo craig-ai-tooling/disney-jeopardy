@@ -226,19 +226,21 @@
         },
         {
           "value": 1000,
-          "clue": "The two-hour weekday block known as The Disney Afternoon premiered in syndication in this year.",
-          "answer": "1990",
+          "clue": "When The Disney Afternoon premiered in 1990, its lineup had DuckTales, TaleSpin, Rescue Rangers, and this show, the oldest of the four.",
+          "answer": "Adventures of the Gummi Bears",
           "accept": [
-            "1990",
-            "nineteen ninety"
+            "adventures of the gummi bears",
+            "disney's adventures of the gummi bears",
+            "gummi bears",
+            "the gummi bears"
           ],
           "choices": [
-            "1990",
-            "1985",
-            "1987",
-            "1993"
+            "Adventures of the Gummi Bears",
+            "Bonkers",
+            "Goof Troop",
+            "Quack Pack"
           ],
-          "reveal": "[excited] 1990 gave us DuckTales, Rescue Rangers, Gummi Bears and TaleSpin, all in one afternoon. Peak childhood.",
+          "reveal": "[excited] Bouncing here and there and everywhere! The Gummi Bears had been around since 1985.",
           "dailyDouble": true
         }
       ]

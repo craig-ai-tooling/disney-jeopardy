@@ -28,20 +28,19 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Pixar's Toy Story, the first feature film made entirely with computer animation, came out in this year.",
-          "answer": "1995",
+          "clue": "Released in 1995, Toy Story was the first feature made entirely with computer animation. Name its director.",
+          "answer": "John Lasseter",
           "accept": [
-            "1995",
-            "nineteen ninety five",
-            "nineteen ninety-five"
+            "john lasseter",
+            "lasseter"
           ],
           "choices": [
-            "1995",
-            "1993",
-            "1997",
-            "1999"
+            "John Lasseter",
+            "Andrew Stanton",
+            "Pete Docter",
+            "Lee Unkrich"
           ],
-          "reveal": "[excited] Toy Story arrived in November 1995, and animation was never the same again.",
+          "reveal": "[excited] To infinity and beyond! Andrew Stanton and Pete Docter were writers on it too.",
           "dailyDouble": false
         },
         {
@@ -442,20 +441,20 @@
         },
         {
           "value": 800,
-          "clue": "Tokyo Disneyland, the first Disney park outside the United States, opened in this year.",
-          "answer": "1983",
+          "clue": "Tokyo Disneyland opened in 1983, but Disney doesn't own it. This Japanese company does, and licenses the name.",
+          "answer": "Oriental Land Company",
           "accept": [
-            "1983",
-            "nineteen eighty three",
-            "nineteen eighty-three"
+            "oriental land company",
+            "oriental land",
+            "oriental land co"
           ],
           "choices": [
-            "1983",
-            "1979",
-            "1987",
-            "1992"
+            "Oriental Land Company",
+            "Keisei Electric Railway",
+            "Mitsui Fudosan",
+            "Sanrio"
           ],
-          "reveal": "[excited] Tokyo Disneyland opened on April 15th, 1983, just a few months after EPCOT Center.",
+          "reveal": "[impressed] Disney collects royalties while Oriental Land runs the whole show. Smart deal.",
           "dailyDouble": false
         },
         {

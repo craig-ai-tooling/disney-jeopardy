@@ -470,18 +470,20 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disney+ launched in this year, more than a year before WandaVision premiered.",
-          "answer": "2019",
+          "clue": "When Disney+ launched in 2019, its home screen had five brand tiles: Disney, Pixar, Marvel, Star Wars, and this one.",
+          "answer": "National Geographic",
           "accept": [
-            "2019"
+            "national geographic",
+            "nat geo",
+            "natgeo"
           ],
           "choices": [
-            "2019",
-            "2017",
-            "2020",
-            "2021"
+            "National Geographic",
+            "ESPN",
+            "ABC",
+            "Hulu"
           ],
-          "reveal": "[excited] Disney+ launched in November 2019. Chet has been binge-watching ever since.",
+          "reveal": "[chuckles] That famous yellow rectangle, right next to the Avengers.",
           "dailyDouble": false
         },
         {
