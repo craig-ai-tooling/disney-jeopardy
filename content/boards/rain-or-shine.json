@@ -39,7 +39,7 @@
             "Air",
             "Earth"
           ],
-          "reveal": "The correct answer is fire! [excited] Ember has a temper. You'd be grumpy too if you could melt your chair.",
+          "reveal": "[excited] Ember has a temper. You'd be grumpy too if you could melt your chair.",
           "dailyDouble": false
         },
         {
@@ -55,7 +55,7 @@
             "Earth",
             "Ice"
           ],
-          "reveal": "The correct answer is water! [laughs] Wade cries at EVERYTHING. Honestly, he's my favorite.",
+          "reveal": "[laughs] Wade cries at EVERYTHING. Honestly, he's my favorite.",
           "dailyDouble": false
         },
         {
@@ -71,29 +71,29 @@
             "Fire Town",
             "Firetown Harbor"
           ],
-          "reveal": "The correct answer is Element City! [cheerful] Picture New York, but some of the commuters are literally on fire.",
+          "reveal": "[cheerful] Picture New York, but some of the commuters are literally on fire.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Ember's family runs this convenience shop in Firetown.",
-          "answer": "The Fireplace",
+          "clue": "Wade Ripple, the water guy who cries at absolutely everything, is voiced by this actor.",
+          "answer": "Mamoudou Athie",
           "accept": [
-            "the fireplace",
-            "fireplace"
+            "mamoudou athie",
+            "athie"
           ],
           "choices": [
-            "The Fireplace",
-            "The Hearth",
-            "The Ember Shop",
-            "The Torch"
+            "Mamoudou Athie",
+            "Ronnie del Carmen",
+            "Joe Pera",
+            "Matt Yang King"
           ],
-          "reveal": "The correct answer is the Fireplace! [chuckles] Buy a snack, get a burn. That's a pun, not a review.",
+          "reveal": "[sniffles] Mamoudou Athie made a puddle the most lovable guy in Element City. I'm not crying, you're crying.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Ember's hardworking father, who built the family shop, has this first name.",
+          "clue": "Name Ember's father",
           "answer": "Bernie",
           "accept": [
             "bernie",
@@ -105,8 +105,18 @@
             "Bert",
             "Brook"
           ],
-          "reveal": "[impressed] The correct answer is Bernie! He brought the family's sacred Blue Flame from the old country. True nerds remember the bow.",
-          "dailyDouble": false
+          "reveal": "[impressed] That's Bernie! He brought the family's sacred Blue Flame from the old country. True nerds remember the bow.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/rain-or-shine--hot-and-cold-front-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:4kelemental-animationscreencaps.com-1140.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -135,7 +145,7 @@
             "The rainbow",
             "The river"
           ],
-          "reveal": "The correct answer is the wind! [cheerful] Colors of the Wind won the Oscar. Still trying to find the paintbrush for that.",
+          "reveal": "[cheerful] Colors of the Wind won the Oscar. Still trying to find the paintbrush for that.",
           "dailyDouble": false
         },
         {
@@ -152,7 +162,7 @@
             "Prince Naveen",
             "Prince Hans"
           ],
-          "reveal": "The correct answer is Prince Eric! [laughs] Lightning, a burning ship, and he STILL had perfect hair.",
+          "reveal": "[laughs] Lightning, a burning ship, and he STILL had perfect hair.",
           "dailyDouble": false
         },
         {
@@ -169,7 +179,7 @@
             "A blizzard",
             "A tornado"
           ],
-          "reveal": "The correct answer is a drought! [sighs] No food, no water, and hyenas everywhere. Scar: terrible king, worse landlord.",
+          "reveal": "[sighs] No food, no water, and hyenas everywhere. Scar: terrible king, worse landlord.",
           "dailyDouble": false
         },
         {
@@ -187,7 +197,7 @@
             "The vortex of Davy",
             "The Kraken's eye"
           ],
-          "reveal": "The correct answer is the maelstrom! [gasps] A wedding in the middle of a sea battle. Captain Barbossa officiated. Romantic!",
+          "reveal": "[gasps] A wedding in the middle of a sea battle. Captain Barbossa officiated. Romantic!",
           "dailyDouble": true
         },
         {
@@ -203,7 +213,7 @@
             "Nokk",
             "Breeze"
           ],
-          "reveal": "[impressed] The correct answer is Gale! [laughs] It loves stealing Olaf's carrot nose. Bruni is the fire salamander and the Nokk is the water horse.",
+          "reveal": "[impressed] [laughs] It loves stealing Olaf's carrot nose. Bruni is the fire salamander and the Nokk is the water horse.",
           "dailyDouble": false
         }
       ]
@@ -232,7 +242,7 @@
             "Bedknobs and Broomsticks",
             "Pollyanna"
           ],
-          "reveal": "The correct answer is Mary Poppins! [cheerful] When the wind changes, she arrives by umbrella. Better than any rideshare.",
+          "reveal": "[cheerful] When the wind changes, she arrives by umbrella. Better than any rideshare.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of a black umbrella handle carved like a parrot's head, floating above London rooftops and chimneys on a windy cloudy day, no people or characters",
@@ -253,7 +263,7 @@
             "Lilo & Stitch",
             "Luca"
           ],
-          "reveal": "The correct answer is Moana! [laughs] She knows how far she'll go, just not how to tie a knot... yet.",
+          "reveal": "[laughs] She knows how far she'll go, just not how to tie a knot... yet.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of an ocean-voyaging canoe's woven crab-claw sail snapping in the wind, dark storm clouds and towering turquoise waves behind, no people or characters",
@@ -274,7 +284,7 @@
             "Lightyear",
             "The Little Mermaid"
           ],
-          "reveal": "The correct answer is Up! [gasps] Carl's house floats right through a thunderstorm. Nothing like a little turbulence.",
+          "reveal": "[gasps] Carl's house floats right through a thunderstorm. Nothing like a little turbulence.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of thousands of colorful balloon strings tied to a chimney of a small wooden house drifting through a dark thunderstorm with lightning, no people or characters",
@@ -296,7 +306,7 @@
             "Alice in Wonderland",
             "Into the Woods"
           ],
-          "reveal": "The correct answer is Oz the Great and Powerful! [excited] Disney's 2013 prequel. A tornado swept a hot air balloon all the way to the Emerald City.",
+          "reveal": "[excited] Disney's 2013 prequel. A tornado swept a hot air balloon all the way to the Emerald City.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of a striped hot air balloon basket caught in a swirling black-and-white tornado funnel, debris spinning around, a hint of emerald green light ahead, no people or characters",
@@ -318,7 +328,7 @@
             "Treasure Island",
             "Swiss Family Robinson"
           ],
-          "reveal": "[impressed] The correct answer is Pete's Dragon! The 1977 original. When the lighthouse lamp goes out in a storm, a friendly dragon lights it again.",
+          "reveal": "[impressed] The 1977 original. When the lighthouse lamp goes out in a storm, a friendly dragon lights it again.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up of a seaside lighthouse lamp on a rocky Maine coast at night in a raging storm, waves crashing, an old wooden fishing boat struggling offshore, no people or characters",
@@ -353,7 +363,7 @@
             "River Country",
             "Volcano Bay"
           ],
-          "reveal": "The correct answer is Typhoon Lagoon! [excited] Instead of a certain and watery doom, the winds swept them here. Poetry AND lazy rivers.",
+          "reveal": "[excited] Instead of a certain and watery doom, the winds swept them here. Poetry AND lazy rivers.",
           "media": {
             "type": "image",
             "file": "media/rain-or-shine--blustery-bay-200.jpg",
@@ -367,7 +377,7 @@
         },
         {
           "value": 400,
-          "clue": "This Typhoon Lagoon water coaster is themed to a storm-wrecked fruit company.",
+          "clue": "Name this Typhoon Lagoon water coaster",
           "answer": "Crush 'n' Gusher",
           "accept": [
             "crush 'n' gusher",
@@ -380,7 +390,7 @@
             "Miss Adventure Falls",
             "Summit Plummet"
           ],
-          "reveal": "The correct answer is Crush 'n' Gusher! [laughs] Tropical Amity Fruit Exporters. Our juices are crushed with flavor!",
+          "reveal": "[laughs] Tropical Amity Fruit Exporters. Our juices are crushed with flavor!",
           "media": {
             "type": "image",
             "file": "media/rain-or-shine--blustery-bay-400.jpg",
@@ -390,7 +400,8 @@
               "author": "JZ85"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
@@ -408,7 +419,7 @@
             "A bell",
             "A cannon"
           ],
-          "reveal": "The correct answer is a whistle! [chuckles] Miss Tilly's whistle means the next big set is coming. Surfers, assume the position.",
+          "reveal": "[chuckles] Miss Tilly's whistle means the next big set is coming. Surfers, assume the position.",
           "media": {
             "type": "image",
             "file": "media/rain-or-shine--blustery-bay-600.jpg",
@@ -433,7 +444,7 @@
             "Safen Sound",
             "Mount Mayday"
           ],
-          "reveal": "The correct answer is Placid Palms! [sarcastic] Very placid... until it wasn't. Afterward the locals renamed it Leaning Palms.",
+          "reveal": "[sarcastic] Very placid... until it wasn't. Afterward the locals renamed it Leaning Palms.",
           "media": {
             "type": "image",
             "prompt": "A ruined tropical resort village after a storm, tin-roofed huts with patched roofs, palm trees bent sideways, surfboards wedged into rooftops, a shrimp boat on top of a volcanic peak in the distance, sunny blue sky, no people or characters",
@@ -455,7 +466,7 @@
             "Captain Cook",
             "Tiki Tom"
           ],
-          "reveal": "[impressed] The correct answer is Trader Sam! [laughs] Storm survivors still keep in touch. Probably asking for a tow.",
+          "reveal": "[impressed] [laughs] Storm survivors still keep in touch. Probably asking for a tow.",
           "media": {
             "type": "image",
             "prompt": "A dim, cozy tiki bar wall covered in vintage travel postcards, ship lanterns, carved tiki masks and a porthole window showing a stormy sea, no people or characters",
@@ -490,7 +501,7 @@
             "Spring",
             "Autumn"
           ],
-          "reveal": "The correct answer is summer! [laughs] A snowman who dreams of hot sand. What could go wrong?",
+          "reveal": "[laughs] A snowman who dreams of hot sand. What could go wrong?",
           "dailyDouble": false
         },
         {
@@ -508,7 +519,7 @@
             "Snow Turtle",
             "Chilly Croc"
           ],
-          "reveal": "The correct answer is Ice Gator! [chuckles] A gator in a ski resort in Florida. Somehow it all makes sense.",
+          "reveal": "[chuckles] A gator in a ski resort in Florida. Somehow it all makes sense.",
           "dailyDouble": false
         },
         {
@@ -525,7 +536,7 @@
             "Slinky",
             "Buster"
           ],
-          "reveal": "The correct answer is RC! [whispers] A rainy rescue. Then Bo Peep goes away. Pixar breaks our hearts in the first ten minutes again.",
+          "reveal": "[whispers] A rainy rescue. Then Bo Peep goes away. Pixar breaks our hearts in the first ten minutes again.",
           "dailyDouble": false
         },
         {
@@ -544,7 +555,7 @@
             "The north",
             "The south"
           ],
-          "reveal": "The correct answer is the east! [dramatic pause] Wind's in the east, mist coming in... Bert can feel what's to happen.",
+          "reveal": "[dramatic pause] Wind's in the east, mist coming in... Bert can feel what's to happen.",
           "dailyDouble": false
         },
         {
@@ -561,7 +572,7 @@
             "The Skeleton Dance",
             "Water Babies"
           ],
-          "reveal": "[impressed] The correct answer is The Old Mill! It won the Oscar and was a test run for Snow White. Big storm, bigger innovation.",
+          "reveal": "[impressed] That's The Old Mill! It won the Oscar and was a test run for Snow White. Big storm, bigger innovation.",
           "dailyDouble": false
         }
       ]

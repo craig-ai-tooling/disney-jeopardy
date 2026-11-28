@@ -42,7 +42,7 @@
             "Luisa",
             "Dolores"
           ],
-          "reveal": "The correct answer is Mirabel! [excited] No gift, and yet she saves the whole family. Glasses girls, unite.",
+          "reveal": "[excited] No gift, and yet she saves the whole family. Glasses girls, unite.",
           "dailyDouble": false
         },
         {
@@ -63,7 +63,7 @@
             "Controlling the weather",
             "Super hearing"
           ],
-          "reveal": "The correct answer is seeing the future. [whispers] We don't talk about Bruno... no, no, no. [laughs] Except right now.",
+          "reveal": "[whispers] We don't talk about Bruno... no, no, no. [laughs] Except right now.",
           "dailyDouble": false
         },
         {
@@ -81,41 +81,42 @@
             "Talking to animals",
             "Making flowers grow"
           ],
-          "reveal": "The correct answer is super strength! [chuckles] She can move a church, a donkey, and a river. Just give her a nap.",
+          "reveal": "[chuckles] She can move a church, a donkey, and a river. Just give her a nap.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Encanto is set in this South American country.",
-          "answer": "Colombia",
+          "clue": "This Madrigal cousin can shapeshift into anyone he wants, and he usually picks whoever's about to get in trouble.",
+          "answer": "Camilo",
           "accept": [
-            "colombia",
-            "columbia"
+            "camilo",
+            "camilo madrigal",
+            "camillo"
           ],
           "choices": [
-            "Colombia",
-            "Mexico",
-            "Peru",
-            "Brazil"
+            "Camilo",
+            "Antonio",
+            "Dolores",
+            "Agustín"
           ],
-          "reveal": "The correct answer is Colombia! [excited] And it's spelled with two O's, folks. The music is full of Colombian rhythms.",
+          "reveal": "[laughs] Camilo can be anybody, and he still picks Tío Bruno for the spooky voice.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "The name of Abuela Alma's late husband, whose sacrifice created the miracle.",
-          "answer": "Pedro",
+          "clue": "Mirabel speaks and sings in the voice of this actress, also Detective Rosa Diaz on Brooklyn Nine-Nine.",
+          "answer": "Stephanie Beatriz",
           "accept": [
-            "pedro",
-            "abuelo pedro"
+            "stephanie beatriz",
+            "beatriz"
           ],
           "choices": [
-            "Pedro",
-            "Agustin",
-            "Felix",
-            "Mariano"
+            "Stephanie Beatriz",
+            "Diane Guerrero",
+            "Jessica Darrow",
+            "Angie Cepeda"
           ],
-          "reveal": "[sighs] The correct answer is Pedro. His candle became the miracle that built the casita. Pass the tissues, please.",
+          "reveal": "[excited] Stephanie Beatriz recorded Waiting on a Miracle the day before she had her baby. Talk about a miracle!",
           "dailyDouble": false
         }
       ]
@@ -146,7 +147,7 @@
             "Tamatoa",
             "Kakamora"
           ],
-          "reveal": "The correct answer is Heihei! [laughs] He tried to eat a rock. Several times. Bless him.",
+          "reveal": "[laughs] He tried to eat a rock. Several times. Bless him.",
           "dailyDouble": false
         },
         {
@@ -165,7 +166,7 @@
             "A sheep",
             "A raccoon"
           ],
-          "reveal": "The correct answer is a rabbit! [chuckles] Only a bunny can call another bunny cute. Everyone else, watch it.",
+          "reveal": "[chuckles] Only a bunny can call another bunny cute. Everyone else, watch it.",
           "dailyDouble": false
         },
         {
@@ -181,23 +182,23 @@
             "Slick",
             "Sid"
           ],
-          "reveal": "The correct answer is... [dramatic pause] Flash. [laughs] Took me that long to say it. Very on brand.",
+          "reveal": "[dramatic pause] Flash. [laughs] Took me that long to say it. Very on brand.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In 2023's Wish, Asha's wish summons this glowing little friend from the sky.",
-          "answer": "Star",
+          "clue": "In 2023's Wish, Disney regular Alan Tudyk voices this pajama-wearing sidekick, who gets a booming voice from Star.",
+          "answer": "Valentino",
           "accept": [
-            "star"
+            "valentino"
           ],
           "choices": [
-            "Star",
-            "Spark",
-            "Twinkle",
-            "Nova"
+            "Valentino",
+            "Heihei",
+            "Duke Weaselton",
+            "King Candy"
           ],
-          "reveal": "The correct answer is Star! [excited] Wish came out for Disney's 100th birthday, and that little ball of light stole the show.",
+          "reveal": "[laughs] Valentino the goat, finally talking, and of course it's Alan Tudyk. That man is Disney's good-luck charm.",
           "dailyDouble": false
         },
         {
@@ -214,7 +215,7 @@
             "King Frederic",
             "King Hubert"
           ],
-          "reveal": "[mischievously] The correct answer is King Magnifico! Voiced by Chris Pine, and his villain song is called This Is the Thanks I Get. Rude!",
+          "reveal": "[mischievously] Voiced by Chris Pine, and his villain song is called This Is the Thanks I Get. Rude!",
           "dailyDouble": false
         }
       ]
@@ -232,7 +233,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the film.",
+          "clue": "Name this film from one frame",
           "answer": "Frozen",
           "accept": [
             "frozen"
@@ -243,7 +244,7 @@
             "Brave",
             "Tangled"
           ],
-          "reveal": "The correct answer is Frozen! [laughs] A glittering ice palace on a mountaintop. Somebody just let it go.",
+          "reveal": "[laughs] A glittering ice palace on a mountaintop. Somebody just let it go.",
           "media": {
             "type": "image",
             "file": "media/modern-marvels--modern-masterpieces-200.jpg",
@@ -253,11 +254,12 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Name the film.",
+          "clue": "Name this film from one frame",
           "answer": "Zootopia",
           "accept": [
             "zootopia",
@@ -269,17 +271,22 @@
             "Robin Hood",
             "Wreck-It Ralph"
           ],
-          "reveal": "The correct answer is Zootopia! [excited] A frozen tundra right next to a steamy rainforest. Anyone can be anything... except warm in Tundratown.",
+          "reveal": "[excited] A frozen tundra right next to a steamy rainforest. Anyone can be anything... except warm in Tundratown.",
           "media": {
             "type": "image",
-            "prompt": "A gleaming modern metropolis skyline where an icy snow-covered tundra district, a steamy misty rainforest district and a sun-baked desert district sit side by side, tiny trains with doors of every size, and a carrot-shaped pen resting on a park bench in the foreground. Original illustration, no people, no recognizable characters, no text or logos.",
-            "file": "media/modern-marvels--modern-masterpieces-400.jpg"
+            "file": "media/modern-marvels--modern-masterpieces-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Sahara_Square_Zootopia.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Name the film.",
+          "clue": "Name this film from one frame",
           "answer": "Moana",
           "accept": [
             "moana"
@@ -290,7 +297,7 @@
             "Raya and the Last Dragon",
             "Luca"
           ],
-          "reveal": "The correct answer is Moana! [excited] A canoe, a glowing green spiral stone, and the open ocean. How far will you go?",
+          "reveal": "[excited] A canoe, a glowing green spiral stone, and the open ocean. How far will you go?",
           "media": {
             "type": "image",
             "file": "media/modern-marvels--modern-masterpieces-600.jpg",
@@ -300,11 +307,12 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Name the film.",
+          "clue": "Name this film from one frame",
           "answer": "Big Hero 6",
           "accept": [
             "big hero 6",
@@ -316,7 +324,7 @@
             "Bolt",
             "Meet the Robinsons"
           ],
-          "reveal": "The correct answer is Big Hero 6! [chuckles] Victorian houses plus pagoda rooftops. That can only be San Fransokyo.",
+          "reveal": "[chuckles] Victorian houses plus pagoda rooftops. That can only be San Fransokyo.",
           "media": {
             "type": "image",
             "file": "media/modern-marvels--modern-masterpieces-800.jpg",
@@ -326,11 +334,12 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "Name the film.",
+          "clue": "Name this film from one frame",
           "answer": "Raya and the Last Dragon",
           "accept": [
             "raya and the last dragon",
@@ -342,7 +351,7 @@
             "Moana",
             "Strange World"
           ],
-          "reveal": "[gasps] The correct answer is Raya and the Last Dragon! A dragon gem broken into five pieces, one for each land of Kumandra.",
+          "reveal": "[gasps] A dragon gem broken into five pieces, one for each land of Kumandra.",
           "media": {
             "type": "image",
             "file": "media/modern-marvels--modern-masterpieces-1000.jpg",
@@ -352,7 +361,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -380,7 +390,7 @@
             "Arendelle Adventure",
             "Frozen: The Ice Voyage"
           ],
-          "reveal": "The correct answer is Frozen Ever After! [laughs] Watch out for that backwards drop. Olaf did warn you.",
+          "reveal": "[laughs] Watch out for that backwards drop. Olaf did warn you.",
           "dailyDouble": false
         },
         {
@@ -397,7 +407,7 @@
             "Canada",
             "United Kingdom"
           ],
-          "reveal": "The correct answer is Norway! [chuckles] It replaced a Viking boat ride called Maelstrom in 2016. Vikings out, snowmen in.",
+          "reveal": "[chuckles] It replaced a Viking boat ride called Maelstrom in 2016. Vikings out, snowmen in.",
           "dailyDouble": false
         },
         {
@@ -415,7 +425,7 @@
             "Te Fiti Water Trail",
             "Wayfinding with Moana"
           ],
-          "reveal": "The correct answer is Journey of Water, Inspired by Moana! [excited] The water wiggles, splashes and plays hide and seek. Bring a towel.",
+          "reveal": "[excited] The water wiggles, splashes and plays hide and seek. Bring a towel.",
           "dailyDouble": false
         },
         {
@@ -433,7 +443,7 @@
             "Shanghai Disneyland",
             "Disneyland Paris"
           ],
-          "reveal": "[gasps] The correct answer is Hong Kong Disneyland! A whole walkable Arendelle, with a ride and a coaster. Do you wanna build a vacation?",
+          "reveal": "[gasps] A whole walkable Arendelle, with a ride and a coaster. Do you wanna build a vacation?",
           "dailyDouble": true
         },
         {
@@ -449,7 +459,7 @@
             "Zootopia",
             "Encanto"
           ],
-          "reveal": "The correct answer is Tangled! [excited] Rapunzel's Forest, with lanterns of course. Tokyo DisneySea does NOT play around.",
+          "reveal": "[excited] Rapunzel's Forest, with lanterns of course. Tokyo DisneySea does NOT play around.",
           "dailyDouble": false
         }
       ]
@@ -478,7 +488,7 @@
             "Kristoff",
             "Anna"
           ],
-          "reveal": "The correct answer is Olaf! [sighs] Some people are worth melting for. A snowman with a heart of gold.",
+          "reveal": "[sighs] Some people are worth melting for. A snowman with a heart of gold.",
           "quote": "Some people are worth melting for.",
           "dailyDouble": false
         },
@@ -495,7 +505,7 @@
             "Moana",
             "Te Ka"
           ],
-          "reveal": "[laughs] The correct answer is Maui! Voiced by Dwayne Johnson. What can he say except... you're welcome?",
+          "reveal": "[laughs] Voiced by Dwayne Johnson. What can he say except... you're welcome?",
           "quote": "You're welcome!",
           "dailyDouble": false
         },
@@ -512,7 +522,7 @@
             "Fred",
             "Wasabi"
           ],
-          "reveal": "The correct answer is Baymax! [chuckles] On a scale of one to ten, how would you rate your trivia skills?",
+          "reveal": "[chuckles] On a scale of one to ten, how would you rate your trivia skills?",
           "quote": "Hello. I am Baymax, your personal healthcare companion.",
           "dailyDouble": false
         },
@@ -531,7 +541,7 @@
             "King Candy",
             "Sergeant Calhoun"
           ],
-          "reveal": "The correct answer is Wreck-It Ralph! [laughs] He's bad, and that's good. He'll never be good, and that's not bad.",
+          "reveal": "[laughs] He's bad, and that's good. He'll never be good, and that's not bad.",
           "quote": "I'm gonna wreck it!",
           "dailyDouble": false
         },
@@ -549,7 +559,7 @@
             "Assistant Mayor Bellwether",
             "Benjamin Clawhauser"
           ],
-          "reveal": "[mischievously] The correct answer is Chief Bogo, the grumpy Cape buffalo from Zootopia. Yes, he really did slip a Frozen joke into a cop movie.",
+          "reveal": "[mischievously] That's Chief Bogo, the grumpy Cape buffalo from Zootopia! Yes, he really did slip a Frozen joke into a cop movie.",
           "quote": "Life isn't some cartoon musical where you sing a little song and all your insipid dreams magically come true. So let it go.",
           "dailyDouble": false
         }

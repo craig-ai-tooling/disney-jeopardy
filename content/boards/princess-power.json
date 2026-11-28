@@ -41,7 +41,7 @@
             "Black",
             "Brown"
           ],
-          "reveal": "[excited] The correct answer is red! Pixar animators built new software just to make all those curls bounce.",
+          "reveal": "[excited] Pixar animators built new software just to make all those curls bounce.",
           "dailyDouble": false
         },
         {
@@ -59,7 +59,7 @@
             "A stag",
             "A horse"
           ],
-          "reveal": "The correct answer is a bear! [laughs] Next time, Merida, just talk to your mom.",
+          "reveal": "[laughs] Next time, Merida, just talk to your mom.",
           "dailyDouble": false
         },
         {
@@ -79,23 +79,25 @@
             "Pixies",
             "Sprites"
           ],
-          "reveal": "The correct answer is will-o'-the-wisps! [whispers] Follow them... if you dare.",
+          "reveal": "[whispers] Follow them... if you dare.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Merida rides this loyal black Clydesdale horse.",
-          "answer": "Angus",
+          "clue": "Merida speaks and sings with the voice of this Scottish actress, also of Boardwalk Empire.",
+          "answer": "Kelly Macdonald",
           "accept": [
-            "angus"
+            "kelly macdonald",
+            "kelly mcdonald",
+            "macdonald"
           ],
           "choices": [
-            "Angus",
-            "Maximus",
-            "Khan",
-            "Samson"
+            "Kelly Macdonald",
+            "Emma Thompson",
+            "Karen Gillan",
+            "Julie Walters"
           ],
-          "reveal": "The correct answer is Angus! A big horse, but he gets scared easily. [chuckles] Relatable.",
+          "reveal": "[laughs] Kelly Macdonald took over Merida mid-production, and nobody's been able to brush that hair since.",
           "dailyDouble": false
         },
         {
@@ -113,7 +115,7 @@
             "Lord Dingwall",
             "Ursus"
           ],
-          "reveal": "The correct answer is Mor'du! He cost King Fergus a leg. [gasps] That is a nerd-level answer.",
+          "reveal": "That's Mor'du! He cost King Fergus a leg. [gasps] That is a nerd-level answer.",
           "dailyDouble": true
         }
       ]
@@ -146,7 +148,7 @@
             "Wind",
             "Lightning"
           ],
-          "reveal": "[excited] The correct answer is ice and snow! She built a whole palace in one song. [laughs] I can't build a shelf.",
+          "reveal": "[excited] She built a whole palace in one song. [laughs] I can't build a shelf.",
           "dailyDouble": false
         },
         {
@@ -166,7 +168,7 @@
             "A jazz club",
             "A riverboat"
           ],
-          "reveal": "The correct answer is her own restaurant! Hard work and a little magic made Tiana's Palace a reality.",
+          "reveal": "Hard work and a little magic made Tiana's Palace a reality.",
           "dailyDouble": false
         },
         {
@@ -185,7 +187,7 @@
             "Singing",
             "Gardening"
           ],
-          "reveal": "The correct answer is reading! [chuckles] And the Beast gave her a whole library. Smart guy.",
+          "reveal": "[chuckles] And the Beast gave her a whole library. Smart guy.",
           "dailyDouble": false
         },
         {
@@ -203,7 +205,7 @@
             "Fire walking",
             "Fishing"
           ],
-          "reveal": "The correct answer is wayfinding! We tell the ocean where to go. [excited] Literally.",
+          "reveal": "We tell the ocean where to go. [excited] Literally.",
           "dailyDouble": false
         },
         {
@@ -222,7 +224,7 @@
             "Mother Knows Best",
             "I See the Light"
           ],
-          "reveal": "The correct answer is the Healing Incantation! Make the clock reverse... and bring back what once was mine.",
+          "reveal": "Make the clock reverse... and bring back what once was mine.",
           "dailyDouble": false
         }
       ]
@@ -251,7 +253,7 @@
             "Aurora",
             "Snow White"
           ],
-          "reveal": "[excited] The correct answer is Rapunzel! Pascal the chameleon changes color when he's annoyed. Which is often.",
+          "reveal": "[excited] Pascal the chameleon changes color when he's annoyed. Which is often.",
           "media": {
             "type": "image",
             "file": "media/princess-power--pet-projects-200.jpg",
@@ -261,7 +263,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -277,7 +280,7 @@
             "Pocahontas",
             "Moana"
           ],
-          "reveal": "The correct answer is Jasmine! Rajah the tiger is basically a giant kitty. With very sharp manners.",
+          "reveal": "Rajah the tiger is basically a giant kitty. With very sharp manners.",
           "media": {
             "type": "image",
             "file": "media/princess-power--pet-projects-400.jpg",
@@ -287,7 +290,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
@@ -302,7 +306,7 @@
             "Belle",
             "Merida"
           ],
-          "reveal": "The correct answer is Pocahontas! Meeko the raccoon and Flit the hummingbird. [laughs] Meeko eats everything.",
+          "reveal": "Meeko the raccoon and Flit the hummingbird. [laughs] Meeko eats everything.",
           "media": {
             "type": "image",
             "prompt": "A chubby raccoon and a tiny hummingbird sitting on a mossy branch beside a river and autumn forest, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
@@ -323,7 +327,7 @@
             "Tiana",
             "Ariel"
           ],
-          "reveal": "The correct answer is Moana! Pua the pig and Heihei the rooster. [chuckles] One is smart. One is... Heihei.",
+          "reveal": "Pua the pig and Heihei the rooster. [chuckles] One is smart. One is... Heihei.",
           "media": {
             "type": "image",
             "file": "media/princess-power--pet-projects-800.jpg",
@@ -333,7 +337,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -348,7 +353,7 @@
             "Snow White",
             "Belle"
           ],
-          "reveal": "The correct answer is Cinderella! Bruno the bloodhound dreams of chasing Lucifer the cat. [whispers] Deep cut.",
+          "reveal": "Bruno the bloodhound dreams of chasing Lucifer the cat. [whispers] Deep cut.",
           "media": {
             "type": "image",
             "prompt": "A droopy-eared bloodhound dog asleep on a rug beside a fireplace in an old château kitchen, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
@@ -382,7 +387,7 @@
             "Grizzly River Run",
             "Kali River Rapids"
           ],
-          "reveal": "[excited] The correct answer is Splash Mountain! Tiana's version debuted at Magic Kingdom in June 2024, then at Disneyland that November.",
+          "reveal": "[excited] Tiana's version debuted at Magic Kingdom in June 2024, then at Disneyland that November.",
           "media": {
             "type": "image",
             "file": "media/princess-power--royal-engagements-200.jpg",
@@ -408,7 +413,7 @@
             "France",
             "United Kingdom"
           ],
-          "reveal": "The correct answer is Norway! The hall is modeled on Oslo's real Akershus Fortress. [chuckles] Bring your appetite.",
+          "reveal": "The hall is modeled on Oslo's real Akershus Fortress. [chuckles] Bring your appetite.",
           "media": {
             "type": "image",
             "file": "media/princess-power--royal-engagements-400.jpg",
@@ -433,7 +438,7 @@
             "Agrabah",
             "Northuldra"
           ],
-          "reveal": "The correct answer is Arendelle! World of Frozen opened in November 2023. [excited] Summer Snow Day, every day.",
+          "reveal": "World of Frozen opened in November 2023. [excited] Summer Snow Day, every day.",
           "media": {
             "type": "image",
             "file": "media/princess-power--royal-engagements-600.jpg",
@@ -460,7 +465,7 @@
             "Shanghai Disneyland",
             "Hong Kong Disneyland"
           ],
-          "reveal": "The correct answer is Tokyo DisneySea! Fantasy Springs opened in June 2024, with a Peter Pan area too.",
+          "reveal": "Fantasy Springs opened in June 2024, with a Peter Pan area too.",
           "media": {
             "type": "image",
             "file": "media/princess-power--royal-engagements-800.jpg",
@@ -487,7 +492,7 @@
             "Bibbidi Bobbidi Boutique",
             "Fantasy Faire"
           ],
-          "reveal": "[gasps] The correct answer is Princess Fairytale Hall! It opened in 2013, and there's still a little Snow White book inside as a tribute.",
+          "reveal": "[gasps] That's Princess Fairytale Hall! It opened in 2013, and there's still a little Snow White book inside as a tribute.",
           "media": {
             "type": "image",
             "file": "media/princess-power--royal-engagements-1000.jpg",
@@ -526,7 +531,7 @@
             "Rapunzel",
             "Moana"
           ],
-          "reveal": "[excited] The correct answer is Elsa! [laughs] And now it's stuck in your head forever. You're welcome.",
+          "reveal": "[excited] [laughs] And now it's stuck in your head forever. You're welcome.",
           "dailyDouble": false
         },
         {
@@ -542,7 +547,7 @@
             "Pocahontas",
             "Merida"
           ],
-          "reveal": "The correct answer is Moana! Written by Lin-Manuel Miranda, and Oscar-nominated.",
+          "reveal": "Written by Lin-Manuel Miranda, and Oscar-nominated.",
           "dailyDouble": false
         },
         {
@@ -558,7 +563,7 @@
             "Belle",
             "Cinderella"
           ],
-          "reveal": "The correct answer is Rapunzel! Chores, painting, baking, and then... still stuck in a tower.",
+          "reveal": "Chores, painting, baking, and then... still stuck in a tower.",
           "dailyDouble": false
         },
         {
@@ -575,7 +580,7 @@
             "Moana",
             "Anna"
           ],
-          "reveal": "The correct answer is Tiana! Sung by Anika Noni Rose, with a gorgeous Art Deco dream sequence.",
+          "reveal": "Sung by Anika Noni Rose, with a gorgeous Art Deco dream sequence.",
           "dailyDouble": false
         },
         {
@@ -591,7 +596,7 @@
             "Moana",
             "Merida"
           ],
-          "reveal": "The correct answer is Pocahontas! She paddles right off a waterfall while singing it. [gasps] Do not try that at home.",
+          "reveal": "That's Pocahontas! She paddles right off a waterfall while singing it. [gasps] Do not try that at home.",
           "dailyDouble": false
         }
       ]

@@ -38,7 +38,7 @@
             "Zip-a-dee-doo-dah",
             "Hakuna matata"
           ],
-          "reveal": "The correct answer is supercalifragilisticexpialidocious! [laughs] If you spelled it right on your phone, I'm a little scared of you.",
+          "reveal": "[laughs] If you spelled it right on your phone, I'm a little scared of you.",
           "dailyDouble": false
         },
         {
@@ -55,7 +55,7 @@
             "David Tomlinson",
             "Ed Wynn"
           ],
-          "reveal": "The correct answer is Dick Van Dyke! [chuckles] He played two parts in one movie, and that accent is still talked about today.",
+          "reveal": "[chuckles] He played two parts in one movie, and that accent is still talked about today.",
           "dailyDouble": false
         },
         {
@@ -74,45 +74,41 @@
             "A shilling",
             "Sixpence"
           ],
-          "reveal": "The correct answer is tuppence! [sighs] Walt would ask Richard Sherman to play Feed the Birds for him on Friday afternoons. Beautiful.",
+          "reveal": "[sighs] Walt would ask Richard Sherman to play Feed the Birds for him on Friday afternoons. Beautiful.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Mary Poppins' talking umbrella has a handle carved in the shape of this kind of bird.",
-          "answer": "A parrot",
+          "clue": "Mary Poppins' chatty parrot-head umbrella handle was voiced by this actor, who also played her employer, Mr. Banks.",
+          "answer": "David Tomlinson",
           "accept": [
-            "parrot",
-            "a parrot"
+            "david tomlinson",
+            "tomlinson"
           ],
           "choices": [
-            "A parrot",
-            "A robin",
-            "A crow",
-            "A swan"
+            "David Tomlinson",
+            "Ed Wynn",
+            "Reginald Owen",
+            "Arthur Treacher"
           ],
-          "reveal": "The correct answer is a parrot! [laughs] A talking parrot head umbrella. And it's sassier than most people.",
+          "reveal": "[laughs] David Tomlinson voiced a bird AND played the banker. Tuppence a part, feed the actors.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "The Sherman Brothers wrote Mary Poppins and it's a small world. Name both brothers.",
-          "answer": "Richard and Robert Sherman",
+          "clue": "Julie Andrews won Best Actress for Mary Poppins the same year this star got the film role Andrews had made famous on Broadway, Eliza Doolittle.",
+          "answer": "Audrey Hepburn",
           "accept": [
-            "richard and robert",
-            "robert and richard",
-            "richard and robert sherman",
-            "robert and richard sherman",
-            "richard sherman and robert sherman",
-            "robert sherman and richard sherman"
+            "audrey hepburn",
+            "hepburn"
           ],
           "choices": [
-            "Richard and Robert Sherman",
-            "Robert and Kristen Lopez",
-            "Alan and Howard Menken",
-            "Richard and Tim Rice"
+            "Audrey Hepburn",
+            "Natalie Wood",
+            "Leslie Caron",
+            "Shirley Jones"
           ],
-          "reveal": "[excited] The correct answer is Richard and Robert Sherman! They also wrote the Tiki Room song and There's a Great Big Beautiful Tomorrow. Park legends.",
+          "reveal": "[chuckles] Hepburn got My Fair Lady, Julie got the Oscar. Practically perfect revenge.",
           "dailyDouble": false
         }
       ]
@@ -143,7 +139,7 @@
             "it's a small world",
             "Mr. Toad's Wild Ride"
           ],
-          "reveal": "The correct answer is Peter Pan's Flight! [laughs] It opened with Disneyland in 1955, and the line has been long ever since.",
+          "reveal": "[laughs] It opened with Disneyland in 1955, and the line has been long ever since.",
           "dailyDouble": false
         },
         {
@@ -161,7 +157,7 @@
             "Someday My Prince Will Come",
             "The Silly Song"
           ],
-          "reveal": "The correct answer is Heigh-Ho! [chuckles] It's home from work we go... at about 34 miles per hour.",
+          "reveal": "[chuckles] It's home from work we go... at about 34 miles per hour.",
           "dailyDouble": false
         },
         {
@@ -177,7 +173,7 @@
             "Liver Lips McGrowl",
             "Wendell"
           ],
-          "reveal": "The correct answer is Big Al! [laughs] He can't sing, he can't play, and fans absolutely adore him. Relatable.",
+          "reveal": "[laughs] He can't sing, he can't play, and fans absolutely adore him. Relatable.",
           "dailyDouble": false
         },
         {
@@ -194,7 +190,7 @@
             "Hans Zimmer",
             "Danny Elfman"
           ],
-          "reveal": "[excited] The correct answer is Jerry Goldsmith! The Soarin' theme is one of the most beloved pieces of park music. [sighs] Smell the oranges!",
+          "reveal": "[excited] The Soarin' theme is one of the most beloved pieces of park music. [sighs] Smell the oranges!",
           "dailyDouble": true
         },
         {
@@ -211,7 +207,7 @@
             "Journey Into Imagination",
             "Mission to Mars"
           ],
-          "reveal": "The correct answer is Adventure Thru Inner Space! It closed in 1985 and Star Tours moved into the space. [chuckles] Fans still miss it.",
+          "reveal": "It closed in 1985 and Star Tours moved into the space. [chuckles] Fans still miss it.",
           "dailyDouble": false
         }
       ]
@@ -229,7 +225,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this boat ride, famous for one very catchy song.",
+          "clue": "Name this boat ride",
           "answer": "it's a small world",
           "accept": [
             "it's a small world",
@@ -243,7 +239,7 @@
             "Storybook Land Canal Boats",
             "Jungle Cruise"
           ],
-          "reveal": "The correct answer is it's a small world! [laughs] And now it's stuck in your head for the rest of the day. Sorry. Not sorry.",
+          "reveal": "[laughs] And now it's stuck in your head for the rest of the day. Sorry. Not sorry.",
           "media": {
             "type": "image",
             "file": "media/music-in-the-parks--name-that-music-spot-200.jpg",
@@ -253,11 +249,12 @@
               "author": "Patrick Pelletier"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This giant guitar marks a Hollywood Studios coaster that opened in 1999 starring this rock band.",
+          "clue": "Which band headlines this coaster?",
           "answer": "Aerosmith",
           "accept": [
             "aerosmith"
@@ -268,7 +265,7 @@
             "Bon Jovi",
             "The Rolling Stones"
           ],
-          "reveal": "The correct answer is Aerosmith! [excited] Rock 'n' Roller Coaster launches you from zero to about 57 miles an hour, with Aerosmith blasting in your ears.",
+          "reveal": "[excited] Rock 'n' Roller Coaster launches you from zero to about 57 miles an hour, with Aerosmith blasting in your ears.",
           "media": {
             "type": "image",
             "file": "media/music-in-the-parks--name-that-music-spot-400.jpg",
@@ -278,11 +275,12 @@
               "author": "Benoît Prieur"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Name this singing group, which has entertained Main Street, U.S.A. guests since the 1950s.",
+          "clue": "Name this Main Street singing group",
           "answer": "The Dapper Dans",
           "accept": [
             "dapper dans",
@@ -295,7 +293,7 @@
             "The Main Street Philharmonic",
             "The Barbershop Boys"
           ],
-          "reveal": "The correct answer is the Dapper Dans! [chuckles] Four-part harmony, striped vests and straw hats. Barbershop never goes out of style.",
+          "reveal": "[chuckles] Four-part harmony, striped vests and straw hats. Barbershop never goes out of style.",
           "media": {
             "type": "image",
             "file": "media/music-in-the-parks--name-that-music-spot-600.jpg",
@@ -305,11 +303,12 @@
               "author": "HarshLight from San Jose, CA, USA"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Name this World Showcase pavilion, where the Voices of Liberty sing in the rotunda.",
+          "clue": "Name this World Showcase pavilion",
           "answer": "The American Adventure",
           "accept": [
             "the american adventure",
@@ -325,7 +324,7 @@
             "United Kingdom",
             "Hall of Presidents"
           ],
-          "reveal": "The correct answer is The American Adventure! Benjamin Franklin and Mark Twain host the show inside. [excited] The a cappella Voices of Liberty sing in the lobby.",
+          "reveal": "Benjamin Franklin and Mark Twain host the show inside. [excited] The a cappella Voices of Liberty sing in the lobby.",
           "media": {
             "type": "image",
             "file": "media/music-in-the-parks--name-that-music-spot-800.jpg",
@@ -335,11 +334,12 @@
               "author": "Sam Howzit"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "These tiki drummers play in this 1963 Disneyland show, the first to use Audio-Animatronics.",
+          "clue": "Name this show from its drummers",
           "answer": "Walt Disney's Enchanted Tiki Room",
           "accept": [
             "enchanted tiki room",
@@ -353,7 +353,7 @@
             "Adventureland Treehouse",
             "Jungle Cruise"
           ],
-          "reveal": "[excited] The correct answer is Walt Disney's Enchanted Tiki Room! In the tiki tiki tiki tiki tiki room! [laughs] I'll stop. Maybe.",
+          "reveal": "[excited] In the tiki tiki tiki tiki tiki room! [laughs] I'll stop. Maybe.",
           "media": {
             "type": "image",
             "file": "media/music-in-the-parks--name-that-music-spot-1000.jpg",
@@ -363,7 +363,8 @@
               "author": "deror_avi"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -392,7 +393,7 @@
             "Tuba",
             "Accordion"
           ],
-          "reveal": "The correct answer is the piano! [chuckles] Ragtime with your hot dog. Main Street knows how to live.",
+          "reveal": "[chuckles] Ragtime with your hot dog. Main Street knows how to live.",
           "dailyDouble": false
         },
         {
@@ -409,7 +410,7 @@
             "Italy",
             "Morocco"
           ],
-          "reveal": "The correct answer is Mexico! [excited] Mariachi Cobre has been playing at EPCOT since the early 1980s. Olé!",
+          "reveal": "[excited] Mariachi Cobre has been playing at EPCOT since the early 1980s. Olé!",
           "dailyDouble": false
         },
         {
@@ -426,7 +427,7 @@
             "The Dapper Dans",
             "The Bucket Band"
           ],
-          "reveal": "The correct answer is the JAMMitors! [laughs] The only band where the drums need to be emptied after the show.",
+          "reveal": "[laughs] The only band where the drums need to be emptied after the show.",
           "dailyDouble": false
         },
         {
@@ -443,7 +444,7 @@
             "Tabla",
             "Djembe"
           ],
-          "reveal": "The correct answer is taiko drums! [excited] You don't just hear Matsuriza, you feel it in your chest. BOOM!",
+          "reveal": "[excited] You don't just hear Matsuriza, you feel it in your chest. BOOM!",
           "dailyDouble": false
         },
         {
@@ -460,7 +461,7 @@
             "The Dapper Dans",
             "The Pearly Band"
           ],
-          "reveal": "The correct answer is the Disneyland Band! [chuckles] Walt hired them for two weeks in 1955, and they never really left.",
+          "reveal": "[chuckles] Walt hired them for two weeks in 1955, and they never really left.",
           "dailyDouble": false
         }
       ]
@@ -490,7 +491,7 @@
             "Sunset Boulevard",
             "Animation Courtyard"
           ],
-          "reveal": "The correct answer is Toy Story Land! [laughs] You're the size of a toy in Andy's backyard, so the music is playful.",
+          "reveal": "[laughs] You're the size of a toy in Andy's backyard, so the music is playful.",
           "dailyDouble": false
         },
         {
@@ -506,7 +507,7 @@
             "Adventureland",
             "Discoveryland"
           ],
-          "reveal": "The correct answer is Tomorrowland! [chuckles] The future, as imagined by people with lots of synthesisers.",
+          "reveal": "[chuckles] The future, as imagined by people with lots of synthesisers.",
           "dailyDouble": false
         },
         {
@@ -522,7 +523,7 @@
             "Adventureland",
             "Critter Country"
           ],
-          "reveal": "The correct answer is Frontierland! Yee-haw! [laughs] It's the wildest music in the wilderness.",
+          "reveal": "Yee-haw! [laughs] It's the wildest music in the wilderness.",
           "dailyDouble": false
         },
         {
@@ -538,24 +539,23 @@
             "Frontierland",
             "New Orleans Square"
           ],
-          "reveal": "The correct answer is Liberty Square! [chuckles] It's 1776 and the music is very patriotic. Ben Franklin would approve.",
+          "reveal": "[chuckles] It's 1776 and the music is very patriotic. Ben Franklin would approve.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "This legendary Star Wars composer wrote an original new theme for Galaxy's Edge when it opened in 2019.",
-          "answer": "John Williams",
+          "clue": "Grim Grinning Ghosts, which loops through the Haunted Mansion's queue, was composed by this Disney staff composer, with lyrics by X Atencio.",
+          "answer": "Buddy Baker",
           "accept": [
-            "john williams",
-            "williams"
+            "buddy baker"
           ],
           "choices": [
-            "John Williams",
-            "Michael Giacchino",
-            "Ludwig Göransson",
-            "Hans Zimmer"
+            "Buddy Baker",
+            "George Bruns",
+            "Paul J. Smith",
+            "Oliver Wallace"
           ],
-          "reveal": "[excited] The correct answer is John Williams! He wrote the Galaxy's Edge Symphonic Suite. [gasps] The man who wrote the Star Wars theme, writing for a theme park!",
+          "reveal": "[spooky] Buddy Baker's tune has been haunting queue lines since 1969. You'll be humming it in your sleep. Forever.",
           "dailyDouble": false
         }
       ]

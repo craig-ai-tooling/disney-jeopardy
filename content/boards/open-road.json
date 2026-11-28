@@ -39,7 +39,7 @@
             "Pete",
             "Bobby"
           ],
-          "reveal": "The correct answer is Max! [laughs] He just wanted to impress a girl. Dad wanted to catch a fish. Classic.",
+          "reveal": "[laughs] He just wanted to impress a girl. Dad wanted to catch a fish. Classic.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Zone",
             "Max Volume"
           ],
-          "reveal": "The correct answer is Powerline! Stand Out and I 2 I are absolute bangers. Do not argue with me.",
+          "reveal": "Stand Out and I 2 I are absolute bangers. Do not argue with me.",
           "dailyDouble": false
         },
         {
@@ -72,7 +72,7 @@
             "Wyoming",
             "Oregon"
           ],
-          "reveal": "The correct answer is Idaho! [sarcastic] Every teenager's dream summer destination.",
+          "reveal": "[sarcastic] Every teenager's dream summer destination.",
           "dailyDouble": false
         },
         {
@@ -90,24 +90,24 @@
             "San Francisco",
             "San Diego"
           ],
-          "reveal": "The correct answer is Los Angeles! They also took a VERY unplanned rafting trip down a waterfall on the way.",
+          "reveal": "That's Los Angeles! They also took a VERY unplanned rafting trip down a waterfall on the way.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Goofy teaches Max this secret family fishing move, which accidentally attracts Bigfoot.",
-          "answer": "The Perfect Cast",
+          "clue": "This R&B singer provided the singing voice of Powerline in A Goofy Movie.",
+          "answer": "Tevin Campbell",
           "accept": [
-            "perfect cast",
-            "the perfect cast"
+            "tevin campbell",
+            "tevin"
           ],
           "choices": [
-            "The Perfect Cast",
-            "The Goofy Hook",
-            "The Big Reel",
-            "The Lucky Lure"
+            "Tevin Campbell",
+            "Bobby Brown",
+            "Brian McKnight",
+            "Babyface"
           ],
-          "reveal": "The correct answer is The Perfect Cast! [chuckles] And it comes back for the big finale onstage. Goofy wins.",
+          "reveal": "[excited] Tevin Campbell belted Stand Out and I 2 I. Max had great taste in fake pop stars.",
           "dailyDouble": false
         }
       ]
@@ -137,7 +137,7 @@
             "Tala",
             "Tamatoa"
           ],
-          "reveal": "The correct answer is Te Fiti! [laughs] Plus one demigod, one rooster, and absolutely zero sailing lessons.",
+          "reveal": "[laughs] Plus one demigod, one rooster, and absolutely zero sailing lessons.",
           "dailyDouble": false
         },
         {
@@ -153,7 +153,7 @@
             "Brazil",
             "South Africa"
           ],
-          "reveal": "The correct answer is Australia! [laughs] Their pilot, Wilbur the albatross, has the bumpiest landings in Disney history.",
+          "reveal": "[laughs] Their pilot, Wilbur the albatross, has the bumpiest landings in Disney history.",
           "dailyDouble": false
         },
         {
@@ -170,7 +170,7 @@
             "A Lambretta",
             "A Fiat"
           ],
-          "reveal": "The correct answer is a Vespa! Silenzio, Bruno! Nothing says freedom like two sea monsters on a scooter.",
+          "reveal": "Silenzio, Bruno! Nothing says freedom like two sea monsters on a scooter.",
           "dailyDouble": false
         },
         {
@@ -191,7 +191,7 @@
             "The clouds",
             "The rivers"
           ],
-          "reveal": "The correct answer is the lights! [sighs] The northern lights, home of the spirits. Way cooler than a rest stop.",
+          "reveal": "[sighs] The northern lights, home of the spirits. Way cooler than a rest stop.",
           "dailyDouble": false
         },
         {
@@ -210,7 +210,7 @@
             "Boston",
             "Philadelphia"
           ],
-          "reveal": "The correct answer is New York City! A cat, a hamster in a ball and a dog walk across America. That's not a joke... it's a road trip.",
+          "reveal": "A cat, a hamster in a ball and a dog walk across America. That's not a joke... it's a road trip.",
           "dailyDouble": false
         }
       ]
@@ -241,7 +241,7 @@
             "Doc Hudson",
             "Chick Hicks"
           ],
-          "reveal": "The correct answer is Lightning McQueen! [laughs] Although technically he IS the car, so he's also the plate.",
+          "reveal": "[laughs] Although technically he IS the car, so he's also the plate.",
           "dailyDouble": false
         },
         {
@@ -258,7 +258,7 @@
             "Zurg",
             "Jessie"
           ],
-          "reveal": "The correct answer is Buzz Lightyear! To infinity... and the nearest gas station.",
+          "reveal": "To infinity... and the nearest gas station.",
           "dailyDouble": false
         },
         {
@@ -274,7 +274,7 @@
             "Nemo",
             "Squirt"
           ],
-          "reveal": "The correct answer is Dory! Just keep swimming! [chuckles] Or in this case, just keep driving... and maybe ask for directions.",
+          "reveal": "Just keep swimming! [chuckles] Or in this case, just keep driving... and maybe ask for directions.",
           "dailyDouble": true
         },
         {
@@ -291,7 +291,7 @@
             "Flora",
             "Genie"
           ],
-          "reveal": "The correct answer is the Fairy Godmother! Her car turns back into a pumpkin at midnight, so park it early.",
+          "reveal": "That's the Fairy Godmother! Her car turns back into a pumpkin at midnight, so park it early.",
           "dailyDouble": false
         },
         {
@@ -309,7 +309,7 @@
             "Colette",
             "Anton Ego"
           ],
-          "reveal": "The correct answer is Auguste Gusteau! Anyone can cook. [chuckles] Anyone can also parallel park, allegedly.",
+          "reveal": "Anyone can cook. [chuckles] Anyone can also parallel park, allegedly.",
           "dailyDouble": false
         }
       ]
@@ -338,7 +338,7 @@
             "Luigi's Rollickin' Roadsters",
             "Incredicoaster"
           ],
-          "reveal": "The correct answer is Radiator Springs Racers! [excited] It hits about 40 miles per hour. Not bad for a car with eyes.",
+          "reveal": "[excited] It hits about 40 miles per hour. Not bad for a car with eyes.",
           "media": {
             "type": "image",
             "file": "media/open-road--cars-land-cruise-200.jpg",
@@ -352,7 +352,7 @@
         },
         {
           "value": 400,
-          "clue": "Little Italian cars dance in circles outside a tire shop at this Cars Land ride.",
+          "clue": "Which Cars Land ride is this?",
           "answer": "Luigi's Rollickin' Roadsters",
           "accept": [
             "luigi's rollickin' roadsters",
@@ -365,7 +365,7 @@
             "Mad Tea Party",
             "Flik's Flyers"
           ],
-          "reveal": "The correct answer is Luigi's Rollickin' Roadsters! They took over from Luigi's Flying Tires in 2016. [laughs] Bellissimo.",
+          "reveal": "They took over from Luigi's Flying Tires in 2016. [laughs] Bellissimo.",
           "media": {
             "type": "image",
             "file": "media/open-road--cars-land-cruise-400.jpg",
@@ -375,11 +375,12 @@
               "author": "mliu92"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "At this Cars Land ride, baby tractors swing you around in a square dance.",
+          "clue": "Which Cars Land ride is this?",
           "answer": "Mater's Junkyard Jamboree",
           "accept": [
             "mater's junkyard jamboree",
@@ -392,7 +393,7 @@
             "Radiator Springs Racers",
             "Goofy's Sky School"
           ],
-          "reveal": "The correct answer is Mater's Junkyard Jamboree! Yee-haw! It's the only square dance where your partner has a tow hook.",
+          "reveal": "Yee-haw! It's the only square dance where your partner has a tow hook.",
           "media": {
             "type": "image",
             "file": "media/open-road--cars-land-cruise-600.jpg",
@@ -402,7 +403,8 @@
               "author": "Steven Miller"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -419,7 +421,7 @@
             "Fillmore's Taste-In",
             "Ramone's House of Body Art"
           ],
-          "reveal": "The correct answer is the Cozy Cone Motel! [chuckles] Snacks in a traffic cone. Somebody give that Imagineer a raise.",
+          "reveal": "[chuckles] Snacks in a traffic cone. Somebody give that Imagineer a raise.",
           "media": {
             "type": "image",
             "file": "media/open-road--cars-land-cruise-800.jpg",
@@ -433,18 +435,18 @@
         },
         {
           "value": 1000,
-          "clue": "Cars Land opened at Disney California Adventure in this year.",
-          "answer": "2012",
+          "clue": "Radiator Springs Racers' ride system was adapted from this EPCOT attraction's slot-car technology.",
+          "answer": "Test Track",
           "accept": [
-            "2012"
+            "test track"
           ],
           "choices": [
-            "2012",
-            "2010",
-            "2014",
-            "2008"
+            "Test Track",
+            "World of Motion",
+            "Mission: SPACE",
+            "Spaceship Earth"
           ],
-          "reveal": "The correct answer is 2012! Opening day brought hours-long waits for Radiator Springs Racers. [sighs] Worth it.",
+          "reveal": "[excited] Same tech as Test Track, just with more cactus and fewer crash-test dummies.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, 16:9, cinematic lighting, rich saturated colour, no people, no characters, no logos, no text or lettering. A sweeping dusk view of a desert themed town lit up with neon, red rock mountains glowing pink behind it, a crowd-free main road shining after rain.",
@@ -479,7 +481,7 @@
             "Luigi",
             "Sarge"
           ],
-          "reveal": "The correct answer is Mater! Like tuh-mater, but without the tuh. [laughs] He told us himself.",
+          "reveal": "Like tuh-mater, but without the tuh. [laughs] He told us himself.",
           "dailyDouble": false
         },
         {
@@ -495,7 +497,7 @@
             "St. Louis",
             "Peoria"
           ],
-          "reveal": "The correct answer is Chicago! From there it's nearly 2,500 miles to the Pacific. Pack snacks.",
+          "reveal": "From there it's nearly 2,500 miles to the Pacific. Pack snacks.",
           "dailyDouble": false
         },
         {
@@ -515,7 +517,7 @@
             "Barrels",
             "Train cars"
           ],
-          "reveal": "The correct answer is teepees! The Wigwam Motels in Arizona and California still rent them out today.",
+          "reveal": "The Wigwam Motels in Arizona and California still rent them out today.",
           "dailyDouble": false
         },
         {
@@ -531,7 +533,7 @@
             "Bug Ranch",
             "Chrome Valley"
           ],
-          "reveal": "The correct answer is Cadillac Ranch! [chuckles] Ten Cadillacs, nose down in the dirt. The ultimate parking fail.",
+          "reveal": "[chuckles] Ten Cadillacs, nose down in the dirt. The ultimate parking fail.",
           "dailyDouble": false
         },
         {
@@ -550,7 +552,7 @@
             "Midpoint Cafe",
             "Roy's Motel and Cafe"
           ],
-          "reveal": "[excited] The correct answer is the U-Drop Inn! It's a visitor center now, and yes, it looks EXACTLY like the movie.",
+          "reveal": "[excited] That's the U-Drop Inn! It's a visitor center now, and yes, it looks EXACTLY like the movie.",
           "dailyDouble": false
         }
       ]

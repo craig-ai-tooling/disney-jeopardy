@@ -39,7 +39,7 @@
             "Blackbeard",
             "Hector Barbossa"
           ],
-          "reveal": "[excited] The correct answer is Davy Jones! He plays the pipe organ with his tentacles. [laughs] Talented guy.",
+          "reveal": "[excited] That's Davy Jones! He plays the pipe organ with his tentacles. [laughs] Talented guy.",
           "dailyDouble": false
         },
         {
@@ -58,7 +58,7 @@
             "Cooper",
             "Carpenter"
           ],
-          "reveal": "The correct answer is a blacksmith! He practices sword fighting three hours a day. [chuckles] Jack tells him he needs to get out more.",
+          "reveal": "He practices sword fighting three hours a day. [chuckles] Jack tells him he needs to get out more.",
           "dailyDouble": false
         },
         {
@@ -76,7 +76,7 @@
             "Seawater",
             "Fog"
           ],
-          "reveal": "The correct answer is moonlight! You best start believing in ghost stories, Miss Turner. You're in one.",
+          "reveal": "You best start believing in ghost stories, Miss Turner. You're in one.",
           "dailyDouble": false
         },
         {
@@ -92,26 +92,24 @@
             "Ron Wood",
             "Paul McCartney"
           ],
-          "reveal": "[gasps] The correct answer is Keith Richards! Johnny Depp based Jack partly on him, so it was the perfect bit of casting.",
+          "reveal": "[gasps] Johnny Depp based Jack partly on him, so it was the perfect bit of casting.",
           "dailyDouble": true
         },
         {
           "value": 1000,
-          "clue": "This East India Trading Company lord makes Davy Jones and the pirates miserable in Dead Man's Chest and At World's End.",
-          "answer": "Cutler Beckett",
+          "clue": "Before Jack Sparrow's Black Pearl was burned and rebuilt, the East India Trading Company merchant ship carried this name.",
+          "answer": "The Wicked Wench",
           "accept": [
-            "cutler beckett",
-            "beckett",
-            "lord beckett",
-            "lord cutler beckett"
+            "wicked wench",
+            "the wicked wench"
           ],
           "choices": [
-            "Cutler Beckett",
-            "Governor Swann",
-            "James Norrington",
-            "Ian Mercer"
+            "The Wicked Wench",
+            "The Interceptor",
+            "The Dauntless",
+            "Queen Anne's Revenge"
           ],
-          "reveal": "The correct answer is Lord Cutler Beckett. 'It's just good business,' he says, right before his ship explodes. [chuckles]",
+          "reveal": "[laughs] The Wicked Wench! Same name as the ship on the original ride, too. Imagineers love a deep cut.",
           "dailyDouble": false
         }
       ]
@@ -145,7 +143,7 @@
             "Alligator",
             "Whale"
           ],
-          "reveal": "[laughs] The correct answer is a crocodile! He swallowed a clock, so you can always hear him coming. Tick tock.",
+          "reveal": "[laughs] He swallowed a clock, so you can always hear him coming. Tick tock.",
           "dailyDouble": false
         },
         {
@@ -163,7 +161,7 @@
             "Scroop",
             "Billy Bones"
           ],
-          "reveal": "The correct answer is John Silver! A space version of Long John Silver, with a pet blob named Morph.",
+          "reveal": "A space version of Long John Silver, with a pet blob named Morph.",
           "dailyDouble": false
         },
         {
@@ -181,7 +179,7 @@
             "The Pirate Fairy",
             "Peter Pan and the Pirates"
           ],
-          "reveal": "The correct answer is Jake and the Never Land Pirates! Yo ho, let's go! Gold doubloons for everyone.",
+          "reveal": "Yo ho, let's go! Gold doubloons for everyone.",
           "dailyDouble": false
         },
         {
@@ -199,7 +197,7 @@
             "Menehune",
             "Tiki Pirates"
           ],
-          "reveal": "The correct answer is the Kakamora! [laughs] Cute little coconuts... with blow darts.",
+          "reveal": "[laughs] Cute little coconuts... with blow darts.",
           "dailyDouble": false
         },
         {
@@ -218,7 +216,7 @@
             "The Etherium",
             "The Benbow"
           ],
-          "reveal": "The correct answer is the RLS Legacy! RLS stands for Robert Louis Stevenson, author of Treasure Island. [chuckles] Clever.",
+          "reveal": "RLS stands for Robert Louis Stevenson, author of Treasure Island. [chuckles] Clever.",
           "dailyDouble": false
         }
       ]
@@ -248,7 +246,7 @@
             "Treasure Planet",
             "Pinocchio"
           ],
-          "reveal": "[excited] The correct answer is Peter Pan! That shiny hook and feathered hat belong to Captain Hook.",
+          "reveal": "[excited] That's Peter Pan! That shiny hook and feathered hat belong to Captain Hook.",
           "media": {
             "type": "image",
             "prompt": "A shiny silver hook prosthetic and a large red feathered captain's hat on a ship's deck, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
@@ -271,7 +269,7 @@
             "Muppet Treasure Island",
             "Peter Pan"
           ],
-          "reveal": "The correct answer is Pirates of the Caribbean! Jack's compass doesn't point north. It points to what you want most.",
+          "reveal": "Jack's compass doesn't point north. It points to what you want most.",
           "media": {
             "type": "image",
             "file": "media/pirates-and-treasure--x-marks-the-zoom-400.jpg",
@@ -296,7 +294,7 @@
             "Lilo & Stitch",
             "Encanto"
           ],
-          "reveal": "The correct answer is Moana! The heart of Te Fiti. [gasps] Maui stole it, and it started all the trouble.",
+          "reveal": "The heart of Te Fiti. [gasps] Maui stole it, and it started all the trouble.",
           "media": {
             "type": "image",
             "prompt": "A small smooth green stone with a glowing spiral pattern resting in an open palm-sized seashell by the ocean, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
@@ -317,7 +315,7 @@
             "Lightyear",
             "Meet the Robinsons"
           ],
-          "reveal": "The correct answer is Treasure Planet! That golden sphere projects a holographic star map. Way cooler than a paper one.",
+          "reveal": "That's Treasure Planet! That golden sphere projects a holographic star map. Way cooler than a paper one.",
           "media": {
             "type": "image",
             "prompt": "A small golden sphere covered in intricate etched rings, glowing and projecting green holographic stars above it, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
@@ -339,7 +337,7 @@
             "Oliver & Company",
             "The Fox and the Hound"
           ],
-          "reveal": "The correct answer is The Rescuers! That's the Devil's Eye diamond, hidden in a skull in a flooded pirate cave. [whispers] Nerd points for you.",
+          "reveal": "That's The Rescuers! That's the Devil's Eye diamond, hidden in a skull in a flooded pirate cave. [whispers] Nerd points for you.",
           "media": {
             "type": "image",
             "prompt": "A huge glittering diamond wedged inside the mouth of a stone skull in a dark flooded cave, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
@@ -362,7 +360,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This classic boat ride, seen here, opened at Disneyland in 1967. Name it.",
+          "clue": "Which attraction is this?",
           "answer": "Pirates of the Caribbean",
           "accept": [
             "pirates of the caribbean",
@@ -376,7 +374,7 @@
             "Haunted Mansion",
             "Splash Mountain"
           ],
-          "reveal": "[excited] The correct answer is Pirates of the Caribbean! It was the last ride Walt Disney personally oversaw. He died three months before it opened.",
+          "reveal": "[excited] That's Pirates of the Caribbean! It was the last ride Walt Disney personally oversaw. He died three months before it opened.",
           "media": {
             "type": "image",
             "file": "media/pirates-and-treasure--dead-men-tell-no-tales-200.jpg",
@@ -386,11 +384,12 @@
               "author": "Steve D"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Walt himself designed this river island, which got a pirate makeover at Disneyland in 2007 as Pirate's Lair. Name it.",
+          "clue": "Name this Disneyland river island",
           "answer": "Tom Sawyer Island",
           "accept": [
             "tom sawyer island",
@@ -404,7 +403,7 @@
             "Discovery Island",
             "Skull Rock"
           ],
-          "reveal": "The correct answer is Tom Sawyer Island! [chuckles] Rafts only. No swimming, no matter how pirate you feel.",
+          "reveal": "[chuckles] Rafts only. No swimming, no matter how pirate you feel.",
           "media": {
             "type": "image",
             "file": "media/pirates-and-treasure--dead-men-tell-no-tales-400.jpg",
@@ -414,7 +413,8 @@
               "author": "Evan Nichols (Virtua…"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
@@ -432,7 +432,7 @@
             "Hong Kong Disneyland",
             "Disneyland Paris"
           ],
-          "reveal": "The correct answer is Shanghai Disneyland! Treasure Cove is home to Pirates of the Caribbean: Battle for the Sunken Treasure.",
+          "reveal": "Treasure Cove is home to Pirates of the Caribbean: Battle for the Sunken Treasure.",
           "media": {
             "type": "image",
             "file": "media/pirates-and-treasure--dead-men-tell-no-tales-600.jpg",
@@ -458,7 +458,7 @@
             "New Orleans Square",
             "Fantasyland"
           ],
-          "reveal": "The correct answer is Adventureland! It opened with the park in 1992. [laughs] Same pirates, but with better croissants nearby.",
+          "reveal": "That's Adventureland! It opened with the park in 1992. [laughs] Same pirates, but with better croissants nearby.",
           "media": {
             "type": "image",
             "file": "media/pirates-and-treasure--dead-men-tell-no-tales-800.jpg",
@@ -486,7 +486,7 @@
             "Nassau, Bahamas",
             "Cartagena, Colombia"
           ],
-          "reveal": "[gasps] The correct answer is San Juan, Puerto Rico! The real Castillo San Felipe del Morro dates to the 1500s. History and pirates!",
+          "reveal": "[gasps] The real Castillo San Felipe del Morro dates to the 1500s. History and pirates!",
           "media": {
             "type": "image",
             "file": "media/pirates-and-treasure--dead-men-tell-no-tales-1000.jpg",
@@ -525,7 +525,7 @@
             "Geoffrey Rush",
             "Jude Law"
           ],
-          "reveal": "[excited] The correct answer is Johnny Depp! He earned an Oscar nomination for the very first film.",
+          "reveal": "[excited] That's Johnny Depp! He earned an Oscar nomination for the very first film.",
           "dailyDouble": false
         },
         {
@@ -544,7 +544,7 @@
             "Kaya Scodelario",
             "Penélope Cruz"
           ],
-          "reveal": "The correct answer is Keira Knightley! She was only 17 when the first film was shot.",
+          "reveal": "That's Keira Knightley! She was only 17 when the first film was shot.",
           "dailyDouble": false
         },
         {
@@ -561,24 +561,24 @@
             "Jack Davenport",
             "Elijah Wood"
           ],
-          "reveal": "The correct answer is Orlando Bloom! He went from an elf in Middle-earth straight to the high seas.",
+          "reveal": "That's Orlando Bloom! He went from an elf in Middle-earth straight to the high seas.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "This British actor gives voice and motion capture to Davy Jones.",
-          "answer": "Bill Nighy",
+          "clue": "This actor plays Commodore James Norrington, who wins Elizabeth's hand but never her heart.",
+          "answer": "Jack Davenport",
           "accept": [
-            "bill nighy",
-            "nighy"
+            "jack davenport",
+            "davenport"
           ],
           "choices": [
-            "Bill Nighy",
-            "Ian McShane",
-            "Stellan Skarsgård",
-            "Tom Hollander"
+            "Jack Davenport",
+            "Jonathan Pryce",
+            "Tom Hollander",
+            "Kevin McNally"
           ],
-          "reveal": "The correct answer is Bill Nighy! He wore a gray motion-capture suit with dots on it. [laughs] Very glamorous.",
+          "reveal": "[sighs] Poor Norrington. Jack Davenport did everything right and still lost to a blacksmith.",
           "dailyDouble": false
         },
         {
@@ -595,7 +595,7 @@
             "Benicio del Toro",
             "Ian McShane"
           ],
-          "reveal": "The correct answer is Javier Bardem! His hair floats like he's always underwater. [whispers] Creepy.",
+          "reveal": "That's Javier Bardem! His hair floats like he's always underwater. [whispers] Creepy.",
           "dailyDouble": false
         }
       ]

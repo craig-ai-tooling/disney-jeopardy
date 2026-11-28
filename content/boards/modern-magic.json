@@ -36,11 +36,28 @@
             "Super hearing",
             "Healing with food"
           ],
-          "reveal": "The correct answer is super strength! Luisa can move donkeys, pianos, and entire buildings. [sighs] Surface pressure, it's real.",
+          "reveal": "Luisa can move donkeys, pianos, and entire buildings. [sighs] Surface pressure, it's real.",
           "dailyDouble": false
         },
         {
           "value": 400,
+          "clue": "The Madrigals' magical, living house is affectionately called this.",
+          "answer": "Casita",
+          "accept": [
+            "casita",
+            "la casita"
+          ],
+          "choices": [
+            "Casita",
+            "La Casa",
+            "Hacienda",
+            "El Hogar"
+          ],
+          "reveal": "It opens doors, waves shutters, and passes Mirabel the salt. [laughs] Honestly, the best roommate in Disney history.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
           "clue": "Mirabel's Tío Bruno has this gift, which makes the rest of the family very nervous.",
           "answer": "Seeing the future",
           "accept": [
@@ -56,59 +73,41 @@
             "Talking to animals",
             "Making flowers bloom"
           ],
-          "reveal": "The correct answer is seeing the future! He told Pepa it looked like rain on her wedding day. [chuckles] He swears it was just a joke. Pepa controls the weather, so... that one's on HER.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Encanto is set in the mountains of this South American country.",
-          "answer": "Colombia",
-          "accept": [
-            "colombia",
-            "columbia"
-          ],
-          "choices": [
-            "Colombia",
-            "Peru",
-            "Venezuela",
-            "Ecuador"
-          ],
-          "reveal": "The correct answer is Colombia! The film's music is full of Colombian styles like cumbia and vallenato. [excited] Lin-Manuel Miranda did his homework.",
+          "reveal": "He told Pepa it looked like rain on her wedding day. [chuckles] He swears it was just a joke. Pepa controls the weather, so... that one's on HER.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "The Madrigals' magical, living house is affectionately called this.",
-          "answer": "Casita",
+          "clue": "This Brooklyn Nine-Nine actress gave Mirabel Madrigal her speaking and singing voice in Encanto.",
+          "answer": "Stephanie Beatriz",
           "accept": [
-            "casita",
-            "la casita"
+            "stephanie beatriz",
+            "beatriz"
           ],
           "choices": [
-            "Casita",
-            "La Casa",
-            "Hacienda",
-            "El Hogar"
+            "Stephanie Beatriz",
+            "Diane Guerrero",
+            "Jessica Darrow",
+            "Auli'i Cravalho"
           ],
-          "reveal": "The correct answer is Casita! It opens doors, waves shutters, and passes Mirabel the salt. [laughs] Honestly, the best roommate in Disney history.",
+          "reveal": "[excited] Stephanie Beatriz recorded Mirabel while pregnant and wrapped her last session right before her daughter arrived. Talk about waiting on a miracle!",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Abuela Alma's husband, who sacrificed himself at the river to protect the family, was named this.",
-          "answer": "Pedro",
+          "clue": "Tío Bruno, the uncle nobody talks about, is voiced by this actor, also the voice of Sid the sloth.",
+          "answer": "John Leguizamo",
           "accept": [
-            "pedro",
-            "abuelo pedro",
-            "pedro madrigal"
+            "john leguizamo",
+            "leguizamo"
           ],
           "choices": [
-            "Pedro",
-            "Félix",
-            "Agustín",
-            "Bruno"
+            "John Leguizamo",
+            "Wilmer Valderrama",
+            "Carlos Vives",
+            "Lin-Manuel Miranda"
           ],
-          "reveal": "The correct answer is Pedro! His sacrifice is what created the miracle, the candle, and Casita itself. [sighs] Pass the tissues.",
+          "reveal": "[whispers] John Leguizamo hid in the walls with the rats for ten years. Method acting, probably.",
           "dailyDouble": false
         }
       ],
@@ -137,7 +136,7 @@
             "Sven",
             "Kristoff"
           ],
-          "reveal": "The correct answer is Olaf! A snowman who dreams of summer. [laughs] What could POSSIBLY go wrong?",
+          "reveal": "A snowman who dreams of summer. [laughs] What could POSSIBLY go wrong?",
           "dailyDouble": false
         },
         {
@@ -153,7 +152,7 @@
             "Heihei",
             "Figaro"
           ],
-          "reveal": "The correct answer is Pascal! He changes colors to show how he's feeling, which makes him... [chuckles] the most honest character in the movie.",
+          "reveal": "That's Pascal! He changes colors to show how he's feeling, which makes him... [chuckles] the most honest character in the movie.",
           "dailyDouble": false
         },
         {
@@ -169,24 +168,25 @@
             "Dash",
             "Bolt"
           ],
-          "reveal": "The correct answer is Flash! Flash, Flash, hundred yard dash. And yes, the DMV is staffed entirely by sloths. [sarcastic] Relatable.",
+          "reveal": "Flash, Flash, hundred yard dash. And yes, the DMV is staffed entirely by sloths. [sarcastic] Relatable.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Big Hero 6 takes place in this futuristic mashup of two famous cities.",
-          "answer": "San Fransokyo",
+          "clue": "Big Hero 6's kabuki-masked villain Yokai turns out to be this kindly robotics professor.",
+          "answer": "Robert Callaghan",
           "accept": [
-            "san fransokyo",
-            "sanfransokyo"
+            "robert callaghan",
+            "professor callaghan",
+            "callaghan"
           ],
           "choices": [
-            "San Fransokyo",
-            "Tokyopolis",
-            "Neo Francisco",
-            "New Tokyo Bay"
+            "Robert Callaghan",
+            "Alistair Krei",
+            "Yama",
+            "Abigail Callaghan"
           ],
-          "reveal": "The correct answer is San Fransokyo! Look closely and you'll see the Golden Gate Bridge with Japanese-style towers. [excited] Very cool design.",
+          "reveal": "[gasps] Professor Callaghan was Yokai the whole time! Never trust a guy who survives a fire that suspiciously well.",
           "dailyDouble": false
         },
         {
@@ -206,7 +206,7 @@
             "Alan Menken and Howard Ashman",
             "Robert and Richard Sherman"
           ],
-          "reveal": "The correct answer is Kristen Anderson-Lopez and Robert Lopez! Robert is also one of the few people to win an Emmy, a Grammy, an Oscar, and a Tony. [sarcastic] Overachiever.",
+          "reveal": "Robert is also one of the few people to win an Emmy, a Grammy, an Oscar, and a Tony. [sarcastic] Overachiever.",
           "dailyDouble": false
         }
       ],
@@ -235,7 +235,7 @@
             "Moana",
             "Te Kā"
           ],
-          "reveal": "The correct answer is Maui! [laughs] What can I say except... you're welcome. That's right, I said it.",
+          "reveal": "[laughs] What can I say except... you're welcome. That's right, I said it.",
           "quote": "What can I say except you're welcome!",
           "dailyDouble": false
         },
@@ -255,7 +255,7 @@
             "Kristoff",
             "Prince Naveen"
           ],
-          "reveal": "The correct answer is Flynn Rider! Also known as Eugene Fitzherbert. [chuckles] The smolder never worked on Rapunzel, but it's legendary anyway.",
+          "reveal": "That's Flynn Rider! Also known as Eugene Fitzherbert. [chuckles] The smolder never worked on Rapunzel, but it's legendary anyway.",
           "quote": "All right, I didn't want to have to do this, but you leave me no choice. Here comes the smolder.",
           "dailyDouble": false
         },
@@ -273,7 +273,7 @@
             "Chief Bogo",
             "Mayor Lionheart"
           ],
-          "reveal": "The correct answer is Nick Wilde! The smoothest con artist fox in Zootopia. [mischievously] Judy got hustled, and so did the audience.",
+          "reveal": "The smoothest con artist fox in Zootopia. [mischievously] Judy got hustled, and so did the audience.",
           "quote": "It's called a hustle, sweetheart.",
           "dailyDouble": false
         },
@@ -290,7 +290,7 @@
             "Hans",
             "Oaken"
           ],
-          "reveal": "The correct answer is Kristoff! Singing for Sven, too, since Sven can't talk. [excited] Jonathan Groff does both voices, and both are fantastic.",
+          "reveal": "Singing for Sven, too, since Sven can't talk. [excited] Jonathan Groff does both voices, and both are fantastic.",
           "quote": "Reindeers are better than people. Sven, don't you think that's true?",
           "dailyDouble": false
         },
@@ -308,7 +308,7 @@
             "Fred",
             "Professor Callaghan"
           ],
-          "reveal": "The correct answer is Tadashi! Hiro had just hit a creative wall, so his big brother hung him upside down. [laughs] Look for a new angle, indeed.",
+          "reveal": "Hiro had just hit a creative wall, so his big brother hung him upside down. [laughs] Look for a new angle, indeed.",
           "quote": "Wow. Washed up at fourteen. So sad.",
           "dailyDouble": false
         }
@@ -327,40 +327,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This EPCOT boat ride through Arendelle replaced Maelstrom in the Norway pavilion in 2016.",
-          "answer": "Frozen Ever After",
-          "accept": [
-            "frozen ever after"
-          ],
-          "choices": [
-            "Frozen Ever After",
-            "Elsa's Ice Palace Cruise",
-            "Arendelle Voyage",
-            "Frozen Sing-Along Celebration"
-          ],
-          "reveal": "The correct answer is Frozen Ever After! Good news, it has a backwards drop. [sighs] Bad news, everyone in line has Let It Go stuck in their head now.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
-          "clue": "This Animal Kingdom land, opened in 2017, features floating mountains and bioluminescent plants inspired by James Cameron's films.",
-          "answer": "Pandora - The World of Avatar",
-          "accept": [
-            "pandora",
-            "pandora the world of avatar",
-            "world of avatar"
-          ],
-          "choices": [
-            "Pandora - The World of Avatar",
-            "DinoLand U.S.A.",
-            "Rafiki's Planet Watch",
-            "Discovery Island"
-          ],
-          "reveal": "The correct answer is Pandora, The World of Avatar! Go at night. The plants glow and it feels like you're on another planet. [whispers] Which, technically, you are.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
           "clue": "Opened in 2014 in Magic Kingdom's Fantasyland, this family coaster swings you through a gem mine.",
           "answer": "Seven Dwarfs Mine Train",
           "accept": [
@@ -374,24 +340,59 @@
             "The Barnstormer",
             "TRON Lightcycle Run"
           ],
-          "reveal": "The correct answer is the Seven Dwarfs Mine Train! The ride vehicles swing side to side. [laughs] Heigh-ho, heigh-ho, it's off to the standby line we go.",
+          "reveal": "The ride vehicles swing side to side. [laughs] Heigh-ho, heigh-ho, it's off to the standby line we go.",
+          "dailyDouble": false
+        },
+        {
+          "value": 400,
+          "clue": "This EPCOT boat ride through Arendelle replaced Maelstrom in the Norway pavilion in 2016.",
+          "answer": "Frozen Ever After",
+          "accept": [
+            "frozen ever after"
+          ],
+          "choices": [
+            "Frozen Ever After",
+            "Elsa's Ice Palace Cruise",
+            "Arendelle Voyage",
+            "Frozen Sing-Along Celebration"
+          ],
+          "reveal": "Good news, it has a backwards drop. [sighs] Bad news, everyone in line has Let It Go stuck in their head now.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "This Animal Kingdom land, opened in 2017, features floating mountains and bioluminescent plants inspired by James Cameron's films.",
+          "answer": "Pandora - The World of Avatar",
+          "accept": [
+            "pandora",
+            "pandora the world of avatar",
+            "world of avatar"
+          ],
+          "choices": [
+            "Pandora - The World of Avatar",
+            "DinoLand U.S.A.",
+            "Rafiki's Planet Watch",
+            "Discovery Island"
+          ],
+          "reveal": "Go at night. The plants glow and it feels like you're on another planet. [whispers] Which, technically, you are.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "This EPCOT walk-through attraction, opened in 2023, lets guests play with living water inspired by a demigod's ocean adventure.",
-          "answer": "Journey of Water, Inspired by Moana",
+          "clue": "Magic Kingdom got TRON Lightcycle / Run in 2023, but the coaster first launched in 2016 at this park.",
+          "answer": "Shanghai Disneyland",
           "accept": [
-            "journey of water",
-            "journey of water inspired by moana"
+            "shanghai disneyland",
+            "shanghai disney",
+            "shanghai"
           ],
           "choices": [
-            "Journey of Water, Inspired by Moana",
-            "Moana's Ocean Voyage",
-            "Wayfinder's Lagoon",
-            "The Ocean Calls"
+            "Shanghai Disneyland",
+            "Tokyo Disneyland",
+            "Hong Kong Disneyland",
+            "Disneyland Paris"
           ],
-          "reveal": "The correct answer is Journey of Water, Inspired by Moana! The water jumps away from you, chases you, and sometimes splashes you. Bring a towel, or don't... [chuckles] it's Florida.",
+          "reveal": "[excited] Shanghai Disneyland had the lightcycles first. Florida waited seven years to hop on.",
           "dailyDouble": false
         },
         {
@@ -408,7 +409,7 @@
             "Disneyland Paris",
             "Shanghai Disneyland"
           ],
-          "reveal": "The correct answer is Hong Kong Disneyland! [excited] You can ride Wandering Oaken's Sliding Sleighs and visit Arendelle itself. Tokyo DisneySea followed with its own Frozen Kingdom in 2024.",
+          "reveal": "[excited] You can ride Wandering Oaken's Sliding Sleighs and visit Arendelle itself. Tokyo DisneySea followed with its own Frozen Kingdom in 2024.",
           "dailyDouble": false
         }
       ],
@@ -426,7 +427,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Moana's very confused rooster stowaway.",
+          "clue": "Name this sidekick",
           "answer": "Heihei",
           "accept": [
             "heihei",
@@ -439,8 +440,18 @@
             "Pascal",
             "Abu"
           ],
-          "reveal": "The correct answer is Heihei! Voiced by Alan Tudyk, who has a voice role in nearly every modern Disney animated movie. [laughs] Heihei is his finest work.",
-          "dailyDouble": false
+          "reveal": "Voiced by Alan Tudyk, who has a voice role in nearly every modern Disney animated movie. [laughs] Heihei is his finest work.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/modern-magic--sidekick-squad-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Heihei_Moana.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -456,7 +467,7 @@
             "A donkey",
             "A reindeer"
           ],
-          "reveal": "The correct answer is a horse! But he acts like a bloodhound. [chuckles] Maximus is the only horse who could probably arrest you.",
+          "reveal": "But he acts like a bloodhound. [chuckles] Maximus is the only horse who could probably arrest you.",
           "dailyDouble": false
         },
         {
@@ -475,12 +486,12 @@
             "A meerkat",
             "A ferret"
           ],
-          "reveal": "The correct answer is a fennec fox! He dresses up as an elephant baby to pull off cons. And he has the deepest voice in Zootopia. [whispers] Don't call him cute.",
+          "reveal": "That's a fennec fox! He dresses up as an elephant baby to pull off cons. And he has the deepest voice in Zootopia. [whispers] Don't call him cute.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In Frozen II, the fire spirit of the Enchanted Forest is a little salamander named this.",
+          "clue": "Name this Frozen II sidekick",
           "answer": "Bruni",
           "accept": [
             "bruni"
@@ -491,12 +502,22 @@
             "Nokk",
             "Sparky"
           ],
-          "reveal": "The correct answer is Bruni! A purple fire salamander who just wants a snowflake on the tongue. [laughs] Instant merchandise hit.",
-          "dailyDouble": true
+          "reveal": "A purple fire salamander who just wants a snowflake on the tongue. [laughs] Instant merchandise hit.",
+          "dailyDouble": true,
+          "media": {
+            "type": "image",
+            "file": "media/modern-magic--sidekick-squad-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Bruni.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "In 2023's Wish, Asha's pet goat, who suddenly gains the ability to talk, is named this.",
+          "clue": "Name this talking goat",
           "answer": "Valentino",
           "accept": [
             "valentino"
@@ -507,8 +528,18 @@
             "Pepito",
             "Fernando"
           ],
-          "reveal": "The correct answer is Valentino! A goat in pajamas with a surprisingly deep voice. [excited] Somebody give him his own short!",
-          "dailyDouble": false
+          "reveal": "A goat in pajamas with a surprisingly deep voice. [excited] Somebody give him his own short!",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/modern-magic--sidekick-squad-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Cardboard_stand_-_Valentino_WISH.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         }
       ],
       "art": {

@@ -41,7 +41,7 @@
             "Quiet",
             "Asleep"
           ],
-          "reveal": "The correct answer is dry! One splash and the scales come right back. [laughs] Rainy days in Portorosso are VERY stressful.",
+          "reveal": "One splash and the scales come right back. [laughs] Rainy days in Portorosso are VERY stressful.",
           "dailyDouble": false
         },
         {
@@ -58,7 +58,7 @@
             "Raccoon",
             "Grizzly bear"
           ],
-          "reveal": "The correct answer is a red panda! A GIANT ball of fluff and feelings. [chuckles] We've all had a day like that.",
+          "reveal": "A GIANT ball of fluff and feelings. [chuckles] We've all had a day like that.",
           "dailyDouble": false
         },
         {
@@ -78,29 +78,39 @@
             "One week",
             "One night"
           ],
-          "reveal": "The correct answer is one day! Unfortunately, the spell only brings back his legs at first. [laughs] Dad goes on the whole quest as a pair of khakis.",
+          "reveal": "Unfortunately, the spell only brings back his legs at first. [laughs] Dad goes on the whole quest as a pair of khakis.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In Elemental, Ember's family runs a shop called the Fireplace in this neighborhood of Element City.",
-          "answer": "Firetown",
+          "clue": "Name Barley's beloved van",
+          "answer": "Guinevere",
           "accept": [
-            "firetown",
-            "fire town"
+            "guinevere",
+            "guinevere the van"
           ],
           "choices": [
-            "Firetown",
-            "Ember Heights",
-            "Cinder Corner",
-            "Flame District"
+            "Guinevere",
+            "Excalibur",
+            "Lancelot",
+            "Morgana"
           ],
-          "reveal": "The correct answer is Firetown! [excited] That's where Ember tries hard NOT to lose her temper with customers. Spoiler... she loses her temper with customers.",
-          "dailyDouble": true
+          "reveal": "[sighs] Guinevere gave her life on that bridge. Barley's never getting his deposit back.",
+          "dailyDouble": true,
+          "media": {
+            "type": "image",
+            "file": "media/pixar-deep-cuts--onward-and-upward-800.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Guinevere.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "In Soul, Joe Gardner's dream gig is playing piano in the quartet of this jazz saxophonist.",
+          "clue": "Name this jazz saxophonist",
           "answer": "Dorothea Williams",
           "accept": [
             "dorothea williams",
@@ -112,8 +122,18 @@
             "Libba Gardner",
             "Connie Jones"
           ],
-          "reveal": "The correct answer is Dorothea Williams! She's voiced by Angela Bassett. [whispers] Cool, calm and totally unimpressed by Joe at first.",
-          "dailyDouble": false
+          "reveal": "That's Dorothea Williams! She's voiced by Angela Bassett. [whispers] Cool, calm and totally unimpressed by Joe at first.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/pixar-deep-cuts--onward-and-upward-1000.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Dorotheasax.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -141,7 +161,7 @@
             "Monsters, Inc.",
             "Cars"
           ],
-          "reveal": "The correct answer is Toy Story! The first feature film ever made entirely with computer animation. [excited] A pretty big deal for a cowboy and a spaceman.",
+          "reveal": "The first feature film ever made entirely with computer animation. [excited] A pretty big deal for a cowboy and a spaceman.",
           "dailyDouble": false
         },
         {
@@ -157,24 +177,24 @@
             "Inside Out",
             "Coco"
           ],
-          "reveal": "The correct answer is Up! [sighs] Four minutes, no dialogue, and not a dry eye in the theater. Pass the tissues.",
+          "reveal": "[sighs] Four minutes, no dialogue, and not a dry eye in the theater. Pass the tissues.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Disney officially bought Pixar in this year.",
-          "answer": "2006",
+          "clue": "When Disney bought Pixar in 2006, this Pixar founding animator became chief creative officer of both studios.",
+          "answer": "John Lasseter",
           "accept": [
-            "2006",
-            "two thousand six"
+            "john lasseter",
+            "lasseter"
           ],
           "choices": [
-            "2006",
-            "1999",
-            "2001",
-            "2010"
+            "John Lasseter",
+            "Ed Catmull",
+            "Pete Docter",
+            "Andrew Stanton"
           ],
-          "reveal": "The correct answer is 2006! The deal was worth about seven billion dollars. [laughs] That's a LOT of Pizza Planet pizza.",
+          "reveal": "[excited] John Lasseter, Hawaiian shirts and all, running two animation studios at once.",
           "dailyDouble": false
         },
         {
@@ -191,7 +211,7 @@
             "Palo Alto",
             "Glendale"
           ],
-          "reveal": "The correct answer is Emeryville! The campus even has a giant Luxo lamp statue out front. [chuckles] It does not, however, hop.",
+          "reveal": "The campus even has a giant Luxo lamp statue out front. [chuckles] It does not, however, hop.",
           "dailyDouble": false
         },
         {
@@ -209,7 +229,7 @@
             "Francis Ford Coppola",
             "James Cameron"
           ],
-          "reveal": "The correct answer is George Lucas! It was part of Lucasfilm. [gasps] So in a way, Woody and Darth Vader are cousins.",
+          "reveal": "It was part of Lucasfilm. [gasps] So in a way, Woody and Darth Vader are cousins.",
           "dailyDouble": false
         }
       ]
@@ -238,7 +258,7 @@
             "Onward",
             "Soul"
           ],
-          "reveal": "The correct answer is Coco! [excited] A glowing bridge made of marigold petals connecting the Land of the Living to the Land of the Dead. Remember me? We definitely do.",
+          "reveal": "[excited] A glowing bridge made of marigold petals connecting the Land of the Living to the Land of the Dead. Remember me? We definitely do.",
           "media": {
             "type": "image",
             "prompt": "A glowing bridge made entirely of bright orange marigold petals arching through a starry night sky toward a towering city of colorful lights, sugar skull decorations on a stone altar in the foreground, original artwork, no people, no characters, no text, no logos",
@@ -259,7 +279,7 @@
             "Frozen",
             "Luca"
           ],
-          "reveal": "The correct answer is Brave! [mischievously] A witch's cottage, a bubbling cauldron, and one very suspicious cake. Never eat dessert from a stranger in the woods.",
+          "reveal": "[mischievously] A witch's cottage, a bubbling cauldron, and one very suspicious cake. Never eat dessert from a stranger in the woods.",
           "media": {
             "type": "image",
             "prompt": "A misty Scottish highland forest at dawn, a ring of ancient standing stones, a tiny witch's cottage full of carved wooden bears, a bubbling cauldron and a suspicious little spell cake on a plate, original artwork, no people, no characters, no text, no logos",
@@ -280,7 +300,7 @@
             "Ratatouille",
             "Onward"
           ],
-          "reveal": "The correct answer is Luca! [laughs] A beat-up Vespa poster, a seaside Italian town and a mountain of pasta. Silenzio, Bruno, you got this one.",
+          "reveal": "[laughs] A beat-up Vespa poster, a seaside Italian town and a mountain of pasta. Silenzio, Bruno, you got this one.",
           "media": {
             "type": "image",
             "prompt": "A colorful Italian Riviera fishing village on a cliff above a turquoise sea, a vintage scooter parked by a fountain, a homemade scooter built from junk on the shore, a plate of trenette al pesto on a café table, original artwork, no people, no characters, no text, no logos",
@@ -301,7 +321,7 @@
             "Elemental",
             "Soul"
           ],
-          "reveal": "The correct answer is Onward! [chuckles] A purple van with a unicorn painted on the side and a wizard staff in the back seat. Basically every college student's car.",
+          "reveal": "[chuckles] A purple van with a unicorn painted on the side and a wizard staff in the back seat. Basically every college student's car.",
           "media": {
             "type": "image",
             "prompt": "A beat-up purple 1980s van with a painted mural of a winged unicorn on its side, parked on a suburban street where mushroom-shaped houses line the road, a carved wooden wizard staff with a glowing gem leaning on the bumper, original artwork, no people, no characters, no text, no logos",
@@ -325,7 +345,7 @@
             "Onward",
             "Elemental"
           ],
-          "reveal": "The correct answer is A Bug's Life! [laughs] A tiny circus built in an old cracker box under a trailer. Pixar's second feature, from 1998. Let's hear it for the flea circus!",
+          "reveal": "[laughs] A tiny circus built in an old cracker box under a trailer. Pixar's second feature, from 1998. Let's hear it for the flea circus!",
           "media": {
             "type": "image",
             "file": "media/pixar-deep-cuts--pixar-prop-zoom-1000.jpg",
@@ -366,7 +386,7 @@
             "Tears",
             "Snores"
           ],
-          "reveal": "The correct answer is laughs! Mike Wazowski is the host. [laughs] Text him a joke, and he might even use it. No promises it'll be good.",
+          "reveal": "Mike Wazowski is the host. [laughs] Text him a joke, and he might even use it. No promises it'll be good.",
           "dailyDouble": false
         },
         {
@@ -383,7 +403,7 @@
             "Hollywood Land",
             "Grizzly Peak"
           ],
-          "reveal": "The correct answer is Cars Land! Those red rock mountains are made of concrete and steel. [whispers] And they look even better at sunset.",
+          "reveal": "That's Cars Land! Those red rock mountains are made of concrete and steel. [whispers] And they look even better at sunset.",
           "dailyDouble": false
         },
         {
@@ -403,7 +423,7 @@
             "Submarines",
             "Jellyfish"
           ],
-          "reveal": "The correct answer is clamshells! The clam-mobiles take you past Nemo and friends into a real aquarium. [chuckles] No seashell phones, sorry.",
+          "reveal": "The clam-mobiles take you past Nemo and friends into a real aquarium. [chuckles] No seashell phones, sorry.",
           "dailyDouble": false
         },
         {
@@ -423,7 +443,7 @@
             "The Luxo Loop",
             "Pixar Spin-Around"
           ],
-          "reveal": "The correct answer is Pixar Pal-A-Round! [mischievously] Pro tip: pick the swinging gondola if you want screaming... and the stationary one if you want a snack.",
+          "reveal": "[mischievously] Pro tip: pick the swinging gondola if you want screaming... and the stationary one if you want a snack.",
           "dailyDouble": false
         },
         {
@@ -442,7 +462,7 @@
             "Squirt's Surf Spin",
             "Dory's Deep Dive"
           ],
-          "reveal": "The correct answer is Crush's Coaster! [excited] It's a family coaster with a SERIOUS line. Totally worth it, dude. Righteous!",
+          "reveal": "[excited] It's a family coaster with a SERIOUS line. Totally worth it, dude. Righteous!",
           "dailyDouble": false
         }
       ]
@@ -473,7 +493,7 @@
             "Doc Hudson",
             "Chick Hicks"
           ],
-          "reveal": "The correct answer is Lightning McQueen! [laughs] Ka-chow! He says it right before his very first race in Cars.",
+          "reveal": "[laughs] Ka-chow! He says it right before his very first race in Cars.",
           "quote": "Float like a Cadillac, sting like a Beemer. I am speed.",
           "dailyDouble": false
         },
@@ -492,7 +512,7 @@
             "Edna Mode",
             "Syndrome"
           ],
-          "reveal": "The correct answer is Frozone! [laughs] Shouting at his wife from across the apartment while a robot attacks the city. Relatable.",
+          "reveal": "[laughs] Shouting at his wife from across the apartment while a robot attacks the city. Relatable.",
           "quote": "Honey! Where is my super suit?",
           "dailyDouble": false
         },
@@ -510,7 +530,7 @@
             "Sadness",
             "Riley"
           ],
-          "reveal": "The correct answer is Bing Bong! [sighs] Riley's imaginary friend, made of cotton candy, saying goodbye. I'm not crying, YOU'RE crying.",
+          "reveal": "[sighs] Riley's imaginary friend, made of cotton candy, saying goodbye. I'm not crying, YOU'RE crying.",
           "quote": "Take her to the moon for me. Okay?",
           "dailyDouble": false
         },
@@ -528,7 +548,7 @@
             "Gusteau",
             "Colette"
           ],
-          "reveal": "The correct answer is Anton Ego! The scariest food critic in Paris, until one bite of ratatouille. [whispers] It tasted like his childhood.",
+          "reveal": "The scariest food critic in Paris, until one bite of ratatouille. [whispers] It tasted like his childhood.",
           "quote": "In many ways, the work of a critic is easy.",
           "dailyDouble": false
         },
@@ -549,7 +569,7 @@
             "M-O",
             "John"
           ],
-          "reveal": "The correct answer is the Captain of the Axiom from WALL-E! [excited] He finally stands up, literally, against AUTO. Best character growth in space history.",
+          "reveal": "[excited] He finally stands up, literally, against AUTO. Best character growth in space history.",
           "quote": "I don't want to survive. I want to live.",
           "dailyDouble": false
         }

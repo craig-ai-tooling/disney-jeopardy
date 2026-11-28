@@ -26,7 +26,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Simba's wise father, the king of Pride Rock, is named this.",
+          "clue": "Name this character",
           "answer": "Mufasa",
           "accept": [
             "mufasa"
@@ -37,8 +37,18 @@
             "Rafiki",
             "Zazu"
           ],
-          "reveal": "The correct answer is Mufasa! [dramatic] Long live the king. And remember who you are.",
-          "dailyDouble": false
+          "reveal": "[dramatic] Long live the king. And remember who you are.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/music-maestro--circle-of-life-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Mufasa.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -53,12 +63,12 @@
             "Circle of Life",
             "Under the Sea"
           ],
-          "reveal": "The correct answer is Hakuna Matata! [sighs] It means no worries for the rest of your days. Must be nice.",
+          "reveal": "[sighs] It means no worries for the rest of your days. Must be nice.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Scar sings this villain song while hyenas march below him.",
+          "clue": "Name the song from this scene",
           "answer": "Be Prepared",
           "accept": [
             "be prepared"
@@ -69,24 +79,35 @@
             "Mine Mine Mine",
             "Savages"
           ],
-          "reveal": "The correct answer is Be Prepared! [sarcastic] The hyenas goose-step and Scar plots. Not a great work environment.",
-          "dailyDouble": false
+          "reveal": "[sarcastic] The hyenas goose-step and Scar plots. Not a great work environment.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/music-maestro--circle-of-life-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Scar-from-the-lion-king-singing-be-prepared.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Elton John wrote The Lion King's songs with this famous lyricist.",
-          "answer": "Tim Rice",
+          "clue": "This South African composer and singer performs the Zulu chant that opens Circle of Life.",
+          "answer": "Lebo M",
           "accept": [
-            "tim rice",
-            "sir tim rice"
+            "lebo m",
+            "lebo m.",
+            "lebohang morake"
           ],
           "choices": [
-            "Tim Rice",
-            "Howard Ashman",
-            "Stephen Schwartz",
-            "Lin-Manuel Miranda"
+            "Lebo M",
+            "Hans Zimmer",
+            "Mark Mancina",
+            "Johnny Clegg"
           ],
-          "reveal": "The correct answer is Tim Rice! He also wrote lyrics for Aladdin after Howard Ashman passed away. What a career.",
+          "reveal": "[excited] Nants ingonyama! Lebo M has opened that show for decades, and every time I stand up for no reason.",
           "dailyDouble": false
         },
         {
@@ -102,7 +123,7 @@
             "Hakuna Matata",
             "I Just Can't Wait to Be King"
           ],
-          "reveal": "The correct answer is Can You Feel the Love Tonight! [laughs] Circle of Life and Hakuna Matata were nominated too. Timon and Pumbaa were robbed, honestly.",
+          "reveal": "[laughs] Circle of Life and Hakuna Matata were nominated too. Timon and Pumbaa were robbed, honestly.",
           "dailyDouble": false
         }
       ]
@@ -132,7 +153,7 @@
             "Rapunzel",
             "Moana"
           ],
-          "reveal": "The correct answer is Elsa! [mischievously] And now it's stuck in your head again. You're welcome.",
+          "reveal": "[mischievously] And now it's stuck in your head again. You're welcome.",
           "dailyDouble": false
         },
         {
@@ -148,7 +169,7 @@
             "Merida",
             "Raya"
           ],
-          "reveal": "The correct answer is Moana! The line where the sky meets the sea, it calls her.",
+          "reveal": "The line where the sky meets the sea, it calls her.",
           "dailyDouble": false
         },
         {
@@ -164,7 +185,7 @@
             "Chief Tui",
             "Gramma Tala"
           ],
-          "reveal": "The correct answer is Maui! [laughs] What can he say except, well, you know. The demigod has a way with a chorus.",
+          "reveal": "[laughs] What can he say except, well, you know. The demigod has a way with a chorus.",
           "dailyDouble": false
         },
         {
@@ -181,12 +202,12 @@
             "Lady Tremaine",
             "The Evil Queen"
           ],
-          "reveal": "The correct answer is Mother Gothel! [sighs] A guilt trip set to music. Rapunzel deserved better.",
+          "reveal": "[sighs] A guilt trip set to music. Rapunzel deserved better.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "In Lady and the Tramp, this restaurant owner and his cook Joe serenade the dogs with Bella Notte.",
+          "clue": "This chef sings Bella Notte. Name him.",
           "answer": "Tony",
           "accept": [
             "tony"
@@ -197,8 +218,18 @@
             "Guido",
             "Mario"
           ],
-          "reveal": "[excited] The correct answer is Tony! Joe plays the accordion, Tony sings, and the dogs share some spaghetti. Bella Notte!",
-          "dailyDouble": true
+          "reveal": "[excited] Joe plays the accordion, Tony sings, and the dogs share some spaghetti. Bella Notte!",
+          "dailyDouble": true,
+          "media": {
+            "type": "image",
+            "file": "media/music-maestro--who-sang-it-1000.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Lady_Tramp_Tony_Joe_Rinaldi_(2).jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -227,7 +258,7 @@
             "Hakuna Matata and Life Is a Highway",
             "Colors of the Wind and Life Is a Highway"
           ],
-          "reveal": "The correct answer is Circle of Life from The Lion King and Life Is a Highway from Cars! [laughs] Simba and Lightning McQueen, cruising down Pride Rock Route 66.",
+          "reveal": "[laughs] Simba and Lightning McQueen, cruising down Pride Rock Route 66.",
           "dailyDouble": false
         },
         {
@@ -244,7 +275,7 @@
             "Let Her Go and Go the Distance",
             "Let It Go and I'll Go the Distance"
           ],
-          "reveal": "The correct answer is Let It Go from Frozen and Go the Distance from Hercules. [excited] Elsa and Herc, a power duo.",
+          "reveal": "[excited] Elsa and Herc, a power duo.",
           "dailyDouble": false
         },
         {
@@ -261,7 +292,7 @@
             "Kiss the Girl and Reflection",
             "Kiss the Frog and A Girl Worth Fighting For"
           ],
-          "reveal": "The correct answer is Kiss the Girl from The Little Mermaid and A Girl Worth Fighting For from Mulan. Sebastian would approve.",
+          "reveal": "Sebastian would approve.",
           "dailyDouble": false
         },
         {
@@ -278,7 +309,7 @@
             "Can You Feel the Love Tonight and Love Is an Open Door",
             "I Won't Say I'm in Love and When Will My Life Begin"
           ],
-          "reveal": "The correct answer is I Won't Say I'm in Love from Hercules and Love Is an Open Door from Frozen. [chuckles] Meg would never fall for Hans.",
+          "reveal": "[chuckles] Meg would never fall for Hans.",
           "dailyDouble": false
         },
         {
@@ -295,7 +326,7 @@
             "I See the Light and A Dream Is a Wish Your Heart Makes",
             "Once Upon a Dream and So This Is Love"
           ],
-          "reveal": "The correct answer is Once Upon a Dream from Sleeping Beauty and A Dream Is a Wish Your Heart Makes from Cinderella. [laughs] Two princesses, one very sleepy combo.",
+          "reveal": "[laughs] Two princesses, one very sleepy combo.",
           "dailyDouble": false
         }
       ]
@@ -326,7 +357,7 @@
             "Jungle Cruise",
             "Living with the Land"
           ],
-          "reveal": "The correct answer is it's a small world! [laughs] And yes, you will be humming it for the rest of the day.",
+          "reveal": "[laughs] And yes, you will be humming it for the rest of the day.",
           "dailyDouble": false
         },
         {
@@ -343,7 +374,7 @@
             "Peter Pan's Flight",
             "Gran Fiesta Tour"
           ],
-          "reveal": "The correct answer is Pirates of the Caribbean! [sings] Drink up, me hearties, yo ho. Root beer only, kids.",
+          "reveal": "[sings] Drink up, me hearties, yo ho. Root beer only, kids.",
           "dailyDouble": false
         },
         {
@@ -360,7 +391,7 @@
             "Snow White's Enchanted Wish",
             "Big Thunder Mountain Railroad"
           ],
-          "reveal": "The correct answer is the Haunted Mansion! [whispers] Even the singing busts in the graveyard are happy to haunt you.",
+          "reveal": "[whispers] Even the singing busts in the graveyard are happy to haunt you.",
           "dailyDouble": false
         },
         {
@@ -377,7 +408,7 @@
             "The Hall of Presidents",
             "Monsters Inc. Laugh Floor"
           ],
-          "reveal": "The correct answer is Walt Disney's Carousel of Progress! It debuted at the 1964 World's Fair. The theater moves, the family barely ages.",
+          "reveal": "That's Walt Disney's Carousel of Progress! It debuted at the 1964 World's Fair. The theater moves, the family barely ages.",
           "dailyDouble": false
         },
         {
@@ -394,7 +425,7 @@
             "Spaceship Earth",
             "Impressions de France"
           ],
-          "reveal": "The correct answer is The American Adventure! [chuckles] Ben Franklin even climbs stairs in it. That's some serious animatronic cardio.",
+          "reveal": "[chuckles] Ben Franklin even climbs stairs in it. That's some serious animatronic cardio.",
           "dailyDouble": false
         }
       ]
@@ -424,7 +455,7 @@
             "Wish",
             "Moon"
           ],
-          "reveal": "The correct answer is star! Pinocchio's Jiminy Cricket sang it first, and now it plays over the Disney castle logo before many films.",
+          "reveal": "Pinocchio's Jiminy Cricket sang it first, and now it plays over the Disney castle logo before many films.",
           "dailyDouble": false
         },
         {
@@ -440,7 +471,7 @@
             "Play",
             "Sweep"
           ],
-          "reveal": "The correct answer is work! [chuckles] The Seven Dwarfs' cleaning crew. Snow White had those animals scrubbing dishes in no time.",
+          "reveal": "[chuckles] The Seven Dwarfs' cleaning crew. Snow White had those animals scrubbing dishes in no time.",
           "dailyDouble": false
         },
         {
@@ -457,7 +488,7 @@
             "Around",
             "Smooth"
           ],
-          "reveal": "The correct answer is down! In the most delightful way, according to Mary Poppins. Practically perfect in every way.",
+          "reveal": "In the most delightful way, according to Mary Poppins. Practically perfect in every way.",
           "dailyDouble": false
         },
         {
@@ -473,7 +504,7 @@
             "Sweet",
             "Nice"
           ],
-          "reveal": "The correct answer is neat! [mischievously] Wouldn't you think her collection's complete? Spoiler: Ariel wants more.",
+          "reveal": "[mischievously] Wouldn't you think her collection's complete? Spoiler: Ariel wants more.",
           "dailyDouble": false
         },
         {
@@ -489,7 +520,7 @@
             "Cares",
             "Plight"
           ],
-          "reveal": "[excited] The correct answer is strife! Baloo says forget about your worries, and he means it. Mother Nature's recipes, coming right up.",
+          "reveal": "[excited] Baloo says forget about your worries, and he means it. Mother Nature's recipes, coming right up.",
           "dailyDouble": false
         }
       ]

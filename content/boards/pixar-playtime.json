@@ -39,12 +39,12 @@
             "Bullseye",
             "Stinky Pete"
           ],
-          "reveal": "The correct answer is Woody! [laughs] There's a snake in his boot, and a whole lot of jealousy in his heart.",
+          "reveal": "[laughs] There's a snake in his boot, and a whole lot of jealousy in his heart.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "This pink, strawberry-scented teddy bear rules Sunnyside Daycare with a fuzzy iron fist in Toy Story 3.",
+          "clue": "Name this strawberry-scented bear",
           "answer": "Lotso",
           "accept": [
             "lotso",
@@ -58,8 +58,18 @@
             "Chuckles",
             "Ken"
           ],
-          "reveal": "The correct answer is Lotso! He smells like strawberries, but his attitude is pure sour candy.",
-          "dailyDouble": false
+          "reveal": "That's Lotso! He smells like strawberries, but his attitude is pure sour candy.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/pixar-playtime--youve-got-a-friend-400.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Toy_Story_3_(2010)_-_Woody_helps_Lotso.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -76,7 +86,7 @@
             "Second Chance Antiques",
             "Toy Kingdom"
           ],
-          "reveal": "The correct answer is Al's Toy Barn! Al even dresses up in a chicken suit for his commercials. Cluck cluck, what a guy.",
+          "reveal": "Al even dresses up in a chicken suit for his commercials. Cluck cluck, what a guy.",
           "dailyDouble": false
         },
         {
@@ -93,12 +103,12 @@
             "Will Arnett",
             "Michael Keaton"
           ],
-          "reveal": "[excited] The correct answer is Keanu Reeves! Yes, we can Keanu. Duke still has not landed that jump, by the way.",
+          "reveal": "[excited] Yes, we can Keanu. Duke still has not landed that jump, by the way.",
           "dailyDouble": true
         },
         {
           "value": 1000,
-          "clue": "In the original Toy Story, Sid Phillips' menacing bull terrier goes by this name.",
+          "clue": "Name Sid's dog",
           "answer": "Scud",
           "accept": [
             "scud"
@@ -109,8 +119,18 @@
             "Butch",
             "Bruno"
           ],
-          "reveal": "The correct answer is Scud! [mischievously] Not to be confused with Buster, Andy's sweet dachshund. One chews toys, one cuddles them.",
-          "dailyDouble": false
+          "reveal": "[mischievously] Not to be confused with Buster, Andy's sweet dachshund. One chews toys, one cuddles them.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/pixar-playtime--youve-got-a-friend-1000.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Scud-front.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -140,7 +160,7 @@
             "Rex",
             "Slinky Dog"
           ],
-          "reveal": "The correct answer is Mr. Potato Head! [chuckles] He's been a toy since 1952, so he's earned the right to be cranky.",
+          "reveal": "Potato Head! [chuckles] He's been a toy since 1952, so he's earned the right to be cranky.",
           "dailyDouble": false
         },
         {
@@ -157,7 +177,7 @@
             "Lincoln Logs",
             "Pick-Up Sticks"
           ],
-          "reveal": "The correct answer is a Barrel of Monkeys! More fun than a barrel of, well, you get it.",
+          "reveal": "More fun than a barrel of, well, you get it.",
           "dailyDouble": false
         },
         {
@@ -175,7 +195,7 @@
             "Spirograph",
             "Magna Doodle"
           ],
-          "reveal": "The correct answer is Etch A Sketch! [sarcastic] Woody calls him the fastest draw in the west. Shake him and his art is gone.",
+          "reveal": "[sarcastic] Woody calls him the fastest draw in the west. Shake him and his art is gone.",
           "dailyDouble": false
         },
         {
@@ -194,7 +214,7 @@
             "Porcelain dolls",
             "Wind-up robots"
           ],
-          "reveal": "The correct answer is ventriloquist dummies! [whispers] The Bensons never say a word, which is somehow way scarier.",
+          "reveal": "[whispers] The Bensons never say a word, which is somehow way scarier.",
           "dailyDouble": false
         },
         {
@@ -210,7 +230,7 @@
             "Luxo Jr.",
             "Red's Dream"
           ],
-          "reveal": "[excited] The correct answer is Tin Toy! Its little hero Tinny helped inspire the whole idea of Toy Story.",
+          "reveal": "[excited] That's Tin Toy! Its little hero Tinny helped inspire the whole idea of Toy Story.",
           "dailyDouble": false
         }
       ]
@@ -240,7 +260,7 @@
             "Zurg",
             "Rex"
           ],
-          "reveal": "The correct answer is Buzz Lightyear! [laughs] White, purple and that very lime green. To infinity and beyond the fashion police.",
+          "reveal": "[laughs] White, purple and that very lime green. To infinity and beyond the fashion police.",
           "palette": [
             "#FFFFFF",
             "#6A3D9A",
@@ -264,7 +284,7 @@
             "Randall",
             "Celia"
           ],
-          "reveal": "The correct answer is Mike Wazowski! Lime green, one giant white eye, and a whole lot of comedy. Put that thing back where it came from.",
+          "reveal": "Lime green, one giant white eye, and a whole lot of comedy. Put that thing back where it came from.",
           "palette": [
             "#8DC63F",
             "#FFFFFF",
@@ -286,7 +306,7 @@
             "Disgust",
             "Bing Bong"
           ],
-          "reveal": "[excited] The correct answer is Joy! Glowing yellow, electric blue hair and a little green dress. She lights up every room, literally.",
+          "reveal": "[excited] Glowing yellow, electric blue hair and a little green dress. She lights up every room, literally.",
           "palette": [
             "#FFE14D",
             "#1F8FFF",
@@ -309,7 +329,7 @@
             "Woody",
             "Bullseye"
           ],
-          "reveal": "The correct answer is Jessie! Red hat, cow print, blue jeans and a red braid. Yodel-ay-hee-hoo!",
+          "reveal": "Red hat, cow print, blue jeans and a red braid. Yodel-ay-hee-hoo!",
           "palette": [
             "#C8102E",
             "#FFFFFF",
@@ -332,7 +352,7 @@
             "Dug",
             "Kevin"
           ],
-          "reveal": "The correct answer is Russell! [chuckles] Yellow cap and shirt, orange neckerchief and a brown sash full of badges. Assisting the elderly badge, coming right up.",
+          "reveal": "[chuckles] Yellow cap and shirt, orange neckerchief and a brown sash full of badges. Assisting the elderly badge, coming right up.",
           "palette": [
             "#F2C230",
             "#F28C28",
@@ -368,7 +388,7 @@
             "Pixar Place",
             "Andy's Backyard"
           ],
-          "reveal": "The correct answer is Toy Story Land! [gasps] Look down and the footprints in the path are giant sneaker prints.",
+          "reveal": "[gasps] Look down and the footprints in the path are giant sneaker prints.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -391,7 +411,7 @@
             "Mouse ears",
             "Safety goggles"
           ],
-          "reveal": "The correct answer is 3D glasses! Those virtual darts and pies feel like they're flying right at you.",
+          "reveal": "Those virtual darts and pies feel like they're flying right at you.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -413,7 +433,7 @@
             "Jack-Jack Express",
             "Elastic Drop"
           ],
-          "reveal": "The correct answer is the Incredicoaster! [laughs] The story? The Parr family is chasing baby Jack-Jack. Relatable for every parent at the parks.",
+          "reveal": "[laughs] The story? The Parr family is chasing baby Jack-Jack. Relatable for every parent at the parks.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -437,7 +457,7 @@
             "Chef Remy's Kitchen Caper",
             "Linguini's Little Chef Ride"
           ],
-          "reveal": "The correct answer is Remy's Ratatouille Adventure! It even smells like fresh baked bread in there. Bon appetit!",
+          "reveal": "That's Remy's Ratatouille Adventure! It even smells like fresh baked bread in there. Bon appetit!",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -462,7 +482,7 @@
             "Who Wants to Be a Millionaire Play It",
             "Golden Dreams"
           ],
-          "reveal": "The correct answer is Superstar Limo! [sarcastic] A ride so short-lived, even Roz would have closed the file on it.",
+          "reveal": "[sarcastic] A ride so short-lived, even Roz would have closed the file on it.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -498,7 +518,7 @@
             "X",
             "R"
           ],
-          "reveal": "The correct answer is the letter I! [chuckles] The lamp is named Luxo Jr., and he hops on that poor I every single movie.",
+          "reveal": "[chuckles] The lamp is named Luxo Jr., and he hops on that poor I every single movie.",
           "dailyDouble": false
         },
         {
@@ -516,7 +536,7 @@
             "Sunnyside Ball",
             "Star Command Ball"
           ],
-          "reveal": "The correct answer is the Luxo Ball, also known as the Pixar Ball! It first bounced in the 1986 short Luxo Jr.",
+          "reveal": "It first bounced in the 1986 short Luxo Jr.",
           "dailyDouble": false
         },
         {
@@ -533,7 +553,7 @@
             "Al's Toy Barn van",
             "Gusteau's food truck"
           ],
-          "reveal": "The correct answer is the Pizza Planet truck! It even shows up in Cars. Spot the rocket on the roof!",
+          "reveal": "That's the Pizza Planet truck! It even shows up in Cars. Spot the rocket on the roof!",
           "dailyDouble": false
         },
         {
@@ -551,7 +571,7 @@
             "USC",
             "Sheridan College"
           ],
-          "reveal": "[excited] The correct answer is CalArts! A113 shows up on license plates, doors and even a camera in Toy Story 3.",
+          "reveal": "[excited] A113 shows up on license plates, doors and even a camera in Toy Story 3.",
           "dailyDouble": false
         },
         {
@@ -568,7 +588,7 @@
             "Don Rickles",
             "Jim Varney"
           ],
-          "reveal": "The correct answer is John Ratzenberger! [laughs] He's been Hamm, the Abominable Snowman, P.T. Flea and more. Cheers to that.",
+          "reveal": "[laughs] He's been Hamm, the Abominable Snowman, P.T. Flea and more. Cheers to that.",
           "dailyDouble": false
         }
       ]

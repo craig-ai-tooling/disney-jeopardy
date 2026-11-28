@@ -41,7 +41,7 @@
             "Dreams",
             "Tears"
           ],
-          "reveal": "The correct answer is screams! [laughs] Until they discover laughs are ten times more powerful. Comedy: the renewable energy of the future.",
+          "reveal": "[laughs] Until they discover laughs are ten times more powerful. Comedy: the renewable energy of the future.",
           "dailyDouble": false
         },
         {
@@ -60,7 +60,7 @@
             "James P. Wazowski",
             "James P. Boggs"
           ],
-          "reveal": "The correct answer is James P. Sullivan! [cheerful] Big, blue, furry... and a total softie at heart.",
+          "reveal": "Sullivan! [cheerful] Big, blue, furry... and a total softie at heart.",
           "dailyDouble": false
         },
         {
@@ -78,24 +78,24 @@
             "A mitten",
             "A hair bow"
           ],
-          "reveal": "The correct answer is a sock! [gasps] Twenty three nineteen! One tiny sock and the whole CDA swoops in. Poor George.",
+          "reveal": "[gasps] Twenty three nineteen! One tiny sock and the whole CDA swoops in. Poor George.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Mike's girlfriend, the snake-haired receptionist at Monsters, Inc.",
-          "answer": "Celia",
+          "clue": "Pixar story artist Bob Peterson voiced this slug-like dispatcher who is always watching. Always.",
+          "answer": "Roz",
           "accept": [
-            "celia",
-            "celia mae"
+            "roz",
+            "agent roz"
           ],
           "choices": [
-            "Celia",
             "Roz",
-            "Medusa",
-            "Fungus"
+            "Celia",
+            "Ms. Flint",
+            "Needleman"
           ],
-          "reveal": "The correct answer is Celia! [mischievously] Her hair literally hisses when Mike's late for dinner. Schmoopsie-poo!",
+          "reveal": "[whispers] Roz is always watching. Always. And she's secretly Number One of the Child Detection Agency.",
           "dailyDouble": false
         },
         {
@@ -111,7 +111,7 @@
             "Pineapple",
             "Mango"
           ],
-          "reveal": "[laughs] The correct answer is lemon! Don't worry, they're just lemon. The Yeti is voiced by Pixar good luck charm John Ratzenberger.",
+          "reveal": "[laughs] Don't worry, they're just lemon. The Yeti is voiced by Pixar good luck charm John Ratzenberger.",
           "dailyDouble": false
         }
       ]
@@ -141,7 +141,7 @@
             "I've Got No Strings",
             "Hi-Diddle-Dee-Dee"
           ],
-          "reveal": "The correct answer is When You Wish Upon a Star! [sighs] It won the Oscar in 1941 and became the Disney theme song. No pressure, little cricket.",
+          "reveal": "[sighs] It won the Oscar in 1941 and became the Disney theme song. No pressure, little cricket.",
           "dailyDouble": false
         },
         {
@@ -158,7 +158,7 @@
             "So This Is Love",
             "Bibbidi-Bobbidi-Boo"
           ],
-          "reveal": "The correct answer is A Dream Is a Wish Your Heart Makes! [cheerful] Ilene Woods won the role of Cinderella with her demo of this song.",
+          "reveal": "[cheerful] Ilene Woods won the role of Cinderella with her demo of this song.",
           "dailyDouble": false
         },
         {
@@ -174,7 +174,7 @@
             "Show Yourself",
             "Some Things Never Change"
           ],
-          "reveal": "The correct answer is All Is Found! [whispers] Where the north wind meets the sea... Mom's lullaby turned out to be a treasure map.",
+          "reveal": "[whispers] Where the north wind meets the sea... Mom's lullaby turned out to be a treasure map.",
           "dailyDouble": false
         },
         {
@@ -190,24 +190,23 @@
             "A Spoonful of Sugar",
             "Chim Chim Cher-ee"
           ],
-          "reveal": "[mischievously] The correct answer is Stay Awake! Tell kids to stay up and they're snoring in seconds. Practically perfect parenting.",
+          "reveal": "[mischievously] Tell kids to stay up and they're snoring in seconds. Practically perfect parenting.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Phil Collins won an Oscar for this song, sung as a lullaby by Kala the gorilla.",
-          "answer": "You'll Be in My Heart",
+          "clue": "In 1941, Mrs. Jumbo cradles her son through the bars of her cage during this Oscar-nominated lullaby.",
+          "answer": "Baby Mine",
           "accept": [
-            "you'll be in my heart",
-            "youll be in my heart"
+            "baby mine"
           ],
           "choices": [
-            "You'll Be in My Heart",
-            "Two Worlds",
-            "Strangers Like Me",
-            "Son of Man"
+            "Baby Mine",
+            "Casey Junior",
+            "Stay Awake",
+            "Feed the Birds"
           ],
-          "reveal": "The correct answer is You'll Be in My Heart! [excited] From Tarzan, 1999. Phil originally wrote it as a lullaby for his own daughter.",
+          "reveal": "[sniffles] Baby Mine. Excuse me, I have something in my eye. Both eyes. It's fine.",
           "dailyDouble": true
         }
       ]
@@ -225,7 +224,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the movie whose bedroom this is.",
+          "clue": "Name the movie from this bedroom",
           "answer": "Toy Story",
           "accept": [
             "toy story"
@@ -236,7 +235,7 @@
             "Inside Out",
             "Up"
           ],
-          "reveal": "The correct answer is Toy Story! [laughs] Andy's cloud wallpaper is so famous it shows up in Pixar Easter eggs everywhere.",
+          "reveal": "[laughs] Andy's cloud wallpaper is so famous it shows up in Pixar Easter eggs everywhere.",
           "media": {
             "type": "image",
             "file": "media/nightmare-before-bedtime--bedrooms-200.jpg",
@@ -246,11 +245,12 @@
               "author": "Disney/Pixar"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This moonlit nursery belongs to which movie?",
+          "clue": "Name the movie from this nursery",
           "answer": "Peter Pan",
           "accept": [
             "peter pan"
@@ -261,17 +261,22 @@
             "One Hundred and One Dalmatians",
             "The Great Mouse Detective"
           ],
-          "reveal": "The correct answer is Peter Pan! [excited] Second star to the right... the Darling nursery is where it all takes off.",
+          "reveal": "[excited] Second star to the right... the Darling nursery is where it all takes off.",
           "media": {
             "type": "image",
-            "prompt": "A cozy Edwardian London nursery at night with three small beds, a wide open window with fluttering curtains, a great clock tower and full moon outside, a dog's kennel-style bed in the corner, no people or characters",
-            "file": "media/nightmare-before-bedtime--bedrooms-400.jpg"
+            "file": "media/nightmare-before-bedtime--bedrooms-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Wendy-darling-peter-pan-14526335-576-416.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "A hallway of glowing magical bedroom doors. Name the movie.",
+          "clue": "Name the movie from this glowing door",
           "answer": "Encanto",
           "accept": [
             "encanto"
@@ -282,7 +287,7 @@
             "Wish",
             "Raya and the Last Dragon"
           ],
-          "reveal": "The correct answer is Encanto! [chuckles] Every Madrigal gets a magic door and a dream bedroom. Except Mirabel. We don't talk about that.",
+          "reveal": "[chuckles] Every Madrigal gets a magic door and a dream bedroom. Except Mirabel. We don't talk about that.",
           "media": {
             "type": "image",
             "file": "media/nightmare-before-bedtime--bedrooms-600.jpg",
@@ -292,7 +297,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -308,7 +314,7 @@
             "The Sword in the Stone",
             "Sleeping Beauty"
           ],
-          "reveal": "The correct answer is Snow White and the Seven Dwarfs! [chuckles] Seven beds, seven nightcaps, and one very full washing line.",
+          "reveal": "[chuckles] Seven beds, seven nightcaps, and one very full washing line.",
           "media": {
             "type": "image",
             "file": "media/nightmare-before-bedtime--bedrooms-800.jpg",
@@ -333,7 +339,7 @@
             "Frozen",
             "Beauty and the Beast"
           ],
-          "reveal": "The correct answer is Tangled! [gasps] Those walls were painted by someone with WAY too much free time and WAY too much hair.",
+          "reveal": "[gasps] Those walls were painted by someone with WAY too much free time and WAY too much hair.",
           "media": {
             "type": "image",
             "prompt": "The inside of a tall stone tower room with every wall and ceiling covered in colorful hand-painted murals of suns and flowers, an open window high above a forest, paint pots and a frying pan on a table, no people or characters",
@@ -369,7 +375,7 @@
             "Snow White",
             "Belle"
           ],
-          "reveal": "The correct answer is Sleeping Beauty! [cheerful] Sleeping Beauty Castle opened with the park in 1955. Very well rested, that castle.",
+          "reveal": "[cheerful] Sleeping Beauty Castle opened with the park in 1955. Very well rested, that castle.",
           "dailyDouble": false
         },
         {
@@ -385,7 +391,7 @@
             "Paint the Night",
             "Disney Dreams!"
           ],
-          "reveal": "The correct answer is World of Color! [excited] Front row tip: you WILL get wet. Bring a poncho and a sense of humor.",
+          "reveal": "[excited] Front row tip: you WILL get wet. Bring a poncho and a sense of humor.",
           "dailyDouble": false
         },
         {
@@ -402,7 +408,7 @@
             "EPCOT Forever",
             "Illuminations"
           ],
-          "reveal": "The correct answer is Luminous! [excited] It replaced Harmonious over World Showcase Lagoon.",
+          "reveal": "[excited] It replaced Harmonious over World Showcase Lagoon.",
           "dailyDouble": false
         },
         {
@@ -419,7 +425,7 @@
             "Wishes",
             "Fantasy in the Sky"
           ],
-          "reveal": "The correct answer is Disney Enchantment! [sighs] Then Happily Ever After came back, and the internet cried happy tears.",
+          "reveal": "[sighs] Then Happily Ever After came back, and the internet cried happy tears.",
           "dailyDouble": false
         },
         {
@@ -437,7 +443,7 @@
             "Disney Enchantment",
             "Wonderful World of Disney"
           ],
-          "reveal": "[impressed] The correct answer is Disney Dreams! Peter Pan's shadow tied the whole show together. True nerds just nodded.",
+          "reveal": "[impressed] Peter Pan's shadow tied the whole show together. True nerds just nodded.",
           "dailyDouble": false
         }
       ]
@@ -466,7 +472,7 @@
             "Bashful",
             "Happy"
           ],
-          "reveal": "The correct answer is Sleepy! [yawns] Sorry... sorry. He's the patron saint of this whole category.",
+          "reveal": "[yawns] Sorry... sorry. He's the patron saint of this whole category.",
           "dailyDouble": false
         },
         {
@@ -483,7 +489,7 @@
             "Sunset",
             "Bedtime"
           ],
-          "reveal": "The correct answer is morning! [laughs] Not the most helpful GPS, but very poetic.",
+          "reveal": "[laughs] Not the most helpful GPS, but very poetic.",
           "dailyDouble": false
         },
         {
@@ -501,7 +507,7 @@
             "A painting",
             "A bedtime story"
           ],
-          "reveal": "The correct answer is a dream! [sarcastic] She wakes up by the riverbank. Classic. Blame the cheese before bed.",
+          "reveal": "[sarcastic] She wakes up by the riverbank. Classic. Blame the cheese before bed.",
           "dailyDouble": false
         },
         {
@@ -517,7 +523,7 @@
             "Amazing Grace",
             "Clair de Lune"
           ],
-          "reveal": "The correct answer is Ave Maria! [whispers] From the scariest nightmare in Disney to the calmest sunrise. Talk about mood whiplash.",
+          "reveal": "[whispers] From the scariest nightmare in Disney to the calmest sunrise. Talk about mood whiplash.",
           "dailyDouble": false
         },
         {
@@ -533,7 +539,7 @@
             "Music Land",
             "Flowers and Trees"
           ],
-          "reveal": "[impressed] The correct answer is Lullaby Land! Ninety-plus years old and still the cutest nap ever animated.",
+          "reveal": "[impressed] Ninety-plus years old and still the cutest nap ever animated.",
           "dailyDouble": false
         }
       ]

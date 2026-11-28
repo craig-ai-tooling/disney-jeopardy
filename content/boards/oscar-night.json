@@ -41,12 +41,12 @@
             "Propellers",
             "Umbrellas"
           ],
-          "reveal": "The correct answer is balloons! [laughs] Pixar's animators figured it would take millions to really lift a house. Details, details.",
+          "reveal": "[laughs] Pixar's animators figured it would take millions to really lift a house. Details, details.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "This eager young Wilderness Explorer stows away on Carl's flying house, hoping to earn his last badge.",
+          "clue": "Name this Wilderness Explorer",
           "answer": "Russell",
           "accept": [
             "russell"
@@ -57,12 +57,22 @@
             "Ellie",
             "Dug"
           ],
-          "reveal": "The correct answer is Russell! [chuckles] Assisting the elderly badge: EARNED. And then some.",
-          "dailyDouble": false
+          "reveal": "[chuckles] Assisting the elderly badge: EARNED. And then some.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/oscar-night--adventure-is-out-there-400.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Russell1.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "This lovable golden retriever wears a collar that lets him talk.",
+          "clue": "Name this talking dog",
           "answer": "Dug",
           "accept": [
             "dug"
@@ -73,24 +83,33 @@
             "Beta",
             "Gamma"
           ],
-          "reveal": "The correct answer is Dug! [excited] I have just met you, and I love you. SQUIRREL!",
-          "dailyDouble": false
+          "reveal": "[excited] I have just met you, and I love you. SQUIRREL!",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/oscar-night--adventure-is-out-there-600.jpg",
+            "source": {
+              "url": "https://pixar.fandom.com/wiki/File:Dug-up.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Disney/Pixar"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Up won the Oscar for Best Original Score for this composer, who also scored Ratatouille and Coco.",
-          "answer": "Michael Giacchino",
+          "clue": "Up's tearjerking opening montage of Carl and Ellie's life is set to this Giacchino waltz.",
+          "answer": "Married Life",
           "accept": [
-            "michael giacchino",
-            "giacchino"
+            "married life"
           ],
           "choices": [
-            "Michael Giacchino",
-            "Randy Newman",
-            "Thomas Newman",
-            "John Williams"
+            "Married Life",
+            "Paradise Found",
+            "Spirit of Adventure",
+            "Carl Goes Up"
           ],
-          "reveal": "The correct answer is Michael Giacchino! [sighs] His waltz Married Life is basically a box of tissues in musical form.",
+          "reveal": "[sighs] Four minutes, zero dialogue, and every adult in the theater sobbing. Married Life, everybody.",
           "dailyDouble": false
         },
         {
@@ -106,7 +125,7 @@
             "Aladdin",
             "Toy Story"
           ],
-          "reveal": "[gasps] The correct answer is Beauty and the Beast! A tale as old as time, and a nomination for the ages.",
+          "reveal": "[gasps] A tale as old as time, and a nomination for the ages.",
           "dailyDouble": false
         }
       ]
@@ -139,7 +158,7 @@
             "Steven Spielberg",
             "Alan Menken"
           ],
-          "reveal": "The correct answer is Walt Disney! [excited] Twenty-two competitive wins, plus four honorary awards. Walt's trophy shelf needed its own zip code.",
+          "reveal": "[excited] Twenty-two competitive wins, plus four honorary awards. Walt's trophy shelf needed its own zip code.",
           "dailyDouble": false
         },
         {
@@ -156,7 +175,7 @@
             "Toy Story 2",
             "The Incredibles"
           ],
-          "reveal": "The correct answer is Finding Nemo! [laughs] Fish are friends, AND fish are Oscar winners.",
+          "reveal": "[laughs] Fish are friends, AND fish are Oscar winners.",
           "dailyDouble": false
         },
         {
@@ -172,7 +191,7 @@
             "Wreck-It Ralph",
             "Bolt"
           ],
-          "reveal": "The correct answer is Frozen! [chuckles] It also won Best Song. The Oscars just could not let it go.",
+          "reveal": "[chuckles] It also won Best Song. The Oscars just could not let it go.",
           "dailyDouble": false
         },
         {
@@ -189,7 +208,7 @@
             "Angela Lansbury",
             "Glynis Johns"
           ],
-          "reveal": "The correct answer is Julie Andrews! [excited] First movie, first Oscar. Practically perfect in every way.",
+          "reveal": "[excited] First movie, first Oscar. Practically perfect in every way.",
           "dailyDouble": false
         },
         {
@@ -206,7 +225,7 @@
             "Bedknobs and Broomsticks",
             "Pete's Dragon"
           ],
-          "reveal": "The correct answer is Who Framed Roger Rabbit! [laughs] P-p-p-please, give it up for the bunny.",
+          "reveal": "[laughs] P-p-p-please, give it up for the bunny.",
           "dailyDouble": false
         }
       ]
@@ -235,7 +254,7 @@
             "Moana",
             "Vivo"
           ],
-          "reveal": "The correct answer is Encanto! [excited] A magical house, a miracle candle, and a family that needs therapy. In a good way.",
+          "reveal": "[excited] A magical house, a miracle candle, and a family that needs therapy. In a good way.",
           "media": {
             "type": "image",
             "file": "media/oscar-night--red-carpet-close-ups-200.jpg",
@@ -261,7 +280,7 @@
             "The Secret Life of Pets",
             "Robin Hood"
           ],
-          "reveal": "The correct answer is Zootopia! [laughs] A city with a tundra, a rainforest AND a desert. Pack layers.",
+          "reveal": "[laughs] A city with a tundra, a rainforest AND a desert. Pack layers.",
           "media": {
             "type": "image",
             "file": "media/oscar-night--red-carpet-close-ups-400.jpg",
@@ -286,7 +305,7 @@
             "Turning Red",
             "Elemental"
           ],
-          "reveal": "The correct answer is Inside Out! [sighs] Those memory orbs are just the cutest little feelings.",
+          "reveal": "[sighs] Those memory orbs are just the cutest little feelings.",
           "media": {
             "type": "image",
             "prompt": "An endless maze of tall shelves holding glowing colored memory orbs in yellow, blue, red, green and purple, inside a vast dreamlike mind landscape, no people, no text, no logos, no copyrighted characters",
@@ -308,7 +327,7 @@
             "Meet the Robinsons",
             "Lightyear"
           ],
-          "reveal": "The correct answer is Big Hero 6! [excited] San Fransokyo, the city where the windsocks are koi fish. Hairy baby!",
+          "reveal": "[excited] San Fransokyo, the city where the windsocks are koi fish. Hairy baby!",
           "media": {
             "type": "image",
             "prompt": "A futuristic hybrid city of steep hills and cable cars with pagoda-style rooftops, a red suspension bridge with gateway-shaped towers and koi-fish wind turbines floating in the sky, no people, no text, no logos, no copyrighted characters",
@@ -329,7 +348,7 @@
             "Frozen II",
             "The Sword in the Stone"
           ],
-          "reveal": "The correct answer is Brave! [whispers] Follow the wisps... they lead you to your fate. Or to a bear. Usually a bear.",
+          "reveal": "[whispers] Follow the wisps... they lead you to your fate. Or to a bear. Usually a bear.",
           "media": {
             "type": "image",
             "prompt": "A misty ring of ancient standing stones in the Scottish Highlands, glowing blue will-o-the-wisps floating among them, a torn family tapestry and a longbow on a mossy rock, no people, no text, no logos, no copyrighted characters",
@@ -368,7 +387,7 @@
             "The Hollywood Bowl",
             "The El Capitan Theatre"
           ],
-          "reveal": "The correct answer is the Chinese Theatre! [excited] Where countless stars pressed their handprints in cement out in Hollywood. Mine would just be a smudge.",
+          "reveal": "[excited] Where countless stars pressed their handprints in cement out in Hollywood. Mine would just be a smudge.",
           "dailyDouble": false
         },
         {
@@ -387,7 +406,7 @@
             "Gran Fiesta Tour",
             "Frozen Ever After"
           ],
-          "reveal": "The correct answer is Remy's Ratatouille Adventure! [laughs] You get shrunk down to rat size. Finally, a ride where I'm the right height.",
+          "reveal": "[laughs] You get shrunk down to rat size. Finally, a ride where I'm the right height.",
           "dailyDouble": false
         },
         {
@@ -403,7 +422,7 @@
             "Toy Story Playland",
             "Andy's Backyard"
           ],
-          "reveal": "The correct answer is Toy Story Land! [chuckles] Everything is giant, because YOU are the toy. Watch out for Andy's sneakers.",
+          "reveal": "[chuckles] Everything is giant, because YOU are the toy. Watch out for Andy's sneakers.",
           "dailyDouble": false
         },
         {
@@ -421,7 +440,7 @@
             "Critter Country",
             "Tomorrowland"
           ],
-          "reveal": "The correct answer is Mickey's Toontown! [mischievously] Just avoid the dip. Trust me on this one.",
+          "reveal": "[mischievously] Just avoid the dip. Trust me on this one.",
           "dailyDouble": false
         },
         {
@@ -438,7 +457,7 @@
             "Hong Kong Disneyland",
             "Disney California Adventure"
           ],
-          "reveal": "The correct answer is Shanghai Disneyland! [excited] The world's first Zootopia land. Please do NOT let Flash run the ticket booth.",
+          "reveal": "[excited] The world's first Zootopia land. Please do NOT let Flash run the ticket booth.",
           "dailyDouble": false
         }
       ]
@@ -472,7 +491,7 @@
             "A bunny",
             "A dragon"
           ],
-          "reveal": "The correct answer is a baby boy! [sighs] I cried, then got really hungry. Classic Pixar combo.",
+          "reveal": "[sighs] I cried, then got really hungry. Classic Pixar combo.",
           "dailyDouble": false
         },
         {
@@ -488,7 +507,7 @@
             "Poker",
             "Dominoes"
           ],
-          "reveal": "The correct answer is chess! [laughs] Geri later showed up in Toy Story 2 as the toy cleaner. Busy guy.",
+          "reveal": "[laughs] Geri later showed up in Toy Story 2 as the toy cleaner. Busy guy.",
           "dailyDouble": false
         },
         {
@@ -506,7 +525,7 @@
             "Pelican",
             "Puffin"
           ],
-          "reveal": "The correct answer is a sandpiper! [excited] The feathers were so realistic, people asked if it was live action.",
+          "reveal": "[excited] The feathers were so realistic, people asked if it was live action.",
           "dailyDouble": true
         },
         {
@@ -522,7 +541,7 @@
             "Red's Dream",
             "Knick Knack"
           ],
-          "reveal": "The correct answer is Tin Toy! [chuckles] That terrifying drooly baby helped inspire Toy Story. Thanks, baby.",
+          "reveal": "[chuckles] That terrifying drooly baby helped inspire Toy Story. Thanks, baby.",
           "dailyDouble": false
         },
         {
@@ -539,7 +558,7 @@
             "The Three Little Pigs",
             "The Tortoise and the Hare"
           ],
-          "reveal": "[gasps] The correct answer is The Old Mill! It won the cartoon Oscar AND a technical award for the camera itself.",
+          "reveal": "[gasps] That's The Old Mill! It won the cartoon Oscar AND a technical award for the camera itself.",
           "dailyDouble": false
         }
       ]

@@ -40,7 +40,7 @@
             "1969",
             "1975"
           ],
-          "reveal": "The correct answer is 1971! [excited] Walt Disney World opened with just one theme park and two hotels.",
+          "reveal": "[excited] Walt Disney World opened with just one theme park and two hotels.",
           "dailyDouble": false
         },
         {
@@ -60,7 +60,7 @@
             "May 1",
             "April 22"
           ],
-          "reveal": "The correct answer is October 1st! Eleven years to the day after Magic Kingdom.",
+          "reveal": "Eleven years to the day after Magic Kingdom.",
           "dailyDouble": false
         },
         {
@@ -79,25 +79,28 @@
             "Hollywood Pictures Park",
             "Disney Backlot Studios"
           ],
-          "reveal": "The correct answer is Disney-MGM Studios! [chuckles] It got its new name in 2008.",
+          "reveal": "[chuckles] It got its new name in 2008.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Shanghai Disneyland opened in June of this year.",
-          "answer": "2016",
+          "clue": "Disneyland's July 1955 preview day was invitation-only, yet about half of the 28,000 guests got in using these.",
+          "answer": "Counterfeit tickets",
           "accept": [
-            "2016",
-            "twenty sixteen",
-            "two thousand sixteen"
+            "counterfeit tickets",
+            "fake tickets",
+            "forged tickets",
+            "counterfeit invitations",
+            "fake invitations",
+            "forged invitations"
           ],
           "choices": [
-            "2016",
-            "2005",
-            "2012",
-            "2019"
+            "Counterfeit tickets",
+            "Employee badges",
+            "Press passes",
+            "Ride coupons"
           ],
-          "reveal": "The correct answer is 2016! [excited] Its castle is the largest Disney castle in the world.",
+          "reveal": "[laughs] Counterfeit tickets AND ladders over the berm. Some folks sold rides over their own fence for five bucks.",
           "dailyDouble": false
         },
         {
@@ -113,7 +116,7 @@
             "Bloody Monday",
             "Meltdown Sunday"
           ],
-          "reveal": "The correct answer is Black Sunday! [sighs] Fake tickets, huge crowds, a heat wave and rides breaking down. It worked out okay in the end.",
+          "reveal": "[sighs] Fake tickets, huge crowds, a heat wave and rides breaking down. It worked out okay in the end.",
           "dailyDouble": false
         }
       ]
@@ -144,7 +147,7 @@
             "Fantasia",
             "Bambi"
           ],
-          "reveal": "The correct answer is Snow White and the Seven Dwarfs! [excited] People called it Disney's Folly. Then it was a smash hit.",
+          "reveal": "[excited] People called it Disney's Folly. Then it was a smash hit.",
           "dailyDouble": false
         },
         {
@@ -160,7 +163,7 @@
             "The Band Concert",
             "Mickey's Choo-Choo"
           ],
-          "reveal": "The correct answer is Steamboat Willie! [laughs] Mickey whistling at the wheel of a riverboat.",
+          "reveal": "[laughs] Mickey whistling at the wheel of a riverboat.",
           "dailyDouble": false
         },
         {
@@ -176,7 +179,7 @@
             "Dumbo",
             "Bambi"
           ],
-          "reveal": "The correct answer is Fantasia! [gasps] Only a few theaters could play Fantasound. It was a very early version of surround sound.",
+          "reveal": "[gasps] Only a few theaters could play Fantasound. It was a very early version of surround sound.",
           "dailyDouble": false
         },
         {
@@ -195,7 +198,7 @@
             "The Pantages",
             "Carthay Circle Theatre"
           ],
-          "reveal": "The correct answer is the El Capitan Theatre! Disney restored the old Hollywood theater, and it still hosts many Disney premieres.",
+          "reveal": "Disney restored the old Hollywood theater, and it still hosts many Disney premieres.",
           "dailyDouble": true
         },
         {
@@ -213,7 +216,7 @@
             "Grauman's Egyptian Theatre",
             "The Orpheum"
           ],
-          "reveal": "The correct answer is the Carthay Circle Theatre! [chuckles] The real theater was torn down in 1969. The California Adventure copy serves dinner.",
+          "reveal": "[chuckles] The real theater was torn down in 1969. The California Adventure copy serves dinner.",
           "dailyDouble": false
         }
       ]
@@ -223,7 +226,7 @@
       "title": "Grand Opening Gallery",
       "kind": "media",
       "format": "picture",
-      "intro": "[excited] Picture time! These are real photos. Name the place that opened on the date in the clue.",
+      "intro": "[excited] Picture time! Real photos of park icons that were there on opening day. Name what you're looking at.",
       "art": {
         "prompt": "Original painterly digital illustration, 16:9, cinematic lighting, rich saturated colour, no people, no characters, no logos, no text or lettering. A gallery wall of framed vintage-style theme park photographs and souvenir tickets, a velvet rope in front, warm museum lighting.",
         "file": "media/opening-day--grand-opening-gallery.jpg"
@@ -231,7 +234,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This EPCOT icon opened with the park in 1982. Name it.",
+          "clue": "Name this opening-day park icon",
           "answer": "Spaceship Earth",
           "accept": [
             "spaceship earth"
@@ -242,7 +245,7 @@
             "Mission: SPACE",
             "Imagination!"
           ],
-          "reveal": "The correct answer is Spaceship Earth! This photo is from 1983. The ride inside tells the story of human communication.",
+          "reveal": "That's Spaceship Earth! This photo is from 1983. The ride inside tells the story of human communication.",
           "media": {
             "type": "image",
             "file": "media/opening-day--grand-opening-gallery-200.jpg",
@@ -252,11 +255,12 @@
               "author": "Richard Guy Wilson"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This giant carved centerpiece opened with Disney's Animal Kingdom in 1998.",
+          "clue": "Name this opening-day park icon",
           "answer": "The Tree of Life",
           "accept": [
             "the tree of life",
@@ -268,7 +272,7 @@
             "Expedition Everest",
             "Pride Rock"
           ],
-          "reveal": "The correct answer is the Tree of Life! [excited] It has over three hundred animals carved into its trunk and roots.",
+          "reveal": "[excited] It has over three hundred animals carved into its trunk and roots.",
           "media": {
             "type": "image",
             "file": "media/opening-day--grand-opening-gallery-400.jpg",
@@ -278,11 +282,12 @@
               "author": "Jedi94"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "This castle greeted guests on Disneyland's opening day in 1955.",
+          "clue": "Name this castle",
           "answer": "Sleeping Beauty Castle",
           "accept": [
             "sleeping beauty castle",
@@ -295,7 +300,7 @@
             "Le Château de la Belle au Bois Dormant",
             "Enchanted Storybook Castle"
           ],
-          "reveal": "The correct answer is Sleeping Beauty Castle! [chuckles] It opened four years before the movie Sleeping Beauty even came out.",
+          "reveal": "[chuckles] It opened four years before the movie Sleeping Beauty even came out.",
           "media": {
             "type": "image",
             "file": "media/opening-day--grand-opening-gallery-600.jpg",
@@ -305,11 +310,12 @@
               "author": "Melissa Hillier"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "When it opened in 1959, this Disneyland mountain was home to the world's first tubular steel roller coaster.",
+          "clue": "Name the attraction inside this mountain",
           "answer": "Matterhorn Bobsleds",
           "accept": [
             "matterhorn bobsleds",
@@ -322,7 +328,7 @@
             "Space Mountain",
             "Expedition Everest"
           ],
-          "reveal": "The correct answer is the Matterhorn Bobsleds! [excited] This photo is from November 1959, the year it opened.",
+          "reveal": "[excited] This photo is from November 1959, the year it opened.",
           "media": {
             "type": "image",
             "file": "media/opening-day--grand-opening-gallery-800.jpg",
@@ -332,11 +338,12 @@
               "author": "Orange County Archives"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "This smoking volcano has stood at the center of Tokyo DisneySea since the park opened in 2001.",
+          "clue": "Name this volcano",
           "answer": "Mount Prometheus",
           "accept": [
             "mount prometheus",
@@ -350,7 +357,7 @@
             "Big Thunder Mountain",
             "Pele's Peak"
           ],
-          "reveal": "The correct answer is Mount Prometheus! [gasps] It rumbles and spits fire during the day. Journey to the Center of the Earth runs inside.",
+          "reveal": "[gasps] It rumbles and spits fire during the day. Journey to the Center of the Earth runs inside.",
           "media": {
             "type": "image",
             "file": "media/opening-day--grand-opening-gallery-1000.jpg",
@@ -360,7 +367,8 @@
               "author": "Okwhatev at en.wikipedia"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -391,7 +399,7 @@
             "Jungle Cruise",
             "Storybook Land Canal Boats"
           ],
-          "reveal": "The correct answer is It's a Small World! [laughs] And now that song will be in your head for the rest of the game. You're welcome.",
+          "reveal": "[laughs] And now that song will be in your head for the rest of the game. You're welcome.",
           "dailyDouble": false
         },
         {
@@ -407,7 +415,7 @@
             "Astro Orbiter",
             "Tron Lightcycle Run"
           ],
-          "reveal": "The correct answer is Space Mountain! [excited] It opened in Florida before Disneyland got one in 1977.",
+          "reveal": "[excited] It opened in Florida before Disneyland got one in 1977.",
           "dailyDouble": false
         },
         {
@@ -424,7 +432,7 @@
             "Jungle Cruise",
             "It's a Small World"
           ],
-          "reveal": "The correct answer is Pirates of the Caribbean! [laughs] Yo ho, yo ho. A pirate's life for me.",
+          "reveal": "[laughs] Yo ho, yo ho. A pirate's life for me.",
           "dailyDouble": false
         },
         {
@@ -442,7 +450,7 @@
             "Star Tours",
             "Star Wars: Galactic Starcruiser"
           ],
-          "reveal": "The correct answer is Rise of the Resistance! [excited] Its virtual queue was so popular that it filled up within minutes of the park opening.",
+          "reveal": "[excited] Its virtual queue was so popular that it filled up within minutes of the park opening.",
           "dailyDouble": false
         },
         {
@@ -461,7 +469,7 @@
             "Country Bear Jamboree",
             "Carousel of Progress"
           ],
-          "reveal": "The correct answer is the Enchanted Tiki Room! [laughs] Birds sing words and the flowers croon. In the tiki tiki tiki tiki tiki room.",
+          "reveal": "[laughs] Birds sing words and the flowers croon. In the tiki tiki tiki tiki tiki room.",
           "dailyDouble": false
         }
       ]
@@ -491,7 +499,7 @@
             "Richard Nixon",
             "John F. Kennedy"
           ],
-          "reveal": "The correct answer is Ronald Reagan! [excited] He hosted with Art Linkletter and Bob Cummings, live on ABC.",
+          "reveal": "[excited] He hosted with Art Linkletter and Bob Cummings, live on ABC.",
           "dailyDouble": false
         },
         {
@@ -510,7 +518,7 @@
             "Elias Disney",
             "Herbert Disney"
           ],
-          "reveal": "The correct answer is Roy O. Disney! [sighs] He insisted on calling it Walt Disney World, so everyone would know whose dream it was.",
+          "reveal": "Disney! [sighs] He insisted on calling it Walt Disney World, so everyone would know whose dream it was.",
           "dailyDouble": false
         },
         {
@@ -529,7 +537,7 @@
             "Cobblestones",
             "Wet paint"
           ],
-          "reveal": "The correct answer is asphalt! [laughs] It was poured the night before. In the heat, it was basically gooey.",
+          "reveal": "[laughs] It was poured the night before. In the heat, it was basically gooey.",
           "dailyDouble": false
         },
         {
@@ -549,7 +557,7 @@
             "Ride queues",
             "Ticket booths"
           ],
-          "reveal": "The correct answer is drinking fountains! [chuckles] Walt picked the restrooms. Smart choice, but guests were very thirsty in the heat.",
+          "reveal": "[chuckles] Walt picked the restrooms. Smart choice, but guests were very thirsty in the heat.",
           "dailyDouble": false
         },
         {
@@ -567,7 +575,7 @@
             "Art Linkletter",
             "Jack Lindquist"
           ],
-          "reveal": "The correct answer is Dave MacPherson! [excited] Ticket number one, from July 18, 1955, the first day open to the public. He paid one dollar to get in.",
+          "reveal": "[excited] Ticket number one, from July 18, 1955, the first day open to the public. He paid one dollar to get in.",
           "dailyDouble": false
         }
       ]

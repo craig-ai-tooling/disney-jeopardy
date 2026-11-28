@@ -37,12 +37,12 @@
             "A bull",
             "A deer"
           ],
-          "reveal": "The correct answer is a goat! [laughs] Half man, half goat, ALL attitude.",
+          "reveal": "[laughs] Half man, half goat, ALL attitude.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Hercules falls for this sharp-tongued woman, who prefers to be called Meg.",
+          "clue": "Name this Hercules heroine",
           "answer": "Megara",
           "accept": [
             "megara",
@@ -54,8 +54,18 @@
             "Alcmene",
             "Persephone"
           ],
-          "reveal": "The correct answer is Megara! [mischievously] She won't say she's in love. We all know she is.",
-          "dailyDouble": false
+          "reveal": "[mischievously] She won't say she's in love. We all know she is.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/mythology-mayhem--go-the-distance-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Megara.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
@@ -73,23 +83,24 @@
             "A nose",
             "An ear"
           ],
-          "reveal": "The correct answer is an eye! [chuckles] One eyeball, three sisters. Imagine the arguments.",
+          "reveal": "[chuckles] One eyeball, three sisters. Imagine the arguments.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Hercules becomes a celebrity hero in this ancient Greek city, the Big Olive.",
-          "answer": "Thebes",
+          "clue": "This actor voiced fast-talking Hades and reportedly ad-libbed much of the role, turning a slow villain into a used-car salesman.",
+          "answer": "James Woods",
           "accept": [
-            "thebes"
+            "james woods",
+            "woods"
           ],
           "choices": [
-            "Thebes",
-            "Athens",
-            "Sparta",
-            "Troy"
+            "James Woods",
+            "Rip Torn",
+            "Danny DeVito",
+            "Tate Donovan"
           ],
-          "reveal": "The correct answer is Thebes! [laughs] The Big Olive. Phil calls it that, so it's official.",
+          "reveal": "[laughs] James Woods talked so fast the animators had to redraw Hades around him. Name is Hades, lord of the dead, hi, how ya doin'?",
           "dailyDouble": false
         },
         {
@@ -106,7 +117,7 @@
             "The Furies",
             "The Gorgons"
           ],
-          "reveal": "The correct answer is the Titans! [dramatic pause] Lava, ice, wind and rock... and one big Cyclops tagging along.",
+          "reveal": "[dramatic pause] Lava, ice, wind and rock... and one big Cyclops tagging along.",
           "dailyDouble": false
         }
       ],
@@ -139,48 +150,12 @@
             "A spear",
             "An oar"
           ],
-          "reveal": "The correct answer is his magic fishhook! [excited] No hook, no Maui. Simple as that.",
+          "reveal": "[excited] No hook, no Maui. Simple as that.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "Maui's favorite form is this bird of prey.",
-          "answer": "A hawk",
-          "accept": [
-            "hawk",
-            "a hawk"
-          ],
-          "choices": [
-            "A hawk",
-            "An eagle",
-            "An owl",
-            "A falcon"
-          ],
-          "reveal": "The correct answer is a hawk! [chuckles] Giant hawk Maui. Very majestic. Very feathery.",
-          "dailyDouble": false
-        },
-        {
-          "value": 600,
-          "clue": "Moana's name means this in several Polynesian languages, fitting for a girl the waves choose.",
-          "answer": "Ocean",
-          "accept": [
-            "ocean",
-            "the ocean",
-            "sea",
-            "the sea"
-          ],
-          "choices": [
-            "Ocean",
-            "Island",
-            "Wave",
-            "Star"
-          ],
-          "reveal": "The correct answer is ocean! [whispers] The ocean chose her. And she was literally named after it. Destiny.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Moana and Maui are attacked by these tiny pirates who wear coconut armor.",
+          "clue": "Name these tiny pirates",
           "answer": "The Kakamora",
           "accept": [
             "kakamora",
@@ -193,11 +168,38 @@
             "The Tiki",
             "The Mini Mauis"
           ],
-          "reveal": "The correct answer is the Kakamora! [laughs] Small, coconutty and SHOCKINGLY organized.",
+          "reveal": "[laughs] Small, coconutty and SHOCKINGLY organized.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/mythology-mayhem--maui-wowie-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Kakamora.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
+        },
+        {
+          "value": 600,
+          "clue": "Maui's favorite form is this bird of prey.",
+          "answer": "A hawk",
+          "accept": [
+            "hawk",
+            "a hawk"
+          ],
+          "choices": [
+            "A hawk",
+            "An eagle",
+            "An owl",
+            "A falcon"
+          ],
+          "reveal": "[chuckles] Giant hawk Maui. Very majestic. Very feathery.",
           "dailyDouble": false
         },
         {
-          "value": 1000,
+          "value": 800,
           "clue": "Glittery crab Tamatoa lives in Lalotai, also known as the Realm of these.",
           "answer": "Monsters",
           "accept": [
@@ -211,7 +213,25 @@
             "Ancestors",
             "Dragons"
           ],
-          "reveal": "The correct answer is monsters! [mischievously] Lalotai, the Realm of Monsters. Shiny, but very bad for your health.",
+          "reveal": "[mischievously] Lalotai, the Realm of Monsters. Shiny, but very bad for your health.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "Glam crab Tamatoa sings Shiny in the voice of this Flight of the Conchords star.",
+          "answer": "Jemaine Clement",
+          "accept": [
+            "jemaine clement",
+            "jemaine",
+            "clement"
+          ],
+          "choices": [
+            "Jemaine Clement",
+            "Bret McKenzie",
+            "Taika Waititi",
+            "Alan Tudyk"
+          ],
+          "reveal": "[excited] Jemaine Clement gave us a crab doing David Bowie. Honestly? Shiny.",
           "dailyDouble": false
         }
       ],
@@ -240,7 +260,7 @@
             "Raya and the Last Dragon",
             "Brave"
           ],
-          "reveal": "The correct answer is Moana! [excited] The glowing heart of Te Fiti. Please put it back where you found it.",
+          "reveal": "[excited] The glowing heart of Te Fiti. Please put it back where you found it.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up that pulls back to reveal a small glowing green spiral-carved stone resting on black lava rock, turquoise waves and a distant tropical island. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -261,7 +281,7 @@
             "The Sword in the Stone",
             "Atlantis: The Lost Empire"
           ],
-          "reveal": "The correct answer is Hercules! [chuckles] A lightning-bolt medallion. Zeus approves.",
+          "reveal": "[chuckles] A lightning-bolt medallion. Zeus approves.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up that pulls back to reveal a gold medallion with a lightning-bolt emblem on a leather cord, lying on a marble pedestal between Greek columns and clouds. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -283,7 +303,7 @@
             "Moana",
             "Encanto"
           ],
-          "reveal": "The correct answer is Raya and the Last Dragon! [gasps] The dragon gem, broken into pieces. Put it back together and save Kumandra.",
+          "reveal": "[gasps] The dragon gem, broken into pieces. Put it back together and save Kumandra.",
           "media": {
             "type": "image",
             "file": "media/mythology-mayhem--zoom-of-the-gods-600.jpg",
@@ -308,7 +328,7 @@
             "Balto",
             "Bambi"
           ],
-          "reveal": "The correct answer is Brother Bear! [whispers] A carved bear totem under the northern lights. The spirits are watching.",
+          "reveal": "[whispers] A carved bear totem under the northern lights. The spirits are watching.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up that pulls back to reveal a small carved stone bear totem on a leather necklace, resting on snow under swirling green northern lights and pine forest. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -330,7 +350,7 @@
             "Sleeping Beauty",
             "Brave"
           ],
-          "reveal": "The correct answer is The Black Cauldron! [dramatic pause] Very dark, very spooky, and a TRUE Disney nerd's pick.",
+          "reveal": "[dramatic pause] Very dark, very spooky, and a TRUE Disney nerd's pick.",
           "media": {
             "type": "image",
             "prompt": "Extreme close-up that pulls back to reveal an ominous black iron cauldron oozing green mist in a ruined stone castle hall, lit by flickering torchlight. Original painterly storybook illustration, 16:9, cinematic lighting, rich color, no people, no characters, no text, no logos.",
@@ -364,7 +384,7 @@
             "Hercules",
             "Moana"
           ],
-          "reveal": "The correct answer is Aladdin! [laughs] Watch out for the camel. He spits. On PURPOSE.",
+          "reveal": "[laughs] Watch out for the camel. He spits. On PURPOSE.",
           "dailyDouble": false
         },
         {
@@ -381,7 +401,7 @@
             "Mermaid Lagoon",
             "Port Discovery"
           ],
-          "reveal": "The correct answer is Mysterious Island! [excited] Nemo's secret base inside a rumbling volcano. Peak Imagineering.",
+          "reveal": "[excited] Nemo's secret base inside a rumbling volcano. Peak Imagineering.",
           "dailyDouble": false
         },
         {
@@ -398,7 +418,7 @@
             "Kronos",
             "Hyperion"
           ],
-          "reveal": "The correct answer is Prometheus! [chuckles] Mount Prometheus even burps fire now and then. Hades would be jealous.",
+          "reveal": "[chuckles] Mount Prometheus even burps fire now and then. Hades would be jealous.",
           "dailyDouble": false
         },
         {
@@ -415,7 +435,7 @@
             "The Nisse",
             "The Tiki"
           ],
-          "reveal": "The correct answer is the Menehune! [whispers] Legend says they build at night. Look closely, they're hiding everywhere.",
+          "reveal": "[whispers] Legend says they build at night. Look closely, they're hiding everywhere.",
           "dailyDouble": false
         },
         {
@@ -431,7 +451,7 @@
             "Fred",
             "Steve"
           ],
-          "reveal": "The correct answer is Harold! [laughs] A very scary yeti with a VERY friendly name.",
+          "reveal": "[laughs] A very scary yeti with a VERY friendly name.",
           "dailyDouble": false
         }
       ],
@@ -449,19 +469,30 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In a 2001 Disney film, Milo's expedition searches for this legendary sunken city.",
-          "answer": "Atlantis",
+          "clue": "Name this dragon",
+          "answer": "Sisu",
           "accept": [
-            "atlantis"
+            "sisu",
+            "sisudatu"
           ],
           "choices": [
-            "Atlantis",
-            "El Dorado",
-            "Lemuria",
-            "Shangri-La"
+            "Sisu",
+            "Mushu",
+            "Elliott",
+            "Pagu"
           ],
-          "reveal": "The correct answer is Atlantis! [excited] It's in the title, folks. Easy points!",
-          "dailyDouble": false
+          "reveal": "[excited] The last dragon herself! Sisu says she's not the best swimmer... she's the best SWIMMER, actually.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/mythology-mayhem--lost-empires-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Sisu.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -476,7 +507,7 @@
             "Sandra Oh",
             "Lucy Liu"
           ],
-          "reveal": "The correct answer is Awkwafina! [laughs] Kelly Marie Tran voices Raya, so close but no dragon.",
+          "reveal": "[laughs] Kelly Marie Tran voices Raya, so close but no dragon.",
           "dailyDouble": false
         },
         {
@@ -494,7 +525,7 @@
             "The Darkness",
             "The Nightmares"
           ],
-          "reveal": "The correct answer is the Druun! [sighs] Purple, sparkly, and absolutely NOT fun.",
+          "reveal": "[sighs] Purple, sparkly, and absolutely NOT fun.",
           "dailyDouble": false
         },
         {
@@ -513,7 +544,7 @@
             "The Explorer's Atlas",
             "The Codex of Kida"
           ],
-          "reveal": "The correct answer is the Shepherd's Journal! [mischievously] Only Milo could read it. Good thing he's a nerd.",
+          "reveal": "[mischievously] Only Milo could read it. Good thing he's a nerd.",
           "dailyDouble": true
         },
         {
@@ -530,7 +561,7 @@
             "Paul Frommer",
             "J. R. R. Tolkien"
           ],
-          "reveal": "The correct answer is Marc Okrand! [excited] Klingon AND Atlantean. That man's mouth deserves a museum.",
+          "reveal": "[excited] Klingon AND Atlantean. That man's mouth deserves a museum.",
           "dailyDouble": false
         }
       ],

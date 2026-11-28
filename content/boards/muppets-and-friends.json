@@ -39,7 +39,7 @@
             "Life's a Happy Song",
             "Pictures in My Head"
           ],
-          "reveal": "[excited] The correct answer is Rainbow Connection! The lovers, the dreamers, and me. It earned an Oscar nomination.",
+          "reveal": "[excited] The lovers, the dreamers, and me. It earned an Oscar nomination.",
           "dailyDouble": false
         },
         {
@@ -56,7 +56,7 @@
             "Tim Curry",
             "Anthony Hopkins"
           ],
-          "reveal": "The correct answer is Michael Caine! He played it completely straight, as if the Muppets were real actors. [laughs] Legend.",
+          "reveal": "That's Michael Caine! He played it completely straight, as if the Muppets were real actors. [laughs] Legend.",
           "dailyDouble": false
         },
         {
@@ -73,24 +73,26 @@
             "Jack Black",
             "Ricky Gervais"
           ],
-          "reveal": "The correct answer is Jason Segel! He co-wrote the movie too. A true Muppet fan.",
+          "reveal": "That's Jason Segel! He co-wrote the movie too. A true Muppet fan.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In The Muppet Christmas Carol, Gonzo narrates the story playing this famous author.",
-          "answer": "Charles Dickens",
+          "clue": "In The Muppet Christmas Carol, Statler and Waldorf play these chained-up former business partners of Scrooge.",
+          "answer": "The Marley Brothers",
           "accept": [
-            "charles dickens",
-            "dickens"
+            "marley brothers",
+            "the marley brothers",
+            "jacob and robert marley",
+            "the marleys"
           ],
           "choices": [
-            "Charles Dickens",
-            "Mark Twain",
-            "Robert Louis Stevenson",
-            "Hans Christian Andersen"
+            "The Marley Brothers",
+            "The Fozziwig Brothers",
+            "The Cratchit Brothers",
+            "The Ghosts of Christmas Past"
           ],
-          "reveal": "The correct answer is Charles Dickens! With Rizzo the Rat as his sidekick. [chuckles] Light the lamp, not the rat!",
+          "reveal": "[laughs] Jacob and Robert Marley, doomed to wear chains forever... and still heckling. Some things never change.",
           "dailyDouble": false
         },
         {
@@ -108,7 +110,7 @@
             "Paul Williams",
             "Randy Newman"
           ],
-          "reveal": "[gasps] The correct answer is Bret McKenzie! An Oscar for a song about whether you're a man or a Muppet. Iconic.",
+          "reveal": "[gasps] An Oscar for a song about whether you're a man or a Muppet. Iconic.",
           "dailyDouble": true
         }
       ]
@@ -138,7 +140,7 @@
             "Turtle",
             "Lizard"
           ],
-          "reveal": "[excited] The correct answer is a frog! [laughs] It's not easy being green.",
+          "reveal": "[excited] [laughs] It's not easy being green.",
           "dailyDouble": false
         },
         {
@@ -155,7 +157,7 @@
             "Pepe",
             "Beauregard"
           ],
-          "reveal": "The correct answer is Robin! He sang 'Halfway Down the Stairs,' and it was a hit.",
+          "reveal": "That's Robin! He sang 'Halfway Down the Stairs,' and it was a hit.",
           "dailyDouble": false
         },
         {
@@ -174,7 +176,7 @@
             "Hi-ya",
             "Mahna Mahna"
           ],
-          "reveal": "The correct answer is wocka wocka! [laughs] It's funnier when he says it. Mostly.",
+          "reveal": "[laughs] It's funnier when he says it. Mostly.",
           "dailyDouble": false
         },
         {
@@ -190,34 +192,33 @@
             "Lew Zealand",
             "Pepe"
           ],
-          "reveal": "The correct answer is Beaker! Meep meep! [chuckles] Everything in Muppet Labs explodes on him.",
+          "reveal": "Meep meep! [chuckles] Everything in Muppet Labs explodes on him.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "This flamboyant keyboard player leads the Electric Mayhem band.",
-          "answer": "Dr. Teeth",
+          "clue": "Electric Mayhem's bald, sunglasses-wearing sax player Zoot was performed from the start by this puppeteer, also Dr. Bunsen Honeydew.",
+          "answer": "Dave Goelz",
           "accept": [
-            "dr. teeth",
-            "doctor teeth",
-            "dr teeth"
+            "dave goelz",
+            "goelz"
           ],
           "choices": [
-            "Dr. Teeth",
-            "Floyd Pepper",
-            "Zoot",
-            "Janice"
+            "Dave Goelz",
+            "Jerry Nelson",
+            "Richard Hunt",
+            "Frank Oz"
           ],
-          "reveal": "The correct answer is Dr. Teeth! Look for that gold tooth. [laughs] The band's drummer is Animal, of course.",
+          "reveal": "[excited] Dave Goelz! Zoot, Bunsen AND a certain whatever-he-is with a hooked nose. Busy hands.",
           "dailyDouble": false
         }
       ]
     },
     {
       "id": "whose-stuff-is-this",
-      "title": "Whose Stuff Is This?",
+      "title": "Name That Muppet",
       "kind": "media",
-      "intro": "Picture category! Each picture shows something a Muppet owns. Tell me which Muppet.",
+      "intro": "Picture category! Each picture shows a Muppet, and the higher the value, the closer we zoom. [chuckles] Name that Muppet!",
       "art": {
         "prompt": "A messy backstage prop table covered in hats, a drumstick, a whisk, a tiny cannon and a pearl necklace under a work lamp, original painterly animated-film style artwork, wide 16:9 composition, no text, no logos, no recognizable copyrighted characters.",
         "file": "media/muppets-and-friends--whose-stuff-is-this.jpg"
@@ -226,7 +227,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Whose stuff is this?",
+          "clue": "Name this Muppet",
           "answer": "Miss Piggy",
           "accept": [
             "miss piggy",
@@ -238,17 +239,22 @@
             "Camilla",
             "Fozzie Bear"
           ],
-          "reveal": "[excited] The correct answer is Miss Piggy! Pearls, a tiara, and a karate chop. Hi-ya!",
+          "reveal": "[excited] Moi! Pearls, a tiara, and a karate chop on standby. Hi-ya!",
           "media": {
             "type": "image",
-            "prompt": "A sparkling tiara, a pearl necklace and long lavender evening gloves on a pink satin pillow, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
-            "file": "media/muppets-and-friends--whose-stuff-is-this-200.jpg"
+            "file": "media/muppets-and-friends--whose-stuff-is-this-200.jpg",
+            "source": {
+              "url": "https://muppet.fandom.com/wiki/File:Miss-piggy---the-muppets.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Whose stuff is this?",
+          "clue": "Name this Muppet",
           "answer": "Fozzie Bear",
           "accept": [
             "fozzie bear",
@@ -260,17 +266,22 @@
             "Sam Eagle",
             "Rowlf"
           ],
-          "reveal": "The correct answer is Fozzie Bear! The little brown hat and the polka-dot tie. [laughs] Wocka wocka!",
+          "reveal": "[laughs] Little brown hat, polka-dot tie, and a joke that's about to bomb. Wocka wocka!",
           "media": {
             "type": "image",
-            "prompt": "A small brown porkpie hat and a pink polka-dot necktie on a stool beside a rubber chicken, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
-            "file": "media/muppets-and-friends--whose-stuff-is-this-400.jpg"
+            "file": "media/muppets-and-friends--whose-stuff-is-this-400.jpg",
+            "source": {
+              "url": "https://muppet.fandom.com/wiki/File:Fozzie-bear.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "Whose stuff is this?",
+          "clue": "Name this Muppet",
           "answer": "Animal",
           "accept": [
             "animal"
@@ -281,17 +292,22 @@
             "Gonzo",
             "Sweetums"
           ],
-          "reveal": "The correct answer is Animal! [laughs] Drums! Drums! That chain is there to keep him from running off.",
+          "reveal": "[laughs] DRUMS! DRUMS! The Electric Mayhem keeps him chained to the kit for everyone's safety.",
           "media": {
             "type": "image",
-            "prompt": "A battered red drum kit with a heavy iron chain and collar attached, splinters of drumsticks on the floor, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
-            "file": "media/muppets-and-friends--whose-stuff-is-this-600.jpg"
+            "file": "media/muppets-and-friends--whose-stuff-is-this-600.jpg",
+            "source": {
+              "url": "https://muppet.fandom.com/wiki/File:Animal_drum.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Whose stuff is this?",
+          "clue": "Name this Muppet from a close-up",
           "answer": "Gonzo",
           "accept": [
             "gonzo",
@@ -303,17 +319,22 @@
             "Scooter",
             "Pepe"
           ],
-          "reveal": "The correct answer is the Great Gonzo! A daredevil who loves chickens and getting shot out of cannons.",
+          "reveal": "That nose belongs to the Great Gonzo, daredevil, artiste, and devoted chicken enthusiast. [chuckles] Whatever he is.",
           "media": {
             "type": "image",
-            "prompt": "A circus cannon pointing at a target, with a nest of rubber chickens and a daredevil cape beside it, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
-            "file": "media/muppets-and-friends--whose-stuff-is-this-800.jpg"
+            "file": "media/muppets-and-friends--whose-stuff-is-this-800.jpg",
+            "source": {
+              "url": "https://muppet.fandom.com/wiki/File:Gonzo.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "Whose stuff is this?",
+          "clue": "Name this Muppet from a close-up",
           "answer": "The Swedish Chef",
           "accept": [
             "the swedish chef",
@@ -326,13 +347,18 @@
             "Dr. Bunsen Honeydew",
             "Uncle Deadly"
           ],
-          "reveal": "The correct answer is the Swedish Chef! Bork bork bork! [laughs] Meatballs are flying.",
+          "reveal": "Bork bork bork! [laughs] Those bushy eyebrows hide his eyes completely, which explains a lot about the meatballs.",
           "media": {
             "type": "image",
-            "prompt": "A tall white chef's hat, a wooden spoon and a whisk in a cozy Scandinavian kitchen with meatballs flying through the air, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
-            "file": "media/muppets-and-friends--whose-stuff-is-this-1000.jpg"
+            "file": "media/muppets-and-friends--whose-stuff-is-this-1000.jpg",
+            "source": {
+              "url": "https://muppet.fandom.com/wiki/File:Swedish-chef.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -365,7 +391,7 @@
             "Magic Kingdom",
             "Disney's Animal Kingdom"
           ],
-          "reveal": "[excited] The correct answer is Disney's Hollywood Studios! Back then it was called Disney-MGM Studios.",
+          "reveal": "[excited] Back then it was called Disney-MGM Studios.",
           "media": {
             "type": "image",
             "file": "media/muppets-and-friends--muppet-courtyard-memories-200.jpg",
@@ -391,7 +417,7 @@
             "Gonzo",
             "Animal"
           ],
-          "reveal": "The correct answer is Rizzo the Rat! [laughs] Pizza from a rat. Totally sanitary. Probably.",
+          "reveal": "[laughs] Pizza from a rat. Totally sanitary. Probably.",
           "media": {
             "type": "image",
             "file": "media/muppets-and-friends--muppet-courtyard-memories-400.jpg",
@@ -418,7 +444,7 @@
             "Inside Out",
             "Cars"
           ],
-          "reveal": "The correct answer is Monsters, Inc.! Muppet*Vision 3D gave its final public show on June 7, 2025. [sighs] So long, old friend.",
+          "reveal": "! Muppet*Vision 3D gave its final public show on June 7, 2025. [sighs] So long, old friend.",
           "media": {
             "type": "image",
             "file": "media/muppets-and-friends--muppet-courtyard-memories-600.jpg",
@@ -443,7 +469,7 @@
             "Frontierland",
             "Adventureland"
           ],
-          "reveal": "The correct answer is Liberty Square! The Muppets Present Great Moments in American History, starring Sam Eagle, of course.",
+          "reveal": "The Muppets Present Great Moments in American History, starring Sam Eagle, of course.",
           "media": {
             "type": "image",
             "file": "media/muppets-and-friends--muppet-courtyard-memories-800.jpg",
@@ -471,7 +497,7 @@
             "Knott's Berry Farm",
             "Universal Studios Hollywood"
           ],
-          "reveal": "The correct answer is Disney California Adventure! It opened with the park in 2001. [chuckles] Statler and Waldorf heckled two coasts.",
+          "reveal": "That's Disney California Adventure! It opened with the park in 2001. [chuckles] Statler and Waldorf heckled two coasts.",
           "media": {
             "type": "image",
             "file": "media/muppets-and-friends--muppet-courtyard-memories-1000.jpg",
@@ -510,7 +536,7 @@
             "Walt Disney",
             "Steve Whitmire"
           ],
-          "reveal": "[excited] The correct answer is Jim Henson! Muppet*Vision 3D opened exactly one year after his death in 1990.",
+          "reveal": "[excited] Muppet*Vision 3D opened exactly one year after his death in 1990.",
           "dailyDouble": false
         },
         {
@@ -526,7 +552,7 @@
             "Fraggle Rock",
             "Muppet Kids"
           ],
-          "reveal": "The correct answer is Muppet Babies! The original ran in the 1980s, and the reboot started in 2018.",
+          "reveal": "The original ran in the 1980s, and the reboot started in 2018.",
           "dailyDouble": false
         },
         {
@@ -544,28 +570,11 @@
             "Phantom Manor",
             "Space Mountain"
           ],
-          "reveal": "The correct answer is the Haunted Mansion! [gasps] Gonzo, fearless as always, accepted the challenge.",
+          "reveal": "[gasps] Gonzo, fearless as always, accepted the challenge.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "The Walt Disney Company bought the Muppets in this year.",
-          "answer": "2004",
-          "accept": [
-            "2004",
-            "two thousand four"
-          ],
-          "choices": [
-            "2004",
-            "1990",
-            "2009",
-            "2012"
-          ],
-          "reveal": "The correct answer is 2004! Talks actually started with Jim Henson himself back in 1989.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "In 1996's Muppet Treasure Island, this actor plays Long John Silver.",
           "answer": "Tim Curry",
           "accept": [
@@ -578,7 +587,24 @@
             "Kevin Bishop",
             "Jon Pertwee"
           ],
-          "reveal": "The correct answer is Tim Curry! [laughs] He sings 'Professional Pirate,' and he is clearly having the time of his life.",
+          "reveal": "[laughs] He sings 'Professional Pirate,' and he is clearly having the time of his life.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "Since 2017, this longtime Muppet performer, once Big Bird's understudy, has been the voice of Kermit.",
+          "answer": "Matt Vogel",
+          "accept": [
+            "matt vogel",
+            "vogel"
+          ],
+          "choices": [
+            "Matt Vogel",
+            "Eric Jacobson",
+            "Dave Goelz",
+            "Bill Barretta"
+          ],
+          "reveal": "[excited] Matt Vogel went from Big Bird's understudy to the frog himself. Talk about a promotion! Hi-ho!",
           "dailyDouble": false
         }
       ]
