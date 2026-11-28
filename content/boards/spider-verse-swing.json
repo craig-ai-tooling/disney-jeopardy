@@ -41,7 +41,7 @@
             "An ant",
             "A scorpion"
           ],
-          "reveal": "[excited] The correct answer is a spider! One little bite, one big career change.",
+          "reveal": "[excited] A radioactive spider: one little bite, one big career change.",
           "dailyDouble": false
         },
         {
@@ -59,7 +59,7 @@
             "Aunt Harriet",
             "Aunt Anna"
           ],
-          "reveal": "The correct answer is Aunt May! [warmly] The real hero of the family.",
+          "reveal": "[warmly] Aunt May, the real hero of the family.",
           "dailyDouble": false
         },
         {
@@ -75,7 +75,7 @@
             "The Bronx",
             "Staten Island"
           ],
-          "reveal": "[excited] The correct answer is Queens! Home of the friendliest neighborhood in the multiverse.",
+          "reveal": "[excited] Queens: home of the friendliest neighborhood in the multiverse.",
           "dailyDouble": false
         },
         {
@@ -93,7 +93,7 @@
             "Mysterio",
             "Shocker"
           ],
-          "reveal": "The correct answer is the Vulture! [dramatically] Also, awkwardly, his prom date's dad.",
+          "reveal": "[dramatically] The Vulture is also, awkwardly, his prom date's dad.",
           "dailyDouble": false
         },
         {
@@ -112,7 +112,7 @@
             "Wanda Maximoff",
             "Loki"
           ],
-          "reveal": "[excited] The correct answer is Doctor Strange! A spell gone wrong, and the multiverse came knocking.",
+          "reveal": "[excited] Doctor Strange's spell went wrong, and the multiverse came knocking.",
           "dailyDouble": false
         }
       ]
@@ -142,7 +142,7 @@
             "Peter B. Parker",
             "Aaron Davis"
           ],
-          "reveal": "[excited] The correct answer is Miles Morales! Brooklyn's own, and what a leap of faith.",
+          "reveal": "[excited] Miles Morales, Brooklyn's own. What a leap of faith.",
           "dailyDouble": false
         },
         {
@@ -160,7 +160,7 @@
             "Spider-Noir",
             "Spider-Cat"
           ],
-          "reveal": "The correct answer is Spider-Ham! [laughs] That's all, folks.",
+          "reveal": "[laughs] Spider-Ham: That's all, folks!",
           "dailyDouble": false
         },
         {
@@ -178,7 +178,7 @@
             "Scorpion",
             "Tombstone"
           ],
-          "reveal": "[dramatically] The correct answer is the Prowler! Family dinners got complicated.",
+          "reveal": "[dramatically] Uncle Aaron as the Prowler. Family dinners got complicated.",
           "dailyDouble": false
         },
         {
@@ -197,34 +197,33 @@
             "Best Visual Effects",
             "Best Original Score"
           ],
-          "reveal": "[excited] The correct answer is Best Animated Feature! A Spider-Man movie with an Oscar. Thwip!",
+          "reveal": "[excited] Best Animated Feature for a Spider-Man movie. Thwip!",
           "dailyDouble": true
         },
         {
           "value": 1000,
-          "clue": "In Across the Spider-Verse, Miguel O'Hara, leader of the Spider-Society, is the Spider-Man of this futuristic year.",
-          "answer": "2099",
+          "clue": "In Across the Spider-Verse, Miguel O'Hara, the Spider-Man of 2099, is voiced by this actor.",
+          "answer": "Oscar Isaac",
           "accept": [
-            "2099",
-            "spider-man 2099",
-            "twenty ninety nine"
+            "oscar isaac",
+            "isaac"
           ],
           "choices": [
-            "2099",
-            "3000",
-            "2077",
-            "1999"
+            "Oscar Isaac",
+            "Jake Johnson",
+            "Daniel Kaluuya",
+            "Mahershala Ali"
           ],
-          "reveal": "The correct answer is 2099! [chuckles] Grumpy, futuristic, and very good at climbing.",
+          "reveal": "[dramatic pause] Oscar Isaac, the grumpiest Spider-Man in the multiverse. Fangs and all.",
           "dailyDouble": false
         }
       ]
     },
     {
       "id": "friends-and-foes",
-      "title": "Friends and Foes",
+      "title": "Name That Villain",
       "kind": "media",
-      "intro": "Picture category! Each image shows something tied to Spidey or one of his enemies. Tell me what or who it is.",
+      "intro": "Picture category! Each image shows one of Spidey's villains, or the gear that gives them away. [dramatic pause] Name the bad guy.",
       "art": {
         "prompt": "A dark comic-book alleyway with dramatic shadows of strange figures cast on a brick wall, original painterly animated-film style artwork, wide 16:9 composition, no text, no logos, no recognizable copyrighted characters.",
         "file": "media/spider-verse-swing--friends-and-foes.jpg"
@@ -233,32 +232,33 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Spider-Man shoots this from the devices on his wrists. What is it? Pictured: a close-up of a gloved wrist wearing a small metal gadget that shoots sticky white strands toward a lamppost.",
-          "answer": "Webs",
+          "clue": "Name this villain",
+          "answer": "Venom",
           "accept": [
-            "webs",
-            "web",
-            "webbing",
-            "web fluid",
-            "web shooters"
+            "venom",
+            "eddie brock"
           ],
           "choices": [
-            "Webs",
-            "Lasers",
-            "Ice",
-            "Sand"
+            "Venom",
+            "Carnage",
+            "Morbius",
+            "Kraven the Hunter"
           ],
-          "reveal": "[excited] The correct answer is webs! Sticky, strong, and dissolves in about an hour. Very tidy.",
+          "reveal": "[gasps] Venom! That tongue alone should be illegal.",
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "A close-up of a gloved wrist wearing a small metal gadget that shoots sticky white strands toward a lamppost, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
-            "file": "media/spider-verse-swing--friends-and-foes-200.jpg"
+            "file": "media/spider-verse-swing--friends-and-foes-200.jpg",
+            "source": {
+              "url": "https://marvel.fandom.com/wiki/File:Venom_Vol_2_29_Textless.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            }
           }
         },
         {
           "value": 400,
-          "clue": "Which cackling villain zooms around on this?",
+          "clue": "Which villain zooms around on this?",
           "answer": "Green Goblin",
           "accept": [
             "green goblin",
@@ -272,7 +272,7 @@
             "Electro",
             "Mysterio"
           ],
-          "reveal": "The correct answer is the Green Goblin! [dramatically] Pumpkin bombs are not a Halloween treat.",
+          "reveal": "[dramatically] The Green Goblin's glider. Pumpkin bombs are not a Halloween treat.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -286,7 +286,7 @@
         },
         {
           "value": 600,
-          "clue": "Which master of illusion wears this? Pictured: a glass fishbowl dome helmet swirling with green smoke.",
+          "clue": "Name this master of illusion",
           "answer": "Mysterio",
           "accept": [
             "mysterio",
@@ -295,20 +295,24 @@
           "choices": [
             "Mysterio",
             "Electro",
-            "Sandman",
-            "Lizard"
+            "Chameleon",
+            "Doctor Doom"
           ],
-          "reveal": "[excited] The correct answer is Mysterio! A fishbowl helmet and a lot of special effects.",
+          "reveal": "[excited] Mysterio: a fishbowl helmet and a LOT of special effects.",
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "A glass fishbowl dome helmet swirling with green smoke, resting on a purple cape on a theater stage, original painterly illustration, no text, no logos, no people, no recognizable copyrighted characters.",
-            "file": "media/spider-verse-swing--friends-and-foes-600.jpg"
+            "file": "media/spider-verse-swing--friends-and-foes-600.jpg",
+            "source": {
+              "url": "https://marvel.fandom.com/wiki/File:Friendly_Neighborhood_Spider-Man_Vol_1_13_Textless.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel"
+            }
           }
         },
         {
           "value": 800,
-          "clue": "Which brilliant villain uses these?",
+          "clue": "Which villain uses these?",
           "answer": "Doctor Octopus",
           "accept": [
             "doctor octopus",
@@ -323,7 +327,7 @@
             "Rhino",
             "Lizard"
           ],
-          "reveal": "The correct answer is Doctor Octopus! [chuckles] Four extra arms and still no hugs.",
+          "reveal": "[chuckles] Doctor Octopus: four extra arms and still no hugs.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -337,7 +341,7 @@
         },
         {
           "value": 1000,
-          "clue": "Name the villain whose body is made of this.",
+          "clue": "Name the villain made of this",
           "answer": "Sandman",
           "accept": [
             "sandman",
@@ -350,7 +354,7 @@
             "Molten Man",
             "Electro"
           ],
-          "reveal": "[excited] The correct answer is Sandman! [laughs] Chet still finds him in his shoes.",
+          "reveal": "[laughs] Sandman. Chet still finds him in his shoes.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -389,7 +393,7 @@
             "Hollywood Land",
             "Cars Land"
           ],
-          "reveal": "[excited] The correct answer is Avengers Campus! Look up, he's on the roof again.",
+          "reveal": "[excited] Avengers Campus: look up, he's on the roof again.",
           "dailyDouble": false
         },
         {
@@ -408,7 +412,7 @@
             "Hong Kong Disneyland",
             "Shanghai Disney Resort"
           ],
-          "reveal": "The correct answer is Disneyland Paris! [excited] Ooh la la, Spider-Bots.",
+          "reveal": "[excited] Disneyland Paris got Spider-Bots in 2022. Ooh la la!",
           "dailyDouble": false
         },
         {
@@ -426,7 +430,7 @@
             "Shuri",
             "Harley Keener"
           ],
-          "reveal": "[excited] The correct answer is Peter Parker! He builds a helper bot, and it builds a few thousand friends.",
+          "reveal": "[excited] Peter Parker builds one helper bot, and it builds a few thousand friends.",
           "dailyDouble": false
         },
         {
@@ -444,7 +448,7 @@
             "Robo-Doubles",
             "Animatronix"
           ],
-          "reveal": "The correct answer is Stuntronics! [excited] A robot doing backflips so the real Spidey can rest.",
+          "reveal": "[excited] Stuntronics: a robot doing backflips so the real Spidey can rest.",
           "dailyDouble": false
         },
         {
@@ -460,7 +464,7 @@
             "Wide Engineering Bureau",
             "Web Engineering Base"
           ],
-          "reveal": "[excited] The correct answer is the Worldwide Engineering Brigade! Bright young minds, slightly messy lab.",
+          "reveal": "[excited] The Worldwide Engineering Brigade: bright young minds, slightly messy lab.",
           "dailyDouble": false
         }
       ]
@@ -490,7 +494,7 @@
             "Danger",
             "Glory"
           ],
-          "reveal": "[warmly] The correct answer is responsibility! The words every Spider-Man lives by.",
+          "reveal": "[warmly] Great responsibility: the words every Spider-Man lives by.",
           "dailyDouble": false
         },
         {
@@ -509,7 +513,7 @@
             "Ben Urich",
             "Eddie Brock"
           ],
-          "reveal": "The correct answer is J. Jonah Jameson! [laughs] Get me pictures of Spider-Man!",
+          "reveal": "[laughs] J. Jonah Jameson: get me pictures of Spider-Man!",
           "dailyDouble": false
         },
         {
@@ -529,7 +533,7 @@
             "Danger radar",
             "Bug alert"
           ],
-          "reveal": "[excited] The correct answer is spider-sense! Some fans call it the Peter tingle. [chuckles] Classic.",
+          "reveal": "[chuckles] Spider-sense. Some fans call it the Peter tingle. Classic.",
           "dailyDouble": false
         },
         {
@@ -546,7 +550,7 @@
             "Harry Osborn",
             "Ganke Lee"
           ],
-          "reveal": "The correct answer is Ned! [excited] The guy in the chair. Every hero needs one.",
+          "reveal": "[excited] Ned Leeds, the guy in the chair. Every hero needs one.",
           "dailyDouble": false
         },
         {
@@ -564,7 +568,7 @@
             "Strange Tales",
             "Journey into Mystery"
           ],
-          "reveal": "[excited] The correct answer is Amazing Fantasy! Number fifteen, created by Stan Lee and Steve Ditko.",
+          "reveal": "[excited] Amazing Fantasy number fifteen, by Stan Lee and Steve Ditko.",
           "dailyDouble": false
         }
       ]

@@ -43,7 +43,7 @@
             "Interstate 95",
             "The Lincoln Highway"
           ],
-          "reveal": "The correct answer is Route 66! The Mother Road. [laughs] Radiator Springs is just a little dusty.",
+          "reveal": "[laughs] Route 66, the Mother Road. Radiator Springs is just a little dusty.",
           "dailyDouble": false
         },
         {
@@ -60,7 +60,7 @@
             "Big Wheel",
             "Bigfoot"
           ],
-          "reveal": "The correct answer is Powerline! Max even sneaks onstage to dance with him. [excited] Eye to eye!",
+          "reveal": "[excited] Powerline! Max even sneaks onstage to dance with him. Eye to eye!",
           "dailyDouble": false
         },
         {
@@ -76,7 +76,7 @@
             "Wisconsin",
             "Minnesota"
           ],
-          "reveal": "The correct answer is Idaho! Goofy's dream fishing trip. [chuckles] Max had other plans.",
+          "reveal": "[chuckles] Lake Destiny, Idaho: Goofy's dream fishing trip. Max had other plans.",
           "dailyDouble": false
         },
         {
@@ -92,7 +92,7 @@
             "Excalibur",
             "Lancelot"
           ],
-          "reveal": "The correct answer is Guinevere! A noble steed with a unicorn on the side. [laughs] Rest in pieces, Guinevere.",
+          "reveal": "[laughs] Guinevere, a noble steed with a unicorn on the side. Rest in pieces.",
           "dailyDouble": false
         },
         {
@@ -112,7 +112,7 @@
             "Interstate 80",
             "Interstate 15"
           ],
-          "reveal": "The correct answer is Interstate 40! It shaved ten minutes off the drive. [sighs] And it nearly wiped a town off the map.",
+          "reveal": "[sighs] Interstate 40 shaved ten minutes off the drive, and nearly wiped a town off the map.",
           "dailyDouble": false
         }
       ]
@@ -144,7 +144,7 @@
             "A cruise ship",
             "A hotel"
           ],
-          "reveal": "The correct answer is summer camp! Two girls with the same face, at the same camp. [laughs] What are the odds?",
+          "reveal": "[laughs] Summer camp: two girls with the same face, at the same camp. What are the odds?",
           "dailyDouble": false
         },
         {
@@ -162,7 +162,7 @@
             "The Brothers Grimm",
             "The Osmonds"
           ],
-          "reveal": "The correct answer is the Jonas Brothers! [excited] Joe played heartthrob Shane Gray.",
+          "reveal": "[excited] The Jonas Brothers! Joe played heartthrob Shane Gray.",
           "dailyDouble": false
         },
         {
@@ -178,7 +178,7 @@
             "New Hampshire",
             "Massachusetts"
           ],
-          "reveal": "The correct answer is Maine! Lakes, pine trees and a whole lot of pranks. [chuckles]",
+          "reveal": "[chuckles] Maine: lakes, pine trees and a whole lot of pranks.",
           "dailyDouble": false
         },
         {
@@ -194,7 +194,7 @@
             "Even Stevens",
             "Zoog Disney"
           ],
-          "reveal": "The correct answer is Bug Juice! Named for camp's famously sugary fruit drink. [laughs] Reality TV, with mosquitoes.",
+          "reveal": "[laughs] Bug Juice, named for camp's sugary fruit drink. Reality TV, with mosquitoes.",
           "dailyDouble": false
         },
         {
@@ -211,7 +211,7 @@
             "Adam Sandler",
             "Chris Farley"
           ],
-          "reveal": "The correct answer is Ben Stiller! Perkis turns a cozy camp into a boot camp. [laughs] Nobody touches the candy stash.",
+          "reveal": "[laughs] Ben Stiller turns a cozy camp into a boot camp. Nobody touches the candy stash.",
           "dailyDouble": false
         }
       ]
@@ -244,7 +244,7 @@
             "Seagulls",
             "Mermaids"
           ],
-          "reveal": "The correct answer is humans! One splash and the scales come right back. [chuckles] Tricky on a rainy day.",
+          "reveal": "[chuckles] Humans, until one splash brings the scales back. Tricky on a rainy day.",
           "dailyDouble": false
         },
         {
@@ -265,7 +265,7 @@
             "Experiment 625",
             "Experiment 001"
           ],
-          "reveal": "The correct answer is Experiment 626! [laughs] Built to destroy, and he ends up loving Elvis.",
+          "reveal": "[laughs] Experiment 626: built to destroy, ends up loving Elvis.",
           "dailyDouble": false
         },
         {
@@ -282,7 +282,7 @@
             "A Ducati",
             "A Fiat"
           ],
-          "reveal": "The correct answer is a Vespa! [excited] Silenzio, Bruno!",
+          "reveal": "[excited] A Vespa! Silenzio, Bruno!",
           "dailyDouble": false
         },
         {
@@ -300,7 +300,7 @@
             "Oahu",
             "Molokai"
           ],
-          "reveal": "The correct answer is Kauai! [sighs] Beautiful. Even with a blue alien running loose.",
+          "reveal": "[sighs] Kauai, the Garden Isle. Beautiful, even with a blue alien running loose.",
           "dailyDouble": false
         },
         {
@@ -316,7 +316,7 @@
             "Surf Crazed",
             "Sand and Sea"
           ],
-          "reveal": "The correct answer is Wet Side Story! Surfers versus bikers. [laughs] And a lot of spontaneous singing.",
+          "reveal": "[laughs] Wet Side Story: surfers versus bikers, and a lot of spontaneous singing.",
           "dailyDouble": false
         }
       ]
@@ -334,22 +334,19 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Legend says this snowy-looking Walt Disney World water park was a failed resort for this winter sport.",
-          "answer": "Skiing",
+          "clue": "Name this water park",
+          "answer": "Blizzard Beach",
           "accept": [
-            "skiing",
-            "ski",
-            "ski resort",
-            "a ski resort",
-            "snow skiing"
+            "blizzard beach",
+            "disney's blizzard beach"
           ],
           "choices": [
-            "Skiing",
-            "Ice skating",
-            "Snowboarding",
-            "Bobsledding"
+            "Blizzard Beach",
+            "Typhoon Lagoon",
+            "River Country",
+            "Volcano Bay"
           ],
-          "reveal": "The correct answer is skiing! A freak snowstorm hit Florida, then melted. [laughs] So now it's Blizzard Beach, with a chairlift to the slides.",
+          "reveal": "[laughs] Blizzard Beach: a ski resort in Florida, according to legend. It melted. Now there's a chairlift to the slides.",
           "media": {
             "type": "image",
             "source": {
@@ -359,11 +356,12 @@
             },
             "file": "media/summer-vacation--splash-zone-200.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Name this Walt Disney World water park, where legend says a storm tossed boats all over the place.",
+          "clue": "Name this water park",
           "answer": "Typhoon Lagoon",
           "accept": [
             "typhoon lagoon",
@@ -375,7 +373,7 @@
             "River Country",
             "Volcano Bay"
           ],
-          "reveal": "The correct answer is Typhoon Lagoon! [gasps] One shrimp boat landed right on top of the mountain.",
+          "reveal": "[gasps] Typhoon Lagoon: legend says a storm left a shrimp boat on top of the mountain.",
           "media": {
             "type": "image",
             "source": {
@@ -385,7 +383,8 @@
             },
             "file": "media/summer-vacation--splash-zone-400.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
@@ -403,7 +402,7 @@
             "Timon and Pumbaa",
             "Huey and Dewey"
           ],
-          "reveal": "The correct answer is Chip 'n' Dale! Their campfire sing-along is at Fort Wilderness. [chuckles] Bring your own marshmallows.",
+          "reveal": "[chuckles] Chip 'n' Dale lead the Fort Wilderness campfire. Bring your own marshmallows.",
           "media": {
             "type": "image",
             "source": {
@@ -430,7 +429,7 @@
             "Kauai",
             "The Big Island"
           ],
-          "reveal": "The correct answer is Oahu! It's on the Ko Olina coast. [excited] Aloha, vacation!",
+          "reveal": "[excited] Oahu, on the Ko Olina coast. Aloha, vacation!",
           "media": {
             "type": "image",
             "source": {
@@ -444,21 +443,19 @@
         },
         {
           "value": 1000,
-          "clue": "This sand-bottom pool with a shipwreck slide is shared by Disney's Yacht Club and this sister resort.",
-          "answer": "Disney's Beach Club Resort",
+          "clue": "Name this Walt Disney World resort pool",
+          "answer": "Stormalong Bay",
           "accept": [
-            "beach club",
-            "disney's beach club",
-            "beach club resort",
-            "disney's beach club resort"
+            "stormalong bay",
+            "stormalong"
           ],
           "choices": [
-            "Disney's Beach Club Resort",
-            "Disney's BoardWalk Inn",
-            "Disney's Polynesian Village Resort",
-            "Disney's Grand Floridian Resort"
+            "Stormalong Bay",
+            "Lava Pool",
+            "Fantasia Pool",
+            "Nanea Volcano Pool"
           ],
-          "reveal": "The correct answer is Disney's Beach Club Resort! The pool is called Stormalong Bay. [laughs] Good luck getting the kids out.",
+          "reveal": "[laughs] Stormalong Bay, the sand-bottom pool shared by the Yacht and Beach Clubs. Good luck getting the kids out.",
           "media": {
             "type": "image",
             "source": {
@@ -468,7 +465,8 @@
             },
             "file": "media/summer-vacation--splash-zone-1000.jpg"
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -496,7 +494,7 @@
             "Iguazu Falls",
             "Victoria Falls"
           ],
-          "reveal": "The correct answer is Paradise Falls! [laughs] Ten thousand balloons. Zero parking problems.",
+          "reveal": "[laughs] Paradise Falls: ten thousand balloons, zero parking problems.",
           "dailyDouble": false
         },
         {
@@ -515,7 +513,7 @@
             "Brisbane",
             "Perth"
           ],
-          "reveal": "The correct answer is Sydney! P. Sherman, 42 Wallaby Way. [excited] Everybody say it with me.",
+          "reveal": "[excited] P. Sherman, 42 Wallaby Way, Sydney. Everybody say it with me.",
           "dailyDouble": false
         },
         {
@@ -533,7 +531,7 @@
             "Venice",
             "London"
           ],
-          "reveal": "The correct answer is Rome! [excited] This is what dreams are made of!",
+          "reveal": "[excited] Rome! This is what dreams are made of!",
           "dailyDouble": false
         },
         {
@@ -550,7 +548,7 @@
             "Cannes",
             "Saint-Tropez"
           ],
-          "reveal": "The correct answer is Monte Carlo! Herbie Goes to Monte Carlo. [chuckles] He even falls in love with a blue car.",
+          "reveal": "[chuckles] Herbie Goes to Monte Carlo, and falls in love with a blue car.",
           "dailyDouble": false
         },
         {
@@ -567,7 +565,7 @@
             "Tahiti",
             "Madagascar"
           ],
-          "reveal": "The correct answer is New Guinea! They were fleeing Napoleon. [laughs] They got an island and a treehouse instead.",
+          "reveal": "[laughs] New Guinea, fleeing Napoleon. They got an island and a treehouse instead.",
           "dailyDouble": false
         }
       ]

@@ -35,7 +35,7 @@
             "Scuttle",
             "Max"
           ],
-          "reveal": "The correct answer is Flounder! Fun fact, Flounder is not actually a flounder. A real flounder is flat and brown. [chuckles] Disney took some creative liberties.",
+          "reveal": "[chuckles] Flounder is not actually a flounder. A real one is flat and brown. Creative liberties!",
           "dailyDouble": false
         },
         {
@@ -52,7 +52,7 @@
             "Her tail",
             "Her memories"
           ],
-          "reveal": "The correct answer is her voice! Ursula keeps it in a glowing seashell necklace. [sighs] Terrible deal, Ariel. ALWAYS read the contract.",
+          "reveal": "[sighs] Her voice, in a glowing seashell necklace. Terrible deal, Ariel. ALWAYS read the contract.",
           "dailyDouble": false
         },
         {
@@ -69,12 +69,12 @@
             "A whozit",
             "A thingamabob"
           ],
-          "reveal": "The correct answer is a dinglehopper! And the snarfblatt is the pipe. [laughs] If you picked snarfblatt, Scuttle would be VERY proud of you.",
+          "reveal": "[laughs] A dinglehopper! And the snarfblatt is the pipe. Scuttle is very proud of you.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "These two slippery moray eels do Ursula's dirty work.",
+          "clue": "Name these two henchmen",
           "answer": "Flotsam and Jetsam",
           "accept": [
             "flotsam and jetsam",
@@ -86,8 +86,18 @@
             "Shenzi and Banzai",
             "Horace and Jasper"
           ],
-          "reveal": "The correct answer is Flotsam and Jetsam! They always swim as a pair and finish each other's hisses. [whispers] Poor unfortunate souls who have to work for Ursula.",
-          "dailyDouble": false
+          "reveal": "[whispers] Flotsam and Jetsam: they swim as a pair and finish each other's hisses.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/renaissance-era--part-of-your-world-800.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Flotsam-and-jetsam-disney-i11.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 1000,
@@ -105,7 +115,7 @@
             "Roger Allers and Rob Minkoff",
             "Chris Buck and Jennifer Lee"
           ],
-          "reveal": "The correct answer is Ron Clements and John Musker! [excited] Without these two, the nineties would have had a lot less singing crabs and wisecracking genies.",
+          "reveal": "[excited] Ron Clements and John Musker: fewer singing crabs and wisecracking genies without them.",
           "dailyDouble": true
         }
       ],
@@ -123,7 +133,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This wise baboon holds baby Simba high above Pride Rock for all the animals to see.",
+          "clue": "Name this character",
           "answer": "Rafiki",
           "accept": [
             "rafiki"
@@ -134,8 +144,18 @@
             "Timon",
             "Pumbaa"
           ],
-          "reveal": "The correct answer is Rafiki! His name means friend in Swahili. [laughs] Also, getting smacked on the head with his stick builds character.",
-          "dailyDouble": false
+          "reveal": "[laughs] Rafiki means friend in Swahili. A bonk from his stick builds character.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/renaissance-era--renaissance-roll-call-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Rafiki.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 400,
@@ -150,12 +170,12 @@
             "Iago",
             "Meeko"
           ],
-          "reveal": "The correct answer is Abu! Voiced by Frank Welker, who has done more animal noises for Disney than I have had churros. [chuckles] And that's a LOT.",
+          "reveal": "[chuckles] Abu is Frank Welker, who has done more animal noises for Disney than I've had churros.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In Beauty and the Beast, this charming enchanted candelabra leads the dinner show Be Our Guest.",
+          "clue": "Name this character",
           "answer": "Lumiere",
           "accept": [
             "lumiere",
@@ -167,8 +187,18 @@
             "Chip",
             "Babette"
           ],
-          "reveal": "The correct answer is Lumiere! His name is French for light. [mischievously] Cogsworth, meanwhile, is just a clock with anxiety.",
-          "dailyDouble": false
+          "reveal": "[mischievously] Lumière is French for light. Cogsworth is just a clock with anxiety.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/renaissance-era--renaissance-roll-call-600.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Lumiere.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 800,
@@ -184,7 +214,7 @@
             "The Graces",
             "The Sirens"
           ],
-          "reveal": "The correct answer is the Muses! They are Calliope, Clio, Melpomene, Terpsichore, and Thalia. Try saying that five times fast... [laughs] or once. Once is hard.",
+          "reveal": "[laughs] Calliope, Clio, Melpomene, Terpsichore and Thalia: the Muses. Try saying that once.",
           "dailyDouble": false
         },
         {
@@ -201,7 +231,7 @@
             "Fantasia 2000",
             "The Lion King II: Simba's Pride"
           ],
-          "reveal": "The correct answer is The Rescuers Down Under! It was also the first Disney feature made entirely with the digital CAPS ink and paint system. [whispers] A quiet pioneer.",
+          "reveal": "[whispers] The Rescuers Down Under was the first feature made entirely with digital CAPS ink and paint. A quiet pioneer.",
           "dailyDouble": false
         }
       ],
@@ -231,7 +261,7 @@
             "Tarzan",
             "Robin Hood"
           ],
-          "reveal": "The correct answer is The Lion King! [laughs] Hakuna matata, that one was a gimme.",
+          "reveal": "[laughs] The Lion King. Hakuna matata, that one was a gimme.",
           "dailyDouble": false
         },
         {
@@ -247,11 +277,27 @@
             "Hercules",
             "Mulan"
           ],
-          "reveal": "The correct answer is Aladdin! [gasps] Robin Williams recorded so much improvised material that the animators had hours of jokes to choose from.",
+          "reveal": "[gasps] Aladdin: Robin Williams improvised so much the animators had hours of jokes to pick from.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "🦍👶🌿🎶 Hint: Two worlds, one family.",
+          "answer": "Tarzan",
+          "accept": [
+            "tarzan"
+          ],
+          "choices": [
+            "Tarzan",
+            "The Jungle Book",
+            "The Lion King",
+            "Pocahontas"
+          ],
+          "reveal": "[excited] Tarzan's Two Worlds is Phil Collins, who sang the soundtrack in several languages.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "🐉🦗🗡️🏯 Hint: A lucky cricket tags along to war.",
           "answer": "Mulan",
           "accept": [
@@ -263,11 +309,11 @@
             "Hercules",
             "Aladdin"
           ],
-          "reveal": "The correct answer is Mulan! Cri-Kee is the lucky cricket. [chuckles] Whether he is actually lucky is still being debated.",
+          "reveal": "[chuckles] Mulan's Cri-Kee: whether he's actually lucky is still being debated.",
           "dailyDouble": false
         },
         {
-          "value": 800,
+          "value": 1000,
           "clue": "🔔⛪🎭🗿 Hint: The Feast of Fools in 1482 Paris.",
           "answer": "The Hunchback of Notre Dame",
           "accept": [
@@ -281,23 +327,7 @@
             "Pocahontas",
             "Hercules"
           ],
-          "reveal": "The correct answer is The Hunchback of Notre Dame! The bell, the cathedral, the masks of the Topsy Turvy festival, and the gargoyles. [mischievously] Victor, Hugo, and Laverne. Get it?",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
-          "clue": "🦍👶🌿🎶 Hint: Two worlds, one family.",
-          "answer": "Tarzan",
-          "accept": [
-            "tarzan"
-          ],
-          "choices": [
-            "Tarzan",
-            "The Jungle Book",
-            "The Lion King",
-            "Pocahontas"
-          ],
-          "reveal": "The correct answer is Tarzan! Two Worlds is a Phil Collins song, and he recorded the soundtrack in several languages including German and Spanish. [excited] What a guy.",
+          "reveal": "[mischievously] Hunchback's gargoyles are Victor, Hugo and Laverne. Get it?",
           "dailyDouble": false
         }
       ],
@@ -329,7 +359,7 @@
             "King Triton's Carousel",
             "Prince Eric's Voyage"
           ],
-          "reveal": "The correct answer is Under the Sea, Journey of the Little Mermaid! [laughs] Darling, it's better... down where it's wetter. Take it from me.",
+          "reveal": "[laughs] Under the Sea: Journey of the Little Mermaid. Darling, it's better down where it's wetter.",
           "dailyDouble": false
         },
         {
@@ -346,7 +376,7 @@
             "Beauty and the Beast Live on Stage",
             "Indiana Jones Epic Stunt Spectacular"
           ],
-          "reveal": "The correct answer is Festival of the Lion King! Acrobats, stilt walkers, and giant floats. [sighs] And the air conditioning is a festival all by itself.",
+          "reveal": "[sighs] Festival of the Lion King: acrobats, stilt walkers, giant floats and glorious air conditioning.",
           "dailyDouble": false
         },
         {
@@ -363,26 +393,24 @@
             "Gaston's Tavern",
             "Pinocchio Village Haus"
           ],
-          "reveal": "The correct answer is Be Our Guest Restaurant! Try the grey stuff, it's delicious. [chuckles] Don't believe me? Ask the dishes.",
+          "reveal": "[chuckles] At Be Our Guest, try the grey stuff. It's delicious. Ask the dishes.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "At Gaston's Tavern in Magic Kingdom, this signature frozen apple drink is topped with passion fruit mango foam.",
-          "answer": "LeFou's Brew",
+          "clue": "In Magic Kingdom's Enchanted Tales with Belle, guests first wander through this character's cottage and workshop.",
+          "answer": "Maurice",
           "accept": [
-            "lefou's brew",
-            "lefous brew",
-            "le fou's brew",
-            "lefou brew"
+            "maurice",
+            "maurice's cottage"
           ],
           "choices": [
-            "LeFou's Brew",
-            "Gaston's Grog",
-            "Beast's Brew",
-            "Belle's Cider"
+            "Maurice",
+            "Gaston",
+            "LeFou",
+            "Mrs. Potts"
           ],
-          "reveal": "The correct answer is LeFou's Brew! Named after Gaston's loyal sidekick. [laughs] No one sips like LeFou.",
+          "reveal": "[chuckles] Maurice's cottage, with a magic mirror to the castle. Dad really should lock that.",
           "dailyDouble": false
         },
         {
@@ -399,7 +427,7 @@
             "Fantasyland Theatre",
             "Theater in the Wild"
           ],
-          "reveal": "The correct answer is Theater of the Stars! The show has been running since 1991. [mischievously] That's older than half the people playing tonight.",
+          "reveal": "[mischievously] Theater of the Stars, running the show since 1991. Older than half the people playing tonight.",
           "dailyDouble": false
         }
       ],
@@ -428,7 +456,7 @@
             "Zira",
             "Kovu"
           ],
-          "reveal": "The correct answer is Scar! [dramatic pause] Be prepared. That song still gives me chills.",
+          "reveal": "[dramatic pause] Scar. Be prepared. That song still gives me chills.",
           "dailyDouble": false
         },
         {
@@ -444,7 +472,7 @@
             "Jafar",
             "Ares"
           ],
-          "reveal": "The correct answer is Hades! Voiced by James Woods. He's technically the god of the dead, but honestly... [laughs] he's the life of the party.",
+          "reveal": "[laughs] Hades: god of the dead, and honestly the life of the party.",
           "dailyDouble": false
         },
         {
@@ -463,7 +491,7 @@
             "A scorpion",
             "A tiger"
           ],
-          "reveal": "The correct answer is a cobra! And when he finally turns into one in the climax, it all makes sense. [chuckles] Foreshadowing, people.",
+          "reveal": "[chuckles] A cobra staff, and then he BECOMES one. Foreshadowing, people.",
           "dailyDouble": false
         },
         {
@@ -482,7 +510,7 @@
             "Clayton",
             "Hades"
           ],
-          "reveal": "The correct answer is Judge Claude Frollo! Many fans call Hellfire the greatest Disney villain song ever. [mischievously] Fight me in the comments.",
+          "reveal": "[mischievously] Frollo's Hellfire: greatest Disney villain song ever? Fight me.",
           "dailyDouble": false
         },
         {
@@ -501,7 +529,7 @@
             "Shan Yu",
             "Professor Ratigan"
           ],
-          "reveal": "The correct answer is Governor Ratcliffe! Stiers also voiced Ratcliffe's servant Wiggins in the same movie. [laughs] Two roles, one man, zero pay raise.",
+          "reveal": "[laughs] Stiers voiced Ratcliffe AND his servant Wiggins. Two roles, one man, zero pay raise.",
           "dailyDouble": false
         }
       ],

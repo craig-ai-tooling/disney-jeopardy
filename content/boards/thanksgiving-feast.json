@@ -40,7 +40,7 @@
             "Emile",
             "Horst"
           ],
-          "reveal": "The correct answer is Alfredo Linguini. [laughs] Named after a pasta, which is honestly the most chef thing ever.",
+          "reveal": "[laughs] Linguini, named after a pasta. The most chef thing ever.",
           "dailyDouble": false
         },
         {
@@ -58,7 +58,7 @@
             "Anton Ego",
             "Django"
           ],
-          "reveal": "The correct answer is Auguste Gusteau. He also appears as a figment of Remy's imagination, which is the best kind of cooking coach. [whispers] No yelling.",
+          "reveal": "[whispers] Gusteau, Remy's imaginary cooking coach. No yelling.",
           "dailyDouble": false
         },
         {
@@ -75,7 +75,7 @@
             "Celia",
             "Juliette"
           ],
-          "reveal": "The correct answer is Colette Tatou. Her big rule: keep your station clean. [sighs] Words to live by during Thanksgiving dish duty.",
+          "reveal": "[sighs] Colette: keep your station clean. Words to live by on Thanksgiving dish duty.",
           "dailyDouble": false
         },
         {
@@ -94,7 +94,7 @@
             "Brad Garrett",
             "Christopher Plummer"
           ],
-          "reveal": "The correct answer is Peter O'Toole. Ego's office is shaped like a coffin, because he doesn't like food, he loves it. [dramatic pause] If he doesn't love it... he doesn't swallow.",
+          "reveal": "[dramatic pause] Peter O'Toole. If Ego doesn't love it... he doesn't swallow.",
           "dailyDouble": true
         },
         {
@@ -112,7 +112,7 @@
             "Coq au vin",
             "Pot-au-feu"
           ],
-          "reveal": "The correct answer is confit byaldi, a version of ratatouille made popular by French chef Michel Guerard. Thomas Keller, of The French Laundry, consulted on the film. [excited] FANCY!",
+          "reveal": "[excited] Confit byaldi, styled by Thomas Keller of The French Laundry. FANCY!",
           "dailyDouble": false
         }
       ]
@@ -144,7 +144,7 @@
             "A plum",
             "A peach"
           ],
-          "reveal": "The correct answer is an apple. Moral of the story: [chuckles] always buy your produce from a licensed vendor, not a cackling old lady.",
+          "reveal": "[chuckles] An apple. Always buy produce from a licensed vendor, not a cackling old lady.",
           "dailyDouble": false
         },
         {
@@ -162,7 +162,7 @@
             "Ravioli",
             "Fettuccine"
           ],
-          "reveal": "The correct answer is spaghetti and meatballs. Walt Disney actually cut the noodle scene after seeing the storyboards, until animator Frank Thomas brought it back. [excited] ICONIC!",
+          "reveal": "[excited] Spaghetti! Walt nearly cut that scene until Frank Thomas animated it. ICONIC!",
           "dailyDouble": false
         },
         {
@@ -178,7 +178,7 @@
             "Etouffee",
             "Chili"
           ],
-          "reveal": "The correct answer is gumbo. Tiana's dad James says food brings folks together from all walks of life. [sighs] That's the whole point of Thanksgiving, right there.",
+          "reveal": "[sighs] Gumbo brings folks together. That's the whole point of Thanksgiving.",
           "dailyDouble": false
         },
         {
@@ -197,7 +197,7 @@
             "The pudding",
             "The pate"
           ],
-          "reveal": "The correct answer is the grey stuff. Be Our Guest Restaurant in Magic Kingdom has famously served its own sweet version for dessert. [laughs] Much better than it sounds.",
+          "reveal": "[laughs] The grey stuff: Be Our Guest serves a sweet version. Better than it sounds.",
           "dailyDouble": false
         },
         {
@@ -216,7 +216,7 @@
             "Fortune Cookie Cafe",
             "Maneki Bistro"
           ],
-          "reveal": "The correct answer is the Lucky Cat Cafe. Aunt Cass stress-eats when she's worried, which is... exactly my Thanksgiving strategy too. [chuckles]",
+          "reveal": "[chuckles] Lucky Cat Cafe. Aunt Cass stress-eats, which is exactly my Thanksgiving strategy.",
           "dailyDouble": false
         }
       ]
@@ -246,12 +246,12 @@
             "Scrooge McDuck",
             "Daffy Duck"
           ],
-          "reveal": "The correct answer is Donald Duck. He's been skipping pants since 1934, and honestly, after a big Thanksgiving dinner... [sighs] I get it.",
+          "reveal": "[sighs] Donald, skipping pants since 1934. After a big Thanksgiving dinner... I get it.",
           "dailyDouble": false
         },
         {
           "value": 400,
-          "clue": "In Aladdin, Jafar's loud-mouthed parrot sidekick is named this",
+          "clue": "Name this bird",
           "answer": "Iago",
           "accept": [
             "iago"
@@ -262,8 +262,18 @@
             "Abu",
             "Scuttle"
           ],
-          "reveal": "The correct answer is Iago, voiced by Gilbert Gottfried. Named after the villain from Shakespeare's Othello, because even parrots need a literary education. [chuckles]",
-          "dailyDouble": false
+          "reveal": "[chuckles] Iago, named after the villain of Othello. Even parrots need a literary education.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/thanksgiving-feast--fowl-play-400.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Profile_-_Iago.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 600,
@@ -278,7 +288,7 @@
             "Kiki",
             "Polly"
           ],
-          "reveal": "The correct answer is Kevin. Fun fact: Kevin's colorful feathers were inspired by the Himalayan monal pheasant. [excited] Snipe hunting, but make it FANCY.",
+          "reveal": "[excited] Kevin's feathers were inspired by the Himalayan monal pheasant. Fancy!",
           "dailyDouble": false
         },
         {
@@ -296,7 +306,7 @@
             "A parrot",
             "A pelican"
           ],
-          "reveal": "The correct answer is a red-billed hornbill. Rowan Atkinson voiced him in 1994, and honestly nobody does exasperated better than Mr. Bean. [laughs]",
+          "reveal": "[laughs] A hornbill, voiced by Rowan Atkinson. Nobody does exasperated better.",
           "dailyDouble": false
         },
         {
@@ -313,7 +323,7 @@
             "A stork",
             "A seagull"
           ],
-          "reveal": "The correct answer is an albatross, voiced by Jim Jordan. In The Rescuers Down Under, his brother Wilbur takes over. Orville and Wilbur, like the Wright brothers. [laughs] Get it?",
+          "reveal": "[laughs] An albatross. His brother Wilbur takes over later. Orville and Wilbur. Get it?",
           "dailyDouble": false
         }
       ]
@@ -342,7 +352,7 @@
             "Tangled",
             "Brave"
           ],
-          "reveal": "The correct answer is Frozen. [singing] Let it go, let it go... and pass the cranberry sauce.",
+          "reveal": "[singing] Frozen. Let it go... and pass the cranberry sauce.",
           "dailyDouble": false
         },
         {
@@ -358,7 +368,7 @@
             "Coco",
             "Luca"
           ],
-          "reveal": "The correct answer is Up. That opening montage still gets me every single time. [sighs] Somebody pass me the tissues... and the pie.",
+          "reveal": "[sighs] Up. That opening montage gets me every time. Pass the tissues... and the pie.",
           "dailyDouble": false
         },
         {
@@ -376,7 +386,7 @@
             "Bambi",
             "The Jungle Book"
           ],
-          "reveal": "The correct answer is Winnie the Pooh. The silly old bear's honey pot is the only side dish he needs this Thanksgiving.",
+          "reveal": "[chuckles] Winnie the Pooh: a honey pot is the only side dish he needs.",
           "dailyDouble": false
         },
         {
@@ -392,12 +402,12 @@
             "Tangled",
             "Mulan"
           ],
-          "reveal": "The correct answer is Brave. Moral of the story: never accept baked goods from a woodcarver-slash-witch. [laughs] Merida's mom learned that one the FURRY way.",
+          "reveal": "[laughs] Brave: never accept baked goods from a woodcarver-slash-witch.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "🧪🦙👑🕳️ Hint: Pull the lever, Kronk!",
+          "clue": "🧪🦙👑🕳️ Hint: this 2000 film began life as an epic called Kingdom of the Sun.",
           "answer": "The Emperor's New Groove",
           "accept": [
             "the emperor's new groove",
@@ -406,11 +416,11 @@
           ],
           "choices": [
             "The Emperor's New Groove",
-            "Brother Bear",
             "Atlantis: The Lost Empire",
-            "Home on the Range"
+            "Brother Bear",
+            "The Road to El Dorado"
           ],
-          "reveal": "The correct answer is The Emperor's New Groove. [sarcastic] Wrong lever! Why do we even HAVE that lever?",
+          "reveal": "[sarcastic] The Emperor's New Groove. Kingdom of the Sun got a llama makeover. Pull the lever, Kronk!",
           "dailyDouble": false
         }
       ]
@@ -428,7 +438,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Sold at Aloha Isle in Magic Kingdom's Adventureland, this frozen pineapple soft-serve is a legendary park snack",
+          "clue": "Name this frozen park treat",
           "answer": "Dole Whip",
           "accept": [
             "dole whip",
@@ -441,7 +451,7 @@
             "Churro",
             "Mickey Pretzel"
           ],
-          "reveal": "The correct answer is the Dole Whip. Pro tip: get it as a float with pineapple juice. [excited] Your taste buds will thank you.",
+          "reveal": "[excited] A Dole Whip float with pineapple juice. Your taste buds will thank you.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -451,7 +461,8 @@
               "license": "CC BY-SA 4.0",
               "author": "Patrick Pelletier"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
@@ -468,7 +479,7 @@
             "Pork ribs",
             "Beef jerky"
           ],
-          "reveal": "The correct answer is the turkey leg. It's basically Thanksgiving dinner you can carry in one hand. [laughs] Caveman chic!",
+          "reveal": "[laughs] Turkey legs: Thanksgiving dinner you can carry in one hand.",
           "dailyDouble": false
         },
         {
@@ -485,12 +496,12 @@
             "The Crystal Palace",
             "Tony's Town Square Restaurant"
           ],
-          "reveal": "The correct answer is Liberty Tree Tavern. Thanksgiving dinner every day of the year, and nobody makes you do the dishes. [chuckles]",
+          "reveal": "[chuckles] Liberty Tree Tavern: Thanksgiving every day, and nobody makes you do the dishes.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "At Disneyland's Blue Bayou, overlooking Pirates of the Caribbean, guests famously order this deep-fried, powdered-sugar-dusted sandwich",
+          "clue": "Name this Blue Bayou favorite",
           "answer": "Monte Cristo",
           "accept": [
             "monte cristo",
@@ -503,7 +514,7 @@
             "Po' boy",
             "Croque monsieur"
           ],
-          "reveal": "The correct answer is the Monte Cristo. Turkey, ham and cheese, battered, fried and dusted with sugar. [dramatic pause] It's not a sandwich... it's a LIFESTYLE.",
+          "reveal": "[dramatic pause] The Monte Cristo: battered, fried, dusted with sugar. It's a LIFESTYLE.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -513,25 +524,25 @@
               "license": "CC BY-SA 3.0",
               "author": "Visitor7"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "Gaston's Tavern in Magic Kingdom serves this frozen apple-juice drink topped with passion-fruit-mango foam",
-          "answer": "LeFou's Brew",
+          "clue": "At Wilderness Lodge, this skillet restaurant is famous for servers piling ketchup bottles on your table.",
+          "answer": "Whispering Canyon Cafe",
           "accept": [
-            "lefou's brew",
-            "lefous brew",
-            "le fou's brew",
-            "lefou brew"
+            "whispering canyon cafe",
+            "whispering canyon café",
+            "whispering canyon"
           ],
           "choices": [
-            "LeFou's Brew",
-            "Gaston's Grog",
-            "Beast's Brew",
-            "Belle's Cider"
+            "Whispering Canyon Cafe",
+            "Trail's End Restaurant",
+            "Artist Point",
+            "Geyser Point Bar & Grill"
           ],
-          "reveal": "The correct answer is LeFou's Brew. [excited] No one sips like LeFou! It tastes a bit like a toasted marshmallow apple, which is very on brand for autumn.",
+          "reveal": "[laughs] Whispering Canyon Cafe: ask for ketchup and you get EVERY ketchup.",
           "dailyDouble": false
         }
       ]

@@ -41,7 +41,7 @@
             "Toot",
             "Little Chugger"
           ],
-          "reveal": "The correct answer is Casey Jr.! [excited] I think I can, I think I can! He gets the circus over that hill every time.",
+          "reveal": "[excited] Casey Jr.: I think I can, I think I can! He gets the circus over that hill every time.",
           "dailyDouble": false
         },
         {
@@ -57,7 +57,7 @@
             "Radiator Springs",
             "Monstropolis"
           ],
-          "reveal": "The correct answer is Zootopia! The train even has tiny doors for tiny animals. [laughs] Brilliant.",
+          "reveal": "[laughs] The Zootopia train even has tiny doors for tiny animals. Brilliant.",
           "dailyDouble": false
         },
         {
@@ -75,24 +75,25 @@
             "Rex",
             "Slinky Dog"
           ],
-          "reveal": "The correct answer is Mr. Potato Head! [chuckles] Doing his best villain voice with only one eye in.",
+          "reveal": "[chuckles] One-Eyed Bart is Mr. Potato Head doing his best villain voice. With one eye in.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In Disney's 2013 Western The Lone Ranger, this actor plays Tonto.",
-          "answer": "Johnny Depp",
+          "clue": "The runaway-train finale of Disney's 2013 The Lone Ranger is scored to a remix of this classical piece.",
+          "answer": "William Tell Overture",
           "accept": [
-            "johnny depp",
-            "depp"
+            "william tell overture",
+            "the william tell overture",
+            "william tell"
           ],
           "choices": [
-            "Johnny Depp",
-            "Armie Hammer",
-            "Orlando Bloom",
-            "Tom Wilkinson"
+            "William Tell Overture",
+            "Light Cavalry Overture",
+            "Ride of the Valkyries",
+            "1812 Overture"
           ],
-          "reveal": "The correct answer is Johnny Depp! And the movie's big finale is a runaway train chase. [excited] Hi-yo, Silver!",
+          "reveal": "[excited] The William Tell Overture! Hi-yo, Silver, and hold onto your hat.",
           "dailyDouble": false
         },
         {
@@ -109,7 +110,7 @@
             "The Jupiter",
             "The Yonah"
           ],
-          "reveal": "[dramatic pause] The correct answer is The General! It's based on a real 1862 raid. [chuckles] Fess Parker leads the raiders.",
+          "reveal": "[dramatic pause] The General, from a real 1862 raid. Fess Parker leads the raiders.",
           "dailyDouble": true
         }
       ]
@@ -140,7 +141,7 @@
             "Boats",
             "Planes"
           ],
-          "reveal": "The correct answer is trains! [excited] Walt sat right on top of the tiny cars and drove it himself.",
+          "reveal": "[excited] Trains! Walt sat right on top of the tiny cars and drove it himself.",
           "dailyDouble": false
         },
         {
@@ -157,7 +158,7 @@
             "Trestle",
             "Ramp"
           ],
-          "reveal": "The correct answer is a tunnel! [laughs] Lillian said no trains on her flowers, so Walt went UNDER them.",
+          "reveal": "[laughs] Lillian said no trains on her flowers, so Walt dug a tunnel UNDER them.",
           "dailyDouble": false
         },
         {
@@ -174,7 +175,7 @@
             "MacArthur Park",
             "Elysian Park"
           ],
-          "reveal": "The correct answer is Griffith Park! [chuckles] Walt's Barn is open to visitors on some Sundays. Free admission, maximum nerd.",
+          "reveal": "[chuckles] Walt's Barn in Griffith Park opens on some Sundays. Free admission, maximum nerd.",
           "dailyDouble": false
         },
         {
@@ -191,7 +192,7 @@
             "Bel Air",
             "Los Feliz"
           ],
-          "reveal": "The correct answer is Holmby Hills! Carolwood Drive, Holmby Hills. [sarcastic] Fancy neighborhood, very loud backyard.",
+          "reveal": "[sarcastic] Carolwood Drive in Holmby Hills: fancy neighborhood, very loud backyard.",
           "dailyDouble": false
         },
         {
@@ -208,7 +209,7 @@
             "Harper Goff",
             "Bob Gurr"
           ],
-          "reveal": "The correct answer is Roger Broggie! [excited] He went on to build trains and monorails for the parks. Walt's ultimate train buddy.",
+          "reveal": "[excited] Roger Broggie went on to build trains and monorails for the parks. Walt's ultimate train buddy.",
           "dailyDouble": false
         }
       ]
@@ -226,7 +227,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This sleek, futuristic train glides through the parks on a single raised beam.",
+          "clue": "Where are you riding?",
           "answer": "Monorail",
           "accept": [
             "monorail",
@@ -239,7 +240,7 @@
             "Skyliner",
             "Skyway"
           ],
-          "reveal": "The correct answer is the monorail! [excited] Please stand clear of the doors... por favor manténganse alejados de las puertas.",
+          "reveal": "[excited] The monorail! Please stand clear of the doors... por favor manténganse alejados de las puertas.",
           "media": {
             "type": "image",
             "file": "media/ride-the-rails--next-stop-200.jpg",
@@ -249,7 +250,8 @@
               "author": "BestofWDW from USA"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -267,7 +269,7 @@
             "Dumbo the Flying Elephant",
             "Gadget's Go Coaster"
           ],
-          "reveal": "The correct answer is Casey Jr. Circus Train! It's been chugging since 1955. [laughs] Yes, you can ride in a monkey cage.",
+          "reveal": "[laughs] The Casey Jr. Circus Train has chugged since 1955. Yes, you can ride in a monkey cage.",
           "media": {
             "type": "image",
             "file": "media/ride-the-rails--next-stop-400.jpg",
@@ -281,7 +283,7 @@
         },
         {
           "value": 600,
-          "clue": "Riders on the Disneyland Railroad pass a giant diorama of this Arizona natural wonder.",
+          "clue": "Name this Disneyland Railroad diorama",
           "answer": "Grand Canyon",
           "accept": [
             "grand canyon",
@@ -294,7 +296,7 @@
             "Painted Desert",
             "Bryce Canyon"
           ],
-          "reveal": "The correct answer is the Grand Canyon! [gasps] Painted red rock walls, a thunderstorm and wildlife. All in one tunnel.",
+          "reveal": "[gasps] The Grand Canyon diorama: painted rock walls, a thunderstorm and wildlife, all in one tunnel.",
           "media": {
             "type": "image",
             "file": "media/ride-the-rails--next-stop-600.jpg",
@@ -304,7 +306,8 @@
               "author": "Jeremy Thompson"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -321,7 +324,7 @@
             "Land Before Time",
             "Prehistoric Valley"
           ],
-          "reveal": "The correct answer is Primeval World! [laughs] Those dinosaurs first appeared at the 1964 World's Fair before moving to Disneyland.",
+          "reveal": "[laughs] The Primeval World dinosaurs debuted at the 1964 World's Fair before moving to Disneyland.",
           "media": {
             "type": "image",
             "file": "media/ride-the-rails--next-stop-800.jpg",
@@ -335,7 +338,7 @@
         },
         {
           "value": 1000,
-          "clue": "This ornate Victorian parlor car on the Disneyland Railroad is named after Walt's wife.",
+          "clue": "Name this Disneyland Railroad parlor car",
           "answer": "Lilly Belle",
           "accept": [
             "lilly belle",
@@ -348,7 +351,7 @@
             "Retlaw",
             "Grand Canyon Limited"
           ],
-          "reveal": "The correct answer is the Lilly Belle! [whispers] Riding it is a rare treat, so if a conductor offers... SAY YES.",
+          "reveal": "[whispers] The Lilly Belle, named for Walt's wife. If a conductor offers a ride... SAY YES.",
           "media": {
             "type": "image",
             "file": "media/ride-the-rails--next-stop-1000.jpg",
@@ -358,7 +361,8 @@
               "author": "Eeekster"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -388,7 +392,7 @@
             "Adventureland",
             "Fantasyland"
           ],
-          "reveal": "The correct answer is Main Street, U.S.A.! [chuckles] Arrive by train, just like the old days.",
+          "reveal": "[chuckles] Main Street, U.S.A. station: arrive by train, just like the old days.",
           "dailyDouble": false
         },
         {
@@ -406,7 +410,7 @@
             "Critter Country",
             "Galaxy's Edge"
           ],
-          "reveal": "The correct answer is Mickey's Toontown! [laughs] The station there used to be called Fantasyland station.",
+          "reveal": "[laughs] Mickey's Toontown station used to be called Fantasyland station.",
           "dailyDouble": false
         },
         {
@@ -422,7 +426,7 @@
             "Cuba",
             "Brazil"
           ],
-          "reveal": "The correct answer is Mexico! [excited] They hauled sugar cane in the Yucatán before Disney brought them to Florida.",
+          "reveal": "[excited] Those engines hauled sugar cane in Mexico's Yucatán before Disney brought them to Florida.",
           "dailyDouble": false
         },
         {
@@ -441,7 +445,7 @@
             "Southern Pacific",
             "Pennsylvania Railroad"
           ],
-          "reveal": "The correct answer is the Santa Fe! [chuckles] The Atchison, Topeka and Santa Fe sponsored the railroad when Disneyland opened.",
+          "reveal": "[chuckles] The Santa Fe railway sponsored the trains when Disneyland opened.",
           "dailyDouble": false
         },
         {
@@ -458,7 +462,7 @@
             "Frank Thomas",
             "Marc Davis"
           ],
-          "reveal": "The correct answer is Ward Kimball! [excited] He had a full-size railroad in his OWN backyard. Walt had competition.",
+          "reveal": "[excited] Ward Kimball had a full-size railroad in his OWN backyard. Walt had competition.",
           "dailyDouble": false
         }
       ]
@@ -487,7 +491,7 @@
             "Tarzan",
             "Bambi"
           ],
-          "reveal": "The correct answer is Dumbo! [laughs] Ears that big, who needs a train? He can FLY.",
+          "reveal": "[laughs] Dumbo: ears that big, who needs a train? He can FLY.",
           "dailyDouble": false
         },
         {
@@ -505,7 +509,7 @@
             "Big Hero 6",
             "Lightyear"
           ],
-          "reveal": "The correct answer is Incredibles 2! [excited] Elastigirl on a motorcycle, chasing a train. Honestly? Goals.",
+          "reveal": "[excited] Elastigirl on a motorcycle chasing a train in Incredibles 2. Honestly? Goals.",
           "dailyDouble": false
         },
         {
@@ -522,7 +526,7 @@
             "Kilimanjaro Safaris",
             "Expedition Everest"
           ],
-          "reveal": "The correct answer is the Wildlife Express Train! [excited] It even takes you past the backstage animal care buildings. A real behind-the-scenes ride.",
+          "reveal": "[excited] The Wildlife Express even passes backstage animal care buildings.",
           "dailyDouble": false
         },
         {
@@ -541,7 +545,7 @@
             "Rainbow Caverns Mine Train",
             "Seven Dwarfs Mine Train"
           ],
-          "reveal": "The correct answer is Mine Train Through Nature's Wonderland! [sighs] It closed in 1977 to make way for Big Thunder Mountain Railroad.",
+          "reveal": "[sighs] The Mine Train Through Nature's Wonderland closed in 1977 to make way for Big Thunder.",
           "dailyDouble": false
         },
         {
@@ -558,7 +562,7 @@
             "Jungle Cruise Express",
             "DisneySea Electric Railway"
           ],
-          "reveal": "[excited] The correct answer is the Western River Railroad! It even passes a prehistoric dinosaur scene, just like at Disneyland.",
+          "reveal": "[excited] Tokyo's Western River Railroad even passes a dinosaur scene, just like Disneyland.",
           "dailyDouble": false
         }
       ]

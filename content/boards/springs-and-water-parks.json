@@ -40,7 +40,7 @@
             "Bruce",
             "Gill"
           ],
-          "reveal": "[laughs] The correct answer is Crush! Totally righteous, dude. His water coaster, Crush 'n' Gusher, opened at Typhoon Lagoon in 2005.",
+          "reveal": "[laughs] Totally righteous, dude. Crush got his own water coaster at Typhoon Lagoon in 2005.",
           "dailyDouble": false
         },
         {
@@ -57,44 +57,11 @@
             "Do You Want to Build a Snowman?",
             "For the First Time in Forever"
           ],
-          "reveal": "The correct answer is In Summer! [chuckles] A snowman who loves heat. Olaf would melt right along with Blizzard Beach's story.",
+          "reveal": "[chuckles] In Summer: a snowman who loves heat. Olaf would melt right along with Blizzard Beach.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In Luca, sea monsters turn into humans whenever they get dry, then visit this Italian seaside town.",
-          "answer": "Portorosso",
-          "accept": [
-            "portorosso",
-            "porto rosso"
-          ],
-          "choices": [
-            "Portorosso",
-            "Portofino",
-            "Monterosso",
-            "Isola Bella"
-          ],
-          "reveal": "[excited] The correct answer is Portorosso! Gelato, Vespas and a pasta-eating triathlon. Silenzio, Bruno!",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "In Finding Nemo, the dentist's fish-tank gang is led by this scarred Moorish idol.",
-          "answer": "Gill",
-          "accept": [
-            "gill"
-          ],
-          "choices": [
-            "Gill",
-            "Bloat",
-            "Jacques",
-            "Peach"
-          ],
-          "reveal": "The correct answer is Gill! [whispers] He plans the great escape. Shark bait, ooh ha ha!",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "In Moana, these tiny pirates armor themselves in coconuts and attack on a fleet of boats.",
           "answer": "The Kakamora",
           "accept": [
@@ -108,7 +75,41 @@
             "The Menehune",
             "The Tiki Tribe"
           ],
-          "reveal": "[gasps] The correct answer is the Kakamora! Small, cute, and absolutely terrifying. True Disney nerd points!",
+          "reveal": "[gasps] The Kakamora: small, cute, and absolutely terrifying.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "In Luca, sea monsters turn into humans whenever they get dry, then visit this Italian seaside town.",
+          "answer": "Portorosso",
+          "accept": [
+            "portorosso",
+            "porto rosso"
+          ],
+          "choices": [
+            "Portorosso",
+            "Portofino",
+            "Monterosso",
+            "Isola Bella"
+          ],
+          "reveal": "[excited] Portorosso: gelato, Vespas and a pasta-eating triathlon. Silenzio, Bruno!",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "Crush the sea turtle is voiced by this man, who also wrote and directed Finding Nemo.",
+          "answer": "Andrew Stanton",
+          "accept": [
+            "andrew stanton",
+            "stanton"
+          ],
+          "choices": [
+            "Andrew Stanton",
+            "Lee Unkrich",
+            "Pete Docter",
+            "Brad Bird"
+          ],
+          "reveal": "[laughs] Andrew Stanton recorded Crush on a couch to sound extra laid-back. Totally righteous, dude.",
           "dailyDouble": false
         }
       ]
@@ -140,7 +141,7 @@
             "Snowboarding",
             "Water skiing"
           ],
-          "reveal": "[excited] The correct answer is surfing! Typhoon Lagoon's wave pool is so big, guests have taken surfing lessons there. Cowabunga!",
+          "reveal": "[excited] Surfing lessons in a wave pool. Cowabunga!",
           "dailyDouble": false
         },
         {
@@ -159,7 +160,7 @@
             "Mount Monsoon",
             "Mount Splashmore"
           ],
-          "reveal": "The correct answer is Mount Mayday! [laughs] Mayday, mayday! Every so often Miss Tilly blasts water into the sky.",
+          "reveal": "[laughs] Mayday, mayday! Miss Tilly on Mount Mayday blasts water into the sky every so often.",
           "dailyDouble": false
         },
         {
@@ -178,23 +179,24 @@
             "Gangplank Falls",
             "Miss Adventure Falls"
           ],
-          "reveal": "[gasps] The correct answer is Crush 'n' Gusher! Water coasters go UP. [laughs] Physics at the water park!",
+          "reveal": "[gasps] Crush 'n' Gusher sends water coasters UP. Physics at the water park!",
           "dailyDouble": true
         },
         {
           "value": 800,
-          "clue": "Typhoon Lagoon opened in this year, the same year as Disney-MGM Studios.",
-          "answer": "1989",
+          "clue": "These three side-by-side Typhoon Lagoon speed slides plunge down Mount Mayday at up to 30 mph.",
+          "answer": "Humunga Kowabunga",
           "accept": [
-            "1989"
+            "humunga kowabunga",
+            "humunga"
           ],
           "choices": [
-            "1989",
-            "1982",
-            "1995",
-            "1998"
+            "Humunga Kowabunga",
+            "Summit Plummet",
+            "Storm Slides",
+            "Keelhaul Falls"
           ],
-          "reveal": "The correct answer is 1989! [chuckles] A busy year at Walt Disney World. Pleasure Island opened that year too.",
+          "reveal": "[gasps] Humunga Kowabunga! Five stories down in seconds. Hold onto your swimsuit.",
           "dailyDouble": false
         },
         {
@@ -210,7 +212,7 @@
             "Stingray Bay",
             "Reef Runner"
           ],
-          "reveal": "[impressed] The correct answer is Shark Reef! The saltwater snorkel pool is gone now. True water park nerd points!",
+          "reveal": "[impressed] Shark Reef's saltwater snorkel pool is gone now. True water park nerd points!",
           "dailyDouble": false
         }
       ]
@@ -242,7 +244,7 @@
             "A toy shop",
             "A polar research station"
           ],
-          "reveal": "[excited] The correct answer is a ski resort! Ski slopes in Florida melted into water slides. [laughs] Genius.",
+          "reveal": "[excited] A ski resort in Florida melted into water slides. [laughs] Genius.",
           "dailyDouble": false
         },
         {
@@ -261,7 +263,7 @@
             "Mount Slushmore",
             "Mount Icebreaker"
           ],
-          "reveal": "The correct answer is Mount Gushmore! [chuckles] Like Mount Rushmore, but much wetter.",
+          "reveal": "[chuckles] Mount Gushmore: like Mount Rushmore, but much wetter.",
           "dailyDouble": false
         },
         {
@@ -281,7 +283,7 @@
             "A cog railway",
             "A monorail"
           ],
-          "reveal": "The correct answer is a chairlift! [laughs] Feet dangling over Florida. A ski resort classic.",
+          "reveal": "[laughs] A chairlift with feet dangling over Florida. A ski resort classic.",
           "dailyDouble": false
         },
         {
@@ -297,7 +299,7 @@
             "Downhill Double Dipper",
             "Toboggan Racers"
           ],
-          "reveal": "[gasps] The correct answer is Summit Plummet! It's one of the tallest free-fall speed slides anywhere. [whispers] Cross your arms and your ankles.",
+          "reveal": "[whispers] Summit Plummet: 120 feet. Cross your arms and your ankles.",
           "dailyDouble": false
         },
         {
@@ -315,7 +317,7 @@
             "Snowy Snapper",
             "Chilly Lizard"
           ],
-          "reveal": "[impressed] The correct answer is Ice Gator! He's an alligator who loves the snow. True Disney nerd points!",
+          "reveal": "[impressed] Ice Gator, an alligator who loves the snow. True Disney nerd points!",
           "dailyDouble": false
         }
       ]
@@ -346,7 +348,7 @@
             "Dr Pepper",
             "Sprite"
           ],
-          "reveal": "[excited] The correct answer is Coca-Cola! The store opened in 2015. [laughs] Go upstairs and taste sodas from around the world.",
+          "reveal": "[laughs] The Coca-Cola store's rooftop serves sodas from around the world. Go easy on the Beverly.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -372,7 +374,7 @@
             "Hot air",
             "Nitrogen"
           ],
-          "reveal": "The correct answer is helium! It's the Aerophile balloon, and it's tethered to the ground. [laughs] Up, up and away!",
+          "reveal": "[laughs] Helium lifts that tethered balloon 400 feet. Up, up and away!",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -386,7 +388,7 @@
         },
         {
           "value": 600,
-          "clue": "At this Disney Springs restaurant, guests can ride in vintage Amphicars, cars that drive right into the lake.",
+          "clue": "Name the Disney Springs restaurant with this launch",
           "answer": "The Boathouse",
           "accept": [
             "the boathouse",
@@ -398,7 +400,7 @@
             "The Edison",
             "Paddlefish"
           ],
-          "reveal": "[gasps] The correct answer is the Boathouse! Amphicars are part car, part boat. [laughs] Floor it into the lagoon!",
+          "reveal": "[gasps] The Boathouse's Amphicars are part car, part boat. Floor it into the lake!",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -408,11 +410,12 @@
               "license": "CC BY 2.0",
               "author": "Forsaken Fotos from  , Maryland"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "At which Disney water park can families ride Teamboat Springs, a long white-water raft ride for big groups?",
+          "clue": "Which Disney water park is this?",
           "answer": "Blizzard Beach",
           "accept": [
             "blizzard beach"
@@ -423,7 +426,7 @@
             "River Country",
             "Aulani"
           ],
-          "reveal": "The correct answer is Blizzard Beach! [chuckles] Teamboat Springs is a family raft ride, so the whole team spins down the mountain together.",
+          "reveal": "[chuckles] Blizzard Beach: a 'melting ski resort' in Florida, and Teamboat Springs spins the whole family down.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -433,7 +436,8 @@
               "license": "Public domain",
               "author": "Dr latino999 at English Wikipedia"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
@@ -450,7 +454,7 @@
             "Pleasure Island",
             "Hyperion Wharf"
           ],
-          "reveal": "[impressed] The correct answer is Town Center! Its springs are part of the story behind the 2015 rename. True Springs scholar!",
+          "reveal": "[impressed] Town Center's springs are the story behind the 2015 rename. True Springs scholar!",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -488,7 +492,7 @@
             "Party Island",
             "Discovery Island"
           ],
-          "reveal": "[laughs] The correct answer is Pleasure Island! Countdown, confetti and fireworks every night. Happy New Year... again!",
+          "reveal": "[laughs] Pleasure Island: countdown, confetti and fireworks every night. Happy New Year... again!",
           "dailyDouble": false
         },
         {
@@ -505,11 +509,28 @@
             "GameWorks",
             "Imagination Station"
           ],
-          "reveal": "The correct answer is DisneyQuest! [sighs] Fans still miss it. You could design your own roller coaster and then ride it in a simulator.",
+          "reveal": "[sighs] DisneyQuest let you design your own coaster and ride it. Fans still miss it.",
           "dailyDouble": false
         },
         {
           "value": 600,
+          "clue": "When Downtown Disney became Disney Springs in 2015, the old Pleasure Island area was rebuilt as this waterfront district.",
+          "answer": "The Landing",
+          "accept": [
+            "the landing",
+            "landing"
+          ],
+          "choices": [
+            "The Landing",
+            "Town Center",
+            "West Side",
+            "Marketplace"
+          ],
+          "reveal": "[chuckles] The Landing, home of the Boathouse and its amphicars. New Year's Eve every night is over.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
           "clue": "When it opened in 1975, the shopping area we now call Disney Springs was known by this name.",
           "answer": "Lake Buena Vista Shopping Village",
           "accept": [
@@ -523,23 +544,7 @@
             "Downtown Disney",
             "Disney Village"
           ],
-          "reveal": "[gasps] The correct answer is Lake Buena Vista Shopping Village! A little lakeside village that grew into a huge district.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "Downtown Disney became Disney Springs in this year, after a big makeover.",
-          "answer": "2015",
-          "accept": [
-            "2015"
-          ],
-          "choices": [
-            "2015",
-            "2010",
-            "2012",
-            "2019"
-          ],
-          "reveal": "The correct answer is 2015! [chuckles] The new name came with new shops and dining. Then Town Center opened in 2016.",
+          "reveal": "[gasps] Lake Buena Vista Shopping Village: a little lakeside village that grew into a huge district.",
           "dailyDouble": false
         },
         {
@@ -556,7 +561,7 @@
             "Discovery Island",
             "Treasure Island"
           ],
-          "reveal": "[impressed] The correct answer is River Country! A rustic swimming hole on Bay Lake. It never reopened after 2001. True Disney nerd points!",
+          "reveal": "[impressed] River Country, a rustic swimming hole on Bay Lake, never reopened after 2001. True Disney nerd points!",
           "dailyDouble": false
         }
       ]

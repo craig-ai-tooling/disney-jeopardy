@@ -42,7 +42,7 @@
             "221",
             "007"
           ],
-          "reveal": "The correct answer is 626. [laughs] Even his number sounds a little chaotic.",
+          "reveal": "[laughs] Experiment 626. Even his number sounds a little chaotic.",
           "dailyDouble": false
         },
         {
@@ -60,7 +60,7 @@
             "Mahalo",
             "Lanai"
           ],
-          "reveal": "[excited] The correct answer is ohana. Also the name of a famous restaurant at the Polynesian Village, with all you care to enjoy skewers.",
+          "reveal": "[excited] Ohana means family! It's also a famous Polynesian Village restaurant with all-you-care-to-enjoy skewers.",
           "dailyDouble": false
         },
         {
@@ -78,7 +78,7 @@
             "Buddy Holly",
             "Johnny Cash"
           ],
-          "reveal": "The correct answer is Elvis Presley. [chuckles] Lilo even tries to teach Stitch to be a model citizen by acting like the King. Thank you very much.",
+          "reveal": "[chuckles] Lilo teaches Stitch to be a model citizen by acting like Elvis. Thank you very much.",
           "dailyDouble": false
         },
         {
@@ -98,7 +98,7 @@
             "Captain Gantu",
             "Cobra Bubbles"
           ],
-          "reveal": "And the correct answer is Jumba Jookiba. [mischievously] He calls it evil genius. Personally, I call it a VERY fluffy lawsuit waiting to happen.",
+          "reveal": "[mischievously] Jumba calls it evil genius. I call it a VERY fluffy lawsuit waiting to happen.",
           "dailyDouble": false
         },
         {
@@ -115,7 +115,7 @@
             "Mertle",
             "Kiki"
           ],
-          "reveal": "[dramatic pause] The correct answer is... Scrump. Lilo made it herself, and it is adorable and terrifying at the same time.",
+          "reveal": "[dramatic pause] Scrump: homemade, lumpy, adorable and terrifying all at once.",
           "dailyDouble": false
         }
       ]
@@ -124,7 +124,7 @@
       "id": "room-with-a-view",
       "title": "Room With a View",
       "kind": "theme",
-      "intro": "Let's tour the Walt Disney World resorts in PICTURES. Some of these views are worth the room rate... [laughs] some of them are a parking lot.",
+      "intro": "Let's tour the Walt Disney World resorts in PICTURES. No hints, just the view... [laughs] and the room rate.",
       "art": {
         "prompt": "Original digital painting, cinematic 16:9, rich saturated colors, warm magical lighting, storybook theme-park atmosphere, no text, no logos, no recognizable characters, no people's faces: a hotel balcony at sunrise overlooking a sparkling lagoon with a monorail track and distant castle spires, room service tray on a small table",
         "file": "media/resort-hotels--room-with-a-view.jpg"
@@ -133,7 +133,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The monorail glides right through the giant A-frame building of which Walt Disney World resort?",
+          "clue": "Name this Walt Disney World resort",
           "answer": "Disney's Contemporary Resort",
           "accept": [
             "disney's contemporary resort",
@@ -147,7 +147,7 @@
             "Disney's Grand Floridian Resort",
             "Disney's Wilderness Lodge"
           ],
-          "reveal": "[chuckles] The correct answer is the Contemporary Resort. [laughs] Where else can you eat breakfast while a train zooms through the lobby?",
+          "reveal": "[laughs] The Contemporary! Where else does a monorail zoom through the lobby during breakfast?",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -157,11 +157,12 @@
               "license": "CC BY-SA 4.0",
               "author": "Quarax"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "Which flagship resort, with white Victorian architecture and red roofs, sits on the Seven Seas Lagoon?",
+          "clue": "Name this Walt Disney World resort",
           "answer": "Disney's Grand Floridian Resort",
           "accept": [
             "disney's grand floridian resort",
@@ -175,7 +176,7 @@
             "Disney's BoardWalk Inn",
             "Disney's Yacht Club Resort"
           ],
-          "reveal": "The correct answer is the Grand Floridian Resort and Spa. Fancy, fancy. Pinkies up for afternoon tea.",
+          "reveal": "[chuckles] The Grand Floridian. Fancy, fancy. Pinkies up for afternoon tea.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -185,62 +186,41 @@
               "license": "CC BY-SA 4.0",
               "author": "Sixflashphoto"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "At Disney's Animal Kingdom Lodge, guests can watch giraffes and zebras from their balconies across grassy areas called what?",
-          "answer": "Savannas",
+          "clue": "Name the Walt Disney World resort with this lobby",
+          "answer": "Disney's Animal Kingdom Lodge",
           "accept": [
-            "savannas",
-            "savanna",
-            "savannah",
-            "savannahs",
-            "the savanna"
+            "disney's animal kingdom lodge",
+            "animal kingdom lodge",
+            "jambo house",
+            "animal kingdom lodge jambo house"
           ],
           "choices": [
-            "Savannas",
-            "Safaris",
-            "Pastures",
-            "Prairies"
+            "Disney's Animal Kingdom Lodge",
+            "Disney's Wilderness Lodge",
+            "Disney's Coronado Springs Resort",
+            "Disney's Polynesian Village Resort"
           ],
-          "reveal": "[excited] The correct answer is savannas. [laughs] Waking up to a giraffe outside your window beats waking up to an alarm clock.",
+          "reveal": "[excited] Animal Kingdom Lodge! Step outside and giraffes wander past your balcony. Beats an alarm clock.",
           "dailyDouble": false,
           "media": {
             "type": "image",
-            "prompt": "Original illustration, 16:9, vivid colors, theme-park concept-art style, no text, no logos, no characters, no people: giraffes and zebras grazing on a grassy savanna just below wooden balconies of an African-style lodge with thatched roofs",
-            "file": "media/resort-hotels--room-with-a-view-600.jpg"
-          }
+            "file": "media/resort-hotels--room-with-a-view-600.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Animal_Kingdom_Lodge_lobby.jpg",
+              "license": "CC BY-SA 3.0",
+              "author": "Dunderklumpen"
+            }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "Disney's Wilderness Lodge, with its own erupting geyser, takes inspiration from which national park?",
-          "answer": "Yellowstone",
-          "accept": [
-            "yellowstone",
-            "yellowstone national park"
-          ],
-          "choices": [
-            "Yellowstone",
-            "Yosemite",
-            "Grand Canyon",
-            "Glacier"
-          ],
-          "reveal": "The correct answer is Yellowstone. The lodge is modeled on the Old Faithful Inn, and the geyser is a lot easier to visit.",
-          "dailyDouble": false,
-          "media": {
-            "type": "image",
-            "file": "media/resort-hotels--room-with-a-view-800.jpg",
-            "source": {
-              "url": "https://commons.wikimedia.org/wiki/File:Wilderness_Lodge_at_Daybreak_(2731686535).jpg",
-              "license": "CC BY 2.0",
-              "author": "BestofWDW from USA"
-            }
-          }
-        },
-        {
-          "value": 1000,
-          "clue": "Two resorts opened alongside Magic Kingdom on October 1, 1971: the Contemporary and which other?",
+          "clue": "Name this Walt Disney World resort",
           "answer": "Disney's Polynesian Village Resort",
           "accept": [
             "disney's polynesian village resort",
@@ -252,21 +232,50 @@
           ],
           "choices": [
             "Disney's Polynesian Village Resort",
+            "Disney's Caribbean Beach Resort",
             "Disney's Grand Floridian Resort",
-            "Disney's Wilderness Lodge",
-            "Disney's Caribbean Beach Resort"
+            "Disney's Old Key West Resort"
           ],
-          "reveal": "Drumroll, please... the correct answer is the Polynesian Village Resort. [chuckles] Over fifty years of Dole Whip on the beach. Not a bad retirement plan.",
-          "dailyDouble": true,
+          "reveal": "[chuckles] The Polynesian opened with Magic Kingdom in 1971. Fifty-plus years of Dole Whip on the beach!",
+          "dailyDouble": false,
           "media": {
             "type": "image",
-            "file": "media/resort-hotels--room-with-a-view-1000.jpg",
+            "file": "media/resort-hotels--room-with-a-view-800.jpg",
             "source": {
               "url": "https://commons.wikimedia.org/wiki/File:Polynesian_Village_Resort_at_Sunset.jpg",
               "license": "CC BY 2.0",
               "author": "Lexi Scott (lxsscott) - https://www.flickr.com/photos/lexi_scott/"
             }
-          }
+          },
+          "format": "picture"
+        },
+        {
+          "value": 1000,
+          "clue": "Which resort's lakeside geyser is this?",
+          "answer": "Disney's Wilderness Lodge",
+          "accept": [
+            "disney's wilderness lodge",
+            "wilderness lodge",
+            "the wilderness lodge"
+          ],
+          "choices": [
+            "Disney's Wilderness Lodge",
+            "Disney's Fort Wilderness Resort",
+            "Disney's Animal Kingdom Lodge",
+            "Disney's Saratoga Springs Resort"
+          ],
+          "reveal": "[gasps] Wilderness Lodge's geyser is inspired by Old Faithful in Yellowstone. And it's right on schedule!",
+          "dailyDouble": true,
+          "media": {
+            "type": "image",
+            "file": "media/resort-hotels--room-with-a-view-1000.jpg",
+            "source": {
+              "url": "https://commons.wikimedia.org/wiki/File:Wilderness_Lodge_at_Daybreak_(2731686535).jpg",
+              "license": "CC BY 2.0",
+              "author": "BestofWDW from USA"
+            }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -297,7 +306,7 @@
             "Disney's Vero Beach Resort",
             "Disney's Hilton Head Island Resort"
           ],
-          "reveal": "The correct answer is Aulani. [mischievously] Mickey in a Hawaiian shirt is the vacation energy we all need.",
+          "reveal": "[mischievously] Aulani on Oahu: Mickey in a Hawaiian shirt is the vacation energy we all need.",
           "dailyDouble": false
         },
         {
@@ -316,7 +325,7 @@
             "Disney Ambassador Hotel",
             "Toy Story Hotel"
           ],
-          "reveal": "[chuckles] The correct answer is Hotel MiraCosta. Some rooms overlook the park, so you can watch the shows in your pajamas.",
+          "reveal": "[chuckles] Some MiraCosta rooms overlook the park, so you can watch the shows in your pajamas.",
           "dailyDouble": false
         },
         {
@@ -336,7 +345,7 @@
             "Victorian",
             "Mission Revival"
           ],
-          "reveal": "The correct answer is Arts and Crafts, also called Craftsman style. [laughs] So much wood. So many cozy fireplaces.",
+          "reveal": "[laughs] Arts and Crafts style means so much wood. So many cozy fireplaces.",
           "dailyDouble": false
         },
         {
@@ -354,7 +363,7 @@
             "Discovery",
             "Main Street"
           ],
-          "reveal": "[excited] The correct answer is Fantasy. Each tower is themed to its land, right down to the headboards that light up with fireworks.",
+          "reveal": "[excited] The Fantasy tower even has headboards that light up with castle fireworks.",
           "dailyDouble": false
         },
         {
@@ -374,7 +383,7 @@
             "Disney's Newport Bay Club",
             "Disney's Hotel Cheyenne"
           ],
-          "reveal": "[gasps] Oh, this one is TOUGH. The correct answer is... Disney's Hotel New York, The Art of Marvel. [laughs] Superheroes in the hallways. Excelsior!",
+          "reveal": "[laughs] Hotel New York, The Art of Marvel: superheroes in the hallways. Excelsior!",
           "dailyDouble": false
         }
       ]
@@ -404,7 +413,7 @@
             "Dog Log",
             "Cat Hat"
           ],
-          "reveal": "And the correct answer is Mouse House. Mickey's place, and also where all of our vacation money ends up.",
+          "reveal": "[laughs] Mouse House: Mickey's place, and where all of our vacation money ends up.",
           "dailyDouble": false
         },
         {
@@ -421,7 +430,7 @@
             "Rose Throws",
             "Castle Hassle"
           ],
-          "reveal": "The correct answer is Beast Feast. [chuckles] Be our guest, put our service to the test, and please use a napkin this time.",
+          "reveal": "[chuckles] A Beast Feast! Be our guest, and please use a napkin this time.",
           "dailyDouble": false
         },
         {
@@ -439,7 +448,7 @@
             "Smee Tea",
             "Pan Van"
           ],
-          "reveal": "[chuckles] The correct answer is Hook Nook. [mischievously] Just don't bring a ticking clock in there. He gets very jumpy.",
+          "reveal": "[mischievously] The Hook Nook. Just don't bring a ticking clock in there. He gets jumpy.",
           "dailyDouble": false
         },
         {
@@ -457,7 +466,7 @@
             "Suite Sweep",
             "Bucket Duck"
           ],
-          "reveal": "The correct answer is Room Broom. Just NEVER let Mickey give it a wizard hat. The flooding is not covered by the deposit.",
+          "reveal": "[chuckles] Room Broom! Just NEVER let Mickey give it a wizard hat. Flooding is not covered by the deposit.",
           "dailyDouble": false
         },
         {
@@ -476,7 +485,7 @@
             "Genie's Martini",
             "Sultan's Wagon"
           ],
-          "reveal": "[whispers] Only the true Disney nerds got this one. The correct answer is... Jafar Car. [laughs] Please do not tip the valet with a snake staff. Iago will want a receipt.",
+          "reveal": "[laughs] A Jafar Car. Please do not tip the valet with a snake staff. Iago will want a receipt.",
           "dailyDouble": false
         }
       ]
@@ -506,7 +515,7 @@
             "Bashful",
             "Happy"
           ],
-          "reveal": "The correct answer is Sleepy. Honestly, after a park day, we are all Sleepy.",
+          "reveal": "[yawns] After a park day, we are all Sleepy.",
           "dailyDouble": false
         },
         {
@@ -527,7 +536,7 @@
             "A sewing needle",
             "A golden comb"
           ],
-          "reveal": "And the correct answer is the spindle of a spinning wheel. [laughs] Maleficent did not hold back on the birthday gift.",
+          "reveal": "[laughs] A spinning wheel's spindle. Maleficent did not hold back on the birthday gift.",
           "dailyDouble": false
         },
         {
@@ -544,7 +553,7 @@
             "Bagheera",
             "Hathi"
           ],
-          "reveal": "The correct answer is Kaa. Those spiral eyes are the original screensaver.",
+          "reveal": "[whispers] Kaa's spiral eyes: the original screensaver.",
           "dailyDouble": false
         },
         {
@@ -562,7 +571,7 @@
             "The Cheshire Cat",
             "The White Rabbit"
           ],
-          "reveal": "[chuckles] The correct answer is the Dormouse. Calm him down with a little jam on his nose. That's real advice from the movie.",
+          "reveal": "[chuckles] Calm the Dormouse with a little jam on his nose. Real advice from the movie!",
           "dailyDouble": false
         },
         {
@@ -579,7 +588,7 @@
             "Merryweather",
             "The Fairy Godmother"
           ],
-          "reveal": "[dramatic pause] And the correct answer is... Flora, the fairy in red. [mischievously] Leadership qualities, and she's still wrong about the dress being pink.",
+          "reveal": "[mischievously] Flora, the fairy in red. Leadership skills! Still wrong about the dress being pink, though.",
           "dailyDouble": false
         }
       ]

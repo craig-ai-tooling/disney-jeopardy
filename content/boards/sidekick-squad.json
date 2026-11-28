@@ -41,7 +41,7 @@
             "Saint-Denis",
             "Sainte-Chapelle"
           ],
-          "reveal": "The correct answer is Notre-Dame! It's right there in the title. [laughs] Hope you rang that buzzer like a bell.",
+          "reveal": "[laughs] Notre-Dame. It's right there in the title. Hope you rang that buzzer like a bell.",
           "dailyDouble": false
         },
         {
@@ -59,7 +59,7 @@
             "A donkey",
             "A dog"
           ],
-          "reveal": "The correct answer is a goat! His name is Djali, and he has a mean head-butt. [chuckles] Never mess with a goat with a gymnast for an owner.",
+          "reveal": "[chuckles] A goat named Djali, with a mean head-butt. Never mess with a goat whose owner is a gymnast.",
           "dailyDouble": false
         },
         {
@@ -75,25 +75,23 @@
             "Madeline",
             "Clopin"
           ],
-          "reveal": "The correct answer is Laverne! Hugo and Victor are named after author Victor Hugo, who wrote the original novel. Laverne just had to deal with them.",
+          "reveal": "[laughs] Laverne had to put up with Victor and Hugo, named after the novel's author.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "Quasimodo's cruel guardian, the Minister of Justice, is named this.",
-          "answer": "Frollo",
+          "clue": "Judge Claude Frollo's chilling voice, including the song Hellfire, belongs to this British actor.",
+          "answer": "Tony Jay",
           "accept": [
-            "frollo",
-            "claude frollo",
-            "judge frollo"
+            "tony jay"
           ],
           "choices": [
-            "Frollo",
-            "Clopin",
-            "Phoebus",
-            "Gaston"
+            "Tony Jay",
+            "Tim Curry",
+            "Kevin Kline",
+            "Jim Cummings"
           ],
-          "reveal": "The correct answer is Judge Claude Frollo! [whispers] His song Hellfire is so dark it's honestly amazing it's in a Disney movie.",
+          "reveal": "[whispers] Tony Jay, who also voiced Shere Khan in TaleSpin. That voice could chill a cathedral.",
           "dailyDouble": false
         },
         {
@@ -110,7 +108,7 @@
             "Angela Lansbury",
             "Betty White"
           ],
-          "reveal": "[excited] The correct answer is Jane Withers! She was a big child star in the 1930s and stepped in to finish Laverne after Mary Wickes passed away in 1995.",
+          "reveal": "[excited] Jane Withers, a 1930s child star, finished Laverne after Mary Wickes passed in 1995.",
           "dailyDouble": false
         }
       ]
@@ -141,7 +139,7 @@
             "Mr. Snoops",
             "Bill Jukes"
           ],
-          "reveal": "The correct answer is Mr. Smee! [laughs] Captain Hook's assistant, barber, and emotional support pirate.",
+          "reveal": "[laughs] Mr. Smee: Hook's assistant, barber and emotional support pirate.",
           "dailyDouble": false
         },
         {
@@ -157,7 +155,7 @@
             "Bucky",
             "Kuzco"
           ],
-          "reveal": "The correct answer is Kronk! Pull the lever, Kronk! [laughs] WRONG LEVERRR! Best henchman ever, and an excellent cook.",
+          "reveal": "[laughs] Kronk! Pull the lever! WRONG LEVERRR! Best henchman ever.",
           "dailyDouble": false
         },
         {
@@ -173,24 +171,24 @@
             "Iago",
             "Nightshade"
           ],
-          "reveal": "The correct answer is Diablo! While the goons look for a baby for 16 years, Diablo actually does the job. [chuckles] Employee of the century.",
+          "reveal": "[chuckles] Diablo found Aurora while the goons searched for a BABY for 16 years. Employee of the century.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In Robin Hood, Prince John's sneaky snake advisor, who keeps getting stuffed in a basket, is named this.",
-          "answer": "Sir Hiss",
+          "clue": "Sir Hiss in Robin Hood is voiced by this gap-toothed British comic actor.",
+          "answer": "Terry-Thomas",
           "accept": [
-            "sir hiss",
-            "hiss"
+            "terry-thomas",
+            "terry thomas"
           ],
           "choices": [
-            "Sir Hiss",
-            "Kaa",
-            "Nutsy",
-            "Trigger"
+            "Terry-Thomas",
+            "Peter Ustinov",
+            "Pat Buttram",
+            "Phil Harris"
           ],
-          "reveal": "The correct answer is Sir Hiss! [laughs] He hypnotises people, and somehow always ends up in a basket or a jar. Rough job.",
+          "reveal": "[laughs] Terry-Thomas, while Peter Ustinov played Prince John. Two Brits, one basket.",
           "dailyDouble": true
         },
         {
@@ -207,16 +205,16 @@
             "Nemo",
             "Caligula"
           ],
-          "reveal": "The correct answer is Nero! Brutus and Nero, named after Roman history's not-so-nice guys. [whispers] Medusa picked fitting names.",
+          "reveal": "[whispers] Nero and Brutus, named after Rome's not-so-nice guys. Medusa picked fitting names.",
           "dailyDouble": false
         }
       ]
     },
     {
       "id": "whose-stuff-is-this",
-      "title": "Whose Stuff Is This?",
+      "title": "Name That Sidekick",
       "kind": "media",
-      "intro": "Picture category! Each image shows a sidekick's favourite things. Name the sidekick!",
+      "intro": "Picture category! Each image shows a famous sidekick. [chuckles] Name them before the hero gets jealous.",
       "art": {
         "prompt": "Original painterly digital illustration, 16:9, cinematic lighting, rich saturated colour, no people, no characters, no logos, no text or lettering. A lost-and-found shelf stacked with tiny objects: a little collar, a miniature cage, a trumpet, a stolen cookie and a scrap of fabric, lit by a desk lamp.",
         "file": "media/sidekick-squad--whose-stuff-is-this.jpg"
@@ -225,7 +223,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This sidekick can't resist a snack. Name him.",
+          "clue": "Name this sidekick",
           "answer": "Meeko",
           "accept": [
             "meeko"
@@ -236,7 +234,7 @@
             "Percy",
             "Rocket"
           ],
-          "reveal": "The correct answer is Meeko! Pocahontas's raccoon pal will braid your hair or eat all your biscuits, depending on the day. [chuckles] Mostly biscuits.",
+          "reveal": "[chuckles] Meeko will braid your hair or eat your biscuits, depending on the day. Mostly biscuits.",
           "media": {
             "type": "image",
             "file": "media/sidekick-squad--whose-stuff-is-this-200.jpg",
@@ -246,11 +244,12 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
-          "clue": "This palace pet is fiercely protective of a princess. Name him.",
+          "clue": "Name this sidekick",
           "answer": "Rajah",
           "accept": [
             "rajah"
@@ -261,7 +260,7 @@
             "Sultan",
             "Shere Khan"
           ],
-          "reveal": "The correct answer is Rajah! [laughs] Jasmine's tiger bit the seat right out of Prince Achmed's pants. Fantastic boyfriend screening.",
+          "reveal": "[laughs] Rajah bit the seat out of Prince Achmed's pants. Fantastic boyfriend screening.",
           "media": {
             "type": "image",
             "file": "media/sidekick-squad--whose-stuff-is-this-400.jpg",
@@ -271,11 +270,12 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "This swamp sidekick dreams of playing with the big bands. Name him.",
+          "clue": "Name this sidekick",
           "answer": "Louis",
           "accept": [
             "louis",
@@ -287,7 +287,7 @@
             "Mama Odie",
             "Tick-Tock"
           ],
-          "reveal": "The correct answer is Louis! The trumpet-playing alligator from The Princess and the Frog. [excited] He just wants to be human so he can jam on stage!",
+          "reveal": "[excited] Louis just wants to be human so he can jam on stage!",
           "media": {
             "type": "image",
             "file": "media/sidekick-squad--whose-stuff-is-this-600.jpg",
@@ -297,11 +297,12 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "This pampered pet loves luxury on a voyage to the New World. Name him.",
+          "clue": "Name this sidekick",
           "answer": "Percy",
           "accept": [
             "percy"
@@ -312,7 +313,7 @@
             "Flit",
             "Pua"
           ],
-          "reveal": "The correct answer is Percy! Governor Ratcliffe's spoiled pug. [laughs] He starts out the villain's pet and ends up best friends with Meeko.",
+          "reveal": "[laughs] Percy, Ratcliffe's spoiled pug, ends up best friends with Meeko.",
           "media": {
             "type": "image",
             "file": "media/sidekick-squad--whose-stuff-is-this-800.jpg",
@@ -322,11 +323,12 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "This tiny sidekick was supposed to bring good luck. Name him.",
+          "clue": "Name this sidekick",
           "answer": "Cri-Kee",
           "accept": [
             "cri-kee",
@@ -339,7 +341,7 @@
             "Khan",
             "Little Brother"
           ],
-          "reveal": "[excited] The correct answer is Cri-Kee! Grandmother Fa's lucky cricket. [chuckles] Whether he's actually lucky is still up for debate.",
+          "reveal": "[chuckles] Cri-Kee, Grandmother Fa's lucky cricket. Lucky? Still up for debate.",
           "media": {
             "type": "image",
             "file": "media/sidekick-squad--whose-stuff-is-this-1000.jpg",
@@ -349,7 +351,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         }
       ]
     },
@@ -380,7 +383,7 @@
             "Stitch's Great Escape",
             "Turtle Talk with Crush"
           ],
-          "reveal": "The correct answer is Monsters, Inc. Laugh Floor! The monsters collect your laughs to power the city. [laughs] Mine is mostly snorting.",
+          "reveal": "[laughs] Monsters, Inc. Laugh Floor collects your laughs to power the city. Mine are mostly snorts.",
           "dailyDouble": false
         },
         {
@@ -397,7 +400,7 @@
             "Pluto",
             "Daisy Duck"
           ],
-          "reveal": "The correct answer is Donald Duck! The Three Caballeros have a show to do and Donald is off sightseeing. [chuckles] Classic Donald.",
+          "reveal": "[chuckles] The Three Caballeros have a show to do and Donald is off sightseeing. Classic Donald.",
           "dailyDouble": false
         },
         {
@@ -413,7 +416,7 @@
             "Dug",
             "Kevin"
           ],
-          "reveal": "The correct answer is Russell! Carl's tag-along sidekick just needed his Assisting the Elderly badge. [excited] Now kids earn badges all over the park!",
+          "reveal": "[excited] Russell needed his Assisting the Elderly badge. Now kids earn Wilderness Explorer badges park-wide!",
           "dailyDouble": false
         },
         {
@@ -430,7 +433,7 @@
             "Tiki Takeover",
             "The Birds Strike Back"
           ],
-          "reveal": "The correct answer is Under New Management! [laughs] Iago heckled the birds for over a decade before the classic show came back in 2011.",
+          "reveal": "[laughs] Under New Management: Iago heckled the birds until the classic show came back in 2011.",
           "dailyDouble": false
         },
         {
@@ -447,7 +450,7 @@
             "Gelatoni",
             "CookieAnn"
           ],
-          "reveal": "[excited] The correct answer is LinaBell! She debuted for Shanghai's fifth anniversary and fans line up for hours to meet her. [gasps] Hours!",
+          "reveal": "[gasps] LinaBell debuted for Shanghai's fifth anniversary, and fans line up for HOURS.",
           "dailyDouble": false
         }
       ]
@@ -477,7 +480,7 @@
             "Elsa",
             "Tiana"
           ],
-          "reveal": "The correct answer is Ariel! [laughs] Sebastian was assigned as a babysitter and ended up a sidekick. Happens to the best of us.",
+          "reveal": "[laughs] Sebastian was assigned to babysit Ariel and ended up a sidekick. Happens to the best of us.",
           "dailyDouble": false
         },
         {
@@ -494,7 +497,7 @@
             "Captain Hook",
             "Pinocchio"
           ],
-          "reveal": "The correct answer is Peter Pan! Tink is loyal, sparkly... [whispers] and extremely jealous of Wendy.",
+          "reveal": "[whispers] Tinker Bell is loyal, sparkly and extremely jealous of Wendy. Peter Pan's problem.",
           "dailyDouble": false
         },
         {
@@ -510,7 +513,7 @@
             "Aurora",
             "Belle"
           ],
-          "reveal": "The correct answer is Cinderella! Jaq and Gus help sew her a dress. [chuckles] Small paws, big talent.",
+          "reveal": "[chuckles] Jaq and Gus sew Cinderella a dress. Small paws, big talent.",
           "dailyDouble": false
         },
         {
@@ -527,24 +530,24 @@
             "Moana",
             "Mirabel"
           ],
-          "reveal": "The correct answer is Raya! Tuk Tuk started out pocket-sized and grew into a full-size ride. [laughs] Kids grow up so fast.",
+          "reveal": "[laughs] Tuk Tuk went from pocket-sized to Raya's full-size ride. They grow up so fast.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "This hero's loyal black horse is named Khan.",
-          "answer": "Mulan",
+          "clue": "This hero's chatty sidekick is B.E.N., a robot missing part of his memory circuit.",
+          "answer": "Jim Hawkins",
           "accept": [
-            "mulan",
-            "fa mulan"
+            "jim hawkins",
+            "hawkins"
           ],
           "choices": [
-            "Mulan",
-            "Merida",
-            "Pocahontas",
-            "Eugene Fitzherbert"
+            "Jim Hawkins",
+            "Milo Thatch",
+            "Taran",
+            "Wilbur Robinson"
           ],
-          "reveal": "[excited] The correct answer is Mulan! Khan carries her into battle and to the Emperor's palace. [chuckles] Way more reliable than a dragon.",
+          "reveal": "[excited] Jim Hawkins of Treasure Planet. B.E.N. is voiced by Martin Short, and he never stops talking.",
           "dailyDouble": false
         }
       ]

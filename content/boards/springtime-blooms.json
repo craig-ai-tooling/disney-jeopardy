@@ -40,7 +40,7 @@
             "Rosie",
             "Daisy"
           ],
-          "reveal": "The correct answer is Flower! [laughs] Bambi called him Flower and he just went with it.",
+          "reveal": "[laughs] Bambi called him Flower and he just went with it.",
           "dailyDouble": false
         },
         {
@@ -57,7 +57,7 @@
             "Moonstruck",
             "Smitten"
           ],
-          "reveal": "The correct answer is twitterpated! [chuckles] You're walking along, minding your own business...",
+          "reveal": "[chuckles] Twitterpated: you're walking along, minding your own business...",
           "dailyDouble": false
         },
         {
@@ -73,7 +73,7 @@
             "Feline",
             "Gina"
           ],
-          "reveal": "The correct answer is Faline! [excited] She caught his eye in the meadow.",
+          "reveal": "[excited] Faline caught his eye in the meadow.",
           "dailyDouble": false
         },
         {
@@ -90,7 +90,7 @@
             "Love Is a Song",
             "Looking for Romance"
           ],
-          "reveal": "The correct answer is Little April Shower! Drip, drip, drop. [laughs] Even the rain is musical in this movie.",
+          "reveal": "[laughs] Little April Shower: drip, drip, drop. Even the rain is musical.",
           "dailyDouble": false
         },
         {
@@ -107,7 +107,7 @@
             "Hermann Hesse",
             "Erich Kästner"
           ],
-          "reveal": "The correct answer is Felix Salten! [whispers] Bambi, a Life in the Woods.",
+          "reveal": "[whispers] Felix Salten's Bambi, a Life in the Woods. Darker than the movie, trust me.",
           "dailyDouble": false
         }
       ]
@@ -138,7 +138,7 @@
             "Hedge mazes",
             "Flower crowns"
           ],
-          "reveal": "The correct answer is topiaries! [laughs] Their haircuts take longer than mine.",
+          "reveal": "[laughs] Topiaries: their haircuts take longer than mine.",
           "dailyDouble": false
         },
         {
@@ -156,7 +156,7 @@
             "Italy",
             "Canada"
           ],
-          "reveal": "The correct answer is Germany! [chuckles] Gardening on a very, very small scale.",
+          "reveal": "[chuckles] Germany's tiny railway: gardening on a very, very small scale.",
           "dailyDouble": false
         },
         {
@@ -173,23 +173,24 @@
             "Garden Jams",
             "Garden Beats"
           ],
-          "reveal": "The correct answer is Garden Rocks! [excited] Bands on stage, flowers all around.",
+          "reveal": "[excited] Garden Rocks: bands on stage, flowers all around.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "The EPCOT International Flower & Garden Festival first bloomed in this year.",
-          "answer": "1994",
+          "clue": "EPCOT's character topiaries start as steel frames packed with this, so plants can grow on them.",
+          "answer": "Sphagnum moss",
           "accept": [
-            "1994"
+            "sphagnum moss",
+            "sphagnum"
           ],
           "choices": [
-            "1994",
-            "1982",
-            "1988",
-            "2000"
+            "Sphagnum moss",
+            "Coconut fiber",
+            "Potting soil",
+            "Peat pellets"
           ],
-          "reveal": "The correct answer is 1994! [gasps] Decades of blooming since.",
+          "reveal": "[gasps] Sphagnum moss! Stuff the frame, plant the ivy, trim for months. Elsa takes a while.",
           "dailyDouble": true
         },
         {
@@ -206,7 +207,7 @@
             "Peppers",
             "Strawberries"
           ],
-          "reveal": "The correct answer is tomatoes! 32,194 of them. [laughs] That's a lot of salsa.",
+          "reveal": "[laughs] 32,194 tomatoes from one tree. That's a lot of salsa.",
           "dailyDouble": false
         }
       ]
@@ -238,7 +239,7 @@
             "The hedges",
             "The tarts"
           ],
-          "reveal": "The correct answer is the roses! They planted white ones by mistake. [gasps] Off with their heads!",
+          "reveal": "[gasps] Painting the roses red, because they planted white ones. Off with their heads!",
           "dailyDouble": false
         },
         {
@@ -256,7 +257,7 @@
             "Dolores",
             "Pepa"
           ],
-          "reveal": "The correct answer is Isabela! [excited] And when she lets loose, cactuses bloom too.",
+          "reveal": "[excited] Isabela! When she lets loose, cactuses bloom too.",
           "dailyDouble": false
         },
         {
@@ -273,7 +274,7 @@
             "Old Man Willow",
             "Mother Birch"
           ],
-          "reveal": "The correct answer is Grandmother Willow! [chuckles] Listen with your heart.",
+          "reveal": "[chuckles] Grandmother Willow: listen with your heart.",
           "dailyDouble": false
         },
         {
@@ -292,7 +293,7 @@
             "Panavision",
             "Sound"
           ],
-          "reveal": "The correct answer is Technicolor! It also won the very first Oscar for animated short. [excited] A beautiful bloom.",
+          "reveal": "[excited] Technicolor, and the very first Oscar for an animated short. A beautiful bloom.",
           "dailyDouble": false
         },
         {
@@ -308,7 +309,7 @@
             "Soarin'",
             "Garden of Tomorrow"
           ],
-          "reveal": "The correct answer is Living with the Land! [chuckles] It used to be called Listen to the Land.",
+          "reveal": "[chuckles] Living with the Land used to be called Listen to the Land.",
           "dailyDouble": false
         }
       ]
@@ -326,7 +327,7 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the film this flower blooms in. Hint: when its last petal falls, a prince stays a beast forever.",
+          "clue": "Which film does this flower come from?",
           "answer": "Beauty and the Beast",
           "accept": [
             "beauty and the beast"
@@ -337,7 +338,7 @@
             "Snow White and the Seven Dwarfs",
             "Cinderella"
           ],
-          "reveal": "The correct answer is Beauty and the Beast! The enchanted rose. [whispers] Last petal falls, and so does the spell.",
+          "reveal": "[whispers] Beauty and the Beast's enchanted rose. Last petal falls, and so does the spell.",
           "media": {
             "type": "image",
             "file": "media/springtime-blooms--in-full-bloom-200.jpg",
@@ -347,7 +348,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 400,
@@ -362,7 +364,7 @@
             "Elemental",
             "Onward"
           ],
-          "reveal": "The correct answer is Coco! A bridge of marigold petals to the Land of the Dead. [excited] Remember me!",
+          "reveal": "[excited] Coco's marigold bridge to the Land of the Dead. Remember me!",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, cinematic lighting, rich saturated colour, no people, no characters, no logos, no text or lettering. A shimmering glowing bridge made entirely of orange marigold petals arching from a candle-lit cemetery up into a starry night sky toward a distant colorful city of towers",
@@ -372,7 +374,7 @@
         },
         {
           "value": 600,
-          "clue": "Name the film this flower glows in. Hint: its magic ends up in a princess's very long hair.",
+          "clue": "Which film does this flower come from?",
           "answer": "Tangled",
           "accept": [
             "tangled"
@@ -383,7 +385,7 @@
             "Frozen",
             "Moana"
           ],
-          "reveal": "The correct answer is Tangled! The golden flower grew from a drop of sunlight. [chuckles] Flower, gleam and glow!",
+          "reveal": "[chuckles] Tangled's golden flower grew from a drop of sunlight. Flower, gleam and glow!",
           "media": {
             "type": "image",
             "file": "media/springtime-blooms--in-full-bloom-600.jpg",
@@ -393,7 +395,8 @@
               "author": "Walt Disney Pictures / Disney Television"
             }
           },
-          "dailyDouble": false
+          "dailyDouble": false,
+          "format": "picture"
         },
         {
           "value": 800,
@@ -408,7 +411,7 @@
             "Turning Red",
             "Big Hero 6"
           ],
-          "reveal": "The correct answer is Mulan! [sighs] The flower that blooms in adversity is the most rare and beautiful of all.",
+          "reveal": "[sighs] Mulan: the flower that blooms in adversity is the most rare and beautiful of all.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, cinematic lighting, rich saturated colour, no people, no characters, no logos, no text or lettering. White blossoms drifting down from a blossoming tree into a traditional ancient Chinese family garden with a stone bench, a small arched bridge over a pond and a bamboo cricket cage",
@@ -429,7 +432,7 @@
             "Bambi",
             "Melody Time"
           ],
-          "reveal": "The correct answer is Fantasia! The Nutcracker Suite, with flowers dancing on a pond. [excited] Tchaikovsky, in bloom.",
+          "reveal": "[excited] Fantasia's Nutcracker Suite, with flowers dancing on a pond. Tchaikovsky in bloom.",
           "media": {
             "type": "image",
             "prompt": "Original painterly digital illustration, cinematic lighting, rich saturated colour, no people, no characters, no logos, no text or lettering. Flowers twirling like ballerinas on the surface of a moonlit pond, blossoms with petals as skirts, thistles leaping like dancers, milkweed seeds floating like tiny ballerinas",
@@ -463,7 +466,7 @@
             "Some Day My Prince Will Come",
             "I'm Wishing"
           ],
-          "reveal": "The correct answer is Whistle While You Work! [laughs] Squirrels make terrible dusters.",
+          "reveal": "[laughs] Whistle While You Work. Squirrels make terrible dusters.",
           "dailyDouble": false
         },
         {
@@ -480,7 +483,7 @@
             "Feed the Birds",
             "Jolly Holiday"
           ],
-          "reveal": "The correct answer is A Spoonful of Sugar! [excited] And the medicine goes down.",
+          "reveal": "[excited] A Spoonful of Sugar, and the medicine goes down.",
           "dailyDouble": false
         },
         {
@@ -497,7 +500,7 @@
             "Start",
             "Go On"
           ],
-          "reveal": "The correct answer is Begin! Seven a.m., the usual morning lineup. [chuckles] Chores, then paint the walls again.",
+          "reveal": "[chuckles] When Will My Life Begin: chores, then paint the walls again.",
           "dailyDouble": false
         },
         {
@@ -515,7 +518,7 @@
             "The Nutcracker Suite",
             "The Pastoral Symphony"
           ],
-          "reveal": "The correct answer is The Sorcerer's Apprentice! [gasps] Bucket after bucket after bucket.",
+          "reveal": "[gasps] The Sorcerer's Apprentice: bucket after bucket after bucket.",
           "dailyDouble": false
         },
         {
@@ -532,7 +535,7 @@
             "Mad Madam Mim",
             "That's What Makes the World Go Round"
           ],
-          "reveal": "The correct answer is Higitus Figitus! [laughs] The world's best packing technique.",
+          "reveal": "[laughs] Higitus Figitus: the world's best packing technique.",
           "dailyDouble": false
         }
       ]

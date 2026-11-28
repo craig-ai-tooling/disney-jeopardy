@@ -27,23 +27,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Spider-Man was co-created by Stan Lee and this artist.",
-          "answer": "Steve Ditko",
-          "accept": [
-            "steve ditko",
-            "ditko"
-          ],
-          "choices": [
-            "Steve Ditko",
-            "Jack Kirby",
-            "John Romita Sr.",
-            "Todd McFarlane"
-          ],
-          "reveal": "[excited] The correct answer is Steve Ditko! He also co-created Doctor Strange.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
           "clue": "Peter's first great love, she died in a famous 1973 storyline.",
           "answer": "Gwen Stacy",
           "accept": [
@@ -56,11 +39,11 @@
             "Betty Brant",
             "Liz Allan"
           ],
-          "reveal": "[softly] The correct answer is Gwen Stacy. A turning point for comics.",
+          "reveal": "[softly] Gwen Stacy's 1973 death was a turning point for comics.",
           "dailyDouble": false
         },
         {
-          "value": 600,
+          "value": 400,
           "clue": "Before fighting crime, the newly powered Peter tried to earn cash in this sport.",
           "answer": "Wrestling",
           "accept": [
@@ -74,29 +57,28 @@
             "Baseball",
             "Gymnastics"
           ],
-          "reveal": "The correct answer is wrestling! [laughs] The masked marvel of the ring.",
+          "reveal": "[laughs] Wrestling first! The masked marvel of the ring, before the tights got serious.",
+          "dailyDouble": false
+        },
+        {
+          "value": 600,
+          "clue": "Spider-Man was co-created by Stan Lee and this artist.",
+          "answer": "Steve Ditko",
+          "accept": [
+            "steve ditko",
+            "ditko"
+          ],
+          "choices": [
+            "Steve Ditko",
+            "Jack Kirby",
+            "John Romita Sr.",
+            "Todd McFarlane"
+          ],
+          "reveal": "[excited] Steve Ditko also co-created Doctor Strange. Busy guy.",
           "dailyDouble": false
         },
         {
           "value": 800,
-          "clue": "In the classic comics, Peter attends this Queens high school.",
-          "answer": "Midtown High",
-          "accept": [
-            "midtown high",
-            "midtown high school",
-            "midtown"
-          ],
-          "choices": [
-            "Midtown High",
-            "Empire State High",
-            "Forest Hills High",
-            "Xavier Prep"
-          ],
-          "reveal": "[excited] The correct answer is Midtown High! Science club captain, naturally.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "Peter later studies at this fictional New York college.",
           "answer": "Empire State University",
           "accept": [
@@ -109,7 +91,24 @@
             "NYU",
             "Culver University"
           ],
-          "reveal": "The correct answer is Empire State University! [chuckles] Go, ESU!",
+          "reveal": "[chuckles] Go, Empire State University! Peter's tuition paid in Daily Bugle photos.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "In Amazing Fantasy #15, newly powered Peter wins $100 by lasting three minutes in the ring with this wrestler.",
+          "answer": "Crusher Hogan",
+          "accept": [
+            "crusher hogan",
+            "crusher"
+          ],
+          "choices": [
+            "Crusher Hogan",
+            "Bonesaw McGraw",
+            "Man Mountain Marko",
+            "Thunderbolt Kane"
+          ],
+          "reveal": "[laughs] Crusher Hogan in 1962; the 2002 film swapped in Bonesaw McGraw. Same chair, different wrestler.",
           "dailyDouble": false
         }
       ]
@@ -139,7 +138,7 @@
             "Frightful Four",
             "Serpent Society"
           ],
-          "reveal": "[dramatically] The correct answer is the Sinister Six! Six against one. Spidey still won.",
+          "reveal": "[dramatically] The Sinister Six: six against one, and Spidey still won.",
           "dailyDouble": false
         },
         {
@@ -156,7 +155,7 @@
             "Chameleon",
             "Stegron"
           ],
-          "reveal": "The correct answer is the Lizard! [chuckles] Science has side effects.",
+          "reveal": "[chuckles] Dr. Connors got his arm back and a tail. The Lizard proves science has side effects.",
           "dailyDouble": false
         },
         {
@@ -173,7 +172,7 @@
             "Beetle",
             "Stegron"
           ],
-          "reveal": "[excited] The correct answer is the Scorpion! Jonah Jameson paid for that suit, by the way.",
+          "reveal": "[excited] J. Jonah Jameson paid for the Scorpion suit, by the way. Worst investment ever.",
           "dailyDouble": false
         },
         {
@@ -190,24 +189,27 @@
             "Maximum Carnage",
             "Spider-Man: Blue"
           ],
-          "reveal": "[dramatically] The correct answer is Kraven's Last Hunt! Dark, moody and a fan favorite.",
+          "reveal": "[dramatically] Kraven's Last Hunt: dark, moody and a fan favorite.",
           "dailyDouble": false
         },
         {
           "value": 1000,
-          "clue": "Spider-Man brought home the black costume that became Venom from this 1984 crossover event.",
-          "answer": "Secret Wars",
+          "clue": "Eddie Brock's reporting career collapsed after Spider-Man exposed the real culprit behind this masked serial killer's crimes.",
+          "answer": "The Sin-Eater",
           "accept": [
-            "secret wars",
-            "marvel super heroes secret wars"
+            "sin-eater",
+            "sin eater",
+            "the sin-eater",
+            "the sin eater",
+            "stan carter"
           ],
           "choices": [
-            "Secret Wars",
-            "Infinity Gauntlet",
-            "Civil War",
-            "Inferno"
+            "The Sin-Eater",
+            "Carrion",
+            "Jack O'Lantern",
+            "The Spot"
           ],
-          "reveal": "The correct answer is Secret Wars! [chuckles] Worst souvenir ever.",
+          "reveal": "[dramatically] The Sin-Eater case sank Eddie, and a grudge plus a symbiote equals Venom. Worst souvenir ever.",
           "dailyDouble": false
         }
       ]
@@ -225,22 +227,6 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Miles Morales first appeared in the comics in this year.",
-          "answer": "2011",
-          "accept": [
-            "2011"
-          ],
-          "choices": [
-            "2011",
-            "2001",
-            "2008",
-            "2014"
-          ],
-          "reveal": "[excited] The correct answer is 2011! Created by Brian Michael Bendis and Sara Pichelli.",
-          "dailyDouble": false
-        },
-        {
-          "value": 400,
           "clue": "In 2014, an alternate-world Gwen Stacy who got the spider-bite debuted under this nickname.",
           "answer": "Spider-Gwen",
           "accept": [
@@ -256,27 +242,11 @@
             "Spinneret",
             "Arana"
           ],
-          "reveal": "The correct answer is Spider-Gwen! [excited] Later known as Ghost-Spider.",
+          "reveal": "[excited] Spider-Gwen debuted in 2014 and later went by Ghost-Spider.",
           "dailyDouble": false
         },
         {
-          "value": 600,
-          "clue": "Cindy Moon, bitten by the same spider as Peter, fights crime as this hero.",
-          "answer": "Silk",
-          "accept": [
-            "silk"
-          ],
-          "choices": [
-            "Silk",
-            "Spider-Girl",
-            "Madame Web",
-            "Scarlet Spider"
-          ],
-          "reveal": "[excited] The correct answer is Silk! She spent years locked in a bunker. Long story.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
+          "value": 400,
           "clue": "Ben Reilly, Peter's clone, first wore a hoodie as this hero.",
           "answer": "Scarlet Spider",
           "accept": [
@@ -289,11 +259,11 @@
             "Spider-Punk",
             "Venom"
           ],
-          "reveal": "The correct answer is the Scarlet Spider! [chuckles] Blue hoodie, big controversy.",
+          "reveal": "[chuckles] Ben Reilly's Scarlet Spider: blue hoodie, big controversy.",
           "dailyDouble": false
         },
         {
-          "value": 1000,
+          "value": 600,
           "clue": "Mayday Parker, daughter of Peter and MJ in an alternate future, fights as this hero.",
           "answer": "Spider-Girl",
           "accept": [
@@ -306,7 +276,39 @@
             "Silk",
             "Arana"
           ],
-          "reveal": "[excited] The correct answer is Spider-Girl! She ran for over a hundred issues.",
+          "reveal": "[excited] Mayday Parker's Spider-Girl ran for over a hundred issues.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Cindy Moon, bitten by the same spider as Peter, fights crime as this hero.",
+          "answer": "Silk",
+          "accept": [
+            "silk"
+          ],
+          "choices": [
+            "Silk",
+            "Spider-Girl",
+            "Madame Web",
+            "Scarlet Spider"
+          ],
+          "reveal": "[excited] Cindy Moon, aka Silk, spent years locked in a bunker. Long story.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "In the year 2099, Miguel O'Hara becomes Spider-Man while working as a geneticist for this sinister megacorporation.",
+          "answer": "Alchemax",
+          "accept": [
+            "alchemax"
+          ],
+          "choices": [
+            "Alchemax",
+            "Oscorp",
+            "Roxxon",
+            "Stark Industries"
+          ],
+          "reveal": "[dramatically] Alchemax: when your employer is the villain, the commute is short.",
           "dailyDouble": false
         }
       ]
@@ -315,7 +317,7 @@
       "id": "spider-suits",
       "title": "Spider Suits",
       "kind": "media",
-      "intro": "Picture category! Each image shows a famous spider costume or gadget. Name what I'm asking for.",
+      "intro": "Picture category! No hints, just the art. [excited] Name the spider in the suit.",
       "art": {
         "prompt": "A secret closet lined with mannequins draped in sheets, one glowing pair of eyes in the dark, original painterly animated-film style artwork, wide 16:9 composition, no text, no logos, no recognizable copyrighted characters.",
         "file": "media/spider-man-comics--spider-suits.jpg"
@@ -324,7 +326,34 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Peter's 1980s black costume turned out to be this.",
+          "clue": "Name this suit",
+          "answer": "Iron Spider",
+          "accept": [
+            "iron spider",
+            "the iron spider"
+          ],
+          "choices": [
+            "Iron Spider",
+            "Spider-Armor",
+            "Stark Spider",
+            "Spider-Tech"
+          ],
+          "reveal": "[excited] The Iron Spider: four extra legs, zero extra rent.",
+          "dailyDouble": false,
+          "media": {
+            "type": "image",
+            "file": "media/spider-man-comics--spider-suits-200.jpg",
+            "source": {
+              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:Spiderman_iron_spider_avengers_infinity_war.png",
+              "license": "Copyrighted; used under fair use",
+              "author": "Marvel Studios"
+            }
+          },
+          "format": "picture"
+        },
+        {
+          "value": 400,
+          "clue": "This black suit is really what?",
           "answer": "An alien symbiote",
           "accept": [
             "symbiote",
@@ -339,47 +368,22 @@
             "A stealth suit",
             "Unstable molecules"
           ],
-          "reveal": "[dramatically] The correct answer is an alien symbiote! It came home with Peter and wanted to stay.",
-          "dailyDouble": false,
-          "media": {
-            "type": "image",
-            "file": "media/spider-man-comics--spider-suits-200.jpg",
-            "source": {
-              "url": "https://marvel.fandom.com/wiki/File:Marvel_Archive_Edition_Amazing_Spider-Man_-_The_Black_Costume_Year_One_HC_Vol_1_1_Frenz_variant.jpg",
-              "license": "Copyrighted; used under fair use",
-              "author": "Marvel Comics"
-            }
-          }
-        },
-        {
-          "value": 400,
-          "clue": "Tony Stark-designed armor with extra mechanical legs is called this.",
-          "answer": "Iron Spider",
-          "accept": [
-            "iron spider",
-            "the iron spider"
-          ],
-          "choices": [
-            "Iron Spider",
-            "Spider-Armor",
-            "Stark Spider",
-            "Spider-Tech"
-          ],
-          "reveal": "The correct answer is the Iron Spider! [excited] Four extra legs, zero extra rent.",
+          "reveal": "[dramatically] An alien symbiote! It came home with Peter and wanted to stay. Forever.",
           "dailyDouble": false,
           "media": {
             "type": "image",
             "file": "media/spider-man-comics--spider-suits-400.jpg",
             "source": {
-              "url": "https://marvelcinematicuniverse.fandom.com/wiki/File:Spiderman_iron_spider_avengers_infinity_war.png",
+              "url": "https://marvel.fandom.com/wiki/File:Marvel_Archive_Edition_Amazing_Spider-Man_-_The_Black_Costume_Year_One_HC_Vol_1_1_Frenz_variant.jpg",
               "license": "Copyrighted; used under fair use",
-              "author": "Marvel Studios"
+              "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 600,
-          "clue": "This rebel spider-hero plays guitar and wears spikes. Name him.",
+          "clue": "Name this spider-hero",
           "answer": "Spider-Punk",
           "accept": [
             "spider-punk",
@@ -392,7 +396,7 @@
             "Spider-Noir",
             "Scarlet Spider"
           ],
-          "reveal": "[laughs] The correct answer is Spider-Punk! Hobie Brown, anti-everything.",
+          "reveal": "[laughs] Spider-Punk Hobie Brown: anti-everything, especially sleeves.",
           "dailyDouble": true,
           "media": {
             "type": "image",
@@ -402,11 +406,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 800,
-          "clue": "This 1930s spider-hero sees the world in black and white. Name him.",
+          "clue": "Name this spider-hero",
           "answer": "Spider-Man Noir",
           "accept": [
             "spider-man noir",
@@ -420,7 +425,7 @@
             "Spider-Ham",
             "Mysterio"
           ],
-          "reveal": "The correct answer is Spider-Man Noir! [dramatically] Grim, gritty and very fond of rain.",
+          "reveal": "[dramatically] Spider-Man Noir: grim, gritty and very fond of rain.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -430,11 +435,12 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         },
         {
           "value": 1000,
-          "clue": "Peni Parker pilots this spider-mech. Name it.",
+          "clue": "Name this spider-mech",
           "answer": "SP//dr",
           "accept": [
             "sp//dr",
@@ -448,7 +454,7 @@
             "Mecha-Spidey",
             "Arachnobot"
           ],
-          "reveal": "[excited] The correct answer is SP//dr! Big robot, small pilot, huge heart.",
+          "reveal": "[excited] SP//dr: big robot, small pilot, huge heart. Peni Parker drives.",
           "dailyDouble": false,
           "media": {
             "type": "image",
@@ -458,7 +464,8 @@
               "license": "Copyrighted; used under fair use",
               "author": "Marvel Comics"
             }
-          }
+          },
+          "format": "picture"
         }
       ]
     },
@@ -488,7 +495,7 @@
             "The Front Line",
             "The Empire Herald"
           ],
-          "reveal": "[excited] The correct answer is the Daily Bugle! Jonah never paid enough.",
+          "reveal": "[excited] The Daily Bugle: Jonah never paid enough.",
           "dailyDouble": false
         },
         {
@@ -505,44 +512,11 @@
             "Lottery",
             "Bullseye"
           ],
-          "reveal": "The correct answer is jackpot! [warmly] Face it, Tiger. A classic introduction.",
+          "reveal": "[warmly] Face it, Tiger, you just hit the jackpot. A classic introduction.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "Ben Reilly's 1990s return kicked off this long and divisive storyline.",
-          "answer": "The Clone Saga",
-          "accept": [
-            "clone saga",
-            "the clone saga"
-          ],
-          "choices": [
-            "The Clone Saga",
-            "The Venom Saga",
-            "Spider-Verse",
-            "Maximum Carnage"
-          ],
-          "reveal": "[chuckles] The correct answer is the Clone Saga! Fans are still arguing.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
-          "clue": "In 2007's One More Day, Peter and MJ's marriage is erased by a deal with this demon.",
-          "answer": "Mephisto",
-          "accept": [
-            "mephisto"
-          ],
-          "choices": [
-            "Mephisto",
-            "Dormammu",
-            "Blackheart",
-            "Satannish"
-          ],
-          "reveal": "[dramatically] The correct answer is Mephisto! Never make deals with a guy in red tights.",
-          "dailyDouble": false
-        },
-        {
-          "value": 1000,
           "clue": "In The Superior Spider-Man, this villain swaps minds with Peter and takes his life over.",
           "answer": "Doctor Octopus",
           "accept": [
@@ -558,7 +532,40 @@
             "Chameleon",
             "Kraven"
           ],
-          "reveal": "The correct answer is Doctor Octopus! [dramatically] He thought he could do it better.",
+          "reveal": "[dramatically] Doctor Octopus thought he could be a superior Spider-Man. Bold.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "Ben Reilly's 1990s return kicked off this long and divisive storyline.",
+          "answer": "The Clone Saga",
+          "accept": [
+            "clone saga",
+            "the clone saga"
+          ],
+          "choices": [
+            "The Clone Saga",
+            "The Venom Saga",
+            "Spider-Verse",
+            "Maximum Carnage"
+          ],
+          "reveal": "[chuckles] The Clone Saga. Fans are still arguing.",
+          "dailyDouble": false
+        },
+        {
+          "value": 1000,
+          "clue": "In 2007's One More Day, Peter and MJ's marriage is erased by a deal with this demon.",
+          "answer": "Mephisto",
+          "accept": [
+            "mephisto"
+          ],
+          "choices": [
+            "Mephisto",
+            "Dormammu",
+            "Blackheart",
+            "Satannish"
+          ],
+          "reveal": "[dramatically] Never make deals with Mephisto, a guy in red tights.",
           "dailyDouble": false
         }
       ]
