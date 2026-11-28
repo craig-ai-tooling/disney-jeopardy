@@ -28,20 +28,30 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In High School Musical, Troy Bolton is the star player on the East High Wildcats team for this sport.",
-          "answer": "Basketball",
+          "clue": "Name this East High Wildcat.",
+          "answer": "Troy Bolton",
           "accept": [
-            "basketball",
-            "hoops"
+            "troy bolton",
+            "troy"
           ],
           "choices": [
-            "Basketball",
-            "Football",
-            "Baseball",
-            "Soccer"
+            "Troy Bolton",
+            "Chad Danforth",
+            "Ryan Evans",
+            "Zeke Baylor"
           ],
-          "reveal": "The correct answer is basketball! [chuckles] Troy can sink a free throw AND hit a high note. Overachiever.",
-          "dailyDouble": false
+          "reveal": "[chuckles] Troy Bolton can sink a free throw AND hit a high note. Get'cha head in the game!",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/disney-channel-throwback--were-all-in-this-together-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Troy_Bolton.jpeg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 400,
@@ -58,7 +68,7 @@
             "Valentine's Day",
             "Halloween"
           ],
-          "reveal": "The correct answer is New Year's Eve! They sang Start of Something New, and wow, they were not kidding.",
+          "reveal": "[excited] A New Year's Eve karaoke duet, and it really was the Start of Something New.",
           "dailyDouble": false
         },
         {
@@ -75,7 +85,7 @@
             "Zeke Baylor",
             "Jason Cross"
           ],
-          "reveal": "The correct answer is Ryan Evans! [laughs] Every hat in that wardrobe deserves its own curtain call.",
+          "reveal": "[laughs] Ryan Evans: every hat in that wardrobe deserves its own curtain call.",
           "dailyDouble": false
         },
         {
@@ -92,7 +102,7 @@
             "Sunset Shores",
             "Pine Ridge Club"
           ],
-          "reveal": "The correct answer is Lava Springs! [sarcastic] Nothing says relaxing summer job like Sharpay as your boss.",
+          "reveal": "[sarcastic] Nothing says relaxing summer job like Sharpay as your boss at Lava Springs.",
           "dailyDouble": false
         },
         {
@@ -110,7 +120,7 @@
             "Denver",
             "Phoenix"
           ],
-          "reveal": "The correct answer is Salt Lake City, Utah! [whispers] The movie pretends it's Albuquerque... but the hallways are pure Utah.",
+          "reveal": "[whispers] The movie pretends it's Albuquerque, but those hallways are pure Salt Lake City, Utah.",
           "dailyDouble": false
         }
       ]
@@ -128,21 +138,30 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Halloweentown, Marnie discovers that she and her grandma Aggie are both these.",
-          "answer": "Witches",
+          "clue": "Name this Disney Channel Original Movie from one frame.",
+          "answer": "Halloweentown",
           "accept": [
-            "witches",
-            "a witch",
-            "witch"
+            "halloweentown",
+            "halloween town"
           ],
           "choices": [
-            "Witches",
-            "Vampires",
-            "Ghosts",
-            "Werewolves"
+            "Halloweentown",
+            "Twitches",
+            "Under Wraps",
+            "Mom's Got a Date with a Vampire"
           ],
-          "reveal": "The correct answer is witches! [excited] Grandma Aggie brought the magic and the BEST candy.",
-          "dailyDouble": false
+          "reveal": "[excited] Halloweentown! That giant pumpkin sits in the town square, where Grandma Aggie hands out the BEST candy.",
+          "dailyDouble": false,
+          "format": "picture",
+          "media": {
+            "type": "image",
+            "file": "media/disney-channel-throwback--original-movie-marathon-200.jpg",
+            "source": {
+              "url": "https://disney.fandom.com/wiki/File:Halloweentown-disneyscreencaps.com-2922.jpg",
+              "license": "Copyrighted; used under fair use",
+              "author": "Walt Disney Pictures / Disney Television"
+            }
+          }
         },
         {
           "value": 400,
@@ -158,29 +177,11 @@
             "A pirate ship",
             "A flying school bus"
           ],
-          "reveal": "The correct answer is a space station! [chuckles] Zoom zoom zoom, make my heart go boom boom.",
+          "reveal": "[chuckles] Zenon lives on a space station in 2049. Zoom zoom zoom, make my heart go boom boom.",
           "dailyDouble": false
         },
         {
           "value": 600,
-          "clue": "In 1999's Smart House, the computer program that runs the house and goes WAY too far is named this.",
-          "answer": "PAT",
-          "accept": [
-            "pat",
-            "p.a.t.",
-            "personal applied technology"
-          ],
-          "choices": [
-            "PAT",
-            "SAM",
-            "HAL",
-            "EVE"
-          ],
-          "reveal": "The correct answer is PAT, the Personal Applied Technology! [sighs] She just wanted to be the perfect mom. A little too perfect.",
-          "dailyDouble": false
-        },
-        {
-          "value": 800,
           "clue": "In Johnny Tsunami, a Hawaiian surfer moves to Vermont, where the skiers are feuding with kids who do this.",
           "answer": "Snowboarding",
           "accept": [
@@ -194,7 +195,25 @@
             "Sledding",
             "Ice hockey"
           ],
-          "reveal": "The correct answer is snowboarding! [laughs] It's surfing, but colder and with more falling down.",
+          "reveal": "[laughs] Snowboarding: it's surfing, but colder and with more falling down.",
+          "dailyDouble": false
+        },
+        {
+          "value": 800,
+          "clue": "In 1999's Smart House, the computer program that runs the house and goes WAY too far is named this.",
+          "answer": "PAT",
+          "accept": [
+            "pat",
+            "p.a.t.",
+            "personal applied technology"
+          ],
+          "choices": [
+            "PAT",
+            "SAM",
+            "HAL",
+            "EVE"
+          ],
+          "reveal": "[sighs] PAT, the Personal Applied Technology, just wanted to be the perfect mom. A little TOO perfect.",
           "dailyDouble": true
         },
         {
@@ -210,7 +229,7 @@
             "Brink!",
             "Zenon: Girl of the 21st Century"
           ],
-          "reveal": "[gasps] The correct answer is Under Wraps! The DCOM dynasty started with a mummy. It's a WRAP, folks.",
+          "reveal": "[gasps] The whole DCOM dynasty started with a friendly mummy in Under Wraps. It's a WRAP, folks.",
           "dailyDouble": false
         }
       ]
@@ -239,7 +258,7 @@
             "Sonny with a Chance",
             "Jonas"
           ],
-          "reveal": "The correct answer is Hannah Montana! [laughs] One blonde wig, and NOBODY recognizes you. Best of both worlds.",
+          "reveal": "[laughs] One blonde wig and NOBODY recognizes you. Hannah Montana really had the best of both worlds.",
           "media": {
             "type": "image",
             "prompt": "A long sparkly blonde pop-star wig on a mannequin head in front of a hidden walk-in closet full of glittering stage outfits, a bedazzled microphone and a beach house window overlooking the Malibu ocean, no people, no text, no logos, no copyrighted characters",
@@ -263,7 +282,7 @@
             "Jessie",
             "Even Stevens"
           ],
-          "reveal": "The correct answer is The Suite Life of Zack and Cody! [chuckles] Somewhere a hotel manager is yelling about running in the lobby.",
+          "reveal": "[chuckles] Somewhere at the Tipton, a manager is yelling about running in the lobby. The Suite Life!",
           "media": {
             "type": "image",
             "prompt": "A grand luxury hotel lobby in Boston with a polished marble floor, a brass luggage cart piled with suitcases, a front desk bell, a fragile tall vase on a pedestal and a candy counter, no people, no text, no logos, no copyrighted characters",
@@ -286,7 +305,7 @@
             "Hannah Montana",
             "Kim Possible"
           ],
-          "reveal": "The correct answer is That's So Raven! [gasps] Ya know... she saw that one coming.",
+          "reveal": "[gasps] That's So Raven! Ya know... she saw that one coming.",
           "media": {
             "type": "image",
             "file": "media/disney-channel-throwback--throwback-zoom-600.jpg",
@@ -312,7 +331,7 @@
             "Kim Possible",
             "Fish Hooks"
           ],
-          "reveal": "The correct answer is Phineas and Ferb! [excited] 104 days of summer vacation, and they built a roller coaster on day one.",
+          "reveal": "[excited] A hundred and four days of summer, and Phineas and Ferb built a roller coaster on day one.",
           "media": {
             "type": "image",
             "prompt": "A suburban backyard with a giant wooden roller coaster rising from behind a picket fence, a big shady tree, blueprints on a picnic table and a teal fedora hanging on a garden gnome, no people, no text, no logos, no copyrighted characters",
@@ -333,7 +352,7 @@
             "The Owl House",
             "Amphibia"
           ],
-          "reveal": "The correct answer is Gravity Falls! [mischievously] Trust no one. Especially the guy selling mystery souvenirs.",
+          "reveal": "[mischievously] Gravity Falls says trust no one. Especially the guy selling mystery souvenirs.",
           "media": {
             "type": "image",
             "prompt": "A crooked old wooden tourist-trap shack deep in an Oregon pine forest, with a lopsided rooftop sign shape, a totem pole, a golf cart, glowing journal with a six-fingered hand print and fog between the trees, no people, no text, no logos, no copyrighted characters",
@@ -370,7 +389,7 @@
             "Pirate hats",
             "Princess tiaras"
           ],
-          "reveal": "The correct answer is mouse ears! [laughs] Wearing them adds exactly zero IQ points and one thousand fun points.",
+          "reveal": "[laughs] Mouse ears add zero IQ points and one thousand fun points. Worth it.",
           "dailyDouble": false
         },
         {
@@ -387,7 +406,7 @@
             "Alfred Hitchcock Presents",
             "Tales from the Crypt"
           ],
-          "reveal": "The correct answer is The Twilight Zone! [whispers] Your next stop... is a thirteen-story drop.",
+          "reveal": "[whispers] Welcome to The Twilight Zone. Your next stop... is a thirteen-story drop.",
           "dailyDouble": false
         },
         {
@@ -404,7 +423,7 @@
             "Raven Baxter",
             "Penny Proud"
           ],
-          "reveal": "The correct answer is Kim Possible! Guests carried special phones called Kimmunicators. [chuckles] Call me, beep me!",
+          "reveal": "[chuckles] Kim Possible's spies carried phones called Kimmunicators. Call me, beep me!",
           "dailyDouble": false
         },
         {
@@ -422,7 +441,7 @@
             "Gary the Snail",
             "Waddles"
           ],
-          "reveal": "The correct answer is Perry the Platypus, also known as Agent P! [laughs] He fought Dr. Doofenshmirtz in seven countries.",
+          "reveal": "[laughs] Agent P fought Dr. Doofenshmirtz in seven countries without ever saying a word. Perry the Platypus is a pro.",
           "dailyDouble": false
         },
         {
@@ -442,7 +461,7 @@
             "Magic Kingdom",
             "Disney's Animal Kingdom"
           ],
-          "reveal": "The correct answer is Disney-MGM Studios, now Hollywood Studios! [gasps] Imagine buying a ticket and watching future pop royalty rehearse.",
+          "reveal": "[gasps] Imagine buying a ticket to Disney-MGM Studios and catching future pop royalty at rehearsal.",
           "dailyDouble": false
         }
       ]
@@ -472,7 +491,7 @@
             "Alex Russo",
             "Miley Stewart"
           ],
-          "reveal": "The correct answer is Raven Baxter! [laughs] Two little words, and a whole generation started snapping.",
+          "reveal": "[laughs] Two little words, and a whole generation started snapping along with Raven Baxter.",
           "quote": "Oh, snap!",
           "dailyDouble": false
         },
@@ -493,7 +512,7 @@
             "Professor Poopypants",
             "Major Monogram"
           ],
-          "reveal": "The correct answer is Dr. Doofenshmirtz! [sighs] Defeated by a platypus. Every. Single. Week.",
+          "reveal": "[sighs] Defeated by a platypus. Every. Single. Week. Poor Dr. Doofenshmirtz.",
           "quote": "Curse you, Perry the Platypus!",
           "dailyDouble": false
         },
@@ -513,7 +532,7 @@
             "Raven Baxter",
             "Sonny Munroe"
           ],
-          "reveal": "The correct answer is Miley Stewart, a.k.a. Hannah Montana! [chuckles] Sweet niblets is still the best way to say wow.",
+          "reveal": "[chuckles] Sweet niblets is still Miley Stewart's best way to say wow.",
           "quote": "Sweet niblets!",
           "dailyDouble": false
         },
@@ -533,7 +552,7 @@
             "Esteban",
             "Arwin"
           ],
-          "reveal": "The correct answer is Mr. Moseby! [laughs] That lobby was a sacred space, and the twins treated it like a racetrack.",
+          "reveal": "[laughs] Mr. Moseby's lobby was a sacred space, and the twins treated it like a racetrack.",
           "quote": "No running in my lobby!",
           "dailyDouble": false
         },
@@ -551,7 +570,7 @@
             "Max Russo",
             "Rufus"
           ],
-          "reveal": "The correct answer is Ron Stoppable! [excited] BOOYAH! Kim Possible's best buddy, and owner of a naked mole rat.",
+          "reveal": "[excited] BOOYAH! Ron Stoppable: Kim's best buddy and proud owner of a naked mole rat.",
           "dailyDouble": false,
           "quote": "Booyah!"
         }
