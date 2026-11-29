@@ -4,7 +4,7 @@ const app = $('#app');
 const code = (new URLSearchParams(location.search).get('code') || location.pathname.split('/').filter(Boolean).pop() || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
 const key = `dj:${code}`;
 const saved = JSON.parse(localStorage[key] || '{}');
-let S = null, me = saved.pid || null, sock = null, draft = '', recording = null, lastPhase = '';
+let S = null, me = saved.pid || null, sock = null, draft = '', recording = null, lastPhase = '', micBusy = false;
 const prefName = localStorage.djName || '';
 let avatar = localStorage.djAvatar || Object.keys(AVATARS)[Math.floor(Math.random() * 12)];
 
@@ -103,7 +103,7 @@ function answerBox(kind) {
   // The mic sits beside the text box at the top, away from where the buzzer thumb lands.
   const mic = micChoice() === 'yes' && voiceCapable() ? `<button id="mic" class="mic small" aria-label="Hold to say it">${MIC}</button>` : '';
   return `<div class="ansrow"><input id="ans" type="text" maxlength="80" placeholder="Type your answer" value="${esc(draft)}" autocomplete="off" autocorrect="off" spellcheck="false">${mic}</div>
-    ${mic ? '<div class="muted" style="font-size:13px">Hold the mic to say it, or type.</div>' : ''}
+    ${mic ? '<div id="micstat" class="micstat muted">Hold the mic, talk, then let go. Or type.</div>' : ''}
     <button id="submit">Submit</button>
     <div class="muted" style="font-size:13px">Close spellings count. No need for "What is…"</div>`;
 }
@@ -128,36 +128,73 @@ function bindAnswer() {
 
 // Push-to-talk: record with MediaRecorder and send to the server's Whisper endpoint. Every failure ends
 // back at the text box within a few seconds instead of leaving "Thinking…" on screen.
+// The answer bar freezes while the server holds the clock for a spoken answer.
+function clock() {
+  const el = $('.timer'); if (!el) return;
+  const paused = S.phase === 'answering' && S.clue?.paused;
+  el.classList.toggle('paused', Boolean(paused));
+  if (!paused) countdown(el, S.deadline);
+}
 function bindMic(btn) {
-  const idle = btn.innerHTML; let held = false;
-  const reset = (msg) => { btn.innerHTML = idle; btn.classList.remove('rec', 'busy'); btn.disabled = false; if (msg) toast(msg); $('#ans')?.focus(); };
+  const idle = btn.innerHTML; let held = false, meter = null;
+  const status = (html, cls = '') => { const el = $('#micstat'); if (el) { el.className = `micstat ${cls}`; el.innerHTML = html; } };
+  const stopMeter = () => { if (meter) { cancelAnimationFrame(meter.raf); meter.ctx.close().catch(() => {}); meter = null; } btn.style.removeProperty('--lvl'); };
+  const startMeter = (stream) => {
+    try {
+      const ctx = new AudioContext(); const an = ctx.createAnalyser(); an.fftSize = 512;
+      ctx.createMediaStreamSource(stream).connect(an);
+      const buf = new Uint8Array(an.fftSize), t0 = performance.now();
+      meter = { ctx, raf: 0 };
+      const tick = () => {
+        an.getByteTimeDomainData(buf);
+        let sum = 0; for (const v of buf) sum += (v - 128) ** 2;
+        const lvl = Math.min(1, Math.sqrt(sum / buf.length) / 30).toFixed(2);
+        btn.style.setProperty('--lvl', lvl); $('#micstat')?.style.setProperty('--lvl', lvl);
+        const sec = $('#micsec'); if (sec) sec.textContent = `${((performance.now() - t0) / 1000).toFixed(1)}s`;
+        if (meter) meter.raf = requestAnimationFrame(tick);
+      };
+      tick();
+    } catch {}
+  };
+  const reset = (msg, heard) => {
+    micBusy = false; stopMeter(); btn.innerHTML = idle; btn.classList.remove('rec', 'busy'); btn.disabled = false;
+    status(heard ? `Heard: “${esc(heard)}”` : esc(msg || ''), heard ? 'busy' : 'muted');
+    if (msg) { toast(msg); $('#ans')?.focus(); }
+  };
+  const giveUp = (msg) => { send({ t: 'listening', on: false }); reset(msg); };
   const start = async (e) => {
     e.preventDefault(); if (recording || btn.disabled) return; held = true;
+    try { btn.setPointerCapture?.(e.pointerId); } catch {}
     if (!sttOn || !window.MediaRecorder) return browserSpeech();
     let stream;
-    try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }); } catch { return reset('No mic access. Type it instead!'); }
-    if (!held) { stream.getTracks().forEach((t) => t.stop()); return reset('Hold the mic while you talk.'); }
+    micBusy = true; send({ t: 'listening', on: true });
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }); } catch { return giveUp('No mic access. Type it instead!'); }
+    if (!held) { stream.getTracks().forEach((t) => t.stop()); return giveUp('Hold the mic while you talk.'); }
     const type = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/webm'].find((t) => window.MediaRecorder.isTypeSupported?.(t)) || '';
     const rec = new MediaRecorder(stream, type ? { mimeType: type } : undefined);
     const chunks = []; rec.ondataavailable = (ev) => chunks.push(ev.data);
     rec.onstop = async () => {
-      stream.getTracks().forEach((t) => t.stop());
+      stream.getTracks().forEach((t) => t.stop()); stopMeter();
       const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' });
-      if (blob.size < 1500) return reset('Too short. Hold the mic while you talk.');
-      btn.classList.add('busy'); btn.disabled = true; btn.innerHTML = '…';
+      if (blob.size < 1500) return giveUp('Too short. Hold the mic while you talk.');
+      btn.classList.add('busy'); btn.disabled = true; btn.innerHTML = '<span class="dots"></span>'; vibrate([20, 40, 20]);
+      status('Got it! Working out what you said<span class="dots"></span> (clock paused)', 'busy');
       const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 12000);
       try {
         const r = await fetch(`/api/audio?room=${S.code}&pid=${me}`, { method: 'POST', headers: { 'content-type': blob.type }, body: blob, signal: ctl.signal });
         if (!r.ok) throw new Error(r.status);
         const { text } = await r.json();
-        reset(text ? `Heard: “${text}”` : "Didn't catch that. Try again or type it!");
+        if (text) reset(null, text); else reset("Didn't catch that. Try again or type it!");
       } catch { reset("Voice isn't working right now. Type it instead!"); } finally { clearTimeout(to); }
     };
-    recording = rec; rec.start(); btn.classList.add('rec'); btn.innerHTML = '<span class="recdot"></span>'; vibrate(30);
+    recording = rec; rec.start(); btn.classList.add('rec'); btn.innerHTML = '<span class="recdot"></span>'; vibrate(30); startMeter(stream);
+    status('<span class="bars"><i></i><i></i><i></i></span>Listening… <span id="micsec">0.0s</span> · let go when done', 'rec');
     setTimeout(() => recording === rec && stop(), 7000);
   };
   const stop = () => { held = false; if (!recording) return; const r = recording; recording = null; btn.classList.remove('rec'); try { r.stop(); } catch {} };
-  btn.addEventListener('pointerdown', start); btn.addEventListener('pointerup', stop); btn.addEventListener('pointerleave', stop); btn.addEventListener('pointercancel', stop);
+  btn.addEventListener('pointerdown', start); btn.addEventListener('pointerup', stop); btn.addEventListener('pointercancel', stop);
+  btn.addEventListener('touchstart', (e) => e.preventDefault(), { passive: false });
+  btn.addEventListener('selectstart', (e) => e.preventDefault());
   btn.addEventListener('contextmenu', (e) => e.preventDefault());
 }
 function browserSpeech() {
@@ -273,7 +310,7 @@ function render() {
   if (!S || !me) return;
   const ph = S.phase; const c = S.clue; const F = S.final;
   const focusInp = document.activeElement?.id === 'ans';
-  if (focusInp && ph === lastPhase && (ph === 'answering' || ph === 'finalThink')) { countdown($('.timer'), S.deadline); return; }
+  if ((focusInp || micBusy) && ph === lastPhase && (ph === 'answering' || ph === 'finalThink')) { clock(); return; }
   lastPhase = ph;
   let h = '';
   if (ph === 'lobby') h = lobby();
@@ -308,7 +345,7 @@ function render() {
   }
   if (ph !== 'reveal' && ph !== 'podium') document.body.classList.remove('win', 'lose', 'close', 'done');
   app.innerHTML = h;
-  countdown($('.timer'), S.deadline);
+  clock();
   countUp();
   if (ph === 'lobby') bindLobby();
   $$('[data-pick]').forEach((b) => b.onclick = () => { sfx('pick'); send({ t: 'pick', clue: b.dataset.pick }); });

@@ -112,9 +112,12 @@ const server = http.createServer(async (req, res) => {
       const audio = await readBody(req, 4 * 1024 * 1024);
       const q = room.phase === 'finalThink' ? room.final?.chosen : room.clue?.q;
       const hints = q ? [...new Set([q.answer, ...(q.accept || []), ...(q.choices || [])])] : [];
+      room.holdAnswer?.(player);
+      const resume = () => room.resumeAnswer?.(player);
       let out;
       try { out = await transcribe(audio, req.headers['content-type'] || 'audio/webm', hints); } catch (e) {
         console.error(`stt failed room=${room.code}: ${e.cause?.code || e.message}`);
+        resume();
         return json(res, 503, { error: 'stt unavailable' });
       }
       const { text, ms } = out;
@@ -122,6 +125,7 @@ const server = http.createServer(async (req, res) => {
       console.log(`stt ${ms}ms room=${room.code} "${text}" -> ${verdict}`);
       // Silence isn't an answer: the player can try again or type before the clock runs out.
       if (text) room.onPlayer(player.ws || { pid }, { t: 'answer', text, spoken: true });
+      else resume();
       return json(res, 200, { text, ms });
     }
     if (p.startsWith('/m/')) { const f = media.map.get(p.slice(3)); return f ? sendFile(req, res, f, 'public, max-age=86400') : notFound(res); }

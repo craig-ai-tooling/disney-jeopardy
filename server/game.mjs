@@ -161,6 +161,7 @@ export class Room {
     switch (m.t) {
       case 'buzz': return this.buzz(p, m);
       case 'answer': return this.answer(p, m);
+      case 'listening': return m.on ? this.holdAnswer(p) : this.resumeAnswer(p);
       case 'pick': return this.pick(m.clue, p);
       case 'wager': return this.wager(p, m.amount);
       case 'rule': return this.rule(p, m.accept);
@@ -409,10 +410,33 @@ export class Room {
   startAnswer(p) {
     const c = this.clue;
     c.answerer = p.id;
+    c.held = 0; c.holds = 0;
     c.attempted.add(p.id);
     c.mode = this.answerMode(p);
     this.phase = 'answering';
     this.setTimer(c.mode === 'mc' ? T.answer : T.answerTyped, () => this.answer(p, { timeout: true }));
+    this.broadcast();
+  }
+
+  // The answer clock stops while the answerer is talking or their recording is being transcribed.
+  holdAnswer(p) {
+    const c = this.clue;
+    const left = this.deadline - now();
+    // At most 3 pauses per answer, typed/spoken answers only, and never once the clock has run out.
+    if (this.phase !== 'answering' || c?.answerer !== p.id || c.held || c.mode === 'mc' || left <= 0 || (c.holds || 0) >= 3) return;
+    c.holds = (c.holds || 0) + 1;
+    c.held = left;
+    this.setTimer(20000, () => this.resumeAnswer(p));
+    this.deadline = 0;
+    this.broadcast();
+  }
+
+  resumeAnswer(p) {
+    const c = this.clue;
+    if (this.phase !== 'answering' || c?.answerer !== p.id || !c.held) return;
+    const ms = Math.max(c.held, 6000);
+    c.held = 0;
+    this.setTimer(ms, () => this.answer(p, { timeout: true }));
     this.broadcast();
   }
 
@@ -716,7 +740,7 @@ export class Room {
       media,
       palette: c.q.palette || null, quote: c.q.quote || null, emoji: c.q.emoji || null,
       dailyDouble: Boolean(this.dd), wager: this.dd?.wager ?? null, ddPlayer: this.dd?.pid || null,
-      choices: c.choices, eliminated: [...c.eliminated], attempted: [...c.attempted], answerer: c.answerer, mode: c.mode || null,
+      choices: c.choices, eliminated: [...c.eliminated], attempted: [...c.attempted], answerer: c.answerer, paused: Boolean(c.held), mode: c.mode || null,
       buzzOpen: c.buzzOpen, buzzMs: c.buzzMs ?? null, buzzOrder: c.buzzOrder || [],
       answer: revealed ? c.q.answer : null, reveal: revealed ? plain(c.q.reveal) : null,
       results: c.results.map((r) => ({ ...r })),
