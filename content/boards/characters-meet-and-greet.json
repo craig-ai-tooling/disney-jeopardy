@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this sailor-suited bear",
+          "clue": "Name this sailor-suited bear.",
           "answer": "Duffy",
+          "prefix": "Who is",
           "accept": [
             "duffy",
             "duffy the disney bear",
@@ -55,8 +56,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this EPCOT mascot",
+          "clue": "Name this EPCOT mascot.",
           "answer": "Figment",
+          "prefix": "Who is",
           "accept": [
             "figment"
           ],
@@ -80,8 +82,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Magic Kingdom mascot",
+          "clue": "Name this Magic Kingdom mascot.",
           "answer": "Orange Bird",
+          "prefix": "Who is",
           "accept": [
             "orange bird",
             "the orange bird"
@@ -106,8 +109,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Duffy and Friends character",
+          "clue": "Name this Duffy and Friends character.",
           "answer": "LinaBell",
+          "prefix": "Who is",
           "accept": [
             "linabell",
             "lina bell"
@@ -132,8 +136,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this rare character",
+          "clue": "Name this rare character.",
           "answer": "Panchito Pistoles",
+          "prefix": "Who is",
           "accept": [
             "panchito",
             "panchito pistoles"
@@ -171,8 +176,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Princesses dine inside this landmark. Name the restaurant.",
+          "clue": "Princesses dine inside this landmark at this restaurant.",
           "answer": "Cinderella's Royal Table",
+          "prefix": "What is",
           "accept": [
             "cinderella's royal table",
             "cinderellas royal table",
@@ -198,8 +204,9 @@
         },
         {
           "value": 400,
-          "clue": "Pooh and pals host meals in this Main Street spot. Name it.",
+          "clue": "Pooh and pals host meals at this Main Street spot.",
           "answer": "The Crystal Palace",
+          "prefix": "What is",
           "accept": [
             "crystal palace",
             "the crystal palace"
@@ -224,8 +231,9 @@
         },
         {
           "value": 600,
-          "clue": "Chef Mickey's is inside this resort. Name it.",
+          "clue": "Chef Mickey's is inside this resort.",
           "answer": "Disney's Contemporary Resort",
+          "prefix": "What is",
           "accept": [
             "contemporary",
             "the contemporary",
@@ -252,8 +260,9 @@
         },
         {
           "value": 800,
-          "clue": "'Ohana is in this building. Name the resort.",
+          "clue": "'Ohana serves its family-style feasts in this Walt Disney World resort.",
           "answer": "Disney's Polynesian Village Resort",
+          "prefix": "What is",
           "accept": [
             "polynesian",
             "the polynesian",
@@ -281,8 +290,9 @@
         },
         {
           "value": 1000,
-          "clue": "This EPCOT princess hall is named for an Oslo fortress. Name it.",
+          "clue": "This EPCOT princess hall is named for an Oslo fortress.",
           "answer": "Akershus Royal Banquet Hall",
+          "prefix": "What is",
           "accept": [
             "akershus",
             "akershus royal banquet hall"
@@ -322,6 +332,7 @@
           "value": 200,
           "clue": "At Magic Kingdom, Mickey meets guests in a theater named after this square at the start of Main Street, U.S.A.",
           "answer": "Town Square",
+          "prefix": "Where is",
           "accept": [
             "town square",
             "town square theater"
@@ -337,8 +348,9 @@
         },
         {
           "value": 400,
-          "clue": "Minnie, Daisy, Donald and Goofy have met guests in Pete's Silly Sideshow, in this circus-themed area of Fantasyland.",
+          "clue": "Minnie, Daisy, Donald and Goofy have met guests at Pete's Silly Sideshow, in this circus-themed area of Fantasyland.",
           "answer": "Storybook Circus",
+          "prefix": "Where is",
           "accept": [
             "storybook circus"
           ],
@@ -355,6 +367,7 @@
           "value": 600,
           "clue": "At Disneyland, you can visit Mickey's house in this colorful land that opened in 1993.",
           "answer": "Mickey's Toontown",
+          "prefix": "Where is",
           "accept": [
             "toontown",
             "mickey's toontown",
@@ -373,6 +386,7 @@
           "value": 800,
           "clue": "Opened in 2016, Adventurers Outpost lets guests meet Mickey and Minnie in safari gear in this park.",
           "answer": "Disney's Animal Kingdom",
+          "prefix": "Where is",
           "accept": [
             "animal kingdom",
             "disney's animal kingdom",
@@ -391,6 +405,7 @@
           "value": 1000,
           "clue": "Opened in 2016 in EPCOT's Norway pavilion, this cottage is where guests meet Anna and Elsa.",
           "answer": "Royal Sommerhus",
+          "prefix": "What is",
           "accept": [
             "royal sommerhus",
             "sommerhus"
@@ -421,6 +436,7 @@
           "value": 200,
           "clue": "Tiana is famous for these powdered-sugar pastries in The Princess and the Frog.",
           "answer": "Beignets",
+          "prefix": "What are",
           "accept": [
             "beignets",
             "beignet"
@@ -436,8 +452,9 @@
         },
         {
           "value": 400,
-          "clue": "Gaston brags that as a boy he ate four dozen of these every morning. Now, he eats five dozen.",
+          "clue": "Gaston brags that as a boy he ate four dozen of these every morning; now he eats five dozen.",
           "answer": "Eggs",
+          "prefix": "What are",
           "accept": [
             "eggs",
             "egg"
@@ -453,8 +470,9 @@
         },
         {
           "value": 600,
-          "clue": "In Be Our Guest, Lumiere tells Belle to try this, saying it's delicious.",
+          "clue": "In Be Our Guest, Lumiere urges Belle to try this, insisting it's delicious.",
           "answer": "The grey stuff",
+          "prefix": "What is",
           "accept": [
             "the grey stuff",
             "grey stuff",
@@ -472,8 +490,9 @@
         },
         {
           "value": 800,
-          "clue": "Lady and the Tramp share spaghetti at Tony's restaurant. This chef helps serve it.",
+          "clue": "Lady and the Tramp share spaghetti at Tony's restaurant, served with help from this chef.",
           "answer": "Joe",
+          "prefix": "Who is",
           "accept": [
             "joe"
           ],
@@ -488,8 +507,9 @@
         },
         {
           "value": 1000,
-          "clue": "Remy's famous ratatouille is actually a fancy version of the dish called this.",
+          "clue": "Remy's famous ratatouille is actually this fancier, thin-sliced version of the dish.",
           "answer": "Confit byaldi",
+          "prefix": "What is",
           "accept": [
             "confit byaldi",
             "byaldi"
@@ -520,6 +540,7 @@
           "value": 200,
           "clue": "In Magic Kingdom's Christmas parade, this jolly man in red rides on the last float.",
           "answer": "Santa Claus",
+          "prefix": "Who is",
           "accept": [
             "santa",
             "santa claus",
@@ -536,8 +557,9 @@
         },
         {
           "value": 400,
-          "clue": "The Pumpkin King from The Nightmare Before Christmas appears with Sally during Disney Halloween parties.",
+          "clue": "This Pumpkin King from The Nightmare Before Christmas appears with Sally during Disney Halloween parties.",
           "answer": "Jack Skellington",
+          "prefix": "Who is",
           "accept": [
             "jack",
             "jack skellington"
@@ -555,6 +577,7 @@
           "value": 600,
           "clue": "The Hocus Pocus Villain Spelltacular stage show at Magic Kingdom starred these three witches.",
           "answer": "The Sanderson Sisters",
+          "prefix": "Who are",
           "accept": [
             "the sanderson sisters",
             "sanderson sisters",
@@ -573,6 +596,7 @@
           "value": 800,
           "clue": "Before the Boo-to-You Halloween parade, this spooky rider gallops down Main Street on his horse.",
           "answer": "The Headless Horseman",
+          "prefix": "Who is",
           "accept": [
             "headless horseman",
             "the headless horseman"
@@ -590,6 +614,7 @@
           "value": 1000,
           "clue": "Sally, who meets guests with Jack at Halloween parties, was voiced in the film by this actress.",
           "answer": "Catherine O'Hara",
+          "prefix": "Who is",
           "accept": [
             "catherine o'hara",
             "catherine ohara"

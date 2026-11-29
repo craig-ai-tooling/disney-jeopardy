@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The White Rabbit races through Wonderland worried that he is going to be this.",
+          "clue": "The White Rabbit races through Wonderland, worried that he's going to be this.",
           "answer": "Late",
+          "prefix": "What is",
           "accept": [
             "late",
             "running late",
@@ -45,8 +46,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this unbirthday party guest",
+          "clue": "Name this unbirthday party guest.",
           "answer": "The March Hare",
+          "prefix": "Who is",
           "accept": [
             "march hare",
             "the march hare"
@@ -72,8 +74,9 @@
         },
         {
           "value": 600,
-          "clue": "Alice shrinks down to a tiny size after sipping from a bottle with this two word label.",
+          "clue": "Alice shrinks to a tiny size after sipping from a bottle with this two-word label.",
           "answer": "Drink Me",
+          "prefix": "What is",
           "accept": [
             "drink me"
           ],
@@ -90,6 +93,7 @@
           "value": 800,
           "clue": "At the unbirthday tea party, this sleepy little guest keeps getting stuffed back into the teapot.",
           "answer": "The Dormouse",
+          "prefix": "Who is",
           "accept": [
             "dormouse",
             "the dormouse"
@@ -107,6 +111,7 @@
           "value": 1000,
           "clue": "This vaudeville comedian, famous for his wobbly giggle, voiced the Mad Hatter in the 1951 film.",
           "answer": "Ed Wynn",
+          "prefix": "Who is",
           "accept": [
             "ed wynn",
             "wynn"
@@ -137,6 +142,7 @@
           "value": 200,
           "clue": "At Andy's birthday party in Toy Story, this space ranger arrives as a present and steals Woody's spot on the bed.",
           "answer": "Buzz Lightyear",
+          "prefix": "Who is",
           "accept": [
             "buzz lightyear",
             "buzz"
@@ -154,6 +160,7 @@
           "value": 400,
           "clue": "Every year on Rapunzel's birthday, the kingdom of Corona releases thousands of these into the night sky.",
           "answer": "Floating lanterns",
+          "prefix": "What are",
           "accept": [
             "lanterns",
             "floating lanterns",
@@ -171,8 +178,9 @@
         },
         {
           "value": 600,
-          "clue": "Name these tiny sneeze-born snowmen",
+          "clue": "These tiny snowmen are born from sneezes.",
           "answer": "Snowgies",
+          "prefix": "What are",
           "accept": [
             "snowgies",
             "snowgie",
@@ -199,8 +207,9 @@
         },
         {
           "value": 800,
-          "clue": "In Sleeping Beauty, the fairies fight over whether Aurora's birthday gown should be these two colors.",
+          "clue": "In Sleeping Beauty, the fairies squabble over whether Aurora's birthday gown should be these two colors.",
           "answer": "Pink and blue",
+          "prefix": "What are",
           "accept": [
             "pink and blue",
             "blue and pink",
@@ -219,6 +228,7 @@
           "value": 1000,
           "clue": "In Sleeping Beauty, this good fairy insists on baking Briar Rose's sixteenth birthday cake by hand, despite never having cooked before.",
           "answer": "Fauna",
+          "prefix": "Who is",
           "accept": [
             "fauna"
           ],
@@ -246,8 +256,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "These outfit colours belong to the birthday boy of November 18 himself.",
+          "clue": "These outfit colours belong to this birthday boy of November 18.",
           "answer": "Mickey Mouse",
+          "prefix": "Who is",
           "accept": [
             "mickey mouse",
             "mickey"
@@ -271,6 +282,7 @@
           "value": 400,
           "clue": "This princess's dress colours are as famous as her apple.",
           "answer": "Snow White",
+          "prefix": "Who is",
           "accept": [
             "snow white"
           ],
@@ -292,8 +304,9 @@
         },
         {
           "value": 600,
-          "clue": "Howdy, partner! These colours belong to a pull-string toy sheriff.",
+          "clue": "Howdy, partner! These colours belong to this pull-string toy sheriff.",
           "answer": "Woody",
+          "prefix": "Who is",
           "accept": [
             "woody",
             "sheriff woody"
@@ -317,8 +330,9 @@
         },
         {
           "value": 800,
-          "clue": "Orange shirt, black vest, blue pants, a floppy green hat. Gawrsh, who could it be?",
+          "clue": "Orange shirt, black vest, blue pants and a floppy green hat belong to this gawrsh-saying pal.",
           "answer": "Goofy",
+          "prefix": "Who is",
           "accept": [
             "goofy"
           ],
@@ -340,8 +354,9 @@
         },
         {
           "value": 1000,
-          "clue": "Yellow glow, a green dress, and bright blue hair. This colourful character lives inside a girl's head.",
+          "clue": "Yellow glow, a green dress and bright blue hair belong to this colourful character, who lives inside a girl's head.",
           "answer": "Joy",
+          "prefix": "Who is",
           "accept": [
             "joy"
           ],
@@ -375,8 +390,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At Walt Disney World, guests celebrating a birthday can pick up one of these free at Guest Relations so cast members know to cheer.",
+          "clue": "At Walt Disney World, birthday guests can pick up this freebie at Guest Relations so cast members know to cheer.",
           "answer": "A birthday button",
+          "prefix": "What is",
           "accept": [
             "birthday button",
             "button",
@@ -396,6 +412,7 @@
           "value": 400,
           "clue": "This Walt Disney World park opened on Earth Day, April 22, 1998.",
           "answer": "Animal Kingdom",
+          "prefix": "What is",
           "accept": [
             "animal kingdom",
             "disney's animal kingdom"
@@ -413,6 +430,7 @@
           "value": 600,
           "clue": "For Disneyland's 50th anniversary in 2005, one vehicle on each original 1955 ride, like a Dumbo and a teacup, was painted this colour.",
           "answer": "Gold",
+          "prefix": "What is",
           "accept": [
             "gold",
             "golden"
@@ -430,6 +448,7 @@
           "value": 800,
           "clue": "Disneyland's opening-day TV broadcast in 1955 was co-hosted by this actor, a future U.S. president.",
           "answer": "Ronald Reagan",
+          "prefix": "Who is",
           "accept": [
             "ronald reagan",
             "reagan"
@@ -447,6 +466,7 @@
           "value": 1000,
           "clue": "On Disneyland's packed opening day, so many guests crowded aboard this attraction that its deck nearly went underwater.",
           "answer": "Mark Twain Riverboat",
+          "prefix": "What is",
           "accept": [
             "mark twain riverboat",
             "the mark twain",
@@ -476,8 +496,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this 1928 cartoon from one frame",
+          "clue": "Name this 1928 cartoon from one frame.",
           "answer": "Steamboat Willie",
+          "prefix": "What is",
           "accept": [
             "steamboat willie"
           ],
@@ -502,8 +523,9 @@
         },
         {
           "value": 400,
-          "clue": "Ariel tells King Triton she is not a child anymore, because she is this many years old.",
+          "clue": "Ariel tells King Triton she's not a child anymore, because she's this many years old.",
           "answer": "16",
+          "prefix": "What is",
           "accept": [
             "16",
             "sixteen"
@@ -521,6 +543,7 @@
           "value": 600,
           "clue": "Tangled takes place as Rapunzel is about to celebrate this birthday.",
           "answer": "Her 18th",
+          "prefix": "What is",
           "accept": [
             "18",
             "18th",
@@ -541,6 +564,7 @@
           "value": 800,
           "clue": "Walt Disney was born on December 5, 1901, in this U.S. city.",
           "answer": "Chicago",
+          "prefix": "Where is",
           "accept": [
             "chicago",
             "chicago illinois"
@@ -558,6 +582,7 @@
           "value": 1000,
           "clue": "Donald Duck's official birthday is June 9, the 1934 release date of this Silly Symphony, his screen debut.",
           "answer": "The Wise Little Hen",
+          "prefix": "What is",
           "accept": [
             "the wise little hen",
             "wise little hen"

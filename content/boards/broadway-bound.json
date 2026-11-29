@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Disney's very first Broadway musical, which opened in 1994, was based on this 1991 animated film.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast"
           ],
@@ -45,6 +46,7 @@
           "value": 400,
           "clue": "Famous for giant puppet giraffes and elephants, this Disney musical is the highest-grossing show in Broadway history.",
           "answer": "The Lion King",
+          "prefix": "What is",
           "accept": [
             "the lion king",
             "lion king"
@@ -62,6 +64,7 @@
           "value": 600,
           "clue": "James Monroe Iglehart won a 2014 Tony as Aladdin's Genie, stopping the show nightly with this number.",
           "answer": "Friend Like Me",
+          "prefix": "What is",
           "accept": [
             "friend like me"
           ],
@@ -76,8 +79,9 @@
         },
         {
           "value": 800,
-          "clue": "Name The Lion King's Tony-winning director",
+          "clue": "This director won a Tony for The Lion King.",
           "answer": "Julie Taymor",
+          "prefix": "Who is",
           "accept": [
             "julie taymor",
             "taymor"
@@ -105,6 +109,7 @@
           "value": 1000,
           "clue": "Disney restored this historic 42nd Street theater, which opened The Lion King on Broadway in 1997.",
           "answer": "New Amsterdam Theatre",
+          "prefix": "What is",
           "accept": [
             "new amsterdam theatre",
             "new amsterdam theater",
@@ -137,6 +142,7 @@
           "value": 200,
           "clue": "In the Broadway musical of this film, Elsa's Let It Go brings down the curtain on Act One.",
           "answer": "Frozen",
+          "prefix": "What is",
           "accept": [
             "frozen"
           ],
@@ -153,6 +159,7 @@
           "value": 400,
           "clue": "A young Christian Bale starred in this 1992 Disney movie musical about striking newsboys, which became a 2012 Broadway hit.",
           "answer": "Newsies",
+          "prefix": "What is",
           "accept": [
             "newsies",
             "the newsies"
@@ -168,8 +175,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Tarzan songwriter",
+          "clue": "This rock star wrote Tarzan's songs.",
           "answer": "Phil Collins",
+          "prefix": "Who is",
           "accept": [
             "phil collins",
             "collins"
@@ -197,6 +205,7 @@
           "value": 800,
           "clue": "In The Little Mermaid on Broadway in 2008, the merfolk swam across the stage by gliding on these.",
           "answer": "Heelys",
+          "prefix": "What are",
           "accept": [
             "heelys",
             "heelies",
@@ -218,6 +227,7 @@
           "value": 1000,
           "clue": "Mary Poppins flew onto Broadway in 2006 as a co-production between Disney and this legendary British producer.",
           "answer": "Cameron Mackintosh",
+          "prefix": "Who is",
           "accept": [
             "cameron mackintosh",
             "mackintosh",
@@ -247,8 +257,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoom out on this stage set. Which Disney stage musical is it?",
+          "clue": "Zoom out on this stage set from this Disney stage musical.",
           "answer": "The Little Mermaid",
+          "prefix": "What is",
           "accept": [
             "the little mermaid",
             "little mermaid"
@@ -269,8 +280,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoom out on this stage set. Which Disney stage musical is it?",
+          "clue": "Zoom out on this stage set from this Disney stage musical.",
           "answer": "Mary Poppins",
+          "prefix": "What is",
           "accept": [
             "mary poppins"
           ],
@@ -290,8 +302,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoom out on this stage set. Which Disney stage musical is it?",
+          "clue": "Zoom out on this stage set from this Disney stage musical.",
           "answer": "The Hunchback of Notre Dame",
+          "prefix": "What is",
           "accept": [
             "the hunchback of notre dame",
             "hunchback of notre dame",
@@ -313,8 +326,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoom out on this stage set. Which Disney stage musical is it?",
+          "clue": "Zoom out on this stage set from this Disney stage musical.",
           "answer": "Tarzan",
+          "prefix": "What is",
           "accept": [
             "tarzan"
           ],
@@ -334,8 +348,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zoom out on this stage set. Which Disney stage musical is it?",
+          "clue": "Zoom out on this stage set from this Disney stage musical.",
           "answer": "Aida",
+          "prefix": "What is",
           "accept": [
             "aida",
             "elton john and tim rice's aida",
@@ -372,6 +387,7 @@
           "value": 200,
           "clue": "Festival of the Lion King is a big, colorful stage show at this Walt Disney World park.",
           "answer": "Disney's Animal Kingdom",
+          "prefix": "What is",
           "accept": [
             "disney's animal kingdom",
             "animal kingdom",
@@ -388,8 +404,9 @@
         },
         {
           "value": 400,
-          "clue": "In Fantasmic, Mickey wears the starry sorcerer's hat from this 1940 film.",
+          "clue": "In Fantasmic!, Mickey wears the starry sorcerer's hat from this 1940 film.",
           "answer": "Fantasia",
+          "prefix": "What is",
           "accept": [
             "fantasia"
           ],
@@ -404,8 +421,9 @@
         },
         {
           "value": 600,
-          "clue": "At Disney's Hollywood Studios, Fantasmic plays in this huge lakeside theater.",
+          "clue": "At Disney's Hollywood Studios, Fantasmic! plays in this huge lakeside theater.",
           "answer": "Hollywood Hills Amphitheater",
+          "prefix": "What is",
           "accept": [
             "hollywood hills amphitheater",
             "hollywood hills amphitheatre",
@@ -424,6 +442,7 @@
           "value": 800,
           "clue": "Beauty and the Beast Live on Stage plays at this outdoor Sunset Boulevard theater at Disney's Hollywood Studios.",
           "answer": "Theater of the Stars",
+          "prefix": "What is",
           "accept": [
             "theater of the stars",
             "theatre of the stars"
@@ -439,8 +458,9 @@
         },
         {
           "value": 1000,
-          "clue": "At Disneyland, Fantasmic is staged on the far shore of the Rivers of America, on this island.",
+          "clue": "At Disneyland, Fantasmic! is staged on the far shore of the Rivers of America, on this island.",
           "answer": "Tom Sawyer Island",
+          "prefix": "Where is",
           "accept": [
             "tom sawyer island",
             "pirate's lair on tom sawyer island"
@@ -469,8 +489,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Finish the lyric: Hakuna matata, what a wonderful...",
+          "clue": "This word finishes the lyric: Hakuna matata, what a wonderful...",
           "answer": "Phrase",
+          "prefix": "What is",
           "accept": [
             "phrase"
           ],
@@ -485,8 +506,9 @@
         },
         {
           "value": 400,
-          "clue": "Finish the lyric: Be our guest, be our guest, put our... to the test.",
+          "clue": "This word fills the blank: Be our guest, be our guest, put our ___ to the test.",
           "answer": "Service",
+          "prefix": "What is",
           "accept": [
             "service",
             "our service"
@@ -502,8 +524,9 @@
         },
         {
           "value": 600,
-          "clue": "Finish the lyric: I can show you the world, shining, shimmering...",
+          "clue": "This word finishes the lyric: I can show you the world, shining, shimmering...",
           "answer": "Splendid",
+          "prefix": "What is",
           "accept": [
             "splendid"
           ],
@@ -518,8 +541,9 @@
         },
         {
           "value": 800,
-          "clue": "Finish the lyric: Oh, I come from a land, from a faraway place, where the caravan camels...",
+          "clue": "This word finishes the lyric: Oh, I come from a land, from a faraway place, where the caravan camels...",
           "answer": "Roam",
+          "prefix": "What is",
           "accept": [
             "roam"
           ],
@@ -534,8 +558,9 @@
         },
         {
           "value": 1000,
-          "clue": "Finish the lyric: From the day we arrive on the planet and, blinking, step into the...",
+          "clue": "This word finishes the lyric: From the day we arrive on the planet and, blinking, step into the...",
           "answer": "Sun",
+          "prefix": "What is",
           "accept": [
             "sun",
             "the sun"

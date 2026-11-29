@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "Robin Williams improvised hours of material as this blue, shape-shifting wish-granter.",
           "answer": "The Genie",
+          "prefix": "Who is",
           "accept": [
             "the genie",
             "genie"
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "Comedian Gilbert Gottfried gave his famously loud voice to this sarcastic red parrot.",
           "answer": "Iago",
+          "prefix": "Who is",
           "accept": [
             "iago"
           ],
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "Broadway actor Jonathan Freeman voiced this villain in the 1992 film, then played him again on Broadway.",
           "answer": "Jafar",
+          "prefix": "Who is",
           "accept": [
             "jafar"
           ],
@@ -79,6 +82,7 @@
           "value": 800,
           "clue": "This Tony-winning star from the Philippines provided Jasmine's singing voice, including A Whole New World.",
           "answer": "Lea Salonga",
+          "prefix": "Who is",
           "accept": [
             "lea salonga",
             "salonga"
@@ -96,6 +100,7 @@
           "value": 1000,
           "clue": "Scott Weinger spoke for the title street rat, but this singer gave him his voice in One Jump Ahead.",
           "answer": "Brad Kane",
+          "prefix": "Who is",
           "accept": [
             "brad kane",
             "kane"
@@ -126,6 +131,7 @@
           "value": 200,
           "clue": "Tom Hanks voices this pull-string cowboy sheriff.",
           "answer": "Woody",
+          "prefix": "Who is",
           "accept": [
             "woody",
             "sheriff woody"
@@ -143,6 +149,7 @@
           "value": 400,
           "clue": "Ellen DeGeneres voices this forgetful blue tang fish.",
           "answer": "Dory",
+          "prefix": "Who is",
           "accept": [
             "dory"
           ],
@@ -159,6 +166,7 @@
           "value": 600,
           "clue": "Ming-Na Wen voices this warrior, who disguises herself as Ping.",
           "answer": "Mulan",
+          "prefix": "Who is",
           "accept": [
             "mulan",
             "fa mulan"
@@ -174,8 +182,9 @@
         },
         {
           "value": 800,
-          "clue": "Ed Asner voiced this grumpy widower who flies his house to South America with balloons.",
+          "clue": "Ed Asner voiced this grumpy widower, who flies his house to South America with balloons.",
           "answer": "Carl Fredricksen",
+          "prefix": "Who is",
           "accept": [
             "carl fredricksen",
             "carl",
@@ -195,6 +204,7 @@
           "value": 1000,
           "clue": "Keith David voices this smooth-talking voodoo villain with friends on the other side in The Princess and the Frog.",
           "answer": "Dr. Facilier",
+          "prefix": "Who is",
           "accept": [
             "dr. facilier",
             "dr facilier",
@@ -227,8 +237,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Tim Allen voices the owner of this gear. Who is it?",
+          "clue": "Tim Allen voices the owner of this gear.",
           "answer": "Buzz Lightyear",
+          "prefix": "Who is",
           "accept": [
             "buzz lightyear",
             "buzz"
@@ -249,8 +260,9 @@
         },
         {
           "value": 400,
-          "clue": "Mandy Moore voices the owner of these things. Who is it?",
+          "clue": "Mandy Moore voices the owner of these.",
           "answer": "Rapunzel",
+          "prefix": "Who is",
           "accept": [
             "rapunzel"
           ],
@@ -270,8 +282,9 @@
         },
         {
           "value": 600,
-          "clue": "Patton Oswalt voices the owner of this tiny chef's hat. Who is it?",
+          "clue": "Patton Oswalt voices the owner of this tiny chef's hat.",
           "answer": "Remy",
+          "prefix": "Who is",
           "accept": [
             "remy"
           ],
@@ -291,8 +304,9 @@
         },
         {
           "value": 800,
-          "clue": "The film's own director voiced the owner of these big round glasses. Who is it?",
+          "clue": "The film's own director voiced the owner of these big round glasses.",
           "answer": "Edna Mode",
+          "prefix": "Who is",
           "accept": [
             "edna mode",
             "edna",
@@ -314,8 +328,9 @@
         },
         {
           "value": 1000,
-          "clue": "Jim Cummings, the voice of Winnie the Pooh, also voices the owner of this glowing back end. Who is it?",
+          "clue": "Jim Cummings, the voice of Winnie the Pooh, also voices the owner of this glowing back end.",
           "answer": "Ray",
+          "prefix": "Who is",
           "accept": [
             "ray",
             "raymond",
@@ -352,6 +367,7 @@
           "value": 200,
           "clue": "On the Jungle Cruise, these boat guides tell terrible puns into a microphone.",
           "answer": "Skippers",
+          "prefix": "Who are",
           "accept": [
             "skippers",
             "skipper",
@@ -370,6 +386,7 @@
           "value": 400,
           "clue": "Please stand clear of the doors, followed by the same line in Spanish, is the famous announcement on this Walt Disney World ride.",
           "answer": "The monorail",
+          "prefix": "What is",
           "accept": [
             "the monorail",
             "monorail",
@@ -388,6 +405,7 @@
           "value": 600,
           "clue": "In the Haunted Mansion, the unseen narrator who welcomes foolish mortals is known as this.",
           "answer": "The Ghost Host",
+          "prefix": "Who is",
           "accept": [
             "the ghost host",
             "ghost host"
@@ -405,6 +423,7 @@
           "value": 800,
           "clue": "This voice actor was the Haunted Mansion's Ghost Host and also the Pirates of the Caribbean auctioneer.",
           "answer": "Paul Frees",
+          "prefix": "Who is",
           "accept": [
             "paul frees",
             "frees"
@@ -422,6 +441,7 @@
           "value": 1000,
           "clue": "From 1994 to 2007, Spaceship Earth was narrated by this Oscar-winning actor, who also voiced Scar.",
           "answer": "Jeremy Irons",
+          "prefix": "Who is",
           "accept": [
             "jeremy irons",
             "irons"
@@ -450,8 +470,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Disney voice star",
+          "clue": "Name this Disney voice star.",
           "answer": "Idina Menzel",
+          "prefix": "Who is",
           "accept": [
             "idina menzel",
             "menzel"
@@ -477,8 +498,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Disney voice star",
+          "clue": "Name this Disney voice star.",
           "answer": "Dwayne Johnson",
+          "prefix": "Who is",
           "accept": [
             "dwayne johnson",
             "the rock",
@@ -505,8 +527,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Disney voice star",
+          "clue": "Name this Disney voice star.",
           "answer": "Josh Gad",
+          "prefix": "Who is",
           "accept": [
             "josh gad",
             "gad"
@@ -532,8 +555,9 @@
         },
         {
           "value": 800,
-          "clue": "He gave Donald Duck his quack from 1934 until his death in 1985.",
+          "clue": "This man gave Donald Duck his quack from 1934 until his death in 1985.",
           "answer": "Clarence Nash",
+          "prefix": "Who is",
           "accept": [
             "clarence nash",
             "ducky nash",
@@ -553,6 +577,7 @@
           "value": 1000,
           "clue": "Wayne Allwine voiced Mickey Mouse for over thirty years, and he was married to this actress, the voice of Minnie.",
           "answer": "Russi Taylor",
+          "prefix": "Who is",
           "accept": [
             "russi taylor",
             "taylor"
