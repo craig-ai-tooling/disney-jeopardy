@@ -2,8 +2,9 @@
   {
     "film": "Elemental",
     "category": "Element City",
-    "clue": "In Elemental, Ember's family runs a shop in Firetown. What is the name of the shop?",
+    "clue": "Ember's family runs this shop in Firetown, which she hopes to take over someday.",
     "answer": "The Fireplace",
+    "prefix": "What is",
     "accept": [
       "the fireplace",
       "fire place",
@@ -21,8 +22,9 @@
   {
     "film": "Luca",
     "category": "Under the Italian Sun",
-    "clue": "In Luca, what is the name of the Italian seaside town where Luca and Alberto spend their summer?",
+    "clue": "Luca and Alberto spend a summer chasing a Vespa in this seaside town on the Italian Riviera.",
     "answer": "Portorosso",
+    "prefix": "Where is",
     "accept": [
       "portorosso",
       "porto rosso",
@@ -39,8 +41,9 @@
   {
     "film": "Turning Red",
     "category": "Panda Mania",
-    "clue": "Turning Red follows Mei Lee as she turns into a giant red panda. In which Canadian city is the movie set?",
+    "clue": "Mei Lee poofs into a giant red panda in this Canadian city.",
     "answer": "Toronto",
+    "prefix": "Where is",
     "accept": [
       "toronto",
       "toronto canada",
@@ -57,8 +60,9 @@
   {
     "film": "Onward",
     "category": "Quest Mode",
-    "clue": "In Onward, what is the name of Barley's beloved purple van?",
+    "clue": "Barley's beloved purple van goes by this royal name.",
     "answer": "Guinevere",
+    "prefix": "What is",
     "accept": [
       "guinevere",
       "guinevere the van",
@@ -76,8 +80,9 @@
   {
     "film": "Soul",
     "category": "Jazz Hands",
-    "clue": "In Soul, Joe Gardner's big break is a chance to play piano with which jazz legend's quartet?",
+    "clue": "Joe Gardner's big break is a chance to play piano with this jazz saxophone legend's quartet.",
     "answer": "Dorothea Williams",
+    "prefix": "Who is",
     "accept": [
       "dorothea williams",
       "dorothea",
@@ -94,8 +99,9 @@
   {
     "film": "A Bug's Life",
     "category": "Under the Big Top",
-    "clue": "In A Bug's Life, Flik recruits a troupe of circus bugs who work for which flea ringmaster?",
+    "clue": "Flik recruits a troupe of circus bugs who work for this stingy, tiny ringmaster.",
     "answer": "P.T. Flea",
+    "prefix": "Who is",
     "accept": [
       "p.t. flea",
       "p t flea",
@@ -112,8 +118,9 @@
   {
     "film": "The Good Dinosaur",
     "category": "Prehistoric Pals",
-    "clue": "In The Good Dinosaur, Arlo the Apatosaurus befriends a wild human boy. What name does Arlo give him?",
+    "clue": "Arlo the Apatosaurus befriends a wild human boy and gives him this doglike name.",
     "answer": "Spot",
+    "prefix": "Who is",
     "accept": [
       "spot",
       "spot the boy"
@@ -129,8 +136,9 @@
   {
     "film": "Incredibles 2",
     "category": "Super Villains",
-    "clue": "In Incredibles 2, which villain hypnotizes people through their screens?",
+    "clue": "This masked villain hypnotizes victims through their TVs and monitors.",
     "answer": "Screenslaver",
+    "prefix": "Who is",
     "accept": [
       "screenslaver",
       "evelyn",

@@ -2,8 +2,9 @@
   {
     "film": "Muppet Treasure Island",
     "category": "Muppet Treasure Island",
-    "clue": "Kermit the Frog commands the ship Hispaniola in this 1996 film as this captain.",
+    "clue": "Kermit the Frog commands the ship Hispaniola as this stiff-necked naval officer.",
     "answer": "Captain Smollett",
+    "prefix": "Who is",
     "accept": [
       "smollett",
       "captain smollett",
@@ -21,8 +22,9 @@
   {
     "film": "Pirates of the Caribbean: The Curse of the Black Pearl",
     "category": "Pirates of the Caribbean: The Curse of the Black Pearl",
-    "clue": "Barbossa's crew are cursed after spending gold from a stone chest on Isla de Muerta. The gold came from this ancient civilization.",
+    "clue": "Barbossa's crew are cursed after spending gold from a stone chest on Isla de Muerta, treasure that once belonged to this ancient civilization.",
     "answer": "The Aztecs",
+    "prefix": "Who are",
     "accept": [
       "aztec",
       "aztecs",
@@ -41,8 +43,9 @@
   {
     "film": "Black Panther",
     "category": "Black Panther",
-    "clue": "T'Challa gains the Black Panther's powers by drinking an elixir made from this glowing purple plant.",
+    "clue": "An elixir made from this glowing purple plant gives T'Challa the Black Panther's powers.",
     "answer": "The heart-shaped herb",
+    "prefix": "What is",
     "accept": [
       "heart-shaped herb",
       "heart shaped herb",
@@ -61,8 +64,9 @@
   {
     "film": "Star Wars: The Force Awakens",
     "category": "Star Wars: The Force Awakens",
-    "clue": "Rey scavenges parts from crashed Star Destroyers on this desert planet.",
+    "clue": "Rey scavenges parts from crashed Star Destroyers on this desert planet, her home before she meets BB-8.",
     "answer": "Jakku",
+    "prefix": "Where is",
     "accept": [
       "jakku",
       "jaku"
@@ -78,8 +82,9 @@
   {
     "film": "The Muppet Christmas Carol",
     "category": "The Muppet Christmas Carol",
-    "clue": "Statler and Waldorf haunt Scrooge as these two chained ghosts, his old business partners.",
+    "clue": "Statler and Waldorf, rattling their chains, haunt Scrooge as these two ghosts, his old business partners.",
     "answer": "The Marley brothers",
+    "prefix": "Who are",
     "accept": [
       "marley brothers",
       "the marleys",
@@ -97,8 +102,9 @@
   {
     "film": "Avengers: Endgame",
     "category": "Avengers: Endgame",
-    "clue": "In the final battle, Captain America proves he is worthy by wielding this weapon.",
+    "clue": "Captain America proves himself worthy in the final battle by wielding this weapon.",
     "answer": "Mjolnir",
+    "prefix": "What is",
     "accept": [
       "mjolnir",
       "thor's hammer",
@@ -116,8 +122,9 @@
   {
     "film": "Raya and the Last Dragon",
     "category": "Raya and the Last Dragon",
-    "clue": "Raya rides this giant, rolling best friend who is part pill bug and part pug.",
+    "clue": "Part pill bug and part pug, this giant, rolling best friend carries Raya across Kumandra.",
     "answer": "Tuk Tuk",
+    "prefix": "Who is",
     "accept": [
       "tuk tuk",
       "tuktuk",
@@ -134,8 +141,9 @@
   {
     "film": "Guardians of the Galaxy",
     "category": "Guardians of the Galaxy",
-    "clue": "The orb Peter Quill steals on the planet Morag holds this Infinity Stone.",
+    "clue": "Peter Quill steals an orb on the planet Morag that holds this Infinity Stone.",
     "answer": "The Power Stone",
+    "prefix": "What is",
     "accept": [
       "power stone",
       "the power stone",

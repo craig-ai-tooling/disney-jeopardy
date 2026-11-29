@@ -2,8 +2,9 @@
   {
     "film": "Toy Story",
     "category": "Toy Story",
-    "clue": "Buzz Lightyear's first name was inspired by the nickname of this real-life Apollo 11 astronaut.",
+    "clue": "The toy space ranger's first name honors this real-life Apollo 11 astronaut, the second man to walk on the moon.",
     "answer": "Buzz Aldrin",
+    "prefix": "Who is",
     "accept": [
       "buzz aldrin",
       "aldrin",
@@ -20,8 +21,9 @@
   {
     "film": "Up",
     "category": "Up",
-    "clue": "Charles Muntz's pack of talking dogs is led by this snarling Doberman, whose broken translator collar gives him a squeaky voice.",
+    "clue": "Leader of Charles Muntz's talking dog pack, this snarling Doberman sounds menacing until his broken translator collar makes him squeak.",
     "answer": "Alpha",
+    "prefix": "Who is",
     "accept": [
       "alpha"
     ],
@@ -36,8 +38,9 @@
   {
     "film": "WALL-E",
     "category": "WALL-E",
-    "clue": "WALL-E's name is an acronym. W-A-L-L stands for Waste Allocation Load Lifter. The E stands for this.",
+    "clue": "W-A-L-L stands for Waste Allocation Load Lifter, and the E at the end of WALL-E's name stands for this hyphenated term.",
     "answer": "Earth-Class",
+    "prefix": "What is",
     "accept": [
       "earth-class",
       "earth class",
@@ -54,8 +57,9 @@
   {
     "film": "Finding Nemo",
     "category": "Finding Nemo",
-    "clue": "P. Sherman, 42 Wallaby Way, the dentist's office where Nemo ends up in a fish tank, is in this city.",
+    "clue": "Nemo's fish tank sits in the dentist's office at P. Sherman, 42 Wallaby Way, in this harbor city.",
     "answer": "Sydney",
+    "prefix": "Where is",
     "accept": [
       "sydney",
       "sydney australia"
@@ -71,8 +75,9 @@
   {
     "film": "Monsters, Inc.",
     "category": "Monsters, Inc.",
-    "clue": "Sulley nicknames the little girl Boo, but the name written on one of her crayon drawings suggests her real name is this.",
+    "clue": "Sulley calls her Boo, but a name scrawled on one of her crayon drawings hints that this is the little girl's real name.",
     "answer": "Mary",
+    "prefix": "Who is",
     "accept": [
       "mary",
       "mary gibbs"
@@ -88,8 +93,9 @@
   {
     "film": "Inside Out",
     "category": "Inside Out",
-    "clue": "Riley's family moves from Minnesota to this city, where she finds broccoli on her pizza.",
+    "clue": "Riley's family moves from Minnesota to this city, where even the local pizza parlor ruins things with broccoli.",
     "answer": "San Francisco",
+    "prefix": "Where is",
     "accept": [
       "san francisco",
       "sf"
@@ -105,8 +111,9 @@
   {
     "film": "Cars",
     "category": "Cars",
-    "clue": "Radiator Springs, the sleepy town Lightning McQueen gets stuck in, sits on this famous highway that the interstate bypassed.",
+    "clue": "Radiator Springs, the sleepy town where Lightning McQueen gets stuck, sits on this famous highway that the interstate bypassed.",
     "answer": "Route 66",
+    "prefix": "What is",
     "accept": [
       "route 66",
       "route sixty-six",
@@ -124,8 +131,9 @@
   {
     "film": "Brave",
     "category": "Brave",
-    "clue": "Merida's mischievous triplet brothers are named Harris, Hubert and this.",
+    "clue": "Merida's mischievous triplet brothers are Harris, Hubert and this third little redhead.",
     "answer": "Hamish",
+    "prefix": "Who is",
     "accept": [
       "hamish"
     ],

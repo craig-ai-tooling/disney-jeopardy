@@ -2,8 +2,9 @@
   {
     "film": "Iron Man",
     "category": "Iron Man",
-    "clue": "The film that launched the Marvel Cinematic Universe ends with Tony Stark telling a room of reporters these four words.",
+    "clue": "Tony Stark's last words in the film that launched the Marvel Cinematic Universe are these four, told to a room of reporters.",
     "answer": "I am Iron Man",
+    "prefix": "What is",
     "accept": [
       "i am iron man",
       "i'm iron man"
@@ -19,8 +20,9 @@
   {
     "film": "Captain America: The Winter Soldier",
     "category": "Captain America: The Winter Soldier",
-    "clue": "The masked assassin known as the Winter Soldier is unmasked as this man, Steve Rogers' childhood best friend.",
+    "clue": "Unmasked, the assassin known as the Winter Soldier turns out to be this man, Steve Rogers' childhood best friend.",
     "answer": "Bucky Barnes",
+    "prefix": "Who is",
     "accept": [
       "bucky barnes",
       "bucky",
@@ -38,8 +40,9 @@
   {
     "film": "Thor: Ragnarok",
     "category": "Thor: Ragnarok",
-    "clue": "On the planet Sakaar, Thor is thrown into the arena to battle this Avenger, his friend from work.",
+    "clue": "Thrown into the arena on the planet Sakaar, Thor must battle this Avenger, his 'friend from work'.",
     "answer": "The Hulk",
+    "prefix": "Who is",
     "accept": [
       "hulk",
       "the hulk",
@@ -56,8 +59,9 @@
   {
     "film": "Doctor Strange",
     "category": "Doctor Strange",
-    "clue": "Stephen Strange turned to the mystic arts after this kind of accident wrecked his surgeon's hands.",
+    "clue": "Stephen Strange turned to the mystic arts after this late-night mishap wrecked his surgeon's hands.",
     "answer": "A car accident",
+    "prefix": "What is",
     "accept": [
       "car accident",
       "a car accident",
@@ -75,8 +79,9 @@
   {
     "film": "Spider-Man: Homecoming",
     "category": "Spider-Man: Homecoming",
-    "clue": "Peter Parker discovers that the Vulture is the father of this classmate, his date to the dance.",
+    "clue": "Peter Parker's date to the homecoming dance is this classmate, whose father turns out to be the Vulture.",
     "answer": "Liz",
+    "prefix": "Who is",
     "accept": [
       "liz",
       "liz allan",
@@ -93,8 +98,9 @@
   {
     "film": "Black Widow",
     "category": "Black Widow",
-    "clue": "Natasha's sister from the Red Room, who teases her about her superhero pose, is this assassin.",
+    "clue": "Natasha's sister from the Red Room, this assassin teases her mercilessly about her superhero pose.",
     "answer": "Yelena Belova",
+    "prefix": "Who is",
     "accept": [
       "yelena belova",
       "yelena"
@@ -110,8 +116,9 @@
   {
     "film": "Shang-Chi and the Legend of the Ten Rings",
     "category": "Shang-Chi and the Legend of the Ten Rings",
-    "clue": "Shang-Chi's travel companion Trevor is accompanied by this furry, faceless six-legged creature.",
+    "clue": "Trevor Slattery travels with this furry, faceless, six-legged creature.",
     "answer": "Morris",
+    "prefix": "Who is",
     "accept": [
       "morris"
     ],
@@ -126,8 +133,9 @@
   {
     "film": "Ant-Man",
     "category": "Ant-Man",
-    "clue": "This ex-con pal of Scott Lang is famous for telling long, rambling stories about where he heard a tip.",
+    "clue": "Scott Lang's ex-con pal, this guy is famous for long, rambling stories about where he heard a tip.",
     "answer": "Luis",
+    "prefix": "Who is",
     "accept": [
       "luis"
     ],

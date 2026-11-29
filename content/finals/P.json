@@ -2,8 +2,9 @@
   {
     "film": "The Santa Clause",
     "category": "The Santa Clause",
-    "clue": "This head elf explains the 'Santa Clause' rules to Scott Calvin at the North Pole.",
+    "clue": "At the North Pole, this head elf explains the rules of the 'Santa Clause' to Scott Calvin.",
     "answer": "Bernard",
+    "prefix": "Who is",
     "accept": [
       "bernard",
       "bernard the elf"
@@ -19,8 +20,9 @@
   {
     "film": "Noelle",
     "category": "Noelle",
-    "clue": "Santa's daughter Noelle, who has to take over Christmas, is played by this Pitch Perfect star.",
+    "clue": "This Pitch Perfect star plays Santa's daughter Noelle, who has to take over Christmas.",
     "answer": "Anna Kendrick",
+    "prefix": "Who is",
     "accept": [
       "anna kendrick",
       "kendrick"
@@ -36,8 +38,9 @@
   {
     "film": "Halloweentown",
     "category": "Halloweentown",
-    "clue": "Marnie, Dylan and Sophie learn they come from a family of witches with this last name.",
+    "clue": "Marnie, Dylan and Sophie discover they belong to a family of witches with this last name.",
     "answer": "Cromwell",
+    "prefix": "What is",
     "accept": [
       "cromwell",
       "the cromwells"
@@ -53,8 +56,9 @@
   {
     "film": "Tower of Terror",
     "category": "Tower of Terror",
-    "clue": "In the 1997 TV movie based on the ride, this Police Academy actor plays tabloid reporter Buzzy Crocker.",
+    "clue": "Tabloid reporter Buzzy Crocker is played by this Police Academy actor in the 1997 TV movie based on the ride.",
     "answer": "Steve Guttenberg",
+    "prefix": "Who is",
     "accept": [
       "steve guttenberg",
       "guttenberg"
@@ -70,8 +74,9 @@
   {
     "film": "A Goofy Movie",
     "category": "A Goofy Movie",
-    "clue": "Max goes on the cross-country road trip hoping to impress this girl he likes.",
+    "clue": "Max's cross-country road trip with his dad is really about impressing this girl he likes.",
     "answer": "Roxanne",
+    "prefix": "Who is",
     "accept": [
       "roxanne"
     ],
@@ -86,8 +91,9 @@
   {
     "film": "Teen Beach Movie",
     "category": "Teen Beach Movie",
-    "clue": "Surfer Brady in Teen Beach Movie is played by this former R5 singer and Austin & Ally star.",
+    "clue": "This former R5 singer and Austin & Ally star plays surfer Brady.",
     "answer": "Ross Lynch",
+    "prefix": "Who is",
     "accept": [
       "ross lynch",
       "lynch"
@@ -103,8 +109,9 @@
   {
     "film": "Camp Rock",
     "category": "Camp Rock",
-    "clue": "At Camp Rock, Shane Gray is the lead singer of this pop band.",
+    "clue": "Shane Gray, the bad-boy star who lands at Camp Rock, fronts this pop band.",
     "answer": "Connect 3",
+    "prefix": "Who are",
     "accept": [
       "connect 3",
       "connect three"
@@ -120,8 +127,9 @@
   {
     "film": "Zenon: Girl of the 21st Century",
     "category": "Zenon: Girl of the 21st Century",
-    "clue": "Zenon Kar, a teenager living on a space station in the year 2049, has this two-word catchphrase.",
+    "clue": "Zenon Kar, a teen living on a space station in 2049, sprinkles her talk with this two-word catchphrase.",
     "answer": "Zetus lapetus",
+    "prefix": "What is",
     "accept": [
       "zetus lapetus",
       "zeetus lapeetus",
