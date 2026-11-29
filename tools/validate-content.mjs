@@ -1,7 +1,9 @@
 #!/usr/bin/env node
-// Validates content/boards/*.json and content/finals/*.json. Usage: node tools/validate-content.mjs [--warnings] [files...]
+// Validates content/boards/*.json and content/finals/*.json. Usage: node tools/validate-content.mjs [--warnings] [--strict] [files...]
+// --strict turns Jeopardy answer-form style checks (no question-form clues, `prefix` required) into errors.
 import fs from 'node:fs';
 import path from 'node:path';
+import { PREFIXES } from '../server/match.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const VALUES = [200, 400, 600, 800, 1000];
@@ -13,12 +15,27 @@ const errors = [];
 const warnings = [];
 const err = (f, m) => errors.push(`${f}: ${m}`);
 const warn = (f, m) => warnings.push(`${f}: ${m}`);
+const strict = process.argv.includes('--strict');
+const style = (f, m) => (strict ? err : warn)(f, m);
+// Jeopardy answer form: the clue is a statement and the contestant gives the question. Only image/video clues may say "Name this…".
+const QUESTION_START = /^(which|what|whats|what's|who|whom|whose|who's|where|when|how|why|name|identify|guess|can you|do you|tell me)\b/i;
+const NAME_THIS = /^(name|identify) this\b/i;
 const OLD_REVEAL = /^\s*(\[[^\]]*\]\s*)?the correct answer is/i;
 const kebab = (s) => typeof s === 'string' && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(s);
 const str = (s, max) => typeof s === 'string' && s.trim().length > 0 && (!max || s.length <= max);
 
-function checkAnswerBlock(f, where, c) {
+function checkAnswerBlock(f, where, c, format = 'text') {
   if (!str(c.clue, 260)) err(f, `${where}: clue missing or > 260 chars`);
+  else {
+    const t = c.clue.trim();
+    // A "?" that ends a sentence (not one closing quoted speech, or the title What If...?) means the clue still asks a question, e.g. "Which film? Hint: …".
+    const unquoted = t.replace(/What If\.\.\.\?/g, ' ');
+    if (/\?[!.…]*(\s|$)/.test(unquoted)) style(f, `${where}: clue asks a question ("?") (write a statement whose response is the answer)`);
+    if (QUESTION_START.test(t) && !(NAME_THIS.test(t) && ['picture', 'zoom', 'video'].includes(format)))
+      style(f, `${where}: clue starts like a question ("${t.split(/\s+/).slice(0, 2).join(' ')}…"); use answer form (only picture/zoom/video clues may start "Name this")`);
+  }
+  if (c.prefix === undefined) { if (strict) err(f, `${where}: prefix missing (one of ${PREFIXES.join(', ')})`); }
+  else if (!PREFIXES.includes(c.prefix)) err(f, `${where}: prefix must be one of ${PREFIXES.join(', ')}`);
   if (!str(c.answer, 80)) err(f, `${where}: answer missing`);
   if (!Array.isArray(c.accept) || !c.accept.length || c.accept.some((a) => !str(a) || a !== a.toLowerCase()))
     err(f, `${where}: accept must be non-empty lowercase strings`);
@@ -62,7 +79,7 @@ function checkBoard(f, b) {
     cat.clues.forEach((c, i) => {
       const cw = `${w} ${c.value}`;
       if (c.value !== VALUES[i]) err(f, `${cw}: values must be ${VALUES}`);
-      checkAnswerBlock(f, cw, c);
+      checkAnswerBlock(f, cw, c, c.format || cat.format);
       if (c.dailyDouble) { dd++; if (c.value < 600) err(f, `${cw}: daily double must be 600+`); }
       if (c.media) {
         const ext = c.media.type === 'video' ? 'mp4' : 'jpg';

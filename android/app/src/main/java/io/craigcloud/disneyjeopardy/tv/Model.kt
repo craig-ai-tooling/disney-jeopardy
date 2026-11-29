@@ -52,7 +52,7 @@ data class GameState(
     val emoji: String? = null, val dailyDouble: Boolean = false, val wager: Int? = null, val ddPlayer: String? = null,
     val choices: List<String>? = null, val eliminated: List<String> = emptyList(), val attempted: List<String> = emptyList(),
     val answerer: String? = null, val mode: String? = null, val buzzOpen: Boolean = false, val buzzMs: Double? = null,
-    val answer: String? = null, val reveal: String? = null, val results: List<Result> = emptyList(),
+    val answer: String? = null, val response: String? = null, val reveal: String? = null, val results: List<Result> = emptyList(),
     val buzzOrder: List<Buzz> = emptyList(),
 )
 @Serializable data class Buzz(val pid: String = "", val rt: Int = 0)
@@ -62,7 +62,7 @@ data class GameState(
     val wheel: List<String> = emptyList(), val film: String = "", val category: String? = null, val clue: String? = null,
     val choices: List<String>? = null, val entrants: List<String> = emptyList(), val wagered: List<String> = emptyList(),
     val answered: List<String> = emptyList(), val order: List<String> = emptyList(), val step: Int = -1,
-    val answerShown: Boolean = false, val answer: String? = null, val reveal: String? = null,
+    val answerShown: Boolean = false, val answer: String? = null, val response: String? = null, val reveal: String? = null,
     val results: List<Result> = emptyList(), val wagers: Map<String, Int> = emptyMap(),
 )
 @Serializable data class Say(val text: String = "", val tag: String? = null, val url: String? = null)

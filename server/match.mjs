@@ -2,15 +2,28 @@
 const STOP = new Set(['the', 'a', 'an', 'of', 'and', 'to', 'in', 'is', 'it', 'what', 'who', 'are', 'was', 'were', 'mr', 'mrs', 'ms', 'dr', 'st', 'saint']);
 const NUM = { zero: '0', one: '1', two: '2', three: '3', four: '4', five: '5', six: '6', seven: '7', eight: '8', nine: '9', ten: '10', eleven: '11', twelve: '12', hundred: '100', thousand: '1000' };
 
+// Contestants may (but need not) phrase it as a question: "What is…", "Who's…", "Where are…".
+const RESPONSE_LEAD = /^(?:(?:what|who|where|when) (?:is|are|was|were|s)|whats|whos|wheres|whens|whatre|whore) /;
+
+// Jeopardy response wording shown on reveal; clues may set `prefix`, otherwise "What is".
+export const PREFIXES = ['What is', 'What are', 'What was', 'What were', 'Who is', 'Who are', 'Who was', 'Who were', 'Where is', 'Where are', 'When is', 'When was'];
+export function response(q) {
+  const answer = String(q?.answer ?? '').trim();
+  if (!answer) return '';
+  // "A rabbit" reads "What is a rabbit?"; titles like "A Bug's Life" keep their capital.
+  const body = answer.replace(/^(A|An) (?=[a-z])/, (m) => m.toLowerCase());
+  return `${q.prefix || 'What is'} ${body}${/[?!]$/.test(body) ? '' : '?'}`;
+}
+
 export function normalize(s) {
   return String(s ?? '')
     .toLowerCase()
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .replace(/&/g, ' and ')
-    .replace(/[''`]/g, '')
+    .replace(/['‘’`]/g, '')
     .replace(/[^a-z0-9]+/g, ' ')
     .trim()
-    .replace(/^(what|who|where|when) (is|are|was|were) /, '')
+    .replace(RESPONSE_LEAD, '')
     .split(' ')
     .map((w) => NUM[w] ?? w)
     .filter((w) => w && !STOP.has(w))

@@ -261,7 +261,7 @@ function rulingBox() {
   const rv = S.phase === 'finalReveal' ? S.final : S.clue;
   return `<div class="card"><div class="muted">${r.by === 'moderator' ? 'Moderator call' : 'Vote!'}${r.challenge ? ' · challenge' : ''}</div>
     <div class="big">${esc(P(r.pid)?.name)} said “${esc(r.heard)}”</div>
-    <div class="muted">Answer: <b>${esc(rv?.answer || '')}</b></div>
+    <div class="muted">Answer: <b>${esc(rv?.response || rv?.answer || '')}</b></div>
     <div class="row"><button id="acc">Accept</button><button class="secondary" id="rej">Reject</button></div></div>`;
 }
 function bindRuling() {
@@ -288,7 +288,7 @@ function revealView() {
   const others = c.results.filter((x) => x !== r);
   return `${top()}${head}
     ${r && r.heard ? `<div class="said">You said “${esc(r.heard)}”</div>` : ''}
-    <div class="muted">The answer</div><div class="answer">${esc(c.answer)}</div>
+    <div class="muted">The answer</div><div class="answer">${esc(c.response || c.answer)}</div>
     ${others.length ? `<div class="card list">${others.map((x) => `<div class="li">${avatarImg(P(x.pid)?.avatar)}<span>${esc(P(x.pid)?.name)}: “${esc(x.heard || '—')}”</span>${tag(x.verdict)}</div>`).join('')}</div>` : ''}
     ${rulingBox()}${r && r.verdict !== 'correct' && !S.ruling && S.settings.moderator !== me ? '<button class="secondary" id="challenge">I was right! (challenge)</button>' : ''}
     ${(S.captain === me || S.settings.moderator === me) && !S.ruling && !auto() ? '<button id="next">Continue ▶</button>' : ''}`;
