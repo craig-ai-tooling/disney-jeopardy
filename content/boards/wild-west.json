@@ -24,8 +24,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This yodeling cowgirl doll joins Woody's gang in Toy Story 2.",
+          "clue": "In Toy Story 2, this yodeling cowgirl doll joins Woody's gang.",
           "answer": "Jessie",
+          "prefix": "Who is",
           "accept": [
             "jessie the yodeling cowgirl",
             "jesse"
@@ -41,8 +42,9 @@
         },
         {
           "value": 400,
-          "clue": "In Toy Story 2, Woody learns he starred in a puppet TV show from this decade.",
+          "clue": "In Toy Story 2, Woody learns he was the star of a puppet TV show from this decade.",
           "answer": "The 1950s",
+          "prefix": "What are",
           "accept": [
             "1950s",
             "50s",
@@ -61,8 +63,9 @@
         },
         {
           "value": 600,
-          "clue": "Jessie remembers her old owner in this heartbreaking Toy Story 2 song, sung by Sarah McLachlan.",
+          "clue": "Sarah McLachlan sings this heartbreaking Toy Story 2 song as Jessie remembers her old owner.",
           "answer": "When She Loved Me",
+          "prefix": "What is",
           "accept": [
             "when she loved me"
           ],
@@ -77,8 +80,9 @@
         },
         {
           "value": 800,
-          "clue": "Jessie's first owner, the little girl who outgrew her and left her in a donation box, was named this.",
+          "clue": "Jessie's first owner is this little girl, who outgrew her and left her in a donation box.",
           "answer": "Emily",
+          "prefix": "Who is",
           "accept": [
             "emily"
           ],
@@ -93,8 +97,9 @@
         },
         {
           "value": 1000,
-          "clue": "Toy Story 2's toy Cleaner, who fixes Woody's arm, is Geri, the old man from this Oscar-winning 1997 Pixar short.",
+          "clue": "Toy Story 2's toy Cleaner, who fixes Woody's arm, is the old chess player from this Oscar-winning 1997 Pixar short.",
           "answer": "Geri's Game",
+          "prefix": "What is",
           "accept": [
             "geris game",
             "geri's game"
@@ -125,6 +130,7 @@
           "value": 200,
           "clue": "In Home on the Range, a trio of these farm animals goes after a cattle rustler to save their farm.",
           "answer": "Cows",
+          "prefix": "What are",
           "accept": [
             "cow",
             "cows",
@@ -142,8 +148,9 @@
         },
         {
           "value": 400,
-          "clue": "Fess Parker's 1950s Disney frontier hero set off a national craze for raccoon-skin caps.",
+          "clue": "Fess Parker played this 1950s Disney frontier hero, setting off a national craze for raccoon-skin caps.",
           "answer": "Davy Crockett",
+          "prefix": "Who is",
           "accept": [
             "davy crockett",
             "crockett",
@@ -160,8 +167,9 @@
         },
         {
           "value": 600,
-          "clue": "In Home on the Range, show-off Buck is this kind of animal.",
+          "clue": "Show-off Buck in Home on the Range is this kind of animal.",
           "answer": "A horse",
+          "prefix": "What is",
           "accept": [
             "horse",
             "a horse",
@@ -178,8 +186,9 @@
         },
         {
           "value": 800,
-          "clue": "This yodeling cattle rustler hypnotizes whole herds in Home on the Range.",
+          "clue": "Whole herds fall under the spell of this yodeling cattle rustler in Home on the Range.",
           "answer": "Alameda Slim",
+          "prefix": "Who is",
           "accept": [
             "alameda slim",
             "slim"
@@ -195,8 +204,9 @@
         },
         {
           "value": 1000,
-          "clue": "In 1948's Melody Time, cowboy legend Pecos Bill rides this horse.",
+          "clue": "In a 1948 Disney package film, this horse carries a coyote-raised Texas cowboy legend.",
           "answer": "Widowmaker",
+          "prefix": "Who is",
           "accept": [
             "widowmaker",
             "widow maker"
@@ -225,8 +235,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the Disney Pixar film this picture evokes.",
+          "clue": "Name this Pixar film from the scene this picture evokes.",
           "answer": "Toy Story",
+          "prefix": "What is",
           "accept": [
             "toy story"
           ],
@@ -246,8 +257,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the Disney film this picture evokes.",
+          "clue": "Name this Disney film from the scene this picture evokes.",
           "answer": "Home on the Range",
+          "prefix": "What is",
           "accept": [
             "home on the range"
           ],
@@ -267,8 +279,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the Pixar film this motel comes from.",
+          "clue": "Name this Pixar film from its motel.",
           "answer": "Cars",
+          "prefix": "What is",
           "accept": [
             "cars"
           ],
@@ -293,8 +306,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the Disney film this picture evokes.",
+          "clue": "Name this Disney film from the scene this picture evokes.",
           "answer": "The Lone Ranger",
+          "prefix": "What is",
           "accept": [
             "lone ranger",
             "the lone ranger"
@@ -315,8 +329,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the 1948 Disney package film this picture evokes.",
+          "clue": "Name this 1948 Disney package film from the scene this picture evokes.",
           "answer": "Melody Time",
+          "prefix": "What is",
           "accept": [
             "melody time"
           ],
@@ -349,8 +364,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which attraction is this?",
+          "clue": "Name this attraction.",
           "answer": "Big Thunder Mountain Railroad",
+          "prefix": "What is",
           "accept": [
             "big thunder",
             "big thunder mountain",
@@ -379,6 +395,7 @@
           "value": 400,
           "clue": "Name this Frontierland vessel.",
           "answer": "Mark Twain Riverboat",
+          "prefix": "What is",
           "accept": [
             "mark twain",
             "the mark twain",
@@ -407,6 +424,7 @@
           "value": 600,
           "clue": "This Magic Kingdom Frontierland quick-service spot is named for the cowboy legend who lassoed a cyclone.",
           "answer": "Pecos Bill Tall Tale Inn and Cafe",
+          "prefix": "What is",
           "accept": [
             "pecos bill",
             "pecos bill tall tale inn",
@@ -424,8 +442,9 @@
         },
         {
           "value": 800,
-          "clue": "In 2007, Disneyland's version of this Frontierland island was rethemed as Pirate's Lair.",
+          "clue": "In 2007, Disneyland rethemed its version of this Frontierland island as Pirate's Lair.",
           "answer": "Tom Sawyer Island",
+          "prefix": "Where is",
           "accept": [
             "tom sawyer island",
             "tom sawyer's island",
@@ -442,8 +461,9 @@
         },
         {
           "value": 1000,
-          "clue": "Before you board Magic Kingdom's Big Thunder Mountain, the ride's story tells of a flooded mining boomtown with this name.",
+          "clue": "The backstory of Magic Kingdom's runaway mine train coaster tells of this flooded mining boomtown.",
           "answer": "Tumbleweed",
+          "prefix": "Where is",
           "accept": [
             "tumbleweed"
           ],
@@ -471,8 +491,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "WANTED: a sly fox who robs from the rich and gives to the poor in Nottingham.",
+          "clue": "WANTED: this sly fox, who robs from the rich and gives to the poor in Nottingham.",
           "answer": "Robin Hood",
+          "prefix": "Who is",
           "accept": [
             "robin hood",
             "robin"
@@ -488,8 +509,9 @@
         },
         {
           "value": 400,
-          "clue": "WANTED: a pirate captain with a hook for a hand, last seen fleeing a ticking crocodile.",
+          "clue": "WANTED: this pirate captain with a hook for a hand, last seen fleeing a ticking crocodile.",
           "answer": "Captain Hook",
+          "prefix": "Who is",
           "accept": [
             "captain hook",
             "hook",
@@ -506,8 +528,9 @@
         },
         {
           "value": 600,
-          "clue": "WANTED: this big, bad cat who has menaced Mickey since 1928's Steamboat Willie.",
+          "clue": "WANTED: this big, bad cat, who has menaced Mickey since 1928's Steamboat Willie.",
           "answer": "Pete",
+          "prefix": "Who is",
           "accept": [
             "pete",
             "peg leg pete",
@@ -525,8 +548,9 @@
         },
         {
           "value": 800,
-          "clue": "WANTED: a pair of identical red-haired thieving brothers who were Flynn Rider's old partners in crime.",
+          "clue": "WANTED: these identical red-haired thieving brothers, Flynn Rider's old partners in crime.",
           "answer": "The Stabbington Brothers",
+          "prefix": "Who are",
           "accept": [
             "stabbington brothers",
             "the stabbingtons",
@@ -544,8 +568,9 @@
         },
         {
           "value": 1000,
-          "clue": "WANTED: Mr. Potato Head, playing this train-robbing outlaw in the Wild West opening of Toy Story 3.",
+          "clue": "WANTED: this train-robbing outlaw, played by Mr. Potato Head in the Wild West opening of Toy Story 3.",
           "answer": "One-Eyed Bart",
+          "prefix": "Who is",
           "accept": [
             "one eyed bart",
             "one-eyed bart",

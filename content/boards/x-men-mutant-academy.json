@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Logan, a scrappy mutant with retractable claws, goes by this name.",
+          "clue": "Logan, a scrappy mutant with retractable claws, goes by this code name.",
           "answer": "Wolverine",
+          "prefix": "Who is",
           "accept": [
             "wolverine"
           ],
@@ -45,6 +46,7 @@
           "value": 400,
           "clue": "Ororo Munroe, who commands the weather, is this X-Man.",
           "answer": "Storm",
+          "prefix": "Who is",
           "accept": [
             "storm"
           ],
@@ -61,6 +63,7 @@
           "value": 600,
           "clue": "Scott Summers fires blasts from his eyes as this team leader.",
           "answer": "Cyclops",
+          "prefix": "Who is",
           "accept": [
             "cyclops"
           ],
@@ -77,6 +80,7 @@
           "value": 800,
           "clue": "Kurt Wagner, a blue teleporter with a tail, is this mutant.",
           "answer": "Nightcrawler",
+          "prefix": "Who is",
           "accept": [
             "nightcrawler"
           ],
@@ -93,6 +97,7 @@
           "value": 1000,
           "clue": "Kitty Pryde, who can phase through walls, has most famously used this code name.",
           "answer": "Shadowcat",
+          "prefix": "Who is",
           "accept": [
             "shadowcat",
             "shadow cat"
@@ -123,6 +128,7 @@
           "value": 200,
           "clue": "The founder of the X-Men is Professor Charles this.",
           "answer": "Xavier",
+          "prefix": "Who is",
           "accept": [
             "xavier",
             "charles xavier",
@@ -139,8 +145,9 @@
         },
         {
           "value": 400,
-          "clue": "Magneto can control metal by mastering this force.",
+          "clue": "Magneto controls metal by mastering this force.",
           "answer": "Magnetism",
+          "prefix": "What is",
           "accept": [
             "magnetism",
             "magnetic fields",
@@ -159,6 +166,7 @@
           "value": 600,
           "clue": "These giant purple robots were built to hunt mutants.",
           "answer": "Sentinels",
+          "prefix": "What are",
           "accept": [
             "sentinels",
             "sentinel",
@@ -175,8 +183,9 @@
         },
         {
           "value": 800,
-          "clue": "This ancient villain, often called the first mutant, believes only the strong should survive.",
+          "clue": "Often called the first mutant, this ancient villain believes only the strong should survive.",
           "answer": "Apocalypse",
+          "prefix": "Who is",
           "accept": [
             "apocalypse",
             "en sabah nur"
@@ -194,6 +203,7 @@
           "value": 1000,
           "clue": "Xavier's mansion stands in this New York county north of the city.",
           "answer": "Westchester",
+          "prefix": "Where is",
           "accept": [
             "westchester",
             "westchester county",
@@ -223,8 +233,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Whose famous claws are these?",
+          "clue": "These famous claws belong to this mutant.",
           "answer": "Wolverine",
+          "prefix": "Who is",
           "accept": [
             "wolverine",
             "logan"
@@ -250,8 +261,9 @@
         },
         {
           "value": 400,
-          "clue": "Which team leader wears this visor?",
+          "clue": "This team leader wears this visor.",
           "answer": "Cyclops",
+          "prefix": "Who is",
           "accept": [
             "cyclops",
             "scott summers"
@@ -277,8 +289,9 @@
         },
         {
           "value": 600,
-          "clue": "Which charming mutant charges these up?",
+          "clue": "This charming mutant charges these up.",
           "answer": "Gambit",
+          "prefix": "Who is",
           "accept": [
             "gambit",
             "remy lebeau",
@@ -307,6 +320,7 @@
           "value": 800,
           "clue": "Name this mutant-finding machine.",
           "answer": "Cerebro",
+          "prefix": "What is",
           "accept": [
             "cerebro"
           ],
@@ -331,8 +345,9 @@
         },
         {
           "value": 1000,
-          "clue": "Whose telepath-blocking helmet is this?",
+          "clue": "This telepath-blocking helmet belongs to this mutant.",
           "answer": "Magneto",
+          "prefix": "Who is",
           "accept": [
             "magneto",
             "erik lehnsherr",
@@ -374,6 +389,7 @@
           "value": 200,
           "clue": "Deadpool's real name is Wade this.",
           "answer": "Wilson",
+          "prefix": "Who is",
           "accept": [
             "wilson",
             "wade wilson"
@@ -391,6 +407,7 @@
           "value": 400,
           "clue": "Deadpool & Wolverine is the first Deadpool film released by this Disney studio.",
           "answer": "Marvel Studios",
+          "prefix": "What is",
           "accept": [
             "marvel studios",
             "marvel"
@@ -408,6 +425,7 @@
           "value": 600,
           "clue": "Deadpool & Wolverine introduces this adorable canine variant of Deadpool.",
           "answer": "Dogpool",
+          "prefix": "Who is",
           "accept": [
             "dogpool",
             "peggy"
@@ -423,8 +441,9 @@
         },
         {
           "value": 800,
-          "clue": "In Deadpool & Wolverine, Wade's smug TVA handler Mr. Paradox is played by this Succession star.",
+          "clue": "This Succession star plays Wade's smug TVA handler, Mr. Paradox, in Deadpool & Wolverine.",
           "answer": "Matthew Macfadyen",
+          "prefix": "Who is",
           "accept": [
             "matthew macfadyen",
             "macfadyen",
@@ -443,6 +462,7 @@
           "value": 1000,
           "clue": "The villain of Deadpool & Wolverine is this woman, Charles Xavier's twin sister.",
           "answer": "Cassandra Nova",
+          "prefix": "Who is",
           "accept": [
             "cassandra nova",
             "cassandra"
@@ -473,6 +493,7 @@
           "value": 200,
           "clue": "Rogue absorbs powers and memories through this.",
           "answer": "Touch",
+          "prefix": "What is",
           "accept": [
             "touch",
             "her touch",
@@ -492,6 +513,7 @@
           "value": 400,
           "clue": "X-Men '97 picks up from an X-Men cartoon that first aired in 1992 on this kids' TV block.",
           "answer": "Fox Kids",
+          "prefix": "What is",
           "accept": [
             "fox kids",
             "fox"
@@ -509,6 +531,7 @@
           "value": 600,
           "clue": "In X-Men '97, Professor X's will names this former foe as the new leader of the X-Men.",
           "answer": "Magneto",
+          "prefix": "Who is",
           "accept": [
             "magneto",
             "erik lehnsherr"
@@ -524,8 +547,9 @@
         },
         {
           "value": 800,
-          "clue": "In X-Men '97's episode Remember It, a Sentinel attack devastates this mutant island nation.",
+          "clue": "A Sentinel attack devastates this mutant island nation in X-Men '97's episode Remember It.",
           "answer": "Genosha",
+          "prefix": "Where is",
           "accept": [
             "genosha"
           ],
@@ -540,8 +564,9 @@
         },
         {
           "value": 1000,
-          "clue": "The villain of X-Men '97's Operation: Zero Tolerance is this man, part human and part Sentinel.",
+          "clue": "Part human and part Sentinel, this man is the villain of X-Men '97's Operation: Zero Tolerance.",
           "answer": "Bastion",
+          "prefix": "Who is",
           "accept": [
             "bastion"
           ],
