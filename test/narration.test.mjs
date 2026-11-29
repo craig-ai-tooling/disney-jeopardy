@@ -44,3 +44,21 @@ test('light and off narration drop quips and intros', () => {
   r.applySettings({ voice: true });
   assert.equal(r.settings.narration, 'light', 'turning TV voice on undoes None');
 });
+
+test('the answer clock pauses while a spoken answer is heard', () => {
+  const r = room();
+  const p = { id: 'p1', name: 'Ana' };
+  r.players.set(p.id, p);
+  r.broadcast = () => {};
+  r.clue = { answerer: p.id, attempted: new Set([p.id]), eliminated: new Set(), q: { answer: 'Olaf' } };
+  r.phase = 'answering';
+  r.setTimer(4000, () => {});
+  r.holdAnswer(p);
+  assert.ok(r.clue.held > 3000 && r.clue.held <= 4000);
+  r.holdAnswer(p);
+  assert.ok(r.clue.held > 3000, 'a second hold keeps the saved time');
+  r.resumeAnswer(p);
+  assert.equal(r.clue.held, 0);
+  assert.ok(r.deadline - Date.now() > 5000, 'at least 6s left after a failed hearing');
+  r.clearTimer();
+});

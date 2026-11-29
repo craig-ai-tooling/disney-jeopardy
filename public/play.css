@@ -38,7 +38,17 @@ button:disabled { opacity: .45; }
 .micask .row button, .tip { font-size: 15px; }
 .tip { text-align: left; line-height: 1.35; }
 .buzzer.early { animation: shake .35s; border-color: #ff4040; }
-.mic.rec { animation: pulse .6s infinite; background: linear-gradient(#fff, #ffb0b0); color: #c00; }
+.mic { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; touch-action: none; -webkit-tap-highlight-color: transparent; }
+.mic.rec { background: linear-gradient(#fff, #ffb0b0); color: #c00; transform: scale(1.12); box-shadow: 0 0 0 calc(4px + var(--lvl, 0) * 18px) rgba(255, 60, 60, .45); transition: transform .12s, box-shadow .08s; }
+.micstat { min-height: 22px; text-align: center; font-weight: 800; font-size: 15px; margin-top: 6px; }
+.micstat.rec { color: #ff8080; }
+.micstat.busy { color: var(--gold); }
+.micstat .bars { display: inline-flex; gap: 3px; align-items: flex-end; height: 16px; margin-right: 6px; vertical-align: -2px; }
+.micstat .bars i { width: 4px; background: currentColor; border-radius: 2px; height: calc(3px + var(--lvl, 0) * 13px); }
+.micstat .bars i:nth-child(2) { height: calc(3px + var(--lvl, 0) * 16px); }
+.dots::after { content: ''; animation: dots 1.2s steps(4) infinite; }
+@keyframes dots { 0% { content: ''; } 25% { content: '.'; } 50% { content: '..'; } 75% { content: '...'; } }
+.timer.paused { transform: scaleX(1) !important; transition: none !important; opacity: .45; animation: pulse 1.2s infinite; }
 .timer { height: 8px; background: var(--gold); transform-origin: left; border-radius: 4px; margin: 6px 0; }
 .big { font-size: 22px; text-align: center; font-weight: 900; margin: 10px 0; }
 .muted { opacity: .75; text-align: center; }

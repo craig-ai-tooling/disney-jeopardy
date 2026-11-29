@@ -161,6 +161,7 @@ export class Room {
     switch (m.t) {
       case 'buzz': return this.buzz(p, m);
       case 'answer': return this.answer(p, m);
+      case 'listening': return m.on ? this.holdAnswer(p) : this.resumeAnswer(p);
       case 'pick': return this.pick(m.clue, p);
       case 'wager': return this.wager(p, m.amount);
       case 'rule': return this.rule(p, m.accept);
@@ -414,6 +415,25 @@ export class Room {
     c.mode = this.answerMode(p);
     this.phase = 'answering';
     this.setTimer(c.mode === 'mc' ? T.answer : T.answerTyped, () => this.answer(p, { timeout: true }));
+    this.broadcast();
+  }
+
+  // The answer clock stops while the answerer is talking or their recording is being transcribed.
+  holdAnswer(p) {
+    const c = this.clue;
+    if (this.phase !== 'answering' || c?.answerer !== p.id || c.held) return;
+    c.held = Math.max(this.deadline - now(), 0);
+    this.setTimer(20000, () => this.resumeAnswer(p));
+    this.deadline = 0;
+    this.broadcast();
+  }
+
+  resumeAnswer(p) {
+    const c = this.clue;
+    if (this.phase !== 'answering' || c?.answerer !== p.id || !c.held) return;
+    const ms = Math.max(c.held, 6000);
+    c.held = 0;
+    this.setTimer(ms, () => this.answer(p, { timeout: true }));
     this.broadcast();
   }
 
@@ -700,7 +720,7 @@ export class Room {
       media,
       palette: c.q.palette || null, quote: c.q.quote || null, emoji: c.q.emoji || null,
       dailyDouble: Boolean(this.dd), wager: this.dd?.wager ?? null, ddPlayer: this.dd?.pid || null,
-      choices: c.choices, eliminated: [...c.eliminated], attempted: [...c.attempted], answerer: c.answerer, mode: c.mode || null,
+      choices: c.choices, eliminated: [...c.eliminated], attempted: [...c.attempted], answerer: c.answerer, paused: Boolean(c.held), mode: c.mode || null,
       buzzOpen: c.buzzOpen, buzzMs: c.buzzMs ?? null, buzzOrder: c.buzzOrder || [],
       answer: revealed ? c.q.answer : null, reveal: revealed ? plain(c.q.reveal) : null,
       results: c.results.map((r) => ({ ...r })),
