@@ -2,8 +2,9 @@
   {
     "film": "Mary Poppins",
     "category": "Mary Poppins",
-    "clue": "Besides playing Bert, Dick Van Dyke appears under heavy makeup as this elderly character, the head of the bank.",
+    "clue": "Buried under old-age makeup, Dick Van Dyke doubles as this doddering bank chairman who finally gets a joke and laughs himself into the air.",
     "answer": "Mr. Dawes Sr.",
+    "prefix": "Who is",
     "accept": [
       "mr dawes sr",
       "mr. dawes sr.",
@@ -23,8 +24,9 @@
   {
     "film": "Cinderella",
     "category": "Cinderella",
-    "clue": "While scrubbing the floor, Cinderella sings this song as her reflection appears in dozens of soap bubbles.",
+    "clue": "Scrubbing the floor, Cinderella trills this tune while her reflection floats in dozens of soap bubbles.",
     "answer": "Sing Sweet Nightingale",
+    "prefix": "What is",
     "accept": [
       "sing sweet nightingale",
       "sweet nightingale",
@@ -41,8 +43,9 @@
   {
     "film": "The Little Mermaid",
     "category": "The Little Mermaid",
-    "clue": "Ursula disguises herself as a human woman with this name to steal Prince Eric away from Ariel.",
+    "clue": "With Ariel's stolen voice, Ursula becomes this dark-haired human beauty who nearly marries Prince Eric.",
     "answer": "Vanessa",
+    "prefix": "Who is",
     "accept": [
       "vanessa"
     ],
@@ -57,8 +60,9 @@
   {
     "film": "Mulan",
     "category": "Mulan",
-    "clue": "To join the Imperial Army in her father's place, Mulan disguises herself as a soldier using this name.",
+    "clue": "Taking her father's place in the Imperial Army, Mulan becomes this made-up young soldier, supposedly the son of Fa Zhou.",
     "answer": "Ping",
+    "prefix": "Who is",
     "accept": [
       "ping",
       "fa ping"
@@ -74,8 +78,9 @@
   {
     "film": "Peter Pan",
     "category": "Peter Pan",
-    "clue": "The crocodile that ate Captain Hook's hand gives itself away with a tick tock because it also swallowed this.",
+    "clue": "Tick-tock: the crocodile stalking Captain Hook announces itself because it once swallowed this.",
     "answer": "An alarm clock",
+    "prefix": "What is",
     "accept": [
       "alarm clock",
       "an alarm clock",
@@ -93,8 +98,9 @@
   {
     "film": "Hercules",
     "category": "Hercules",
-    "clue": "In Disney's Hercules, Zeus creates the winged horse Pegasus out of these as a gift for his baby son.",
+    "clue": "As a gift for baby Hercules, Zeus sculpts the winged horse Pegasus out of these.",
     "answer": "Clouds",
+    "prefix": "What are",
     "accept": [
       "clouds",
       "a cloud",
@@ -111,8 +117,9 @@
   {
     "film": "Tangled",
     "category": "Tangled",
-    "clue": "Flynn Rider admits to Rapunzel that this is his real name.",
+    "clue": "Flynn Rider is just an alias; Rapunzel's thief confesses he was born with this full name.",
     "answer": "Eugene Fitzherbert",
+    "prefix": "Who is",
     "accept": [
       "eugene fitzherbert",
       "eugene",
@@ -129,8 +136,9 @@
   {
     "film": "Ratatouille",
     "category": "Ratatouille",
-    "clue": "Chef Auguste Gusteau's bestselling cookbook shares its title with his famous motto.",
+    "clue": "Chef Auguste Gusteau's bestselling book shares its title with this famous motto, the one that inspires a rat named Remy.",
     "answer": "Anyone Can Cook",
+    "prefix": "What is",
     "accept": [
       "anyone can cook"
     ],

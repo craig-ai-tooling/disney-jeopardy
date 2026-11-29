@@ -2,8 +2,9 @@
   {
     "film": "Treasure Planet",
     "category": "Treasure Planet",
-    "clue": "Captain Amelia commands this solar-sailing ship that carries Jim Hawkins across space.",
+    "clue": "Captain Amelia commands this solar-sailing ship, which carries Jim Hawkins across space.",
     "answer": "RLS Legacy",
+    "prefix": "What is",
     "accept": [
       "rls legacy",
       "legacy",
@@ -21,8 +22,9 @@
   {
     "film": "Fantasia 2000",
     "category": "Fantasia 2000",
-    "clue": "The Fantasia 2000 segment drawn in the style of Al Hirschfeld, set in 1930s New York, uses this George Gershwin piece.",
+    "clue": "The segment drawn in the style of Al Hirschfeld, set in 1930s New York, swings to this George Gershwin piece.",
     "answer": "Rhapsody in Blue",
+    "prefix": "What is",
     "accept": [
       "rhapsody in blue"
     ],
@@ -37,8 +39,9 @@
   {
     "film": "Finding Dory",
     "category": "Finding Dory",
-    "clue": "Dory was born and raised at this California aquarium, narrated by Sigourney Weaver.",
+    "clue": "Dory was born and raised at this California aquarium, where Sigourney Weaver's voice plays over the speakers.",
     "answer": "Marine Life Institute",
+    "prefix": "What is",
     "accept": [
       "marine life institute",
       "the marine life institute",
@@ -55,8 +58,9 @@
   {
     "film": "Toy Story 2",
     "category": "Toy Story 2",
-    "clue": "In Toy Story 2, the toy collector Al runs this toy store, and wears a chicken suit in its TV commercials.",
+    "clue": "The toy collector Al runs this store, and wears a chicken suit in its TV commercials.",
     "answer": "Al's Toy Barn",
+    "prefix": "What is",
     "accept": [
       "al's toy barn",
       "als toy barn",
@@ -73,8 +77,9 @@
   {
     "film": "Enchanted",
     "category": "Enchanted",
-    "clue": "In Enchanted, Giselle cleans Robert's apartment with rats, pigeons and cockroaches while singing this song.",
+    "clue": "Giselle summons rats, pigeons and cockroaches to clean Robert's apartment while singing this number.",
     "answer": "Happy Working Song",
+    "prefix": "What is",
     "accept": [
       "happy working song",
       "the happy working song"
@@ -90,8 +95,9 @@
   {
     "film": "Pirates of the Caribbean: The Curse of the Black Pearl",
     "category": "Pirates of the Caribbean: The Curse of the Black Pearl",
-    "clue": "In Pirates of the Caribbean: The Curse of the Black Pearl, Will Turner's pirate father went by this nickname.",
+    "clue": "Will Turner's pirate father went by this nickname.",
     "answer": "Bootstrap Bill",
+    "prefix": "Who is",
     "accept": [
       "bootstrap bill",
       "bootstrap",
@@ -108,8 +114,9 @@
   {
     "film": "Frozen II",
     "category": "Frozen II",
-    "clue": "In Frozen II, the people who live in the Enchanted Forest, Elsa and Anna's mother's people, are called this.",
+    "clue": "The people who live in the Enchanted Forest, Elsa and Anna's mother's people, are called this.",
     "answer": "Northuldra",
+    "prefix": "Who are",
     "accept": [
       "northuldra",
       "the northuldra"
@@ -125,8 +132,9 @@
   {
     "film": "Ralph Breaks the Internet",
     "category": "Ralph Breaks the Internet",
-    "clue": "In Ralph Breaks the Internet, Ralph and Vanellope travel online to buy a new steering wheel for Sugar Rush on this auction website.",
+    "clue": "Ralph and Vanellope travel online to buy a new steering wheel for Sugar Rush on this auction website.",
     "answer": "eBay",
+    "prefix": "What is",
     "accept": [
       "ebay",
       "e bay"

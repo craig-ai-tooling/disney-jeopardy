@@ -2,8 +2,9 @@
   {
     "film": "Swiss Family Robinson",
     "category": "Swiss Family Robinson",
-    "clue": "After building their amazing treehouse, the shipwrecked Robinsons must defend their island from a gang of these.",
+    "clue": "Their amazing treehouse finished, the shipwrecked Robinsons must defend their island from a gang of these.",
     "answer": "Pirates",
+    "prefix": "What are",
     "accept": [
       "pirates",
       "pirate",
@@ -20,8 +21,9 @@
   {
     "film": "Tron: Legacy",
     "category": "Tron: Legacy",
-    "clue": "In 2010's Tron: Legacy, Sam Flynn learns his father Kevin was overthrown inside the Grid by this digital copy of himself.",
+    "clue": "Sam Flynn learns his father Kevin was overthrown inside the Grid by this digital copy of himself.",
     "answer": "CLU",
+    "prefix": "Who is",
     "accept": [
       "clu",
       "clu 2",
@@ -38,8 +40,9 @@
   {
     "film": "Honey, I Shrunk the Kids",
     "category": "Honey, I Shrunk the Kids",
-    "clue": "Shrunk to the size of bugs, the Szalinski kids ride across their backyard on a friendly one of these insects they nickname Anty.",
+    "clue": "Shrunk to bug size, the Szalinski kids ride across their backyard on a friendly one of these insects, until a scorpion attacks.",
     "answer": "An ant",
+    "prefix": "What is",
     "accept": [
       "ant",
       "an ant",
@@ -56,8 +59,9 @@
   {
     "film": "Avatar",
     "category": "Avatar",
-    "clue": "In 2009's Avatar, Jake Sully learns the ways of the Na'vi from this Omaticaya princess.",
+    "clue": "Jake Sully learns the ways of the Na'vi from this Omaticaya princess.",
     "answer": "Neytiri",
+    "prefix": "Who is",
     "accept": [
       "neytiri"
     ],
@@ -72,8 +76,9 @@
   {
     "film": "20,000 Leagues Under the Sea",
     "category": "20,000 Leagues Under the Sea",
-    "clue": "In Disney's 1954 film, Captain Nemo's crew on the Nautilus battles a giant one of these sea monsters.",
+    "clue": "Captain Nemo's crew on the Nautilus battles a giant one of these tentacled sea monsters.",
     "answer": "Squid",
+    "prefix": "What is",
     "accept": [
       "squid",
       "a squid",
@@ -91,8 +96,9 @@
   {
     "film": "Who Framed Roger Rabbit",
     "category": "Who Framed Roger Rabbit",
-    "clue": "Judge Doom plans to wipe out Toontown with this toxic mix of turpentine, acetone and benzene.",
+    "clue": "Turpentine, acetone and benzene make up this toxic mix that Judge Doom plans to use to wipe out Toontown.",
     "answer": "The Dip",
+    "prefix": "What is",
     "accept": [
       "the dip",
       "dip"
@@ -108,8 +114,9 @@
   {
     "film": "The Rescuers Down Under",
     "category": "The Rescuers Down Under",
-    "clue": "Bernard and Bianca fly to Australia on the back of this clumsy albatross, the brother of Orville.",
+    "clue": "Bernard and Bianca fly to Australia aboard this clumsy albatross, Orville's brother.",
     "answer": "Wilbur",
+    "prefix": "Who is",
     "accept": [
       "wilbur"
     ],
@@ -124,8 +131,9 @@
   {
     "film": "Toy Story 4",
     "category": "Toy Story 4",
-    "clue": "In Toy Story 4, the antique doll Gabby Gabby wants to take this working part from Woody.",
+    "clue": "Her own pull-string never worked, so the antique doll Gabby Gabby wants to take this part from Woody.",
     "answer": "His voice box",
+    "prefix": "What is",
     "accept": [
       "his voice box",
       "voice box",

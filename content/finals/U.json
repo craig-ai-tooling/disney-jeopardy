@@ -2,8 +2,9 @@
   {
     "film": "Cars 2",
     "category": "Cars 2",
-    "clue": "In Cars 2, the World Grand Prix kicks off with its very first race in this city.",
+    "clue": "The World Grand Prix kicks off with its very first race in this city.",
     "answer": "Tokyo",
+    "prefix": "Where is",
     "accept": [
       "tokyo",
       "tokyo japan"
@@ -19,8 +20,9 @@
   {
     "film": "Cars 3",
     "category": "Cars 3",
-    "clue": "In Cars 3, Lightning McQueen's young trainer finishes his comeback race and wins the Florida 500. Name her.",
+    "clue": "Lightning McQueen's young trainer finishes his comeback race and wins the Florida 500 as this racer.",
     "answer": "Cruz Ramirez",
+    "prefix": "Who is",
     "accept": [
       "cruz ramirez",
       "cruz"
@@ -36,8 +38,9 @@
   {
     "film": "Inside Out 2",
     "category": "Inside Out 2",
-    "clue": "In Inside Out 2, this new orange emotion takes over Headquarters when Riley goes to hockey camp.",
+    "clue": "This new orange emotion takes over Headquarters when Riley goes to hockey camp.",
     "answer": "Anxiety",
+    "prefix": "Who is",
     "accept": [
       "anxiety"
     ],
@@ -52,8 +55,9 @@
   {
     "film": "Moana 2",
     "category": "Moana 2",
-    "clue": "In Moana 2, Moana sets out to find this lost island, sunk by the storm god Nalo.",
+    "clue": "Moana sets out to find this lost island, sunk by the storm god Nalo.",
     "answer": "Motufetu",
+    "prefix": "Where is",
     "accept": [
       "motufetu",
       "motufetū"
@@ -69,8 +73,9 @@
   {
     "film": "Old Yeller",
     "category": "Old Yeller",
-    "clue": "In the 1957 classic Old Yeller, the big yellow dog becomes the loyal companion of this teenage frontier boy.",
+    "clue": "In the 1957 classic, the big yellow dog becomes the loyal companion of this teenage frontier boy.",
     "answer": "Travis",
+    "prefix": "Who is",
     "accept": [
       "travis",
       "travis coates"
@@ -86,8 +91,9 @@
   {
     "film": "The Absent-Minded Professor",
     "category": "The Absent-Minded Professor",
-    "clue": "In The Absent-Minded Professor, Fred MacMurray invents this bouncy, flying rubber substance.",
+    "clue": "Fred MacMurray's Professor Brainard invents this antigravity goo and uses it to make his Model T fly.",
     "answer": "Flubber",
+    "prefix": "What is",
     "accept": [
       "flubber"
     ],
@@ -102,8 +108,9 @@
   {
     "film": "National Treasure",
     "category": "National Treasure",
-    "clue": "In National Treasure, Nicolas Cage's character discovers a hidden map on the back of this famous document.",
+    "clue": "Nicolas Cage's character discovers a hidden map on the back of this famous document.",
     "answer": "The Declaration of Independence",
+    "prefix": "What is",
     "accept": [
       "declaration of independence",
       "the declaration of independence",
@@ -120,8 +127,9 @@
   {
     "film": "James and the Giant Peach",
     "category": "James and the Giant Peach",
-    "clue": "In Disney's 1996 film James and the Giant Peach, the peach finally lands on top of this New York skyscraper.",
+    "clue": "In Disney's 1996 film, the giant peach finally lands on top of this New York skyscraper.",
     "answer": "The Empire State Building",
+    "prefix": "What is",
     "accept": [
       "empire state building",
       "the empire state building",

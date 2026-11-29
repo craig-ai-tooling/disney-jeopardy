@@ -2,8 +2,9 @@
   {
     "film": "The Rescuers",
     "category": "The Rescuers",
-    "clue": "Bernard and Bianca fly to Devil's Bayou on Albatross Air Charter, piloted by an albatross with this name.",
+    "clue": "Bernard and Bianca fly to Devil's Bayou on Albatross Air Charter, piloted by this albatross.",
     "answer": "Orville",
+    "prefix": "Who is",
     "accept": [
       "orville"
     ],
@@ -18,8 +19,9 @@
   {
     "film": "Treasure Planet",
     "category": "Treasure Planet",
-    "clue": "Long John Silver's pet in Treasure Planet is a little pink blob that can change shape. What is its name?",
+    "clue": "Long John Silver's pet is this little pink blob that can change shape.",
     "answer": "Morph",
+    "prefix": "Who is",
     "accept": [
       "morph"
     ],
@@ -34,8 +36,9 @@
   {
     "film": "Bedknobs and Broomsticks",
     "category": "Bedknobs and Broomsticks",
-    "clue": "Miss Eglantine Price searches all over London for the missing words to this spell, which brings objects to life.",
+    "clue": "Miss Eglantine Price scours London for the missing words to this spell, which brings objects to life.",
     "answer": "Substitutiary Locomotion",
+    "prefix": "What is",
     "accept": [
       "substitutiary locomotion",
       "substitutionary locomotion",
@@ -52,8 +55,9 @@
   {
     "film": "The Black Cauldron",
     "category": "The Black Cauldron",
-    "clue": "In 1985, The Black Cauldron became the first Disney animated feature to get this MPAA rating.",
+    "clue": "In 1985, The Black Cauldron became the first Disney animated feature to earn this MPAA rating.",
     "answer": "PG",
+    "prefix": "What is",
     "accept": [
       "pg",
       "rated pg",
@@ -70,8 +74,9 @@
   {
     "film": "Enchanted",
     "category": "Enchanted",
-    "clue": "In Enchanted, Giselle calls on New York's pigeons, rats and cockroaches to help clean an apartment while singing this song.",
+    "clue": "Giselle calls on New York's pigeons, rats and cockroaches to scrub an apartment while singing this chirpy spin on Whistle While You Work.",
     "answer": "Happy Working Song",
+    "prefix": "What is",
     "accept": [
       "happy working song",
       "the happy working song"
@@ -87,8 +92,9 @@
   {
     "film": "Toy Story 2",
     "category": "Toy Story 2",
-    "clue": "In Toy Story 2, the toy collector who steals Woody owns this toy store chain, and appears in its TV ads in a chicken suit.",
+    "clue": "The toy collector who steals Woody owns this toy store chain, and appears in its TV ads in a chicken suit.",
     "answer": "Al's Toy Barn",
+    "prefix": "What is",
     "accept": [
       "al's toy barn",
       "als toy barn",
@@ -105,8 +111,9 @@
   {
     "film": "Finding Dory",
     "category": "Finding Dory",
-    "clue": "The Marine Life Institute in Finding Dory, where Sigourney Weaver's voice plays over the speakers, is in this California town.",
+    "clue": "The Marine Life Institute, where Sigourney Weaver's voice plays over the speakers, is in this California town.",
     "answer": "Morro Bay",
+    "prefix": "Where is",
     "accept": [
       "morro bay",
       "morro bay california"
@@ -122,8 +129,9 @@
   {
     "film": "Frozen II",
     "category": "Frozen II",
-    "clue": "In Frozen II, Elsa tames this water spirit, which takes the shape of a horse.",
+    "clue": "Elsa tames this water spirit, which takes the shape of a horse.",
     "answer": "The Nokk",
+    "prefix": "What is",
     "accept": [
       "the nokk",
       "nokk",
