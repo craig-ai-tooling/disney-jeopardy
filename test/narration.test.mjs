@@ -60,5 +60,9 @@ test('the answer clock pauses while a spoken answer is heard', () => {
   r.resumeAnswer(p);
   assert.equal(r.clue.held, 0);
   assert.ok(r.deadline - Date.now() > 5000, 'at least 6s left after a failed hearing');
+  for (let i = 0; i < 5; i++) { r.holdAnswer(p); r.resumeAnswer(p); }
+  assert.equal(r.clue.holds, 3, 'pauses are capped');
+  r.clue.mode = 'mc'; r.clue.holds = 0; r.holdAnswer(p);
+  assert.equal(r.clue.held, 0, 'no pause for multiple choice');
   r.clearTimer();
 });

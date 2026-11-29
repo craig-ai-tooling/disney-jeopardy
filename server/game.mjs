@@ -411,6 +411,7 @@ export class Room {
   startAnswer(p) {
     const c = this.clue;
     c.answerer = p.id;
+    c.held = 0; c.holds = 0;
     c.attempted.add(p.id);
     c.mode = this.answerMode(p);
     this.phase = 'answering';
@@ -421,8 +422,11 @@ export class Room {
   // The answer clock stops while the answerer is talking or their recording is being transcribed.
   holdAnswer(p) {
     const c = this.clue;
-    if (this.phase !== 'answering' || c?.answerer !== p.id || c.held) return;
-    c.held = Math.max(this.deadline - now(), 0);
+    const left = this.deadline - now();
+    // At most 3 pauses per answer, typed/spoken answers only, and never once the clock has run out.
+    if (this.phase !== 'answering' || c?.answerer !== p.id || c.held || c.mode === 'mc' || left <= 0 || (c.holds || 0) >= 3) return;
+    c.holds = (c.holds || 0) + 1;
+    c.held = left;
     this.setTimer(20000, () => this.resumeAnswer(p));
     this.deadline = 0;
     this.broadcast();
