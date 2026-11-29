@@ -53,7 +53,7 @@ export class Room {
     this.tvId = tvId;
     this.tv = null;
     this.players = new Map();
-    this.settings = { mode: 'mc', moderator: null, negatives: true, buzzMs: T.buzz, voice: true, host: 'draft', autoAdvance: true, narration: 'light' };
+    this.settings = { mode: 'mc', moderator: null, negatives: true, buzzMs: T.buzz, voice: true, host: 'chet', autoAdvance: true, narration: 'light' };
     this.host = HOSTS[0];
     this.hostVotes = new Map();
     this.phase = 'lobby';
@@ -89,7 +89,7 @@ export class Room {
     const lines = full ? [[b.intro, who]] : [];
     b.categories.forEach((c, i) => {
       lines.push([this.catLine(i), who]);
-      for (const q of c.clues) lines.push([hype(q.clue), who], ...(full ? [[q.reveal, who]] : [[`It's ${q.answer}!`, who]]));
+      for (const q of c.clues) lines.push([this.pickLine(c, q), who], [hype(q.clue), who], ...(full ? [[q.reveal, who]] : [[`It's ${q.answer}!`, who]]));
     });
     v.prefetch(lines);
   }
@@ -184,7 +184,7 @@ export class Room {
     // The TV's voice switch and the narration level stay in step: None means voice off.
     if (NARRATION.includes(s.narration)) { this.settings.narration = s.narration; this.settings.voice = s.narration !== 'off'; }
     else if (s.voice === true && this.settings.narration === 'off') this.settings.narration = 'light';
-    if (s.host === 'draft' || HOSTS.some((h) => h.id === s.host)) this.settings.host = s.host;
+    if (HOSTS.some((h) => h.id === s.host)) this.settings.host = s.host;
     if ('moderator' in s) this.settings.moderator = this.players.has(s.moderator) ? s.moderator : null;
     if ([6000, 9000, 12000, 15000].includes(s.buzzMs)) this.settings.buzzMs = s.buzzMs;
     this.broadcast();
@@ -204,14 +204,8 @@ export class Room {
     this.rooms.store.markBoard(this.tvId, this.board.id);
     this.used = new Set();
     this.control = shuffle([...this.players.keys()])[0];
-    if (this.settings.host === 'draft') {
-      this.phase = 'hostDraft';
-      this.hostVotes = new Map();
-      this.draftIdx = 0;
-      this.setTimer(T.draft, () => this.finishDraft());
-      return this.broadcast();
-    }
     this.host = hostById(this.settings.host);
+    this.streak = null; this.leader = null; this.ranks = null; this.runaway = false;
     this.coldOpen();
   }
 
@@ -297,6 +291,7 @@ export class Room {
     this.rooms.store.markClue(this.tvId, cid);
     const choices = shuffle(f.q.choices);
     this.clue = { ...f, choices, attempted: new Set(), eliminated: new Set(), buzzOpen: false, lockouts: new Map(), seq: id(4), answerer: null, results: [] };
+    if (this.settings.narration !== 'off') this.say(this.pickLine(f.cat, f.q), false);
     if (f.q.dailyDouble && this.players.has(this.control)) {
       this.phase = 'ddWager';
       const cp = this.players.get(this.control);
@@ -309,6 +304,8 @@ export class Room {
     }
     this.broadcast();
   }
+
+  pickLine(cat, q) { return `${cat.title} for $${q.value}!`; }
 
   // The TV flashes the picked monitor and zooms it to full screen before the host starts reading.
   afterPickZoom(fn, extra = 0) {
@@ -465,7 +462,7 @@ export class Room {
     this.phase = 'reveal';
     const c = this.clue;
     c.revealedAt = now();
-    const text = this.revealLine(c.q, winner);
+    const text = `${this.revealLine(c.q, winner)} ${this.storyline(winner)}`.trim();
     this.say(text, true, `rev-${c.seq}`);
     if (pending) this.openRuling(pending);
     else this.autoNext(3000 + plain(text).split(/\s+/).length * 380, () => this.afterReveal());
@@ -542,6 +539,23 @@ export class Room {
     if (!this.chatter()) return winner ? this.cheer(winner, q.answer) : `It's ${q.answer}!`;
     if (!winner) return q.reveal;
     return `${this.cheer(winner, mentions(quip, q) ? '' : q.answer)} ${quip}`.trim();
+  }
+
+  // A short line about how the game is going, only when something notable happened.
+  storyline(p) {
+    const ranked = [...this.players.values()].sort((a, b) => b.score - a.score);
+    const prevRanks = this.ranks, prevLeader = this.leader;
+    this.ranks = ranked.map((x) => x.id);
+    this.leader = ranked.length > 1 && ranked[0].score > ranked[1].score ? ranked[0].id : null;
+    if (!p) { this.streak = null; return ''; }
+    this.streak = this.streak?.pid === p.id ? { pid: p.id, n: this.streak.n + 1 } : { pid: p.id, n: 1 };
+    const pick = (a) => a[crypto.randomInt(a.length)];
+    if (this.streak.n >= 3) return pick([`[excited] ${p.name} is ON FIRE! That's ${this.streak.n} in a row!`, `[laughs] ${this.streak.n} straight for ${p.name}! Somebody stop this person!`]);
+    if (this.leader === p.id && prevLeader !== p.id && prevRanks) return pick([`And ${p.name} takes the lead!`, `[gasps] New leader! ${p.name} is on top!`]);
+    const left = (this.board?.categories || []).flatMap((c) => c.clues).filter((q) => !this.used.has(q.id)).reduce((n, q) => n + q.value, 0);
+    if (!this.runaway && this.leader === p.id && ranked.length > 1 && ranked[0].score - ranked[1].score > left && left > 0) { this.runaway = true; return `[whispers] Mis amigos... ${p.name} is running away with this one.`; }
+    if (prevRanks && prevRanks.length > 2 && prevRanks.at(-1) === p.id && this.ranks.at(-1) !== p.id) return pick([`${p.name} is climbing out of the basement!`, `[excited] The comeback is ON for ${p.name}!`]);
+    return '';
   }
 
   cheer(p, a) {

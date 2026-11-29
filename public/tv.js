@@ -299,7 +299,7 @@ function settingsPanel() {
     ${row('Host controls pacing', opt('pace:1', { autoAdvance: false }, 'On', set.autoAdvance === false) + opt('pace:0', { autoAdvance: true }, 'Off', set.autoAdvance !== false), 'On = the game waits for OK after each answer.')}
     ${row('Narration', [['off', 'None'], ['light', 'Light'], ['full', 'Full']].map(([v, l]) => opt(`narr:${v}`, { narration: v }, l, (set.narration || 'light') === v)).join(''))}
     ${row('Host voice', opt('voice:1', { voice: true }, 'On', set.voice) + opt('voice:0', { voice: false }, 'Off', !set.voice))}
-    ${row('Host', ['draft', ...(S.hosts || []).map((h) => h.id)].map((id) => opt(`host:${id}`, { host: id }, hostLabel(id), set.host === id)).join(''))}
+    ${(S.hosts || []).length < 2 ? '' : row('Host', ['draft', ...(S.hosts || []).map((h) => h.id)].map((id) => opt(`host:${id}`, { host: id }, hostLabel(id), set.host === id)).join(''))}
     <div class="note" style="margin-top:1vw">Players can turn on "always multiple choice" or become moderator on their phones.</div>
     <button data-nav data-key="close" data-act="close" style="margin-top:1.4vw">Done</button></div></div>`;
 }
