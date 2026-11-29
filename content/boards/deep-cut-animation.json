@@ -29,20 +29,22 @@
         {
           "value": 200,
           "clue": "Taran is an assistant pig-keeper, and his pig Hen Wen has this special power.",
-          "answer": "She can see the future",
+          "answer": "Seeing the future",
+          "prefix": "What is",
           "accept": [
             "prophecy",
             "visions",
             "see the future",
             "she can see the future",
             "oracle",
-            "fortune telling"
+            "fortune telling",
+            "seeing the future"
           ],
           "choices": [
-            "She can see the future",
-            "She can talk",
-            "She can fly",
-            "She can turn invisible"
+            "Seeing the future",
+            "Talking",
+            "Flying",
+            "Turning invisible"
           ],
           "reveal": "[oinks] She can see the future! Hen Wen, the world's most important pig.",
           "dailyDouble": false
@@ -51,6 +53,7 @@
           "value": 400,
           "clue": "This furry, apple-loving sidekick worries about his poor, tender head.",
           "answer": "Gurgi",
+          "prefix": "Who is",
           "accept": [
             "gurgi"
           ],
@@ -67,6 +70,7 @@
           "value": 600,
           "clue": "This skeletal villain wants the cauldron so he can raise an army of the undead.",
           "answer": "The Horned King",
+          "prefix": "Who is",
           "accept": [
             "horned king",
             "the horned king"
@@ -84,6 +88,7 @@
           "value": 800,
           "clue": "The Black Cauldron was the first Disney animated feature to get this MPAA rating.",
           "answer": "PG",
+          "prefix": "What is",
           "accept": [
             "pg",
             "rated pg"
@@ -101,6 +106,7 @@
           "value": 1000,
           "clue": "The Black Cauldron is based on The Chronicles of Prydain, a book series by this author.",
           "answer": "Lloyd Alexander",
+          "prefix": "Who is",
           "accept": [
             "lloyd alexander",
             "alexander"
@@ -129,8 +135,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This young linguist from a museum leads the way to the lost city in Atlantis: The Lost Empire.",
+          "clue": "This young museum linguist leads the way to the lost city in Atlantis: The Lost Empire.",
           "answer": "Milo Thatch",
+          "prefix": "Who is",
           "accept": [
             "milo",
             "milo thatch",
@@ -149,6 +156,7 @@
           "value": 400,
           "clue": "Atlantis is guarded by this huge robotic lobster-like machine that attacks the submarine.",
           "answer": "The Leviathan",
+          "prefix": "What is",
           "accept": [
             "leviathan",
             "the leviathan"
@@ -166,6 +174,7 @@
           "value": 600,
           "clue": "The expedition travels in this giant submarine, named after a hero of Greek myth.",
           "answer": "The Ulysses",
+          "prefix": "What is",
           "accept": [
             "ulysses",
             "the ulysses"
@@ -183,6 +192,7 @@
           "value": 800,
           "clue": "Mike Mignola, creator of this comic book hero, helped design the film's angular look.",
           "answer": "Hellboy",
+          "prefix": "Who is",
           "accept": [
             "hellboy"
           ],
@@ -197,8 +207,9 @@
         },
         {
           "value": 1000,
-          "clue": "Linguist Marc Okrand created the Atlantean language. He also built this famous alien language for Star Trek.",
+          "clue": "Marc Okrand created the Atlantean language after building this famous alien language for Star Trek.",
           "answer": "Klingon",
+          "prefix": "What is",
           "accept": [
             "klingon",
             "the klingon language"
@@ -229,6 +240,7 @@
           "value": 200,
           "clue": "Treasure Planet sets this Robert Louis Stevenson pirate novel in outer space.",
           "answer": "Treasure Island",
+          "prefix": "What is",
           "accept": [
             "treasure island"
           ],
@@ -245,6 +257,7 @@
           "value": 400,
           "clue": "This little pink blob can turn himself into almost anything.",
           "answer": "Morph",
+          "prefix": "Who is",
           "accept": [
             "morph"
           ],
@@ -261,6 +274,7 @@
           "value": 600,
           "clue": "Jim Hawkins learns about life from this cyborg ship's cook.",
           "answer": "John Silver",
+          "prefix": "Who is",
           "accept": [
             "john silver",
             "long john silver",
@@ -279,6 +293,7 @@
           "value": 800,
           "clue": "Martin Short voices this scatterbrained robot who lost part of his memory.",
           "answer": "B.E.N.",
+          "prefix": "Who is",
           "accept": [
             "ben",
             "b.e.n.",
@@ -298,6 +313,7 @@
           "value": 1000,
           "clue": "In Treasure Planet, Jim's mother Sarah runs this inn on the planet Montressor.",
           "answer": "The Benbow Inn",
+          "prefix": "What is",
           "accept": [
             "benbow inn",
             "the benbow inn",
@@ -330,6 +346,7 @@
           "value": 200,
           "clue": "Emperor Kuzco is turned into this animal when Yzma's poison turns out to be something else.",
           "answer": "A llama",
+          "prefix": "What is",
           "accept": [
             "llama",
             "a llama"
@@ -347,6 +364,7 @@
           "value": 400,
           "clue": "Eartha Kitt voices this scary, scheming royal advisor.",
           "answer": "Yzma",
+          "prefix": "Who is",
           "accept": [
             "yzma"
           ],
@@ -363,6 +381,7 @@
           "value": 600,
           "clue": "John Goodman voices this kind village leader who helps the llama get home.",
           "answer": "Pacha",
+          "prefix": "Who is",
           "accept": [
             "pacha"
           ],
@@ -379,6 +398,7 @@
           "value": 800,
           "clue": "Kuzco wants to wipe out Pacha's village to build this summer getaway with a waterslide.",
           "answer": "Kuzcotopia",
+          "prefix": "What is",
           "accept": [
             "kuzcotopia"
           ],
@@ -393,8 +413,9 @@
         },
         {
           "value": 1000,
-          "clue": "Before it was a comedy, this movie began as an epic musical with this title and songs by Sting.",
+          "clue": "Before it became a comedy, Kuzco's movie began as an epic musical with this title and songs by Sting.",
           "answer": "Kingdom of the Sun",
+          "prefix": "What is",
           "accept": [
             "kingdom of the sun",
             "the kingdom of the sun"
@@ -423,8 +444,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "A clear plastic ball rolls along a highway. Name the 2008 movie.",
+          "clue": "A clear plastic ball rolls along a highway in this 2008 movie.",
           "answer": "Bolt",
+          "prefix": "What is",
           "accept": [
             "bolt"
           ],
@@ -444,8 +466,9 @@
         },
         {
           "value": 400,
-          "clue": "A strange piece of the sky has fallen into a school yard. Name the 2005 movie.",
+          "clue": "A strange piece of the sky falls into a school yard in this 2005 movie.",
           "answer": "Chicken Little",
+          "prefix": "What is",
           "accept": [
             "chicken little"
           ],
@@ -465,8 +488,9 @@
         },
         {
           "value": 600,
-          "clue": "A sinister bowler hat floats in the air. Name the 2007 movie.",
+          "clue": "A sinister bowler hat floats in the air in this 2007 movie.",
           "answer": "Meet the Robinsons",
+          "prefix": "What is",
           "accept": [
             "meet the robinsons"
           ],
@@ -490,8 +514,9 @@
         },
         {
           "value": 800,
-          "clue": "A giant golden feather lies near a trap in the Australian outback. Name the 1990 movie.",
+          "clue": "A giant golden feather lies near a trap in the Australian outback in this 1990 movie.",
           "answer": "The Rescuers Down Under",
+          "prefix": "What is",
           "accept": [
             "the rescuers down under",
             "rescuers down under"
@@ -512,8 +537,9 @@
         },
         {
           "value": 1000,
-          "clue": "A hot dog cart sits on a rainy New York street near a houseboat. Name the 1988 movie.",
+          "clue": "A hot dog cart sits on a rainy New York street near a houseboat in this 1988 movie.",
           "answer": "Oliver & Company",
+          "prefix": "What is",
           "accept": [
             "oliver & company",
             "oliver and company"

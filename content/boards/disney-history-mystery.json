@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "On July 17, 1955, Walt Disney opened this park in Anaheim, California.",
           "answer": "Disneyland",
+          "prefix": "What is",
           "accept": [
             "disneyland",
             "disneyland park"
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "In October 1971, this park opened as the very first theme park at Walt Disney World.",
           "answer": "Magic Kingdom",
+          "prefix": "What is",
           "accept": [
             "magic kingdom",
             "the magic kingdom",
@@ -65,6 +67,7 @@
           "value": 600,
           "clue": "On October 16, 1923, Walt and Roy started their company under this original name.",
           "answer": "Disney Brothers Cartoon Studio",
+          "prefix": "What is",
           "accept": [
             "disney brothers cartoon studio",
             "disney brothers studio",
@@ -83,6 +86,7 @@
           "value": 800,
           "clue": "On October 1, 1982, this became the second theme park to open at Walt Disney World.",
           "answer": "EPCOT Center",
+          "prefix": "What is",
           "accept": [
             "epcot center",
             "epcot"
@@ -100,6 +104,7 @@
           "value": 1000,
           "clue": "In 1989, Walt Disney World opened its third theme park under this original name.",
           "answer": "Disney-MGM Studios",
+          "prefix": "What is",
           "accept": [
             "disney-mgm studios",
             "disney mgm studios",
@@ -132,6 +137,7 @@
           "value": 200,
           "clue": "In 2006, Disney bought this animation studio, the maker of Toy Story.",
           "answer": "Pixar",
+          "prefix": "What is",
           "accept": [
             "pixar",
             "pixar animation studios"
@@ -149,6 +155,7 @@
           "value": 400,
           "clue": "In 2009, Disney bought this comic book company, home of Spider-Man and Iron Man.",
           "answer": "Marvel",
+          "prefix": "What is",
           "accept": [
             "marvel",
             "marvel entertainment"
@@ -166,6 +173,7 @@
           "value": 600,
           "clue": "In 2012, Disney bought this company and with it the Star Wars franchise.",
           "answer": "Lucasfilm",
+          "prefix": "What is",
           "accept": [
             "lucasfilm",
             "lucas film"
@@ -183,6 +191,7 @@
           "value": 800,
           "clue": "In 2019, Disney finished buying most of this company's film and TV business, getting The Simpsons.",
           "answer": "21st Century Fox",
+          "prefix": "What is",
           "accept": [
             "fox",
             "21st century fox",
@@ -202,6 +211,7 @@
           "value": 1000,
           "clue": "In 2004, Disney bought this famous puppet troupe and its characters from the Jim Henson Company.",
           "answer": "The Muppets",
+          "prefix": "Who are",
           "accept": [
             "the muppets",
             "muppets",
@@ -233,6 +243,7 @@
           "value": 200,
           "clue": "This 1937 film was Disney's first full-length animated feature.",
           "answer": "Snow White and the Seven Dwarfs",
+          "prefix": "What is",
           "accept": [
             "snow white",
             "snow white and the seven dwarfs"
@@ -250,6 +261,7 @@
           "value": 400,
           "clue": "Released in 1928, this was the first Mickey cartoon with sound to be released.",
           "answer": "Steamboat Willie",
+          "prefix": "What is",
           "accept": [
             "steamboat willie"
           ],
@@ -266,6 +278,7 @@
           "value": 600,
           "clue": "This 1932 Silly Symphony was the first cartoon in full Technicolor and won the first Oscar for Best Cartoon Short.",
           "answer": "Flowers and Trees",
+          "prefix": "What is",
           "accept": [
             "flowers and trees"
           ],
@@ -282,6 +295,7 @@
           "value": 800,
           "clue": "Fantasia introduced this early stereo sound system, made for movie theaters.",
           "answer": "Fantasound",
+          "prefix": "What is",
           "accept": [
             "fantasound"
           ],
@@ -298,6 +312,7 @@
           "value": 1000,
           "clue": "In 1987, this actor from The Absent-Minded Professor was named the very first Disney Legend.",
           "answer": "Fred MacMurray",
+          "prefix": "Who is",
           "accept": [
             "fred macmurray",
             "macmurray"
@@ -328,6 +343,7 @@
           "value": 200,
           "clue": "Name this castle.",
           "answer": "Sleeping Beauty Castle",
+          "prefix": "What is",
           "accept": [
             "sleeping beauty castle",
             "sleeping beauty's castle"
@@ -353,8 +369,9 @@
         },
         {
           "value": 400,
-          "clue": "Walt Disney was born in this house on December 5, 1901. Name the city.",
+          "clue": "Walt Disney was born in the house shown here, in this city, on December 5, 1901.",
           "answer": "Chicago",
+          "prefix": "Where is",
           "accept": [
             "chicago",
             "chicago, illinois"
@@ -379,8 +396,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the park with this covered Main Street.",
+          "clue": "This park has the covered Main Street shown here.",
           "answer": "Tokyo Disneyland",
+          "prefix": "What is",
           "accept": [
             "tokyo disneyland",
             "tokyo"
@@ -406,8 +424,9 @@
         },
         {
           "value": 800,
-          "clue": "Walt's Laugh-O-Gram studio in this city went bankrupt before he left for California. Name the city.",
+          "clue": "Walt's Laugh-O-Gram studio in this city went bankrupt before he left for California.",
           "answer": "Kansas City",
+          "prefix": "Where is",
           "accept": [
             "kansas city",
             "kansas city, missouri"
@@ -432,8 +451,9 @@
         },
         {
           "value": 1000,
-          "clue": "This 1940 building housed Disney animators at the studio in this California city. Name the city.",
+          "clue": "The 1940 building shown here housed Disney animators at the studio in this California city.",
           "answer": "Burbank",
+          "prefix": "Where is",
           "accept": [
             "burbank",
             "burbank, california"
@@ -473,6 +493,7 @@
           "value": 200,
           "clue": "Walt's first name idea for Mickey was reportedly this, until his wife Lillian said no.",
           "answer": "Mortimer",
+          "prefix": "What is",
           "accept": [
             "mortimer",
             "mortimer mouse"
@@ -490,6 +511,7 @@
           "value": 400,
           "clue": "Before Mickey, Walt made cartoons about this lucky rabbit, but lost the rights in 1928.",
           "answer": "Oswald the Lucky Rabbit",
+          "prefix": "Who is",
           "accept": [
             "oswald",
             "oswald the lucky rabbit"
@@ -507,6 +529,7 @@
           "value": 600,
           "clue": "This animator worked with Walt and drew the first Mickey Mouse cartoons.",
           "answer": "Ub Iwerks",
+          "prefix": "Who is",
           "accept": [
             "ub iwerks",
             "iwerks",
@@ -525,6 +548,7 @@
           "value": 800,
           "clue": "In 2006, Disney got Oswald back by letting this sportscaster leave for NBC.",
           "answer": "Al Michaels",
+          "prefix": "Who is",
           "accept": [
             "al michaels",
             "michaels"
@@ -542,6 +566,7 @@
           "value": 1000,
           "clue": "Walt built this small backyard railroad at his home in Holmby Hills.",
           "answer": "Carolwood Pacific Railroad",
+          "prefix": "What is",
           "accept": [
             "carolwood pacific",
             "carolwood pacific railroad",

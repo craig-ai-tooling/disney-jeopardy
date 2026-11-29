@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "This tiny pixie sprinkles the pixie dust that lets the Darling children fly.",
           "answer": "Tinker Bell",
+          "prefix": "Who is",
           "accept": [
             "tinker bell",
             "tinkerbell",
@@ -48,6 +49,7 @@
           "value": 400,
           "clue": "Peter Pan lives on this island, second star to the right and straight on till morning.",
           "answer": "Neverland",
+          "prefix": "Where is",
           "accept": [
             "neverland",
             "never land",
@@ -66,6 +68,7 @@
           "value": 600,
           "clue": "The crocodile that chases Captain Hook swallowed one of these, so you can always hear him coming.",
           "answer": "A clock",
+          "prefix": "What is",
           "accept": [
             "a clock",
             "clock",
@@ -85,6 +88,7 @@
           "value": 800,
           "clue": "Disney Legend Bobby Driscoll voiced Peter Pan and starred as Jim Hawkins in this 1950 live-action film.",
           "answer": "Treasure Island",
+          "prefix": "What is",
           "accept": [
             "treasure island"
           ],
@@ -101,6 +105,7 @@
           "value": 1000,
           "clue": "This Disney Legend, one of the Nine Old Men, animated Tinker Bell, using actress Margaret Kerry as his live-action reference.",
           "answer": "Marc Davis",
+          "prefix": "Who is",
           "accept": [
             "marc davis",
             "davis"
@@ -129,8 +134,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Walt's core group of legendary animators was nicknamed the Old Men. How many of them were there?",
+          "clue": "Walt's core group of legendary animators was nicknamed this many Old Men.",
           "answer": "Nine",
+          "prefix": "What is",
           "accept": [
             "nine",
             "9",
@@ -149,6 +155,7 @@
           "value": 400,
           "clue": "Nine Old Men member Milt Kahl animated this smooth, menacing tiger in The Jungle Book.",
           "answer": "Shere Khan",
+          "prefix": "Who is",
           "accept": [
             "shere khan",
             "sher khan"
@@ -164,8 +171,9 @@
         },
         {
           "value": 600,
-          "clue": "Frank Thomas brought back a cut scene and animated this romantic spaghetti dinner. Name the movie.",
+          "clue": "Frank Thomas brought back a cut scene and animated its romantic spaghetti dinner in this movie.",
           "answer": "Lady and the Tramp",
+          "prefix": "What is",
           "accept": [
             "lady and the tramp",
             "lady & the tramp"
@@ -183,6 +191,7 @@
           "value": 800,
           "clue": "Frank Thomas and Ollie Johnston wrote this famous 1981 animation book, still called the animator's bible.",
           "answer": "The Illusion of Life",
+          "prefix": "What is",
           "accept": [
             "the illusion of life",
             "illusion of life",
@@ -201,6 +210,7 @@
           "value": 1000,
           "clue": "This animator, Frank Thomas's best friend, was the last surviving member of the Nine Old Men when he died in 2008.",
           "answer": "Ollie Johnston",
+          "prefix": "Who is",
           "accept": [
             "ollie johnston",
             "johnston",
@@ -230,8 +240,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🎩🧹🐧🕺 Hint: danced with cartoon penguins as Bert",
+          "clue": "🎩🧹🐧🕺 This star danced with cartoon penguins as Bert.",
           "answer": "Dick Van Dyke",
+          "prefix": "Who is",
           "accept": [
             "dick van dyke",
             "van dyke"
@@ -247,8 +258,9 @@
         },
         {
           "value": 400,
-          "clue": "🫖🌹🎶🏰 Hint: sang Tale as Old as Time as a teapot",
+          "clue": "🫖🌹🎶🏰 This star sang Tale as Old as Time as a teapot.",
           "answer": "Angela Lansbury",
+          "prefix": "Who is",
           "accept": [
             "angela lansbury",
             "lansbury"
@@ -264,8 +276,9 @@
         },
         {
           "value": 600,
-          "clue": "👯‍♀️🏕️💌🎭 Hint: played twin sisters in 1961's The Parent Trap",
+          "clue": "👯‍♀️🏕️💌🎭 This star played twin sisters in 1961's The Parent Trap.",
           "answer": "Hayley Mills",
+          "prefix": "Who is",
           "accept": [
             "hayley mills",
             "mills"
@@ -281,8 +294,9 @@
         },
         {
           "value": 800,
-          "clue": "🐭👂📺🏖️ Hint: an original 1950s Mouseketeer who went on to Beach Party movies",
+          "clue": "🐭👂📺🏖️ This original 1950s Mouseketeer went on to Beach Party movies.",
           "answer": "Annette Funicello",
+          "prefix": "Who is",
           "accept": [
             "annette funicello",
             "annette",
@@ -299,8 +313,9 @@
         },
         {
           "value": 1000,
-          "clue": "🐭✏️🚢📽️ Hint: animated Steamboat Willie almost single-handedly",
+          "clue": "🐭✏️🚢📽️ This artist animated Steamboat Willie almost single-handedly.",
           "answer": "Ub Iwerks",
+          "prefix": "Who is",
           "accept": [
             "ub iwerks",
             "iwerks",
@@ -332,6 +347,7 @@
           "value": 200,
           "clue": "Name this landmark.",
           "answer": "Spaceship Earth",
+          "prefix": "What is",
           "accept": [
             "spaceship earth"
           ],
@@ -358,6 +374,7 @@
           "value": 400,
           "clue": "Name this landmark.",
           "answer": "The Tree of Life",
+          "prefix": "What is",
           "accept": [
             "the tree of life",
             "tree of life"
@@ -385,6 +402,7 @@
           "value": 600,
           "clue": "Name this attraction.",
           "answer": "Big Thunder Mountain Railroad",
+          "prefix": "What is",
           "accept": [
             "big thunder mountain railroad",
             "big thunder mountain",
@@ -414,6 +432,7 @@
           "value": 800,
           "clue": "Name this Walt Disney World hotel.",
           "answer": "Disney's Contemporary Resort",
+          "prefix": "What is",
           "accept": [
             "disney's contemporary resort",
             "contemporary resort",
@@ -444,6 +463,7 @@
           "value": 1000,
           "clue": "Name this attraction.",
           "answer": "Matterhorn Bobsleds",
+          "prefix": "What is",
           "accept": [
             "matterhorn bobsleds",
             "the matterhorn",
@@ -486,6 +506,7 @@
           "value": 200,
           "clue": "The Disney Legends award sculpture shows Mickey's gloved Sorcerer's Apprentice hand holding one of these.",
           "answer": "A magic wand",
+          "prefix": "What is",
           "accept": [
             "a magic wand",
             "magic wand",
@@ -504,8 +525,9 @@
         },
         {
           "value": 400,
-          "clue": "Named a Disney Legend in 1991, this actor became a coonskin-cap craze as Davy Crockett, King of the Wild Frontier.",
+          "clue": "Named a Disney Legend in 1991, this actor started a coonskin-cap craze as Davy Crockett, King of the Wild Frontier.",
           "answer": "Fess Parker",
+          "prefix": "Who is",
           "accept": [
             "fess parker",
             "parker"
@@ -523,6 +545,7 @@
           "value": 600,
           "clue": "Since 2009, new Disney Legends have been named every two years at this official Disney fan event.",
           "answer": "D23 Expo",
+          "prefix": "What is",
           "accept": [
             "d23 expo",
             "d23",
@@ -542,6 +565,7 @@
           "value": 800,
           "clue": "The bronze handprint plaques of the Disney Legends line a plaza at the Walt Disney Studios in this California city.",
           "answer": "Burbank",
+          "prefix": "Where is",
           "accept": [
             "burbank",
             "burbank california"
@@ -559,6 +583,7 @@
           "value": 1000,
           "clue": "In 1987, this Shaggy Dog and Absent-Minded Professor star became the very first Disney Legend.",
           "answer": "Fred MacMurray",
+          "prefix": "Who is",
           "accept": [
             "fred macmurray",
             "macmurray",

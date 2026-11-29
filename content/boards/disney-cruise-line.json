@@ -31,6 +31,7 @@
           "value": 200,
           "clue": "Captain Hook sails the skies and seas of Never Land aboard this pirate ship.",
           "answer": "The Jolly Roger",
+          "prefix": "What is",
           "accept": [
             "jolly roger",
             "the jolly roger"
@@ -48,6 +49,7 @@
           "value": 400,
           "clue": "Name this pirate ship.",
           "answer": "The Black Pearl",
+          "prefix": "What is",
           "accept": [
             "black pearl",
             "the black pearl"
@@ -75,6 +77,7 @@
           "value": 600,
           "clue": "In Pirates of the Caribbean, Davy Jones commands this cursed ship that can sail beneath the waves.",
           "answer": "The Flying Dutchman",
+          "prefix": "What is",
           "accept": [
             "flying dutchman",
             "the flying dutchman"
@@ -92,6 +95,7 @@
           "value": 800,
           "clue": "In Treasure Planet, Jim Hawkins ships out on this solar-sailing vessel commanded by Captain Amelia.",
           "answer": "The RLS Legacy",
+          "prefix": "What is",
           "accept": [
             "rls legacy",
             "the rls legacy",
@@ -111,6 +115,7 @@
           "value": 1000,
           "clue": "In Atlantis: The Lost Empire, Milo Thatch's expedition sets off in this giant submarine, named for a Greek hero.",
           "answer": "The Ulysses",
+          "prefix": "What is",
           "accept": [
             "ulysses",
             "the ulysses"
@@ -139,8 +144,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Launched in 2022, this ship, shown here at Castaway Cay, is named after a song lyric from Pinocchio. Name the ship.",
+          "clue": "Launched in 2022, this ship, shown here at Castaway Cay, is named after a song lyric from Pinocchio.",
           "answer": "Disney Wish",
+          "prefix": "What is",
           "accept": [
             "disney wish",
             "the disney wish",
@@ -168,6 +174,7 @@
           "value": 400,
           "clue": "This ship, docked at Disney's newest Bahamas island destination, is named for something you do when you sleep.",
           "answer": "Disney Dream",
+          "prefix": "What is",
           "accept": [
             "disney dream",
             "the disney dream",
@@ -193,8 +200,9 @@
         },
         {
           "value": 600,
-          "clue": "Which landmark is the Disney Wonder about to sail under?",
+          "clue": "The Disney Wonder is about to sail under this landmark.",
           "answer": "The Sydney Harbour Bridge",
+          "prefix": "What is",
           "accept": [
             "sydney harbour bridge",
             "sydney harbor bridge",
@@ -225,6 +233,7 @@
           "value": 800,
           "clue": "Most Disney ships have a celebrity godmother, but the Disney Wonder's is this tiny pixie-dust-sprinkling fairy.",
           "answer": "Tinker Bell",
+          "prefix": "Who is",
           "accept": [
             "tinker bell",
             "tinkerbell",
@@ -252,6 +261,7 @@
           "value": 1000,
           "clue": "Disney Adventure, the line's biggest ship, is based year-round in this Asian city-state.",
           "answer": "Singapore",
+          "prefix": "Where is",
           "accept": [
             "singapore"
           ],
@@ -290,6 +300,7 @@
           "value": 200,
           "clue": "The horns of Disney's ships play the opening notes of this classic Pinocchio song.",
           "answer": "When You Wish Upon a Star",
+          "prefix": "What is",
           "accept": [
             "when you wish upon a star",
             "when you wish"
@@ -307,6 +318,7 @@
           "value": 400,
           "clue": "On Disney cruises, this themed night ends with a deck party and fireworks at sea. Bring your eye patch!",
           "answer": "Pirate Night",
+          "prefix": "What is",
           "accept": [
             "pirate night",
             "pirates in the caribbean",
@@ -326,6 +338,7 @@
           "value": 600,
           "clue": "Kids head to this onboard club, a play space with themed rooms and Disney counselors.",
           "answer": "The Oceaneer Club",
+          "prefix": "What is",
           "accept": [
             "oceaneer club",
             "the oceaneer club",
@@ -342,8 +355,9 @@
         },
         {
           "value": 800,
-          "clue": "At this dining room, the walls start in black-and-white sketches and fill with color as the meal goes on.",
+          "clue": "In this dining room, the walls start as black-and-white sketches and fill with color as the meal goes on.",
           "answer": "Animator's Palate",
+          "prefix": "What is",
           "accept": [
             "animator's palate",
             "animators palate",
@@ -363,6 +377,7 @@
           "value": 1000,
           "clue": "Fan cruisers hang this pocket-filled organizer outside their stateroom door to swap small gifts with fellow passengers.",
           "answer": "A fish extender",
+          "prefix": "What is",
           "accept": [
             "fish extender",
             "a fish extender",
@@ -395,6 +410,7 @@
           "value": 200,
           "clue": "Disney's private island Castaway Cay is in this island nation.",
           "answer": "The Bahamas",
+          "prefix": "What is",
           "accept": [
             "the bahamas",
             "bahamas"
@@ -412,6 +428,7 @@
           "value": 400,
           "clue": "Grown-ups escape the kids at this adults-only beach on Castaway Cay.",
           "answer": "Serenity Bay",
+          "prefix": "What is",
           "accept": [
             "serenity bay"
           ],
@@ -428,6 +445,7 @@
           "value": 600,
           "clue": "In 2024, Disney opened its second Bahamas destination, Lookout Cay at Lighthouse Point, on this long, skinny island.",
           "answer": "Eleuthera",
+          "prefix": "What is",
           "accept": [
             "eleuthera"
           ],
@@ -444,6 +462,7 @@
           "value": 800,
           "clue": "Before Disney bought it, Castaway Cay was known by this Spanish-sounding name.",
           "answer": "Gorda Cay",
+          "prefix": "What is",
           "accept": [
             "gorda cay",
             "gorda"
@@ -461,6 +480,7 @@
           "value": 1000,
           "clue": "Swimmers at Castaway Cay can climb onto this floating platform in the family lagoon, with two water slides.",
           "answer": "Pelican Plunge",
+          "prefix": "What is",
           "accept": [
             "pelican plunge"
           ],
@@ -490,6 +510,7 @@
           "value": 200,
           "clue": "The Disney Wonder's atrium is home to a bronze statue of this mermaid princess.",
           "answer": "Ariel",
+          "prefix": "Who is",
           "accept": [
             "ariel",
             "the little mermaid"
@@ -507,6 +528,7 @@
           "value": 400,
           "clue": "On the Disney Dream, the atrium statue shows this famous duck dressed as an admiral.",
           "answer": "Donald Duck",
+          "prefix": "Who is",
           "accept": [
             "donald duck",
             "donald",
@@ -525,6 +547,7 @@
           "value": 600,
           "clue": "The Disney Fantasy's atrium statue is Mademoiselle this character, dressed like a fancy lady of the 1920s.",
           "answer": "Minnie Mouse",
+          "prefix": "Who is",
           "accept": [
             "minnie mouse",
             "minnie",
@@ -543,6 +566,7 @@
           "value": 800,
           "clue": "The Disney Treasure's Grand Hall features a statue of this couple from Agrabah on a magic carpet.",
           "answer": "Aladdin and Jasmine",
+          "prefix": "Who are",
           "accept": [
             "aladdin and jasmine",
             "jasmine and aladdin"
@@ -560,6 +584,7 @@
           "value": 1000,
           "clue": "On the stern of the Disney Magic, this character dangles from a bosun's chair, touching up the paint.",
           "answer": "Goofy",
+          "prefix": "Who is",
           "accept": [
             "goofy"
           ],

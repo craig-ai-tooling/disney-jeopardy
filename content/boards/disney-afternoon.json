@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Scrooge McDuck's three grandnephews are Huey, Dewey and this duck.",
           "answer": "Louie",
+          "prefix": "Who is",
           "accept": [
             "louie",
             "louis",
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "Scrooge McDuck keeps his fortune in this giant building, and even dives into it like a swimming pool.",
           "answer": "The Money Bin",
+          "prefix": "What is",
           "accept": [
             "the money bin",
             "money bin",
@@ -63,8 +65,9 @@
         },
         {
           "value": 600,
-          "clue": "This crash-prone pilot flies Scrooge around the world, and crashes almost every landing.",
+          "clue": "This crash-prone pilot flies Scrooge around the world and crashes almost every landing.",
           "answer": "Launchpad McQuack",
+          "prefix": "Who is",
           "accept": [
             "launchpad mcquack",
             "launchpad",
@@ -83,6 +86,7 @@
           "value": 800,
           "clue": "Name this DuckTales sorceress.",
           "answer": "Magica De Spell",
+          "prefix": "Who is",
           "accept": [
             "magica de spell",
             "magica",
@@ -111,6 +115,7 @@
           "value": 1000,
           "clue": "In the 2017 DuckTales reboot, this Scottish actor took over the voice of Scrooge McDuck from Alan Young.",
           "answer": "David Tennant",
+          "prefix": "Who is",
           "accept": [
             "david tennant",
             "tennant"
@@ -139,8 +144,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Goof Troop, Goofy is a single dad raising his son, named this.",
+          "clue": "In Goof Troop, Goofy is a single dad raising this son.",
           "answer": "Max",
+          "prefix": "Who is",
           "accept": [
             "max",
             "max goof"
@@ -158,6 +164,7 @@
           "value": 400,
           "clue": "Name this cargo pilot.",
           "answer": "Baloo",
+          "prefix": "Who is",
           "accept": [
             "baloo"
           ],
@@ -184,6 +191,7 @@
           "value": 600,
           "clue": "This caped mallard introduces himself as the terror that flaps in the night.",
           "answer": "Darkwing Duck",
+          "prefix": "Who is",
           "accept": [
             "darkwing duck",
             "darkwing",
@@ -202,6 +210,7 @@
           "value": 800,
           "clue": "Name this gargoyle.",
           "answer": "Goliath",
+          "prefix": "Who is",
           "accept": [
             "goliath"
           ],
@@ -226,8 +235,9 @@
         },
         {
           "value": 1000,
-          "clue": "When The Disney Afternoon premiered in 1990, its lineup had DuckTales, TaleSpin, Rescue Rangers, and this show, the oldest of the four.",
+          "clue": "The Disney Afternoon premiered in 1990, pairing DuckTales, TaleSpin and Rescue Rangers with this show, the oldest of the four.",
           "answer": "Adventures of the Gummi Bears",
+          "prefix": "What is",
           "accept": [
             "adventures of the gummi bears",
             "disney's adventures of the gummi bears",
@@ -258,8 +268,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This zoomed-in scene sets the stage for which Disney animated TV series?",
+          "clue": "This zoomed-in scene sets the stage for this Disney animated series.",
           "answer": "Phineas and Ferb",
+          "prefix": "What is",
           "accept": [
             "phineas and ferb",
             "phineas & ferb",
@@ -281,8 +292,9 @@
         },
         {
           "value": 400,
-          "clue": "This zoomed-in scene sets the stage for which Disney animated TV series?",
+          "clue": "This zoomed-in scene sets the stage for this Disney animated series.",
           "answer": "Doc McStuffins",
+          "prefix": "What is",
           "accept": [
             "doc mcstuffins",
             "doc mc stuffins"
@@ -303,8 +315,9 @@
         },
         {
           "value": 600,
-          "clue": "This zoomed-in scene sets the stage for which Disney animated TV series?",
+          "clue": "This zoomed-in scene sets the stage for this Disney animated series.",
           "answer": "Gravity Falls",
+          "prefix": "What is",
           "accept": [
             "gravity falls"
           ],
@@ -324,8 +337,9 @@
         },
         {
           "value": 800,
-          "clue": "This zoomed-in scene sets the stage for which Disney animated TV series?",
+          "clue": "This zoomed-in scene sets the stage for this Disney animated series.",
           "answer": "Gargoyles",
+          "prefix": "What is",
           "accept": [
             "gargoyles"
           ],
@@ -349,8 +363,9 @@
         },
         {
           "value": 1000,
-          "clue": "This zoomed-in scene sets the stage for which Disney animated TV series?",
+          "clue": "This zoomed-in scene sets the stage for this Disney animated series.",
           "answer": "Amphibia",
+          "prefix": "What is",
           "accept": [
             "amphibia"
           ],
@@ -389,6 +404,7 @@
           "value": 200,
           "clue": "Mickey's Toontown opened in 1993 at this original Disney park.",
           "answer": "Disneyland",
+          "prefix": "What is",
           "accept": [
             "disneyland",
             "disneyland park"
@@ -406,6 +422,7 @@
           "value": 400,
           "clue": "Disneyland's Toontown kiddie coaster, rethemed in 2023, is now named after this Rescue Rangers duo.",
           "answer": "Chip 'n' Dale",
+          "prefix": "Who are",
           "accept": [
             "chip 'n' dale",
             "chip and dale",
@@ -425,6 +442,7 @@
           "value": 600,
           "clue": "In EPCOT's World Showcase, guests once played a secret agent game helping this Phineas and Ferb platypus.",
           "answer": "Perry the Platypus",
+          "prefix": "Who is",
           "accept": [
             "perry the platypus",
             "perry",
@@ -443,6 +461,7 @@
           "value": 800,
           "clue": "That Perry game replaced a 2009 World Showcase spy game starring this teen hero.",
           "answer": "Kim Possible",
+          "prefix": "Who is",
           "accept": [
             "kim possible",
             "kim"
@@ -460,6 +479,7 @@
           "value": 1000,
           "clue": "This Disneyland Toontown kiddie coaster opened in 1993, named for the Rescue Rangers' inventor mouse.",
           "answer": "Gadget's Go Coaster",
+          "prefix": "What is",
           "accept": [
             "gadget's go coaster",
             "gadgets go coaster",
@@ -491,8 +511,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Finish the theme song lyric: There's a hundred and four days of summer vacation, and school comes along just to... it.",
+          "clue": "This word finishes the theme song lyric \"There's a hundred and four days of summer vacation, and school comes along just to... it.\"",
           "answer": "End",
+          "prefix": "What is",
           "accept": [
             "end",
             "end it"
@@ -508,8 +529,9 @@
         },
         {
           "value": 400,
-          "clue": "Finish the theme song lyric: Life is like a hurricane, here in...",
+          "clue": "This place finishes the theme song lyric \"Life is like a hurricane, here in...\"",
           "answer": "Duckburg",
+          "prefix": "Where is",
           "accept": [
             "duckburg",
             "duckberg"
@@ -525,8 +547,9 @@
         },
         {
           "value": 600,
-          "clue": "Finish the theme song lyric: Sometimes some crimes go slippin' through the cracks, but these two gumshoes are pickin' up the...",
+          "clue": "This word finishes the theme song lyric \"Sometimes some crimes go slippin' through the cracks, but these two gumshoes are pickin' up the...\"",
           "answer": "Slack",
+          "prefix": "What is",
           "accept": [
             "slack",
             "the slack"
@@ -542,8 +565,9 @@
         },
         {
           "value": 800,
-          "clue": "Finish the theme song lyric: Darkwing Duck! When there's trouble, you call...",
+          "clue": "This hero finishes the theme song lyric \"Darkwing Duck! When there's trouble, you call...\"",
           "answer": "D.W.",
+          "prefix": "Who is",
           "accept": [
             "d.w.",
             "dw",
@@ -562,8 +586,9 @@
         },
         {
           "value": 1000,
-          "clue": "Finish the theme song lyric: Dashing and daring, courageous and caring, faithful and friendly, with stories to...",
+          "clue": "This word finishes the theme song lyric \"Dashing and daring, courageous and caring, faithful and friendly, with stories to...\"",
           "answer": "Share",
+          "prefix": "What is",
           "accept": [
             "share"
           ],

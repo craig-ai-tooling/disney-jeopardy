@@ -29,8 +29,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoom out: this beam-riding train has carried guests around Walt Disney World since 1971. Name it.",
+          "clue": "This beam-riding train has whisked guests around Walt Disney World since 1971.",
           "answer": "Monorail",
+          "prefix": "What is",
           "accept": [
             "disney monorail",
             "epcot monorail",
@@ -58,8 +59,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoom out: this white, cone-shaped coaster blasted off into the dark at Magic Kingdom in 1975. Name it.",
+          "clue": "This white, cone-shaped coaster blasted off into the dark at Magic Kingdom in 1975.",
           "answer": "Space Mountain",
+          "prefix": "What is",
           "accept": [
             "space mountain"
           ],
@@ -83,8 +85,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoom out: red rock spires and a runaway mine train. It's 'the wildest ride in the wilderness.' Name it.",
+          "clue": "Red rock spires tower over this runaway mine train, 'the wildest ride in the wilderness.'",
           "answer": "Big Thunder Mountain Railroad",
+          "prefix": "What is",
           "accept": [
             "big thunder",
             "big thunder mountain",
@@ -111,8 +114,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoom out: 999 happy haunts live here, and there's room for a thousand. Name the attraction.",
+          "clue": "999 happy haunts live in this attraction, and there's room for a thousand.",
           "answer": "Haunted Mansion",
+          "prefix": "What is",
           "accept": [
             "haunted mansion",
             "the haunted mansion"
@@ -137,8 +141,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zoom out: this rotating theater show debuted at the 1964 New York World's Fair and moved to Magic Kingdom in 1975. Name it.",
+          "clue": "This rotating theater show debuted at the 1964 New York World's Fair, then moved to Magic Kingdom in 1975.",
           "answer": "Walt Disney's Carousel of Progress",
+          "prefix": "What is",
           "accept": [
             "carousel of progress",
             "walt disney's carousel of progress",
@@ -177,8 +182,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoom out: one shiny red apple that's a little too perfect. Name the 1937 film.",
+          "clue": "One shiny red apple that's a little too perfect spells trouble in this 1937 film.",
           "answer": "Snow White and the Seven Dwarfs",
+          "prefix": "What is",
           "accept": [
             "snow white",
             "snow white and the seven dwarfs"
@@ -199,8 +205,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoom out: a plate of spaghetti and meatballs by candlelight behind an Italian restaurant. Name the film.",
+          "clue": "A candlelit plate of spaghetti and meatballs behind an Italian restaurant sets the mood in this film.",
           "answer": "Lady and the Tramp",
+          "prefix": "What is",
           "accept": [
             "lady and the tramp"
           ],
@@ -220,8 +227,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoom out: a plate of golden, powdered-sugar beignets in New Orleans. Name the film.",
+          "clue": "Golden, powdered-sugar beignets in New Orleans are on the menu in this film.",
           "answer": "The Princess and the Frog",
+          "prefix": "What is",
           "accept": [
             "princess and the frog",
             "the princess and the frog"
@@ -242,8 +250,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoom out: thin vegetable slices fanned in a perfect spiral that melts a tough food critic's heart. Name the film.",
+          "clue": "In this film, thin vegetable slices fanned in a perfect spiral melt a tough food critic's heart.",
           "answer": "Ratatouille",
+          "prefix": "What is",
           "accept": [
             "ratatouille"
           ],
@@ -263,8 +272,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zoom out: a plump steamed dumpling that comes to life for a lonely mom. Name this Oscar-winning 2018 Pixar short.",
+          "clue": "In this Oscar-winning 2018 Pixar short, a plump steamed dumpling comes to life for a lonely mom.",
           "answer": "Bao",
+          "prefix": "What is",
           "accept": [
             "bao"
           ],
@@ -301,8 +311,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoom out: thousands of balloons lifting a little house into the sky. Name the Pixar film.",
+          "clue": "Thousands of balloons lift a little house into the sky in this Pixar film.",
           "answer": "Up",
+          "prefix": "What is",
           "accept": [
             "up"
           ],
@@ -322,8 +333,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoom out: a sword stuck in an anvil on a stone. Whoever pulls it out becomes king. Name the film.",
+          "clue": "In this film, a sword stuck in an anvil on a stone waits for the one who will become king.",
           "answer": "The Sword in the Stone",
+          "prefix": "What is",
           "accept": [
             "sword in the stone",
             "the sword in the stone"
@@ -344,8 +356,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoom out: a fork resting among seashells, treasure that a gull calls a 'dinglehopper.' Name the film.",
+          "clue": "In this film, a fork resting among seashells is treasure that a gull calls a 'dinglehopper.'",
           "answer": "The Little Mermaid",
+          "prefix": "What is",
           "accept": [
             "little mermaid",
             "the little mermaid"
@@ -370,8 +383,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoom out: one small green plant growing inside an old boot on a trash-covered Earth. Name the film.",
+          "clue": "In this film, one small green plant grows inside an old boot on a trash-covered Earth.",
           "answer": "WALL-E",
+          "prefix": "What is",
           "accept": [
             "wall e",
             "wall-e",
@@ -397,8 +411,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zoom out: a golden sphere that projects a glowing 3D star map of the galaxy. Name this 2002 film.",
+          "clue": "A golden sphere in this 2002 film projects a glowing 3D star map of the galaxy.",
           "answer": "Treasure Planet",
+          "prefix": "What is",
           "accept": [
             "treasure planet"
           ],
@@ -437,6 +452,7 @@
           "value": 200,
           "clue": "In Toy Story, the little green aliens at Pizza Planet worship this machine.",
           "answer": "The Claw",
+          "prefix": "What is",
           "accept": [
             "claw",
             "the claaaw",
@@ -453,8 +469,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this blue experiment",
+          "clue": "Name this blue experiment.",
           "answer": "Stitch",
+          "prefix": "Who is",
           "accept": [
             "stitch",
             "experiment 626"
@@ -480,8 +497,9 @@
         },
         {
           "value": 600,
-          "clue": "In this 2005 film, a small bird warns his town that the sky is falling, and aliens turn out to be real.",
+          "clue": "In this 2005 film, a small bird warns his town that the sky is falling, and the aliens turn out to be real.",
           "answer": "Chicken Little",
+          "prefix": "What is",
           "accept": [
             "chicken little"
           ],
@@ -496,8 +514,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this alien Earth expert",
+          "clue": "This one-eyed alien calls himself an Earth expert.",
           "answer": "Pleakley",
+          "prefix": "Who is",
           "accept": [
             "agent pleakley",
             "pleakley",
@@ -526,6 +545,7 @@
           "value": 1000,
           "clue": "In 2004, Stitch's Great Escape replaced this scary Tomorrowland attraction that opened at Magic Kingdom in 1995.",
           "answer": "The ExtraTERRORestrial Alien Encounter",
+          "prefix": "What is",
           "accept": [
             "alien encounter",
             "extraterrestrial alien encounter",
@@ -558,6 +578,7 @@
           "value": 200,
           "clue": "Kids carry this kind of book through the parks to collect character signatures.",
           "answer": "An autograph book",
+          "prefix": "What is",
           "accept": [
             "an autograph book",
             "autograph",
@@ -575,8 +596,9 @@
         },
         {
           "value": 400,
-          "clue": "Opened in 2013 in Magic Kingdom's Fantasyland, this hall is where guests meet princesses. Name it.",
+          "clue": "Opened in Magic Kingdom's Fantasyland in 2013, this hall is where guests meet princesses.",
           "answer": "Princess Fairytale Hall",
+          "prefix": "What is",
           "accept": [
             "fairytale hall",
             "princess fairytale hall"
@@ -592,8 +614,9 @@
         },
         {
           "value": 600,
-          "clue": "At Disney's Contemporary Resort, you can eat with Mickey and friends at this restaurant named for a famous chef.",
+          "clue": "At Disney's Contemporary Resort, Mickey and friends join you for a meal at this restaurant named for a famous chef.",
           "answer": "Chef Mickey's",
+          "prefix": "What is",
           "accept": [
             "chef mickey",
             "chef mickey's",
@@ -612,6 +635,7 @@
           "value": 800,
           "clue": "At Animal Kingdom, Mickey and friends host buffet meals at Tusker House in this land.",
           "answer": "Africa",
+          "prefix": "What is",
           "accept": [
             "africa",
             "harambe"
@@ -627,8 +651,9 @@
         },
         {
           "value": 1000,
-          "clue": "Under Magic Kingdom, characters travel through hidden tunnels so they never appear in the wrong land. Name the tunnels.",
+          "clue": "Characters travel through these hidden tunnels under Magic Kingdom so they never appear in the wrong land.",
           "answer": "Utilidors",
+          "prefix": "What are",
           "accept": [
             "the utilidors",
             "utilidor",
