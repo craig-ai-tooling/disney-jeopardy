@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Cars, this rusty, buck-toothed tow truck becomes Lightning McQueen's best friend.",
+          "clue": "This rusty, buck-toothed tow truck becomes Lightning McQueen's best friend in Cars.",
           "answer": "Mater",
+          "prefix": "Who is",
           "accept": [
             "mater",
             "tow mater",
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "This little Italian car runs Casa Della Tires in Radiator Springs with his forklift pal Guido.",
           "answer": "Luigi",
+          "prefix": "Who is",
           "accept": [
             "luigi"
           ],
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "In Cars 3, this sleek, high-tech next-generation racer pushes Lightning toward retirement.",
           "answer": "Jackson Storm",
+          "prefix": "Who is",
           "accept": [
             "jackson storm",
             "storm"
@@ -80,6 +83,7 @@
           "value": 800,
           "clue": "Doc Hudson was voiced by this Hollywood legend and real-life race car driver, in his final feature film role.",
           "answer": "Paul Newman",
+          "prefix": "Who is",
           "accept": [
             "paul newman",
             "newman"
@@ -97,6 +101,7 @@
           "value": 1000,
           "clue": "Mater stars in this series of Cars Toons shorts where he tells outrageous stories, like being a matador or a daredevil.",
           "answer": "Mater's Tall Tales",
+          "prefix": "What is",
           "accept": [
             "mater's tall tales",
             "maters tall tales",
@@ -127,8 +132,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Toy Story, Woody and Buzz chase the moving van riding this speedy remote-control car.",
+          "clue": "Woody and Buzz chase the moving van in Toy Story riding this speedy remote-control car.",
           "answer": "RC",
+          "prefix": "Who is",
           "accept": [
             "rc",
             "r.c.",
@@ -145,8 +151,9 @@
         },
         {
           "value": 400,
-          "clue": "In Zootopia, Judy Hopps catches this sloth from the DMV in a high-speed street race.",
+          "clue": "Judy Hopps catches this Zootopia sloth from the DMV in a high-speed street race.",
           "answer": "Flash",
+          "prefix": "Who is",
           "accept": [
             "flash",
             "flash slothmore"
@@ -164,6 +171,7 @@
           "value": 600,
           "clue": "In Tron, programs race on these glowing two-wheeled vehicles that leave walls of light behind them.",
           "answer": "Light cycles",
+          "prefix": "What are",
           "accept": [
             "light cycles",
             "light cycle",
@@ -183,6 +191,7 @@
           "value": 800,
           "clue": "Herbie the Love Bug wears this racing number on his hood.",
           "answer": "53",
+          "prefix": "What is",
           "accept": [
             "53",
             "fifty-three",
@@ -200,8 +209,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Who Framed Roger Rabbit, Eddie and Roger escape in this wisecracking cartoon taxi.",
+          "clue": "Eddie and Roger escape in this wisecracking cartoon taxi in Who Framed Roger Rabbit.",
           "answer": "Benny the Cab",
+          "prefix": "Who is",
           "accept": [
             "benny the cab",
             "benny"
@@ -230,8 +240,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the EPCOT attraction that uses this ride vehicle.",
+          "clue": "This EPCOT attraction uses the ride vehicle seen here.",
           "answer": "Test Track",
+          "prefix": "What is",
           "accept": [
             "test track"
           ],
@@ -251,8 +262,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Magic Kingdom coaster",
+          "clue": "Name this Magic Kingdom coaster.",
           "answer": "TRON Lightcycle / Run",
+          "prefix": "What is",
           "accept": [
             "tron lightcycle run",
             "tron lightcycle / run",
@@ -281,8 +293,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the Disneyland attraction with this vehicle",
+          "clue": "This Disneyland attraction uses the vehicle seen here.",
           "answer": "Autopia",
+          "prefix": "What is",
           "accept": [
             "autopia",
             "the autopia"
@@ -308,8 +321,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the Disneyland attraction with this vehicle",
+          "clue": "This Disneyland attraction uses the vehicle seen here.",
           "answer": "Finding Nemo Submarine Voyage",
+          "prefix": "What is",
           "accept": [
             "finding nemo submarine voyage",
             "submarine voyage",
@@ -338,8 +352,9 @@
         },
         {
           "value": 1000,
-          "clue": "This 1959 Disneyland photo shows what ride system?",
+          "clue": "This 1959 Disneyland photo shows this ride system.",
           "answer": "Disneyland Monorail",
+          "prefix": "What is",
           "accept": [
             "disneyland monorail",
             "monorail",
@@ -383,6 +398,7 @@
           "value": 200,
           "clue": "At Magic Kingdom, kids can steer little gas-powered race cars around a guided track at this Tomorrowland attraction.",
           "answer": "Tomorrowland Speedway",
+          "prefix": "What is",
           "accept": [
             "tomorrowland speedway",
             "speedway",
@@ -400,8 +416,9 @@
         },
         {
           "value": 400,
-          "clue": "When Test Track opened at EPCOT in 1999, it was sponsored by this automaker.",
+          "clue": "This automaker sponsored Test Track when it opened at EPCOT in 1999.",
           "answer": "General Motors",
+          "prefix": "What is",
           "accept": [
             "general motors",
             "gm"
@@ -419,6 +436,7 @@
           "value": 600,
           "clue": "Test Track replaced this EPCOT ride about the history of transportation, which closed in 1996.",
           "answer": "World of Motion",
+          "prefix": "What is",
           "accept": [
             "world of motion"
           ],
@@ -435,6 +453,7 @@
           "value": 800,
           "clue": "Lights, Motors, Action! Extreme Stunt Show at Disney's Hollywood Studios was based on a show that first opened at this European park.",
           "answer": "Walt Disney Studios Park",
+          "prefix": "What is",
           "accept": [
             "walt disney studios park",
             "walt disney studios",
@@ -455,6 +474,7 @@
           "value": 1000,
           "clue": "On its outdoor high-speed loop, Test Track tops out at about this speed, among the fastest of any Disney ride.",
           "answer": "65 mph",
+          "prefix": "What is",
           "accept": [
             "65",
             "65 mph",
@@ -493,6 +513,7 @@
           "value": 200,
           "clue": "Disneyland's railroad trains are powered by this, puffing clouds and whistling as they circle the park.",
           "answer": "Steam",
+          "prefix": "What is",
           "accept": [
             "steam",
             "steam engines",
@@ -511,6 +532,7 @@
           "value": 400,
           "clue": "Disneyland trams carry guests from this giant parking structure named for a famous mouse and his pals.",
           "answer": "Mickey and Friends",
+          "prefix": "What is",
           "accept": [
             "mickey and friends",
             "mickey & friends",
@@ -529,6 +551,7 @@
           "value": 600,
           "clue": "This double-decker, open-top bus putters up and down Main Street, U.S.A.",
           "answer": "The Omnibus",
+          "prefix": "What is",
           "accept": [
             "omnibus",
             "the omnibus",
@@ -547,6 +570,7 @@
           "value": 800,
           "clue": "The Walt Disney World Railroad's steam locomotives were found working in this country and restored for Magic Kingdom.",
           "answer": "Mexico",
+          "prefix": "Where is",
           "accept": [
             "mexico"
           ],
@@ -563,6 +587,7 @@
           "value": 1000,
           "clue": "Disneyland Railroad engine No. 1 is named after this founder of the Santa Fe railway.",
           "answer": "C.K. Holliday",
+          "prefix": "Who is",
           "accept": [
             "c.k. holliday",
             "ck holliday",

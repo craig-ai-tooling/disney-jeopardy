@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Treasure Planet, Jim loves zooming through the sky on this rocket-powered board with a sail",
+          "clue": "In Treasure Planet, Jim loves zooming through the sky on this rocket-powered board with a sail.",
           "answer": "A solar surfer",
+          "prefix": "What is",
           "accept": [
             "solar surfer",
             "a solar surfer",
@@ -47,8 +48,9 @@
         },
         {
           "value": 400,
-          "clue": "This rebellious teenager is the hero of Treasure Planet",
+          "clue": "This rebellious teenager is the hero of Treasure Planet.",
           "answer": "Jim Hawkins",
+          "prefix": "Who is",
           "accept": [
             "jim hawkins",
             "jim",
@@ -65,8 +67,9 @@
         },
         {
           "value": 600,
-          "clue": "This tiny pink shape-shifting blob loves to mimic everyone on the ship",
+          "clue": "This tiny pink shape-shifting blob loves to mimic everyone on the ship.",
           "answer": "Morph",
+          "prefix": "Who is",
           "accept": [
             "morph"
           ],
@@ -83,6 +86,7 @@
           "value": 800,
           "clue": "Treasure Planet's cyborg cook, John Silver, is voiced by this South African-born stage actor.",
           "answer": "Brian Murray",
+          "prefix": "Who is",
           "accept": [
             "brian murray",
             "murray"
@@ -98,8 +102,9 @@
         },
         {
           "value": 1000,
-          "clue": "This Oscar-winning actress voices the cat-like Captain Amelia",
+          "clue": "This Oscar-winning actress voices the cat-like Captain Amelia.",
           "answer": "Emma Thompson",
+          "prefix": "Who is",
           "accept": [
             "emma thompson",
             "thompson"
@@ -128,8 +133,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Lightyear, Buzz proudly serves in this elite corps of space heroes",
+          "clue": "In Lightyear, Buzz proudly serves in this elite corps of space heroes.",
           "answer": "Space Rangers",
+          "prefix": "What are",
           "accept": [
             "space rangers",
             "space ranger",
@@ -147,8 +153,9 @@
         },
         {
           "value": 400,
-          "clue": "This actor voices Buzz in the 2022 film Lightyear",
+          "clue": "This actor voices Buzz in the 2022 film Lightyear.",
           "answer": "Chris Evans",
+          "prefix": "Who is",
           "accept": [
             "chris evans",
             "evans"
@@ -164,8 +171,9 @@
         },
         {
           "value": 600,
-          "clue": "Buzz's robot-armored enemy in Lightyear turns out to be an older version of Buzz using this name",
+          "clue": "Buzz's robot-armored enemy in Lightyear turns out to be an older version of Buzz using this name.",
           "answer": "Zurg",
+          "prefix": "Who is",
           "accept": [
             "zurg",
             "emperor zurg"
@@ -181,8 +189,9 @@
         },
         {
           "value": 800,
-          "clue": "Buzz's best friend and fellow commander, who grows older while he tests hyperspeed fuel",
+          "clue": "This best friend and fellow commander of Buzz grows older while he tests hyperspeed fuel.",
           "answer": "Alisha Hawthorne",
+          "prefix": "Who is",
           "accept": [
             "alisha hawthorne",
             "alisha",
@@ -200,8 +209,9 @@
         },
         {
           "value": 1000,
-          "clue": "Buzz and his crew are marooned on this hostile planet at the start of Lightyear",
+          "clue": "Buzz and his crew are marooned on this hostile planet at the start of Lightyear.",
           "answer": "T'Kani Prime",
+          "prefix": "Where is",
           "accept": [
             "tkani prime",
             "t'kani prime",
@@ -232,8 +242,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Magic Kingdom attraction",
+          "clue": "Name this Magic Kingdom attraction.",
           "answer": "Astro Orbiter",
+          "prefix": "What is",
           "accept": [
             "astro orbiter",
             "astro-orbiter",
@@ -260,8 +271,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Magic Kingdom attraction",
+          "clue": "Name this Magic Kingdom attraction.",
           "answer": "Buzz Lightyear's Space Ranger Spin",
+          "prefix": "What is",
           "accept": [
             "buzz lightyears space ranger spin",
             "buzz lightyear's space ranger spin",
@@ -288,8 +300,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this EPCOT attraction",
+          "clue": "Name this EPCOT attraction.",
           "answer": "Mission: SPACE",
+          "prefix": "What is",
           "accept": [
             "mission space",
             "mission: space"
@@ -315,8 +328,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this EPCOT attraction",
+          "clue": "Name this EPCOT attraction.",
           "answer": "Guardians of the Galaxy: Cosmic Rewind",
+          "prefix": "What is",
           "accept": [
             "guardians of the galaxy cosmic rewind",
             "cosmic rewind",
@@ -343,8 +357,9 @@
         },
         {
           "value": 1000,
-          "clue": "Disneyland Paris's Space Mountain originally sent guests from the Earth to the Moon, in tribute to this French author",
+          "clue": "Disneyland Paris's Space Mountain originally sent guests from the Earth to the Moon, in tribute to this French author.",
           "answer": "Jules Verne",
+          "prefix": "Who is",
           "accept": [
             "jules verne",
             "verne"
@@ -378,8 +393,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the Disney or Pixar film from these emoji. 🤖🌱🚀❤️ Hint: a trash-compacting robot falls in love",
+          "clue": "These emoji spell out this Disney or Pixar film. 🤖🌱🚀❤️ Hint: a trash-compacting robot falls in love.",
           "answer": "WALL-E",
+          "prefix": "What is",
           "accept": [
             "wall-e",
             "wall e",
@@ -396,8 +412,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the Disney or Pixar film from these emoji. 👽🌺🏄‍♀️🐶 Hint: Experiment 626 lands in Hawaii",
+          "clue": "These emoji spell out this Disney or Pixar film. 👽🌺🏄‍♀️🐶 Hint: Experiment 626 lands in Hawaii.",
           "answer": "Lilo & Stitch",
+          "prefix": "What is",
           "accept": [
             "lilo and stitch",
             "lilo & stitch",
@@ -414,8 +431,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the Disney or Pixar film from these emoji. 🚀🤠🍕👽 Hint: the little green aliens worship The Claw",
+          "clue": "These emoji spell out this Disney or Pixar film. 🚀🤠🍕👽 Hint: the little green aliens worship The Claw.",
           "answer": "Toy Story",
+          "prefix": "What is",
           "accept": [
             "toy story"
           ],
@@ -430,8 +448,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the Disney or Pixar film from these emoji. 🐔🌰☁️👽 Hint: the sky is falling",
+          "clue": "These emoji spell out this Disney or Pixar film. 🐔🌰☁️👽 Hint: the sky is falling.",
           "answer": "Chicken Little",
+          "prefix": "What is",
           "accept": [
             "chicken little"
           ],
@@ -446,8 +465,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the Disney or Pixar film from these emoji. 👦🛸⏳🚀 Hint: a 1986 Disney film about a boy who comes home eight years later without aging",
+          "clue": "These emoji spell out this Disney or Pixar film. 👦🛸⏳🚀 Hint: a 1986 Disney film about a boy who comes home eight years later without aging.",
           "answer": "Flight of the Navigator",
+          "prefix": "What is",
           "accept": [
             "flight of the navigator",
             "navigator"
@@ -476,8 +496,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Pinocchio, Geppetto makes his wish for a real boy on this",
+          "clue": "In Pinocchio, Geppetto makes his wish for a real boy on this.",
           "answer": "A wishing star",
+          "prefix": "What is",
           "accept": [
             "wishing star",
             "a wishing star",
@@ -496,8 +517,9 @@
         },
         {
           "value": 400,
-          "clue": "In The Lion King, Mufasa tells young Simba that the great kings of the past look down on them from these",
+          "clue": "In The Lion King, Mufasa tells young Simba that the great kings of the past look down on them from these.",
           "answer": "The stars",
+          "prefix": "What are",
           "accept": [
             "stars",
             "the stars"
@@ -513,8 +535,9 @@
         },
         {
           "value": 600,
-          "clue": "In 2023's Wish, Asha's wish brings down a lovable glowing ball of light with this simple name",
+          "clue": "In 2023's Wish, Asha's wish brings down a lovable glowing ball of light with this simple name.",
           "answer": "Star",
+          "prefix": "Who is",
           "accept": [
             "star"
           ],
@@ -529,8 +552,9 @@
         },
         {
           "value": 800,
-          "clue": "When You Wish Upon a Star is sung in Pinocchio by this voice of Jiminy Cricket, nicknamed Ukulele Ike.",
+          "clue": "This voice of Jiminy Cricket, nicknamed Ukulele Ike, sings When You Wish Upon a Star in Pinocchio.",
           "answer": "Cliff Edwards",
+          "prefix": "Who is",
           "accept": [
             "cliff edwards",
             "edwards"
@@ -546,8 +570,9 @@
         },
         {
           "value": 1000,
-          "clue": "In this 2011 Pixar short, a young boy helps his father and grandfather sweep fallen stars off the moon",
+          "clue": "In this 2011 Pixar short, a young boy helps his father and grandfather sweep fallen stars off the moon.",
           "answer": "La Luna",
+          "prefix": "What is",
           "accept": [
             "la luna",
             "luna"

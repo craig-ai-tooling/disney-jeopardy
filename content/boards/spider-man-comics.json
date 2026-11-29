@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Peter's first great love, she died in a famous 1973 storyline.",
           "answer": "Gwen Stacy",
+          "prefix": "Who is",
           "accept": [
             "gwen stacy",
             "gwen"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "Before fighting crime, the newly powered Peter tried to earn cash in this sport.",
           "answer": "Wrestling",
+          "prefix": "What is",
           "accept": [
             "wrestling",
             "pro wrestling",
@@ -62,8 +64,9 @@
         },
         {
           "value": 600,
-          "clue": "Spider-Man was co-created by Stan Lee and this artist.",
+          "clue": "Stan Lee co-created Spider-Man with this artist.",
           "answer": "Steve Ditko",
+          "prefix": "Who is",
           "accept": [
             "steve ditko",
             "ditko"
@@ -81,6 +84,7 @@
           "value": 800,
           "clue": "Peter later studies at this fictional New York college.",
           "answer": "Empire State University",
+          "prefix": "What is",
           "accept": [
             "empire state university",
             "esu"
@@ -98,6 +102,7 @@
           "value": 1000,
           "clue": "In Amazing Fantasy #15, newly powered Peter wins $100 by lasting three minutes in the ring with this wrestler.",
           "answer": "Crusher Hogan",
+          "prefix": "Who is",
           "accept": [
             "crusher hogan",
             "crusher"
@@ -128,6 +133,7 @@
           "value": 200,
           "clue": "This team of half a dozen Spidey villains first assembled to defeat him in 1964.",
           "answer": "Sinister Six",
+          "prefix": "Who are",
           "accept": [
             "sinister six",
             "the sinister six"
@@ -145,6 +151,7 @@
           "value": 400,
           "clue": "Dr. Curt Connors regrows his missing arm but becomes this reptilian villain.",
           "answer": "The Lizard",
+          "prefix": "Who is",
           "accept": [
             "lizard",
             "the lizard"
@@ -162,6 +169,7 @@
           "value": 600,
           "clue": "Mac Gargan wears a mechanical tail as this villain.",
           "answer": "Scorpion",
+          "prefix": "Who is",
           "accept": [
             "scorpion",
             "the scorpion"
@@ -179,6 +187,7 @@
           "value": 800,
           "clue": "In this 1987 storyline, Kraven buries Spider-Man alive and takes his place.",
           "answer": "Kraven's Last Hunt",
+          "prefix": "What is",
           "accept": [
             "kraven's last hunt",
             "kravens last hunt"
@@ -196,6 +205,7 @@
           "value": 1000,
           "clue": "Eddie Brock's reporting career collapsed after Spider-Man exposed the real culprit behind this masked serial killer's crimes.",
           "answer": "The Sin-Eater",
+          "prefix": "Who is",
           "accept": [
             "sin-eater",
             "sin eater",
@@ -229,6 +239,7 @@
           "value": 200,
           "clue": "In 2014, an alternate-world Gwen Stacy who got the spider-bite debuted under this nickname.",
           "answer": "Spider-Gwen",
+          "prefix": "Who is",
           "accept": [
             "spider-gwen",
             "spider gwen",
@@ -249,6 +260,7 @@
           "value": 400,
           "clue": "Ben Reilly, Peter's clone, first wore a hoodie as this hero.",
           "answer": "Scarlet Spider",
+          "prefix": "Who is",
           "accept": [
             "scarlet spider",
             "the scarlet spider"
@@ -266,6 +278,7 @@
           "value": 600,
           "clue": "Mayday Parker, daughter of Peter and MJ in an alternate future, fights as this hero.",
           "answer": "Spider-Girl",
+          "prefix": "Who is",
           "accept": [
             "spider-girl",
             "spider girl"
@@ -283,6 +296,7 @@
           "value": 800,
           "clue": "Cindy Moon, bitten by the same spider as Peter, fights crime as this hero.",
           "answer": "Silk",
+          "prefix": "Who is",
           "accept": [
             "silk"
           ],
@@ -299,6 +313,7 @@
           "value": 1000,
           "clue": "In the year 2099, Miguel O'Hara becomes Spider-Man while working as a geneticist for this sinister megacorporation.",
           "answer": "Alchemax",
+          "prefix": "What is",
           "accept": [
             "alchemax"
           ],
@@ -326,8 +341,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this suit",
+          "clue": "Name this suit.",
           "answer": "Iron Spider",
+          "prefix": "What is",
           "accept": [
             "iron spider",
             "the iron spider"
@@ -353,8 +369,9 @@
         },
         {
           "value": 400,
-          "clue": "This black suit is really what?",
+          "clue": "This black suit is really one of these.",
           "answer": "An alien symbiote",
+          "prefix": "What is",
           "accept": [
             "symbiote",
             "alien symbiote",
@@ -383,8 +400,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this spider-hero",
+          "clue": "Name this spider-hero.",
           "answer": "Spider-Punk",
+          "prefix": "Who is",
           "accept": [
             "spider-punk",
             "spider punk",
@@ -411,8 +429,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this spider-hero",
+          "clue": "Name this spider-hero.",
           "answer": "Spider-Man Noir",
+          "prefix": "Who is",
           "accept": [
             "spider-man noir",
             "spider noir",
@@ -440,8 +459,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this spider-mech",
+          "clue": "Name this spider-mech.",
           "answer": "SP//dr",
+          "prefix": "What is",
           "accept": [
             "sp//dr",
             "spdr",
@@ -484,6 +504,7 @@
           "value": 200,
           "clue": "Peter sells his photos to this New York newspaper.",
           "answer": "The Daily Bugle",
+          "prefix": "What is",
           "accept": [
             "daily bugle",
             "the daily bugle",
@@ -502,6 +523,7 @@
           "value": 400,
           "clue": "Mary Jane Watson's famous first words to Peter end with 'you just hit the' this.",
           "answer": "Jackpot",
+          "prefix": "What is",
           "accept": [
             "jackpot",
             "the jackpot"
@@ -519,6 +541,7 @@
           "value": 600,
           "clue": "In The Superior Spider-Man, this villain swaps minds with Peter and takes his life over.",
           "answer": "Doctor Octopus",
+          "prefix": "Who is",
           "accept": [
             "doctor octopus",
             "doc ock",
@@ -539,6 +562,7 @@
           "value": 800,
           "clue": "Ben Reilly's 1990s return kicked off this long and divisive storyline.",
           "answer": "The Clone Saga",
+          "prefix": "What is",
           "accept": [
             "clone saga",
             "the clone saga"
@@ -556,6 +580,7 @@
           "value": 1000,
           "clue": "In 2007's One More Day, Peter and MJ's marriage is erased by a deal with this demon.",
           "answer": "Mephisto",
+          "prefix": "Who is",
           "accept": [
             "mephisto"
           ],

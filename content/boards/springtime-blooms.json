@@ -29,8 +29,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Bambi, this shy skunk happily accepts the name Flower.",
+          "clue": "This shy Bambi skunk happily accepts the name Flower.",
           "answer": "Flower",
+          "prefix": "Who is",
           "accept": [
             "flower"
           ],
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "According to Friend Owl, in springtime everyone gets this goofy word for being lovestruck.",
           "answer": "Twitterpated",
+          "prefix": "What is",
           "accept": [
             "twitterpated",
             "twitterpation"
@@ -64,6 +66,7 @@
           "value": 600,
           "clue": "This doe is Bambi's childhood friend, and later, his mate.",
           "answer": "Faline",
+          "prefix": "Who is",
           "accept": [
             "faline"
           ],
@@ -78,8 +81,9 @@
         },
         {
           "value": 800,
-          "clue": "In Bambi, a sudden spring rainstorm in the forest is set to this song.",
+          "clue": "A sudden spring rainstorm in Bambi's forest is set to this song.",
           "answer": "Little April Shower",
+          "prefix": "What is",
           "accept": [
             "little april shower",
             "april shower"
@@ -97,6 +101,7 @@
           "value": 1000,
           "clue": "Bambi was based on a 1923 novel by this Austrian author.",
           "answer": "Felix Salten",
+          "prefix": "Who is",
           "accept": [
             "felix salten",
             "salten"
@@ -127,6 +132,7 @@
           "value": 200,
           "clue": "The Flower & Garden Festival is famous for these shrubs sculpted into the shapes of Disney characters.",
           "answer": "Topiaries",
+          "prefix": "What are",
           "accept": [
             "topiaries",
             "topiary",
@@ -145,6 +151,7 @@
           "value": 400,
           "clue": "A model railway winds through a tiny village in this World Showcase pavilion.",
           "answer": "Germany",
+          "prefix": "Where is",
           "accept": [
             "germany",
             "german pavilion",
@@ -161,8 +168,9 @@
         },
         {
           "value": 600,
-          "clue": "The festival's concert series has the gardening-pun name Garden this.",
+          "clue": "The festival's concert series has this gardening-pun name: Garden this.",
           "answer": "Garden Rocks",
+          "prefix": "What is",
           "accept": [
             "garden rocks",
             "rocks"
@@ -180,6 +188,7 @@
           "value": 800,
           "clue": "EPCOT's character topiaries start as steel frames packed with this, so plants can grow on them.",
           "answer": "Sphagnum moss",
+          "prefix": "What is",
           "accept": [
             "sphagnum moss",
             "sphagnum"
@@ -197,6 +206,7 @@
           "value": 1000,
           "clue": "The Flower & Garden Festival's scavenger hunt, Spike's Pollen-Nation Exploration, stars this kind of cartoon insect who pestered Donald Duck.",
           "answer": "A bee",
+          "prefix": "What is",
           "accept": [
             "bee",
             "a bee",
@@ -227,8 +237,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Alice in Wonderland, the Queen of Hearts' card soldiers are painting these red.",
+          "clue": "The Queen of Hearts' card soldiers are painting these red in Alice in Wonderland.",
           "answer": "The roses",
+          "prefix": "What are",
           "accept": [
             "roses",
             "the roses",
@@ -246,8 +257,9 @@
         },
         {
           "value": 400,
-          "clue": "In Encanto, this Madrigal sister can make flowers bloom anywhere.",
+          "clue": "This Encanto Madrigal sister can make flowers bloom anywhere.",
           "answer": "Isabela",
+          "prefix": "Who is",
           "accept": [
             "isabela",
             "isabella",
@@ -264,8 +276,9 @@
         },
         {
           "value": 600,
-          "clue": "In Pocahontas, this wise old talking tree gives Pocahontas advice.",
+          "clue": "This wise old talking tree gives Pocahontas advice.",
           "answer": "Grandmother Willow",
+          "prefix": "Who is",
           "accept": [
             "grandmother willow",
             "willow"
@@ -283,6 +296,7 @@
           "value": 800,
           "clue": "Disney's 1932 short Flowers and Trees was the first commercially released film in full three-strip this.",
           "answer": "Technicolor",
+          "prefix": "What is",
           "accept": [
             "technicolor",
             "color",
@@ -302,6 +316,7 @@
           "value": 1000,
           "clue": "EPCOT's boat ride through real working greenhouses at The Land is called this.",
           "answer": "Living with the Land",
+          "prefix": "What is",
           "accept": [
             "living with the land"
           ],
@@ -329,8 +344,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which film does this flower come from?",
+          "clue": "The flower seen here comes from this film.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast"
           ],
@@ -355,8 +371,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the film these petals light up. Hint: a boy crosses a marigold bridge on Día de los Muertos.",
+          "clue": "These petals light up this film, in which a boy crosses a marigold bridge on Día de los Muertos.",
           "answer": "Coco",
+          "prefix": "What is",
           "accept": [
             "coco"
           ],
@@ -376,8 +393,9 @@
         },
         {
           "value": 600,
-          "clue": "Which film does this flower come from?",
+          "clue": "The flower seen here comes from this film.",
           "answer": "Tangled",
+          "prefix": "What is",
           "accept": [
             "tangled"
           ],
@@ -402,8 +420,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the film these blossoms fall in. Hint: a daughter takes her father's place in the army.",
+          "clue": "These blossoms fall in this film, in which a daughter takes her father's place in the army.",
           "answer": "Mulan",
+          "prefix": "What is",
           "accept": [
             "mulan"
           ],
@@ -423,8 +442,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the film these dancing flowers come from. Hint: a 1940 concert feature set to The Nutcracker Suite.",
+          "clue": "These dancing flowers come from this 1940 concert feature, set here to The Nutcracker Suite.",
           "answer": "Fantasia",
+          "prefix": "What is",
           "accept": [
             "fantasia"
           ],
@@ -459,6 +479,7 @@
           "value": 200,
           "clue": "Snow White sings this song while cleaning the dwarfs' cottage with forest animals.",
           "answer": "Whistle While You Work",
+          "prefix": "What is",
           "accept": [
             "whistle while you work"
           ],
@@ -475,6 +496,7 @@
           "value": 400,
           "clue": "Mary Poppins tidies the nursery with a snap of her fingers while singing this.",
           "answer": "A Spoonful of Sugar",
+          "prefix": "What is",
           "accept": [
             "a spoonful of sugar",
             "spoonful of sugar"
@@ -490,8 +512,9 @@
         },
         {
           "value": 600,
-          "clue": "In Tangled, Rapunzel's chores-and-hobbies morning routine is the song 'When Will My Life' do this.",
+          "clue": "Rapunzel's chores-and-hobbies morning routine is the song 'When Will My Life' do this.",
           "answer": "Begin",
+          "prefix": "What is",
           "accept": [
             "begin",
             "when will my life begin"
@@ -509,6 +532,7 @@
           "value": 800,
           "clue": "The Sorcerer's Apprentice in Fantasia is set to a symphonic poem by this French composer.",
           "answer": "Paul Dukas",
+          "prefix": "Who is",
           "accept": [
             "paul dukas",
             "dukas"
@@ -524,8 +548,9 @@
         },
         {
           "value": 1000,
-          "clue": "In The Sword in the Stone, Merlin shrinks his whole house into a bag while singing this magic song.",
+          "clue": "Merlin shrinks his whole house into a bag while singing this magic song in The Sword in the Stone.",
           "answer": "Higitus Figitus",
+          "prefix": "What is",
           "accept": [
             "higitus figitus",
             "higitus figitus zumbabazing"

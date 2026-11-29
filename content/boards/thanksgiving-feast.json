@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Ratatouille, Remy the rat secretly cooks by tugging on the hair of this clumsy young kitchen worker",
+          "clue": "Remy the rat secretly cooks by tugging on the hair of this clumsy young kitchen worker.",
           "answer": "Linguini",
+          "prefix": "Who is",
           "accept": [
             "linguini",
             "alfredo linguini",
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "Remy's culinary hero is this late chef, whose famous motto was 'Anyone can cook!'",
           "answer": "Gusteau",
+          "prefix": "Who is",
           "accept": [
             "gusteau",
             "auguste gusteau",
@@ -63,8 +65,9 @@
         },
         {
           "value": 600,
-          "clue": "This tough, motorcycle-riding chef is the only woman on the line in Gusteau's kitchen and trains Linguini",
+          "clue": "This tough, motorcycle-riding chef is the only woman on the line in Gusteau's kitchen and trains Linguini.",
           "answer": "Colette",
+          "prefix": "Who is",
           "accept": [
             "colette",
             "colette tatou"
@@ -80,8 +83,9 @@
         },
         {
           "value": 800,
-          "clue": "The star of Lawrence of Arabia gave voice to the fearsome food critic Anton Ego",
+          "clue": "This star of Lawrence of Arabia gave voice to the fearsome food critic Anton Ego.",
           "answer": "Peter O'Toole",
+          "prefix": "Who is",
           "accept": [
             "peter o'toole",
             "peter otoole",
@@ -99,8 +103,9 @@
         },
         {
           "value": 1000,
-          "clue": "The elegant, thinly sliced ratatouille Remy serves Ego was styled by chef Thomas Keller after this variation of the dish",
+          "clue": "The elegant, thinly sliced ratatouille Remy serves Ego was styled by chef Thomas Keller after this variation of the dish.",
           "answer": "Confit byaldi",
+          "prefix": "What is",
           "accept": [
             "confit byaldi",
             "byaldi",
@@ -130,8 +135,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Snow White falls into a sleeping death after one bite of this poisoned fruit",
+          "clue": "Snow White falls into a sleeping death after one bite of this poisoned fruit.",
           "answer": "An apple",
+          "prefix": "What is",
           "accept": [
             "apple",
             "an apple",
@@ -149,8 +155,9 @@
         },
         {
           "value": 400,
-          "clue": "Behind Tony's restaurant, Lady and the Tramp share a plate of this dish, leading to their famous kiss",
+          "clue": "Behind Tony's restaurant, Lady and the Tramp share a plate of this dish, leading to their famous kiss.",
           "answer": "Spaghetti",
+          "prefix": "What is",
           "accept": [
             "spaghetti",
             "spaghetti and meatballs",
@@ -167,8 +174,9 @@
         },
         {
           "value": 600,
-          "clue": "In The Princess and the Frog, Tiana's daddy taught her that this Louisiana stew brings people together",
+          "clue": "Tiana's daddy taught her that this Louisiana stew brings people together.",
           "answer": "Gumbo",
+          "prefix": "What is",
           "accept": [
             "gumbo"
           ],
@@ -185,6 +193,7 @@
           "value": 800,
           "clue": "Tony and Joe serenade Lady and the Tramp over spaghetti with this song.",
           "answer": "Bella Notte",
+          "prefix": "What is",
           "accept": [
             "bella notte"
           ],
@@ -199,8 +208,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Big Hero 6, Hiro and Tadashi's Aunt Cass runs this San Fransokyo coffee shop",
+          "clue": "In Big Hero 6, Hiro and Tadashi's Aunt Cass runs this San Fransokyo coffee shop.",
           "answer": "Lucky Cat Cafe",
+          "prefix": "What is",
           "accept": [
             "lucky cat cafe",
             "lucky cat café",
@@ -231,8 +241,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This famous Disney duck wears a blue sailor shirt and cap, but never any pants",
+          "clue": "This famous Disney duck wears a blue sailor shirt and cap, but never any pants.",
           "answer": "Donald Duck",
+          "prefix": "Who is",
           "accept": [
             "donald duck",
             "donald"
@@ -248,8 +259,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this bird",
+          "clue": "Name this bird.",
           "answer": "Iago",
+          "prefix": "Who is",
           "accept": [
             "iago"
           ],
@@ -274,8 +286,9 @@
         },
         {
           "value": 600,
-          "clue": "In Up, Russell gives this name to the giant, chocolate-loving, rainbow-feathered bird, before learning she's a mom",
+          "clue": "In Up, Russell gives this name to the giant, chocolate-loving, rainbow-feathered bird, before learning she's a mom.",
           "answer": "Kevin",
+          "prefix": "Who is",
           "accept": [
             "kevin"
           ],
@@ -290,8 +303,9 @@
         },
         {
           "value": 800,
-          "clue": "Zazu, the Lion King's fussy royal advisor, is this kind of bird",
+          "clue": "Zazu, the Lion King's fussy royal advisor, is this kind of bird.",
           "answer": "A hornbill",
+          "prefix": "What is",
           "accept": [
             "hornbill",
             "a hornbill",
@@ -308,8 +322,9 @@
         },
         {
           "value": 1000,
-          "clue": "In The Rescuers, mice Bernard and Bianca catch a flight with Orville, a pilot who is this kind of big seabird",
+          "clue": "In The Rescuers, mice Bernard and Bianca catch a flight with Orville, a pilot who is this kind of big seabird.",
           "answer": "An albatross",
+          "prefix": "What is",
           "accept": [
             "albatross",
             "an albatross"
@@ -338,8 +353,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "⛄❄️👭👑 Hint: Some people are worth melting for",
+          "clue": "These emoji spell out this film. ⛄❄️👭👑 Hint: Some people are worth melting for.",
           "answer": "Frozen",
+          "prefix": "What is",
           "accept": [
             "frozen"
           ],
@@ -354,8 +370,9 @@
         },
         {
           "value": 400,
-          "clue": "🎈🏠👴👦 Hint: Adventure is out there!",
+          "clue": "These emoji spell out this film. 🎈🏠👴👦 Hint: Adventure is out there!",
           "answer": "Up",
+          "prefix": "What is",
           "accept": [
             "up"
           ],
@@ -370,8 +387,9 @@
         },
         {
           "value": 600,
-          "clue": "🐻🍯🎈🌳 Hint: Oh bother",
+          "clue": "These emoji spell out this film. 🐻🍯🎈🌳 Hint: Oh bother.",
           "answer": "Winnie the Pooh",
+          "prefix": "What is",
           "accept": [
             "winnie the pooh",
             "pooh",
@@ -388,8 +406,9 @@
         },
         {
           "value": 800,
-          "clue": "🏹👧🐻🎂 Hint: Mum, that's a lot of cake",
+          "clue": "These emoji spell out this film. 🏹👧🐻🎂 Hint: Mum, that's a lot of cake.",
           "answer": "Brave",
+          "prefix": "What is",
           "accept": [
             "brave"
           ],
@@ -404,8 +423,9 @@
         },
         {
           "value": 1000,
-          "clue": "🧪🦙👑🕳️ Hint: this 2000 film began life as an epic called Kingdom of the Sun.",
+          "clue": "These emoji spell out this film. 🧪🦙👑🕳️ Hint: this 2000 film began life as an epic called Kingdom of the Sun.",
           "answer": "The Emperor's New Groove",
+          "prefix": "What is",
           "accept": [
             "the emperor's new groove",
             "emperors new groove",
@@ -435,8 +455,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this frozen park treat",
+          "clue": "Name this frozen park treat.",
           "answer": "Dole Whip",
+          "prefix": "What is",
           "accept": [
             "dole whip",
             "pineapple dole whip",
@@ -463,8 +484,9 @@
         },
         {
           "value": 400,
-          "clue": "These giant, smoky drumsticks are so famous at Disney parks that they have their own fan merchandise",
+          "clue": "These giant, smoky drumsticks are so famous at Disney parks that they have their own fan merchandise.",
           "answer": "Turkey legs",
+          "prefix": "What are",
           "accept": [
             "turkey leg",
             "turkey legs",
@@ -481,8 +503,9 @@
         },
         {
           "value": 600,
-          "clue": "Named for a famous colonial symbol of protest, this Liberty Square restaurant at Magic Kingdom serves an all-you-care-to-enjoy, Thanksgiving-style feast of roast turkey and stuffing",
+          "clue": "Named for a famous colonial symbol of protest, this Liberty Square restaurant at Magic Kingdom serves an all-you-care-to-enjoy, Thanksgiving-style feast of roast turkey and stuffing.",
           "answer": "Liberty Tree Tavern",
+          "prefix": "What is",
           "accept": [
             "liberty tree tavern",
             "liberty tree"
@@ -498,8 +521,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Blue Bayou favorite",
+          "clue": "Name this Blue Bayou favorite.",
           "answer": "Monte Cristo",
+          "prefix": "What is",
           "accept": [
             "monte cristo",
             "the monte cristo",
@@ -528,6 +552,7 @@
           "value": 1000,
           "clue": "At Wilderness Lodge, this skillet restaurant is famous for servers piling ketchup bottles on your table.",
           "answer": "Whispering Canyon Cafe",
+          "prefix": "What is",
           "accept": [
             "whispering canyon cafe",
             "whispering canyon café",

@@ -29,8 +29,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Cars, Lightning McQueen gets stuck in Radiator Springs, a town on this famous old U.S. highway.",
+          "clue": "Lightning McQueen gets stuck in Radiator Springs, a town on this famous old U.S. highway.",
           "answer": "Route 66",
+          "prefix": "What is",
           "accept": [
             "route 66",
             "route sixty-six",
@@ -50,6 +51,7 @@
           "value": 400,
           "clue": "In A Goofy Movie, Max is desperate to see this pop superstar in concert in Los Angeles.",
           "answer": "Powerline",
+          "prefix": "Who is",
           "accept": [
             "powerline",
             "power line"
@@ -67,6 +69,7 @@
           "value": 600,
           "clue": "Goofy's road trip with Max is supposed to end at Lake Destiny in this state.",
           "answer": "Idaho",
+          "prefix": "Where is",
           "accept": [
             "idaho"
           ],
@@ -83,6 +86,7 @@
           "value": 800,
           "clue": "In Pixar's Onward, brothers Ian and Barley go on their quest in this rusty purple van.",
           "answer": "Guinevere",
+          "prefix": "What is",
           "accept": [
             "guinevere"
           ],
@@ -97,8 +101,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Cars, Radiator Springs was forgotten after traffic shifted to this interstate, which bypassed the town.",
+          "clue": "Radiator Springs was forgotten after traffic shifted to this interstate, which bypassed the town.",
           "answer": "Interstate 40",
+          "prefix": "What is",
           "accept": [
             "interstate 40",
             "i-40",
@@ -132,6 +137,7 @@
           "value": 200,
           "clue": "In The Parent Trap, twins Hallie and Annie meet for the first time at this kind of place.",
           "answer": "Summer camp",
+          "prefix": "What is",
           "accept": [
             "summer camp",
             "camp",
@@ -151,6 +157,7 @@
           "value": 400,
           "clue": "Camp Rock starred Demi Lovato alongside this real-life band of brothers.",
           "answer": "The Jonas Brothers",
+          "prefix": "Who are",
           "accept": [
             "jonas brothers",
             "the jonas brothers",
@@ -169,6 +176,7 @@
           "value": 600,
           "clue": "The Parent Trap's Camp Walden is in this New England state.",
           "answer": "Maine",
+          "prefix": "Where is",
           "accept": [
             "maine"
           ],
@@ -185,6 +193,7 @@
           "value": 800,
           "clue": "This 1998 Disney Channel reality series followed real kids at a summer camp in Maine.",
           "answer": "Bug Juice",
+          "prefix": "What is",
           "accept": [
             "bug juice"
           ],
@@ -201,6 +210,7 @@
           "value": 1000,
           "clue": "In 1995's Heavyweights, this actor plays fitness-crazed camp owner Tony Perkis.",
           "answer": "Ben Stiller",
+          "prefix": "Who is",
           "accept": [
             "ben stiller",
             "stiller"
@@ -229,8 +239,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Luca, the young sea monsters turn into these whenever they're dry on land.",
+          "clue": "Luca's young sea monsters turn into these whenever they're dry on land.",
           "answer": "Humans",
+          "prefix": "What are",
           "accept": [
             "humans",
             "human",
@@ -251,6 +262,7 @@
           "value": 400,
           "clue": "In Lilo & Stitch, Stitch is officially this numbered experiment.",
           "answer": "Experiment 626",
+          "prefix": "What is",
           "accept": [
             "626",
             "experiment 626",
@@ -270,8 +282,9 @@
         },
         {
           "value": 600,
-          "clue": "In Luca, Luca and Alberto dream of owning this Italian scooter.",
+          "clue": "Luca and Alberto dream of owning this Italian scooter.",
           "answer": "A Vespa",
+          "prefix": "What is",
           "accept": [
             "vespa",
             "a vespa"
@@ -289,6 +302,7 @@
           "value": 800,
           "clue": "Lilo & Stitch is set on this Hawaiian island, known as the Garden Isle.",
           "answer": "Kauai",
+          "prefix": "Where is",
           "accept": [
             "kauai",
             "kaua'i",
@@ -307,6 +321,7 @@
           "value": 1000,
           "clue": "In Teen Beach Movie, Brady and McKenzie surf right into this 1962 beach musical.",
           "answer": "Wet Side Story",
+          "prefix": "What is",
           "accept": [
             "wet side story"
           ],
@@ -334,8 +349,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this water park",
+          "clue": "Name this water park.",
           "answer": "Blizzard Beach",
+          "prefix": "What is",
           "accept": [
             "blizzard beach",
             "disney's blizzard beach"
@@ -361,8 +377,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this water park",
+          "clue": "Name this water park.",
           "answer": "Typhoon Lagoon",
+          "prefix": "What is",
           "accept": [
             "typhoon lagoon",
             "disney's typhoon lagoon"
@@ -388,8 +405,9 @@
         },
         {
           "value": 600,
-          "clue": "At this campground, guests can roast marshmallows and sing with these two chipmunks at a nightly campfire.",
+          "clue": "At the campground seen here, guests can roast marshmallows and sing with these two chipmunks at a nightly campfire.",
           "answer": "Chip 'n' Dale",
+          "prefix": "Who are",
           "accept": [
             "chip 'n' dale",
             "chip n dale",
@@ -418,6 +436,7 @@
           "value": 800,
           "clue": "Aulani, whose name means 'messenger of a chief,' is a Disney resort on this Hawaiian island.",
           "answer": "Oahu",
+          "prefix": "Where is",
           "accept": [
             "oahu",
             "o'ahu",
@@ -443,8 +462,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this Walt Disney World resort pool",
+          "clue": "Name this Walt Disney World resort pool.",
           "answer": "Stormalong Bay",
+          "prefix": "What is",
           "accept": [
             "stormalong bay",
             "stormalong"
@@ -483,8 +503,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Up, Carl and Russell travel by floating house to this South American waterfall.",
+          "clue": "Carl and Russell travel by floating house to this South American waterfall in Up.",
           "answer": "Paradise Falls",
+          "prefix": "Where is",
           "accept": [
             "paradise falls"
           ],
@@ -499,8 +520,9 @@
         },
         {
           "value": 400,
-          "clue": "In Finding Nemo, Marlin swims across the ocean to this Australian city.",
+          "clue": "Marlin swims across the ocean to this Australian city in Finding Nemo.",
           "answer": "Sydney",
+          "prefix": "Where is",
           "accept": [
             "sydney",
             "sydney australia",
@@ -520,6 +542,7 @@
           "value": 600,
           "clue": "In The Lizzie McGuire Movie, Lizzie's class trip takes her to this city, where she's mistaken for a pop star.",
           "answer": "Rome",
+          "prefix": "Where is",
           "accept": [
             "rome",
             "roma",
@@ -538,6 +561,7 @@
           "value": 800,
           "clue": "In The Princess Diaries, Mia Thermopolis learns she's heir to the throne of this small European kingdom.",
           "answer": "Genovia",
+          "prefix": "Where is",
           "accept": [
             "genovia"
           ],
@@ -554,6 +578,7 @@
           "value": 1000,
           "clue": "In Disney's 1960 Swiss Family Robinson, the family was sailing to this colony when they were shipwrecked.",
           "answer": "New Guinea",
+          "prefix": "Where is",
           "accept": [
             "new guinea",
             "papua new guinea"

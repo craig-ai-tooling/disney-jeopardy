@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "What kind of animal is Remy, the little chef with big dreams?",
+          "clue": "Remy, the little chef with big dreams, is this kind of animal.",
           "answer": "A rat",
+          "prefix": "What is",
           "accept": [
             "a rat",
             "rat",
@@ -45,8 +46,9 @@
         },
         {
           "value": 400,
-          "clue": "In which city does Remy chase his dream of cooking at Gusteau's?",
+          "clue": "Remy chases his dream of cooking at Gusteau's in this city.",
           "answer": "Paris",
+          "prefix": "Where is",
           "accept": [
             "paris",
             "paris france"
@@ -62,8 +64,9 @@
         },
         {
           "value": 600,
-          "clue": "Which talented cook at Gusteau's teaches Linguini the ropes, and how to keep his station clean?",
+          "clue": "This talented cook at Gusteau's teaches Linguini the ropes, and how to keep his station clean.",
           "answer": "Colette",
+          "prefix": "Who is",
           "accept": [
             "colette",
             "colette tatou"
@@ -79,8 +82,9 @@
         },
         {
           "value": 800,
-          "clue": "In Ratatouille, Remy the rat is voiced by this stand-up comedian.",
+          "clue": "This stand-up comedian voices Remy the rat in Ratatouille.",
           "answer": "Patton Oswalt",
+          "prefix": "Who is",
           "accept": [
             "patton oswalt",
             "oswalt"
@@ -96,8 +100,9 @@
         },
         {
           "value": 1000,
-          "clue": "What is the name of Remy's big, always-hungry brother?",
+          "clue": "He's Remy's big, always-hungry brother.",
           "answer": "Emile",
+          "prefix": "Who is",
           "accept": [
             "emile",
             "emeal",
@@ -127,8 +132,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which swirly pineapple soft-serve treat is a must at Adventureland, near the Enchanted Tiki Room?",
+          "clue": "This swirly pineapple soft-serve treat is a must at Adventureland, near the Enchanted Tiki Room.",
           "answer": "Dole Whip",
+          "prefix": "What is",
           "accept": [
             "dole whip",
             "dole whips",
@@ -146,8 +152,9 @@
         },
         {
           "value": 400,
-          "clue": "Which giant smoky meat snack makes everyone eating it look like a medieval king?",
+          "clue": "This giant smoky meat snack makes everyone eating it look like a medieval king.",
           "answer": "A turkey leg",
+          "prefix": "What is",
           "accept": [
             "a turkey leg",
             "smoked turkey leg",
@@ -165,8 +172,9 @@
         },
         {
           "value": 600,
-          "clue": "At Disneyland's New Orleans Square, which powdered sugar pastries, often shaped like Mickey, are a fan favorite?",
+          "clue": "At Disneyland's New Orleans Square, these powdered sugar pastries, often shaped like Mickey, are a fan favorite.",
           "answer": "Beignets",
+          "prefix": "What are",
           "accept": [
             "beignets",
             "beignet",
@@ -184,8 +192,9 @@
         },
         {
           "value": 800,
-          "clue": "Kringla Bakeri og Kafe, home of the sweet custard-filled school bread, is in which Epcot pavilion?",
+          "clue": "Kringla Bakeri og Kafe, home of the sweet custard-filled school bread, is in this EPCOT pavilion.",
           "answer": "Norway",
+          "prefix": "Where is",
           "accept": [
             "norway",
             "norway pavilion",
@@ -202,8 +211,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Star Wars: Galaxy's Edge, a podracer engine turns the roasting spit at which eatery famous for the Ronto Wrap?",
+          "clue": "At this Galaxy's Edge eatery famous for the Ronto Wrap, a podracer engine turns the roasting spit.",
           "answer": "Ronto Roasters",
+          "prefix": "What is",
           "accept": [
             "ronto roasters",
             "ronto roaster"
@@ -232,8 +242,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoomed way in. What park snack is this?",
+          "clue": "Zoomed way in, it's this park snack.",
           "answer": "Popcorn",
+          "prefix": "What is",
           "accept": [
             "popcorn",
             "a popcorn bucket",
@@ -256,8 +267,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoomed way in. What park snack is this?",
+          "clue": "Zoomed way in, it's this park snack.",
           "answer": "A churro",
+          "prefix": "What is",
           "accept": [
             "a churro",
             "churro",
@@ -279,8 +291,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoomed way in. What famous Disney snack is this?",
+          "clue": "Zoomed way in, it's this famous Disney snack.",
           "answer": "A Mickey pretzel",
+          "prefix": "What is",
           "accept": [
             "a mickey pretzel",
             "a pretzel",
@@ -305,8 +318,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoomed way in. What frozen park treat is this?",
+          "clue": "Zoomed way in, it's this frozen park treat.",
           "answer": "A Mickey ice cream bar",
+          "prefix": "What is",
           "accept": [
             "a mickey ice cream bar",
             "ice cream bar",
@@ -330,8 +344,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zoomed way in. What classic Disneyland snack is this?",
+          "clue": "Zoomed way in, it's this classic Disneyland snack.",
           "answer": "A frozen banana",
+          "prefix": "What is",
           "accept": [
             "a frozen banana",
             "chocolate banana",
@@ -368,8 +383,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This restaurant is themed to which film?",
+          "clue": "This restaurant is themed to this film.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast",
             "beauty & the beast"
@@ -395,8 +411,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the landmark where Cinderella's Royal Table serves",
+          "clue": "Cinderella's Royal Table serves inside this landmark.",
           "answer": "Cinderella Castle",
+          "prefix": "What is",
           "accept": [
             "cinderella castle",
             "cinderella's castle",
@@ -424,8 +441,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Hollywood Studios restaurant",
+          "clue": "Name this Hollywood Studios restaurant.",
           "answer": "Sci-Fi Dine-In Theater Restaurant",
+          "prefix": "What is",
           "accept": [
             "sci-fi dine-in theater restaurant",
             "sci-fi dine-in theater",
@@ -453,8 +471,9 @@
         },
         {
           "value": 800,
-          "clue": "Disneyland's Blue Bayou restaurant sits in eternal twilight overlooking which ride?",
+          "clue": "Disneyland's Blue Bayou restaurant sits in eternal twilight overlooking this ride.",
           "answer": "Pirates of the Caribbean",
+          "prefix": "What is",
           "accept": [
             "pirates of the caribbean",
             "pirates",
@@ -476,8 +495,9 @@
         },
         {
           "value": 1000,
-          "clue": "Topolino's Terrace, a rooftop restaurant with a character breakfast, crowns which Walt Disney World resort?",
+          "clue": "Topolino's Terrace, a rooftop restaurant with a character breakfast, crowns this Walt Disney World resort.",
           "answer": "Disney's Riviera Resort",
+          "prefix": "What is",
           "accept": [
             "disney's riviera resort",
             "riviera",
@@ -517,8 +537,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The Evil Queen tricks Snow White into taking a bite of a poisoned what?",
+          "clue": "The Evil Queen tricks Snow White into taking a bite of this poisoned fruit.",
           "answer": "Apple",
+          "prefix": "What is",
           "accept": [
             "apple",
             "a poisoned apple",
@@ -538,8 +559,9 @@
         },
         {
           "value": 400,
-          "clue": "Lady and the Tramp share a romantic plate of what at Tony's restaurant?",
+          "clue": "Lady and the Tramp share a romantic plate of this at Tony's restaurant.",
           "answer": "Spaghetti",
+          "prefix": "What is",
           "accept": [
             "spaghetti",
             "pasta",
@@ -557,8 +579,9 @@
         },
         {
           "value": 600,
-          "clue": "During Be Our Guest, Lumiere tells Belle to try what mysterious dish, because it's delicious?",
+          "clue": "During Be Our Guest, Lumiere tells Belle to try this mysterious dish, because it's delicious.",
           "answer": "The grey stuff",
+          "prefix": "What is",
           "accept": [
             "the grey stuff",
             "gray stuff",
@@ -576,8 +599,9 @@
         },
         {
           "value": 800,
-          "clue": "As a little girl, Tiana cooks a big pot of which dish with her daddy and shares it with the neighbors?",
+          "clue": "As a little girl, Tiana cooks a big pot of this dish with her daddy and shares it with the neighbors.",
           "answer": "Gumbo",
+          "prefix": "What is",
           "accept": [
             "gumbo",
             "gumbo soup",
@@ -594,8 +618,9 @@
         },
         {
           "value": 1000,
-          "clue": "In The Emperor's New Groove, Kronk is a surprisingly gifted chef famous for which appetizer?",
+          "clue": "Kronk is a surprisingly gifted chef in The Emperor's New Groove, famous for this appetizer.",
           "answer": "Spinach puffs",
+          "prefix": "What are",
           "accept": [
             "spinach puffs",
             "kronk's spinach puffs",
