@@ -721,6 +721,8 @@ export class Room {
     const voiced = this.settings.voice && this.settings.narration !== 'off';
     const m = voiced && this.tv && this.host?.id === 'chet' && pickMoment(kind, this.seenMoments ||= new Set());
     if (!m) return this.say(fallback, wait, tag);
+    // A line still waiting on ElevenLabs must not land after (and replace) this clip.
+    this.momentGen = this.sayGen = (this.sayGen || 0) + 1;
     this.sendTo(this.tv, { t: 'say', text: plain(m.text), tag: tag || null, url: null, moment: { id: m.id, src: m.src, w: m.w, h: m.h, ms: m.ms, side: m.side } });
     return null;
   }
@@ -731,7 +733,8 @@ export class Room {
     const v = this.rooms.voice;
     const msg = { t: 'say', text: plain(text), tag: tag || null };
     const voiced = this.settings.voice && this.settings.narration !== 'off';
-    const send = (url) => { this.sendTo(this.tv, { ...msg, url: voiced ? url : null }); return voiced ? url : null; };
+    const gen = this.sayGen = (this.sayGen || 0) + 1;
+    const send = (url) => { if (this.momentGen > gen) return null; this.sendTo(this.tv, { ...msg, url: voiced ? url : null }); return voiced ? url : null; };
     const ready = voiced ? v.cached(text, voiceId) : null;
     if (ready || !voiced || v.disabled) return send(ready);
     // Wait for a fresh clip; if ElevenLabs never delivers, the TV shows the line as a subtitle only.
