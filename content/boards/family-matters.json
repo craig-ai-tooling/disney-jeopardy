@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Mr. Incredible's super-stretchy wife goes by this hero name.",
           "answer": "Elastigirl",
+          "prefix": "Who is",
           "accept": [
             "elastigirl",
             "elasti-girl",
@@ -48,8 +49,9 @@
         },
         {
           "value": 400,
-          "clue": "The Parr family's super-speedy son.",
+          "clue": "This super-speedy son is the Parr family's middle child.",
           "answer": "Dash",
+          "prefix": "Who is",
           "accept": [
             "dash",
             "dashiell",
@@ -68,6 +70,7 @@
           "value": 600,
           "clue": "Name this character.",
           "answer": "Jack-Jack",
+          "prefix": "Who is",
           "accept": [
             "jack-jack",
             "jack jack",
@@ -97,6 +100,7 @@
           "value": 800,
           "clue": "Name this character.",
           "answer": "Edna Mode",
+          "prefix": "Who is",
           "accept": [
             "edna mode",
             "edna",
@@ -123,8 +127,9 @@
         },
         {
           "value": 1000,
-          "clue": "The Incredibles' writer and director also provides the voice of Edna Mode himself.",
+          "clue": "This writer and director of The Incredibles also voices Edna Mode himself.",
           "answer": "Brad Bird",
+          "prefix": "Who is",
           "accept": [
             "brad bird",
             "bird"
@@ -153,8 +158,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Elsa's fearless little sister, who just wants to build a snowman.",
+          "clue": "This fearless little sister of Elsa just wants to build a snowman.",
           "answer": "Anna",
+          "prefix": "Who is",
           "accept": [
             "anna",
             "princess anna"
@@ -170,8 +176,9 @@
         },
         {
           "value": 400,
-          "clue": "Mufasa's jealous little brother, who has a scar over his eye and a pack of hyenas.",
+          "clue": "This jealous little brother of Mufasa schemes with a pack of hyenas.",
           "answer": "Scar",
+          "prefix": "Who is",
           "accept": [
             "scar",
             "taka"
@@ -187,8 +194,9 @@
         },
         {
           "value": 600,
-          "clue": "In Brother Bear, the youngest of three brothers is magically turned into a bear.",
+          "clue": "In Brother Bear, this youngest of three brothers is magically turned into a bear.",
           "answer": "Kenai",
+          "prefix": "Who is",
           "accept": [
             "kenai"
           ],
@@ -203,8 +211,9 @@
         },
         {
           "value": 800,
-          "clue": "Cinderella's red-haired stepsister, the one who plays the flute.",
+          "clue": "This red-haired stepsister of Cinderella is the one who plays the flute.",
           "answer": "Anastasia",
+          "prefix": "Who is",
           "accept": [
             "anastasia",
             "anastasia tremaine"
@@ -222,6 +231,7 @@
           "value": 1000,
           "clue": "In Onward, brothers Ian and Barley share this family last name.",
           "answer": "Lightfoot",
+          "prefix": "What is",
           "accept": [
             "lightfoot"
           ],
@@ -249,8 +259,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which Disney parent figure said this?",
+          "clue": "This Disney parent figure said these words.",
           "answer": "Mother Gothel",
+          "prefix": "Who is",
           "accept": [
             "mother gothel",
             "gothel"
@@ -267,8 +278,9 @@
         },
         {
           "value": 400,
-          "clue": "Which Disney dad said this?",
+          "clue": "This Disney dad said these words.",
           "answer": "Mufasa",
+          "prefix": "Who is",
           "accept": [
             "mufasa"
           ],
@@ -284,8 +296,9 @@
         },
         {
           "value": 600,
-          "clue": "Which Disney grandma said this, over and over?",
+          "clue": "This Disney grandma said these words, over and over.",
           "answer": "Abuelita",
+          "prefix": "Who is",
           "accept": [
             "abuelita",
             "elena",
@@ -304,8 +317,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Disney dad said this?",
+          "clue": "This Disney dad said these words.",
           "answer": "King Triton",
+          "prefix": "Who is",
           "accept": [
             "king triton",
             "triton"
@@ -322,8 +336,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which Disney mom said this at the dinner table?",
+          "clue": "This Disney mom said these words at the dinner table.",
           "answer": "Queen Elinor",
+          "prefix": "Who is",
           "accept": [
             "queen elinor",
             "elinor"
@@ -355,6 +370,7 @@
           "value": 200,
           "clue": "Cinderella Castle is the centerpiece of this Walt Disney World theme park.",
           "answer": "Magic Kingdom",
+          "prefix": "Where is",
           "accept": [
             "magic kingdom",
             "the magic kingdom"
@@ -372,6 +388,7 @@
           "value": 400,
           "clue": "This Disney service lets one grown-up ride while the other waits with a little one, then swap without waiting in line again.",
           "answer": "Rider Switch",
+          "prefix": "What is",
           "accept": [
             "rider switch",
             "rider swap",
@@ -390,6 +407,7 @@
           "value": 600,
           "clue": "The Swiss Family Treehouse is in this land at Magic Kingdom.",
           "answer": "Adventureland",
+          "prefix": "Where is",
           "accept": [
             "adventureland"
           ],
@@ -406,6 +424,7 @@
           "value": 800,
           "clue": "In Walt Disney's Carousel of Progress, the cheerful father who guides you through each era is named this.",
           "answer": "John",
+          "prefix": "Who is",
           "accept": [
             "john"
           ],
@@ -422,6 +441,7 @@
           "value": 1000,
           "clue": "Walt said the idea for Disneyland came to him while watching his daughters ride the merry-go-round at this Los Angeles park.",
           "answer": "Griffith Park",
+          "prefix": "Where is",
           "accept": [
             "griffith park",
             "griffith"
@@ -452,6 +472,7 @@
           "value": 200,
           "clue": "This clownfish swims across the ocean to find his son, Nemo.",
           "answer": "Marlin",
+          "prefix": "Who is",
           "accept": [
             "marlin"
           ],
@@ -466,8 +487,9 @@
         },
         {
           "value": 400,
-          "clue": "Belle's eccentric inventor father.",
+          "clue": "This eccentric inventor is Belle's father.",
           "answer": "Maurice",
+          "prefix": "Who is",
           "accept": [
             "maurice"
           ],
@@ -482,8 +504,9 @@
         },
         {
           "value": 600,
-          "clue": "Moana's father, the chief of Motunui, who warns her not to go past the reef.",
+          "clue": "This chief of Motunui, Moana's father, warns her not to go past the reef.",
           "answer": "Chief Tui",
+          "prefix": "Who is",
           "accept": [
             "chief tui",
             "tui"
@@ -499,8 +522,9 @@
         },
         {
           "value": 800,
-          "clue": "Tiana's dad, who dreamed of opening a restaurant with her.",
+          "clue": "This dad of Tiana dreamed of opening a restaurant with her.",
           "answer": "James",
+          "prefix": "Who is",
           "accept": [
             "james"
           ],
@@ -517,6 +541,7 @@
           "value": 1000,
           "clue": "In TRON: Legacy, Sam goes into the Grid hunting for this missing dad, played by Jeff Bridges.",
           "answer": "Kevin Flynn",
+          "prefix": "Who is",
           "accept": [
             "kevin flynn",
             "flynn"

@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Miguel's sweet, elderly great-grandmother gives the movie its title. What's her name?",
+          "clue": "This sweet, elderly great-grandmother of Miguel gives the movie its title.",
           "answer": "Mamá Coco",
+          "prefix": "Who is",
           "accept": [
             "coco",
             "mama coco",
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "After Mamá Imelda banned music, the Rivera family built its business making these.",
           "answer": "Shoes",
+          "prefix": "What are",
           "accept": [
             "shoes",
             "shoe",
@@ -66,6 +68,7 @@
           "value": 600,
           "clue": "This skeleton trickster, who hangs out in the Land of the Dead, turns out to be Miguel's real great-great-grandfather.",
           "answer": "Héctor",
+          "prefix": "Who is",
           "accept": [
             "hector",
             "héctor",
@@ -84,6 +87,7 @@
           "value": 800,
           "clue": "At first, Miguel believes his great-great-grandfather is this famous movie-star singer.",
           "answer": "Ernesto de la Cruz",
+          "prefix": "Who is",
           "accept": [
             "ernesto de la cruz",
             "ernesto",
@@ -102,6 +106,7 @@
           "value": 1000,
           "clue": "In the Land of the Dead, Miguel's twin great-great-uncles are Óscar and this brother, who finish each other's sentences.",
           "answer": "Felipe",
+          "prefix": "Who is",
           "accept": [
             "felipe"
           ],
@@ -131,6 +136,7 @@
           "value": 200,
           "clue": "Lilo's big sister, who works hard to keep the family together in Hawaii, is named this.",
           "answer": "Nani",
+          "prefix": "Who is",
           "accept": [
             "nani",
             "nani pelekai"
@@ -148,6 +154,7 @@
           "value": 400,
           "clue": "In Peter Pan, Wendy flies off to Neverland with her younger brothers, John and this boy.",
           "answer": "Michael",
+          "prefix": "Who is",
           "accept": [
             "michael",
             "michael darling"
@@ -165,6 +172,7 @@
           "value": 600,
           "clue": "In Onward, Ian Lightfoot's loud, lovable big brother, who's obsessed with a fantasy role-playing game, is named this.",
           "answer": "Barley",
+          "prefix": "Who is",
           "accept": [
             "barley",
             "barley lightfoot"
@@ -182,6 +190,7 @@
           "value": 800,
           "clue": "Merida's mischievous little triplet brothers are Hamish, Hubert and this boy.",
           "answer": "Harris",
+          "prefix": "Who is",
           "accept": [
             "harris"
           ],
@@ -198,6 +207,7 @@
           "value": 1000,
           "clue": "In Brother Bear, this eldest of the three brothers becomes a spirit eagle after he sacrifices himself.",
           "answer": "Sitka",
+          "prefix": "Who is",
           "accept": [
             "sitka"
           ],
@@ -225,8 +235,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "These belong to one very super family. Name the movie.",
+          "clue": "These belong to one very super family. Name this movie.",
           "answer": "The Incredibles",
+          "prefix": "What is",
           "accept": [
             "the incredibles",
             "incredibles"
@@ -249,6 +260,7 @@
           "value": 400,
           "clue": "Name this film from its concept art.",
           "answer": "Encanto",
+          "prefix": "What is",
           "accept": [
             "encanto"
           ],
@@ -273,8 +285,9 @@
         },
         {
           "value": 600,
-          "clue": "A family photo with one face torn away sits on this altar. Name the movie.",
+          "clue": "A family photo with one face torn away sits on this altar. Name this movie.",
           "answer": "Coco",
+          "prefix": "What is",
           "accept": [
             "coco"
           ],
@@ -294,8 +307,9 @@
         },
         {
           "value": 800,
-          "clue": "A mother and daughter tore this family treasure in two. Name the movie.",
+          "clue": "A mother and daughter tore this family treasure in two. Name this movie.",
           "answer": "Brave",
+          "prefix": "What is",
           "accept": [
             "brave"
           ],
@@ -315,8 +329,9 @@
         },
         {
           "value": 1000,
-          "clue": "Two brothers used a wizard's staff to bring back half of their dad. Name the movie.",
+          "clue": "Two brothers used a wizard's staff to bring back half of their dad. Name this movie.",
           "answer": "Onward",
+          "prefix": "What is",
           "accept": [
             "onward"
           ],
@@ -349,8 +364,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Walt Disney built Disneyland so parents and kids could have fun together. It opened in 1955 in this California city.",
+          "clue": "Walt Disney built Disneyland so parents and kids could have fun together; it opened in 1955 in this California city.",
           "answer": "Anaheim",
+          "prefix": "Where is",
           "accept": [
             "anaheim",
             "anaheim california"
@@ -368,6 +384,7 @@
           "value": 400,
           "clue": "Magic Kingdom's giant treehouse is based on this 1960 Disney film about a shipwrecked family.",
           "answer": "Swiss Family Robinson",
+          "prefix": "What is",
           "accept": [
             "swiss family robinson",
             "the swiss family robinson"
@@ -385,6 +402,7 @@
           "value": 600,
           "clue": "Walt said the idea for Disneyland came while he sat on a bench watching his two daughters, Diane and this girl, ride a merry-go-round.",
           "answer": "Sharon",
+          "prefix": "Who is",
           "accept": [
             "sharon",
             "sharon disney"
@@ -402,6 +420,7 @@
           "value": 800,
           "clue": "Roy O. Disney finished Walt Disney World. His son, this nephew of Walt, later led two Save Disney shareholder campaigns.",
           "answer": "Roy E. Disney",
+          "prefix": "Who is",
           "accept": [
             "roy e. disney",
             "roy e disney",
@@ -420,6 +439,7 @@
           "value": 1000,
           "clue": "Main Street, U.S.A. is said to be inspired by this small Missouri town, where Walt lived as a boy.",
           "answer": "Marceline",
+          "prefix": "Where is",
           "accept": [
             "marceline",
             "marceline missouri"
@@ -450,6 +470,7 @@
           "value": 200,
           "clue": "Name this Disney mom.",
           "answer": "Mrs. Jumbo",
+          "prefix": "Who is",
           "accept": [
             "mrs. jumbo",
             "mrs jumbo",
@@ -478,6 +499,7 @@
           "value": 400,
           "clue": "In Finding Nemo, Nemo's mother, seen only in the opening scene, is named this.",
           "answer": "Coral",
+          "prefix": "Who is",
           "accept": [
             "coral"
           ],
@@ -494,6 +516,7 @@
           "value": 600,
           "clue": "Name this Disney mom.",
           "answer": "Kala",
+          "prefix": "Who is",
           "accept": [
             "kala"
           ],
@@ -520,6 +543,7 @@
           "value": 800,
           "clue": "Moana's mother, who helps her pack for her voyage, is named this.",
           "answer": "Sina",
+          "prefix": "Who is",
           "accept": [
             "sina"
           ],
@@ -536,6 +560,7 @@
           "value": 1000,
           "clue": "In Finding Dory, Dory's mom, who helps lay trails of shells to lead her home, is named this.",
           "answer": "Jenny",
+          "prefix": "Who is",
           "accept": [
             "jenny"
           ],

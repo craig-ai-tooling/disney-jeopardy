@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "In Ratatouille, Remy the rat dreams of becoming one of these.",
           "answer": "A chef",
+          "prefix": "What is",
           "accept": [
             "chef",
             "a chef",
@@ -47,8 +48,9 @@
         },
         {
           "value": 400,
-          "clue": "The famous Paris restaurant founded by Chef Auguste Gusteau.",
+          "clue": "Chef Auguste Gusteau founded this famous Paris restaurant.",
           "answer": "Gusteau's",
+          "prefix": "What is",
           "accept": [
             "gusteau's",
             "gusteaus",
@@ -65,8 +67,9 @@
         },
         {
           "value": 600,
-          "clue": "Gusteau's famous motto, which is also the title of his cookbook.",
+          "clue": "Gusteau's famous motto doubles as the title of this cookbook of his.",
           "answer": "Anyone Can Cook",
+          "prefix": "What is",
           "accept": [
             "anyone can cook",
             "anyone can cook!"
@@ -84,6 +87,7 @@
           "value": 800,
           "clue": "Peter O'Toole voiced this terrifying food critic who writes in a coffin-shaped office.",
           "answer": "Anton Ego",
+          "prefix": "Who is",
           "accept": [
             "anton ego",
             "ego"
@@ -101,6 +105,7 @@
           "value": 1000,
           "clue": "Remy's fancy layered ratatouille was inspired by this dish, a version made for the film's consultant, chef Thomas Keller.",
           "answer": "Confit byaldi",
+          "prefix": "What is",
           "accept": [
             "confit byaldi",
             "byaldi"
@@ -131,6 +136,7 @@
           "value": 200,
           "clue": "Quasimodo rings the bells high above Paris in this famous cathedral.",
           "answer": "Notre-Dame",
+          "prefix": "What is",
           "accept": [
             "notre-dame",
             "notre dame",
@@ -150,6 +156,7 @@
           "value": 400,
           "clue": "The Princess and the Frog is set in this jazzy U.S. city famous for beignets.",
           "answer": "New Orleans",
+          "prefix": "Where is",
           "accept": [
             "new orleans",
             "nola"
@@ -167,6 +174,7 @@
           "value": 600,
           "clue": "Lilo and Stitch live on this lush Hawaiian island, known as the Garden Isle.",
           "answer": "Kauai",
+          "prefix": "Where is",
           "accept": [
             "kauai",
             "kaua'i"
@@ -184,6 +192,7 @@
           "value": 800,
           "clue": "This real Bavarian castle in Germany is often named as an inspiration for Sleeping Beauty Castle at Disneyland.",
           "answer": "Neuschwanstein Castle",
+          "prefix": "What is",
           "accept": [
             "neuschwanstein",
             "neuschwanstein castle"
@@ -201,6 +210,7 @@
           "value": 1000,
           "clue": "Luca's seaside town of Portorosso is a love letter to this group of five Italian Riviera villages.",
           "answer": "Cinque Terre",
+          "prefix": "Where is",
           "accept": [
             "cinque terre",
             "the cinque terre"
@@ -229,8 +239,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Hint: a chilly musical about two royal sisters. ❄️👭⛄",
+          "clue": "❄️👭⛄ This chilly musical follows two royal sisters.",
           "answer": "Frozen",
+          "prefix": "What is",
           "accept": [
             "frozen"
           ],
@@ -245,8 +256,9 @@
         },
         {
           "value": 400,
-          "clue": "Hint: a family, a guitar, and a holiday in Mexico. 💀🎸🌼",
+          "clue": "💀🎸🌼 This film has a family, a guitar, and a holiday in Mexico.",
           "answer": "Coco",
+          "prefix": "What is",
           "accept": [
             "coco"
           ],
@@ -261,8 +273,9 @@
         },
         {
           "value": 600,
-          "clue": "Hint: a princess with a bow in the Scottish Highlands. 🏹🐻👑",
+          "clue": "🏹🐻👑 This film stars a princess with a bow in the Scottish Highlands.",
           "answer": "Brave",
+          "prefix": "What is",
           "accept": [
             "brave"
           ],
@@ -277,8 +290,9 @@
         },
         {
           "value": 800,
-          "clue": "Hint: a 1944 film where Donald gets a birthday visit from two feathered pals. 🎂🦜🐓🇲🇽",
+          "clue": "🎂🦜🐓🇲🇽 In this 1944 film, Donald gets a birthday visit from two feathered pals.",
           "answer": "The Three Caballeros",
+          "prefix": "What is",
           "accept": [
             "the three caballeros",
             "three caballeros"
@@ -294,8 +308,9 @@
         },
         {
           "value": 1000,
-          "clue": "Hint: the 1942 travelogue where Donald and Goofy tour South America and Donald first meets a Brazilian parrot. ✈️🇧🇷🇦🇷🦜",
+          "clue": "✈️🇧🇷🇦🇷🦜 In this 1942 travelogue, Donald and Goofy tour South America and Donald first meets a Brazilian parrot.",
           "answer": "Saludos Amigos",
+          "prefix": "What is",
           "accept": [
             "saludos amigos"
           ],
@@ -323,8 +338,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which World Showcase country is this?",
+          "clue": "Name this World Showcase country.",
           "answer": "Mexico",
+          "prefix": "Where is",
           "accept": [
             "mexico"
           ],
@@ -349,8 +365,9 @@
         },
         {
           "value": 400,
-          "clue": "Which World Showcase country is this?",
+          "clue": "Name this World Showcase country.",
           "answer": "Japan",
+          "prefix": "Where is",
           "accept": [
             "japan"
           ],
@@ -375,8 +392,9 @@
         },
         {
           "value": 600,
-          "clue": "Which World Showcase country is this?",
+          "clue": "Name this World Showcase country.",
           "answer": "Norway",
+          "prefix": "Where is",
           "accept": [
             "norway"
           ],
@@ -401,8 +419,9 @@
         },
         {
           "value": 800,
-          "clue": "Which World Showcase country is this?",
+          "clue": "Name this World Showcase country.",
           "answer": "Morocco",
+          "prefix": "Where is",
           "accept": [
             "morocco"
           ],
@@ -427,8 +446,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which World Showcase country is this?",
+          "clue": "Name this World Showcase country.",
           "answer": "Germany",
+          "prefix": "Where is",
           "accept": [
             "germany"
           ],
@@ -468,6 +488,7 @@
           "value": 200,
           "clue": "This giant geodesic sphere at the front of EPCOT is also a slow-moving dark ride.",
           "answer": "Spaceship Earth",
+          "prefix": "What is",
           "accept": [
             "spaceship earth"
           ],
@@ -484,6 +505,7 @@
           "value": 400,
           "clue": "EPCOT Center opened on October 1, 1982, exactly this many years after Magic Kingdom.",
           "answer": "Eleven",
+          "prefix": "What is",
           "accept": [
             "eleven",
             "11",
@@ -503,6 +525,7 @@
           "value": 600,
           "clue": "One little spark! This purple dragon-like creature is the star of Journey Into Imagination.",
           "answer": "Figment",
+          "prefix": "Who is",
           "accept": [
             "figment"
           ],
@@ -517,8 +540,9 @@
         },
         {
           "value": 800,
-          "clue": "EPCOT began as an acronym. The E-P-C-O-T stands for this.",
+          "clue": "EPCOT began as an acronym, with the E-P-C-O-T standing for this.",
           "answer": "Experimental Prototype Community of Tomorrow",
+          "prefix": "What is",
           "accept": [
             "experimental prototype community of tomorrow"
           ],
@@ -533,8 +557,9 @@
         },
         {
           "value": 1000,
-          "clue": "Figment's original bearded human companion, who flew a dream-catching machine on the 1983 version of Journey Into Imagination.",
+          "clue": "This bearded human was Figment's original companion, flying a dream-catching machine on the 1983 Journey Into Imagination.",
           "answer": "Dreamfinder",
+          "prefix": "Who is",
           "accept": [
             "dreamfinder",
             "the dreamfinder"
