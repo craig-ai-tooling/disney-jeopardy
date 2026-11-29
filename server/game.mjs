@@ -291,7 +291,9 @@ export class Room {
     this.rooms.store.markClue(this.tvId, cid);
     const choices = shuffle(f.q.choices);
     this.clue = { ...f, choices, attempted: new Set(), eliminated: new Set(), buzzOpen: false, lockouts: new Map(), seq: id(4), answerer: null, results: [] };
-    if (this.settings.narration !== 'off') this.say(this.pickLine(f.cat, f.q), false);
+    // Only call the pick when its clip is ready, so a slow clip can't land on top of the clue read.
+    const callout = this.pickLine(f.cat, f.q);
+    if (this.settings.narration !== 'off' && this.rooms.voice.cached?.(callout, voiceFor(this.host))) this.say(callout, false);
     if (f.q.dailyDouble && this.players.has(this.control)) {
       this.phase = 'ddWager';
       const cp = this.players.get(this.control);
@@ -462,7 +464,7 @@ export class Room {
     this.phase = 'reveal';
     const c = this.clue;
     c.revealedAt = now();
-    const text = `${this.revealLine(c.q, winner)} ${this.storyline(winner)}`.trim();
+    const text = `${this.revealLine(c.q, winner)} ${pending ? '' : this.storyline(winner)}`.trim();
     this.say(text, true, `rev-${c.seq}`);
     if (pending) this.openRuling(pending);
     else this.autoNext(3000 + plain(text).split(/\s+/).length * 380, () => this.afterReveal());
