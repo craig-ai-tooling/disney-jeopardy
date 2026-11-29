@@ -704,7 +704,12 @@ export class Room {
   podium() {
     this.clearTimer();
     this.phase = 'podium';
-    this.say(line('podium'), true);
+    const at = Date.now();
+    this.podiumAt = at;
+    const made = this.rooms.store.addScores(this.tvId, [...this.players.values()].map((p) => ({ name: p.name, score: p.score, avatar: p.avatar, color: p.color, board: this.board?.title || '', at })));
+    const top = made.find((e) => this.rooms.store.highScores(this.tvId)[0] === e);
+    const fame = top ? ` And that's a brand-new all-time high score for ${top.name}!` : made.length ? ` ${made.map((e) => e.name).join(' and ')} just made the Hall of Fame!` : '';
+    this.say(`${line('podium')}${fame}`, true);
     this.broadcast();
   }
 
@@ -764,6 +769,7 @@ export class Room {
       lastRuling: this.lastRuling?.done ? { pid: this.lastRuling.res.pid, ...this.lastRuling.done } : null,
       final: this.final && this.publicFinal(),
       stats: { boards: this.rooms.content.boards.length },
+      highScores: this.phase === 'lobby' || this.phase === 'podium' ? this.rooms.store.highScores(this.tvId).map((e) => ({ ...e, isNew: this.phase === 'podium' && e.at === this.podiumAt })) : null,
     };
     if (role === 'tv') {
       s.boards = this.boardList();

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { Rooms } from '../server/game.mjs';
 
 function room() {
-  const store = { tv: () => ({ seen: {}, boards: {}, finals: {}, games: 0 }), markBoard() {} };
+  const store = { tv: () => ({ seen: {}, boards: {}, finals: {}, games: 0 }), markBoard() {}, highScores: () => [], addScores: () => [] };
   const b = { id: 'b', title: 'b', intro: 'Welcome!', categories: [{ id: 'c', title: 'Toons', intro: 'A long category intro.', clues: [] }] };
   const rooms = new Rooms({ content: { boards: [b], finals: [], byId: new Map([['b', b]]) }, store, voice: { prefetch() {} }, media: { url: () => null } });
   return rooms.forTv('tv-1');

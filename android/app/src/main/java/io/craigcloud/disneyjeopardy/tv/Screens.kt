@@ -118,6 +118,7 @@ fun JoinCard(ctl: Controller, s: GameState) {
         Txt(base.replace(Regex("^https?://"), ""), 1.2f, Modifier.padding(top = .7f.vw), maxLines = 1)
         Txt("ROOM CODE", 1.1f, Modifier.padding(top = .8f.vw), color = Gold)
         Txt(s.code, 5f, family = Anton, weight = FontWeight.Normal, color = Color.White)
+        HallOfFame(s.highScores, Modifier.padding(top = 1.vw))
     }
 }
 
@@ -275,5 +276,33 @@ fun Categories(ctl: Controller, s: GameState, mem: FocusMemory) {
         TitleCard(c.art ?: themeBg(s.board), c.title)
         Spacer(Modifier.height(1.5f.vw))
         TvButton(if (i < 4) "Next category ▶" else "To the board! ▶", "next", mem) { ctl.send("next") }
+    }
+}
+
+private fun hofDate(at: Long): String = java.text.DateFormat.getDateInstance(java.text.DateFormat.MEDIUM).format(java.util.Date(at))
+
+/** Top-5 final scores on this TV. `row` lays them out side by side for the podium. */
+@Composable
+fun HallOfFame(list: List<HighScore>?, modifier: Modifier = Modifier, row: Boolean = false) {
+    if (list.isNullOrEmpty()) return
+    val entry: @Composable (Int, HighScore) -> Unit = { i, e ->
+        val shape = RoundedCornerShape(.4f.vw)
+        Row(Modifier.then(if (row) Modifier.width(12.vw) else Modifier.fillMaxWidth())
+            .then(if (e.isNew) Modifier.shadow(1.vw, shape).background(Brush.horizontalGradient(listOf(Color(0x66FFD65A), Color(0xCC050F3C))), shape).border(.15f.vw, Color(0xFFFFE27A), shape)
+                  else if (row) Modifier.background(Color(0xBF050F3C), shape).border(.12f.vw, Color(0xFFC49A34), shape) else Modifier)
+            .padding(horizontal = .4f.vw, vertical = .2f.vw), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(.4f.vw)) {
+            Txt("${i + 1}", 1.2f, color = Gold, family = Anton, weight = FontWeight.Normal)
+            Avatar(e.avatar, 1.8f.vw, parseColor(e.color))
+            Column(Modifier.weight(1f)) {
+                Txt(e.name, .95f, maxLines = 1)
+                Txt(if (e.isNew) "NEW! · ${hofDate(e.at)}" else hofDate(e.at), .75f, color = if (e.isNew) Gold else Color(0xB3FFFFFF), weight = FontWeight.Bold, maxLines = 1)
+            }
+            Txt(money(e.score), 1.05f, color = Gold, family = Anton, weight = FontWeight.Normal)
+        }
+    }
+    if (row) Row(modifier, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(.8f.vw)) {
+        GoldText("Hall of Fame", 1.3f); list.forEachIndexed { i, e -> entry(i, e) }
+    } else Column(modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(.1f.vw)) {
+        GoldText("Hall of Fame", 1.3f); list.forEachIndexed { i, e -> entry(i, e) }
     }
 }

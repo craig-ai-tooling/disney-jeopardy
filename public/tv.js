@@ -278,6 +278,7 @@ function lobby() {
       <img class="qr" src="/api/qr?code=${S.code}" alt="QR">
       <div class="url">${esc(host)}</div>
       <div class="jlabel">ROOM CODE</div><div class="code">${S.code}</div>
+      ${hallOfFame()}
     </aside>
   </div>${overlay === 'boards' ? episodes() : overlay === 'settings' ? settingsPanel() : ''}`;
 }
@@ -415,6 +416,13 @@ function final() {
   return '';
 }
 
+const hofDate = (at) => new Date(at).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+function hallOfFame(cls = '') {
+  const hs = S.highScores || [];
+  if (!hs.length) return '';
+  return `<div class="hof ${cls}"><div class="hoft">Hall of Fame</div>${hs.map((e, i) => `<div class="he ${e.isNew ? 'new' : ''}" style="--c:${e.color || '#ffcf3f'}"><b>${i + 1}</b>${avatarImg(e.avatar)}<span class="hn">${esc(e.name)}</span><em>${money(e.score)}</em><small>${hofDate(e.at)}</small>${e.isNew ? '<i>NEW!</i>' : ''}</div>`).join('')}</div>`;
+}
+
 function podium() {
   const ranked = [...S.players].sort((a, b) => b.score - a.score);
   const order = [ranked[1], ranked[0], ranked[2]].filter(Boolean);
@@ -424,6 +432,7 @@ function podium() {
     <div class="podium">${order.map((p) => { const r = ranked.indexOf(p) + 1; return `<div class="p r${r}" style="--c:${p.color}"><div class="pa">${avatarImg(p.avatar, 'pav')}</div>
       <div class="pname">${esc(p.name)}</div><div class="pscore">${money(p.score)}</div><div class="stand"><span>${r}</span></div></div>`; }).join('')}</div>
     ${rest.length ? `<div class="rest">${rest.map((p, i) => `<div class="rp">${i + 4}. ${avatarImg(p.avatar)} ${esc(p.name)} · ${money(p.score)}</div>`).join('')}</div>` : ''}
+    ${hallOfFame('row')}
     <button data-nav data-key="newGame" data-act="newGame" data-default>Play another episode ▶</button></div>`;
 }
 

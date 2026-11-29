@@ -148,6 +148,21 @@ button.opt { font-size: 1.15vw; padding: .5vw 1.3vw; }
 .rp { display: flex; align-items: center; gap: .5vw; padding: .3vw 1vw .3vw .4vw; border-radius: 99vw; font: 900 1.2vw Nunito; background: rgba(5,15,60,.75); box-shadow: 0 0 0 .12vw #c49a34; }
 .rp .av { width: 2.2vw; height: 2.2vw; border-radius: 50%; }
 .finale button { margin-top: 1.6vw; font-size: 1.7vw; }
+/* hall of fame */
+.hof { margin-top: 1.2vw; text-align: left; }
+.hoft { font: 1.3vw 'Luckiest Guy'; color: var(--gold); letter-spacing: .06em; text-align: center; margin-bottom: .3vw; }
+.he { display: grid; grid-template-columns: 1.2vw 1.8vw 1fr auto; grid-template-rows: auto auto; column-gap: .4vw; align-items: center; padding: .2vw .3vw; font: 900 .95vw Nunito; border-radius: .4vw; }
+.he b { grid-row: span 2; color: var(--gold); font: 1.2vw Anton, sans-serif; }
+.he .av { grid-row: span 2; width: 1.8vw; height: 1.8vw; border-radius: 50%; box-shadow: 0 0 0 .1vw var(--c); }
+.he .hn { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.he em { font: 1.05vw Anton, sans-serif; font-style: normal; color: var(--gold); }
+.he small { grid-column: 3 / span 2; font: 700 .75vw Nunito; opacity: .7; }
+.he i { display: none; }
+.hof.row { display: flex; gap: .8vw; align-items: center; margin-top: 1vw; }
+.hof.row .hoft { margin: 0 .4vw 0 0; }
+.hof.row .he { min-width: 11vw; background: rgba(5,15,60,.75); box-shadow: 0 0 0 .12vw #c49a34; }
+.he.new { background: linear-gradient(90deg, rgba(255,214,90,.35), rgba(5,15,60,.8)) !important; box-shadow: 0 0 0 .15vw #ffe27a, 0 0 1.4vw rgba(255,214,90,.7) !important; animation: pulse 1.4s infinite; position: relative; }
+.he.new i { display: block; position: absolute; top: -.7vw; right: -.4vw; font: normal .8vw 'Luckiest Guy'; color: #0b2490; background: #ffe27a; padding: .05vw .4vw; border-radius: 99vw; }
 @keyframes spin { to { transform: rotate(360deg); } }
 #flash { position: fixed; inset: 0; pointer-events: none; }
 #flash.correct { animation: flashg .8s; } #flash.wrong { animation: flashr .8s; }

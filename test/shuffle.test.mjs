@@ -6,7 +6,7 @@ const board = (id, difficulty) => ({ id, title: id, theme: id, difficulty, categ
 
 function room(boards) {
   const tvs = {};
-  const store = { tv: (id) => (tvs[id] ??= { seen: {}, boards: {}, finals: {}, games: 0 }), markBoard: (id, b) => { store.tv(id).boards[b] = Date.now(); } };
+  const store = { tv: (id) => (tvs[id] ??= { seen: {}, boards: {}, finals: {}, games: 0 }), markBoard: (id, b) => { store.tv(id).boards[b] = Date.now(); }, highScores: () => [], addScores: () => [] };
   const content = { boards, finals: [], byId: new Map(boards.map((b) => [b.id, b])) };
   const rooms = new Rooms({ content, store, voice: { prefetch() {} }, media: { url: (f) => f || null } });
   return { r: rooms.forTv('tv-1'), store };
