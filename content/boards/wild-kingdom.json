@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Timon and Pumbaa teach Simba this Swahili phrase that means no worries.",
           "answer": "Hakuna Matata",
+          "prefix": "What is",
           "accept": [
             "hakuna matata"
           ],
@@ -43,8 +44,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the song that plays in this moment.",
+          "clue": "This song plays during this moment.",
           "answer": "Circle of Life",
+          "prefix": "What is",
           "accept": [
             "circle of life",
             "the circle of life"
@@ -70,8 +72,9 @@
         },
         {
           "value": 600,
-          "clue": "Scar sings this villain song to the hyenas while they goose-step past him.",
+          "clue": "Scar sings this villain song to the hyenas as they goose-step past him.",
           "answer": "Be Prepared",
+          "prefix": "What is",
           "accept": [
             "be prepared"
           ],
@@ -86,8 +89,9 @@
         },
         {
           "value": 800,
-          "clue": "Simba's mother, the queen of the Pride Lands, has this name.",
+          "clue": "Simba's mother, the queen of the Pride Lands, goes by this name.",
           "answer": "Sarabi",
+          "prefix": "Who is",
           "accept": [
             "sarabi"
           ],
@@ -102,8 +106,9 @@
         },
         {
           "value": 1000,
-          "clue": "An early working title for The Lion King wrongly placed its lions in this kind of habitat. Name the title.",
+          "clue": "This early working title for The Lion King got its lions' habitat wrong.",
           "answer": "King of the Jungle",
+          "prefix": "What is",
           "accept": [
             "king of the jungle"
           ],
@@ -131,8 +136,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Sven, Kristoff's carrot-loving best buddy in Frozen, is this kind of animal.",
+          "clue": "Kristoff's carrot-loving best buddy in Frozen, Sven, is this kind of animal.",
           "answer": "A reindeer",
+          "prefix": "What is",
           "accept": [
             "reindeer",
             "a reindeer"
@@ -148,8 +154,9 @@
         },
         {
           "value": 400,
-          "clue": "Rapunzel's color-changing best friend Pascal is this kind of animal.",
+          "clue": "Pascal, Rapunzel's color-changing best friend, is this kind of animal.",
           "answer": "A chameleon",
+          "prefix": "What is",
           "accept": [
             "chameleon",
             "a chameleon"
@@ -167,6 +174,7 @@
           "value": 600,
           "clue": "Flit, Pocahontas's tiny, grumpy feathered friend, is this kind of bird.",
           "answer": "A hummingbird",
+          "prefix": "What is",
           "accept": [
             "hummingbird",
             "a hummingbird"
@@ -182,8 +190,9 @@
         },
         {
           "value": 800,
-          "clue": "Benjamin Clawhauser, the donut-loving desk officer in Zootopia, is this kind of animal.",
+          "clue": "Benjamin Clawhauser, Zootopia's donut-loving desk officer, is this kind of animal.",
           "answer": "A cheetah",
+          "prefix": "What is",
           "accept": [
             "cheetah",
             "a cheetah"
@@ -201,6 +210,7 @@
           "value": 1000,
           "clue": "Mr. Big, Zootopia's tiny but feared crime boss, is this kind of animal.",
           "answer": "An arctic shrew",
+          "prefix": "What is",
           "accept": [
             "arctic shrew",
             "shrew",
@@ -230,8 +240,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The Jungle Book's laid-back bear plus a place full of animals in a city.",
+          "clue": "A city animal park run by The Jungle Book's laid-back bear.",
           "answer": "Baloo zoo",
+          "prefix": "What is",
           "accept": [
             "baloo zoo"
           ],
@@ -246,8 +257,9 @@
         },
         {
           "value": 400,
-          "clue": "The flying baby elephant plus a word for extra large.",
+          "clue": "An extra-large version of the flying baby elephant.",
           "answer": "Dumbo jumbo",
+          "prefix": "What is",
           "accept": [
             "dumbo jumbo"
           ],
@@ -262,8 +274,9 @@
         },
         {
           "value": 600,
-          "clue": "The Lion King's lovable warthog plus a Cuban ballroom dance.",
+          "clue": "A Cuban ballroom dance done by The Lion King's lovable warthog.",
           "answer": "Pumbaa rumba",
+          "prefix": "What is",
           "accept": [
             "pumbaa rumba",
             "pumba rumba"
@@ -279,8 +292,9 @@
         },
         {
           "value": 800,
-          "clue": "The Jungle Book's hypnotic python plus a place to get a massage.",
+          "clue": "A massage getaway for The Jungle Book's hypnotic python.",
           "answer": "Kaa spa",
+          "prefix": "What is",
           "accept": [
             "kaa spa"
           ],
@@ -295,8 +309,9 @@
         },
         {
           "value": 1000,
-          "clue": "Prince John's slithering royal adviser in Robin Hood plus a smooch.",
+          "clue": "A smooch from Prince John's slithering royal adviser in Robin Hood.",
           "answer": "Hiss kiss",
+          "prefix": "What is",
           "accept": [
             "hiss kiss",
             "sir hiss kiss"
@@ -325,8 +340,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which park icon is this?",
+          "clue": "Name this park icon.",
           "answer": "The Tree of Life",
+          "prefix": "What is",
           "accept": [
             "tree of life",
             "the tree of life"
@@ -352,8 +368,9 @@
         },
         {
           "value": 400,
-          "clue": "Which attraction is this?",
+          "clue": "Name this attraction.",
           "answer": "Expedition Everest",
+          "prefix": "What is",
           "accept": [
             "expedition everest",
             "everest"
@@ -379,8 +396,9 @@
         },
         {
           "value": 600,
-          "clue": "You climb into an open-air truck to see giraffes, lions and elephants on this African attraction.",
+          "clue": "Guests climb into an open-air truck to see giraffes, lions and elephants on this African attraction.",
           "answer": "Kilimanjaro Safaris",
+          "prefix": "What is",
           "accept": [
             "kilimanjaro safaris",
             "kilimanjaro safari",
@@ -397,8 +415,9 @@
         },
         {
           "value": 800,
-          "clue": "On Kali River Rapids, guests raft through a rainforest that is under threat from this illegal activity.",
+          "clue": "On Kali River Rapids, guests raft through a rainforest threatened by this illegal activity.",
           "answer": "Logging",
+          "prefix": "What is",
           "accept": [
             "logging",
             "illegal logging"
@@ -414,8 +433,9 @@
         },
         {
           "value": 1000,
-          "clue": "This Africa walking trail, renamed Pangani Forest for nearly two decades, went back to its original name in 2016.",
+          "clue": "Renamed Pangani Forest for nearly two decades, this Africa walking trail got its original name back in 2016.",
           "answer": "Gorilla Falls Exploration Trail",
+          "prefix": "What is",
           "accept": [
             "gorilla falls exploration trail",
             "gorilla falls"
@@ -444,8 +464,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which animal character said this?",
+          "clue": "This animal character says this line.",
           "answer": "Dug",
+          "prefix": "Who is",
           "accept": [
             "dug"
           ],
@@ -461,8 +482,9 @@
         },
         {
           "value": 400,
-          "clue": "Which animal character said this?",
+          "clue": "This animal character says this line.",
           "answer": "Stitch",
+          "prefix": "Who is",
           "accept": [
             "stitch",
             "experiment 626"
@@ -479,8 +501,9 @@
         },
         {
           "value": 600,
-          "clue": "Which animal character said this?",
+          "clue": "This animal character says this line.",
           "answer": "Thumper",
+          "prefix": "Who is",
           "accept": [
             "thumper"
           ],
@@ -496,8 +519,9 @@
         },
         {
           "value": 800,
-          "clue": "Which animal character said this?",
+          "clue": "This animal character says this line.",
           "answer": "Mushu",
+          "prefix": "Who is",
           "accept": [
             "mushu"
           ],
@@ -513,8 +537,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which animal character said this?",
+          "clue": "This animal character says this line.",
           "answer": "Chief Bogo",
+          "prefix": "Who is",
           "accept": [
             "chief bogo",
             "bogo"

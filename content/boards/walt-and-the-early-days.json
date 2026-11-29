@@ -31,6 +31,7 @@
           "value": 200,
           "clue": "In the 1928 cartoon Steamboat Willie, Mickey is at the wheel of this kind of vehicle.",
           "answer": "A steamboat",
+          "prefix": "What is",
           "accept": [
             "steamboat",
             "a steamboat",
@@ -49,8 +50,9 @@
         },
         {
           "value": 400,
-          "clue": "This mouse, Mickey's sweetheart, also appears in Steamboat Willie, playing music with the farm animals.",
+          "clue": "Mickey's sweetheart, this mouse also appears in Steamboat Willie, making music with the farm animals.",
           "answer": "Minnie Mouse",
+          "prefix": "Who is",
           "accept": [
             "minnie",
             "minnie mouse"
@@ -66,8 +68,9 @@
         },
         {
           "value": 600,
-          "clue": "Disney's musical cartoon series that began in 1929 with The Skeleton Dance.",
+          "clue": "The Skeleton Dance kicked off this Disney musical cartoon series in 1929.",
           "answer": "Silly Symphonies",
+          "prefix": "What are",
           "accept": [
             "silly symphonies",
             "silly symphony",
@@ -84,8 +87,9 @@
         },
         {
           "value": 800,
-          "clue": "The 1932 Silly Symphony Flowers and Trees was the first commercially released cartoon in full three-strip form of this color process.",
+          "clue": "1932's Silly Symphony Flowers and Trees was the first commercially released cartoon in full three-strip form of this color process.",
           "answer": "Technicolor",
+          "prefix": "What is",
           "accept": [
             "technicolor",
             "three strip technicolor",
@@ -102,8 +106,9 @@
         },
         {
           "value": 1000,
-          "clue": "Mickey's first cartoon, test screened in 1928 as a silent short, has him copying aviator Charles Lindbergh.",
+          "clue": "Mickey's first cartoon, test-screened as a silent short in 1928, has him copying aviator Charles Lindbergh.",
           "answer": "Plane Crazy",
+          "prefix": "What is",
           "accept": [
             "plane crazy"
           ],
@@ -131,8 +136,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Walt Disney himself provided the original voice of this famous character.",
+          "clue": "This famous character was originally voiced by Walt Disney himself.",
           "answer": "Mickey Mouse",
+          "prefix": "Who is",
           "accept": [
             "mickey",
             "mickey mouse"
@@ -148,8 +154,9 @@
         },
         {
           "value": 400,
-          "clue": "Before Mickey, Walt created this 'Lucky Rabbit' in 1927.",
+          "clue": "Before Mickey came along, Walt created this 'Lucky Rabbit' in 1927.",
           "answer": "Oswald",
+          "prefix": "Who is",
           "accept": [
             "oswald",
             "oswald the lucky rabbit"
@@ -167,6 +174,7 @@
           "value": 600,
           "clue": "Walt founded the studio in 1923 with this older brother, who handled the money.",
           "answer": "Roy O. Disney",
+          "prefix": "Who is",
           "accept": [
             "roy",
             "roy disney",
@@ -187,6 +195,7 @@
           "value": 800,
           "clue": "This animator, Walt's longtime partner, did most of the original drawing of Mickey Mouse.",
           "answer": "Ub Iwerks",
+          "prefix": "Who is",
           "accept": [
             "ub iwerks",
             "iwerks",
@@ -204,8 +213,9 @@
         },
         {
           "value": 1000,
-          "clue": "In 2006, Disney got the rights to Oswald back from NBCUniversal in a trade that sent this sportscaster to NBC.",
+          "clue": "In 2006, Disney won back the rights to Walt's lucky rabbit from NBCUniversal in a trade that sent this sportscaster to NBC.",
           "answer": "Al Michaels",
+          "prefix": "Who is",
           "accept": [
             "al michaels",
             "michaels"
@@ -234,8 +244,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which Disneyland landmark is this?",
+          "clue": "Name this Disneyland landmark.",
           "answer": "Sleeping Beauty Castle",
+          "prefix": "What is",
           "accept": [
             "sleeping beauty castle",
             "sleeping beauty's castle",
@@ -264,6 +275,7 @@
           "value": 400,
           "clue": "Name this Rivers of America vessel.",
           "answer": "Mark Twain Riverboat",
+          "prefix": "What is",
           "accept": [
             "mark twain riverboat",
             "mark twain",
@@ -293,6 +305,7 @@
           "value": 600,
           "clue": "Name this Fantasyland ride.",
           "answer": "King Arthur Carrousel",
+          "prefix": "What is",
           "accept": [
             "king arthur carrousel",
             "king arthur carousel",
@@ -323,6 +336,7 @@
           "value": 800,
           "clue": "Name this Tomorrowland ride.",
           "answer": "Autopia",
+          "prefix": "What is",
           "accept": [
             "autopia",
             "the autopia",
@@ -351,6 +365,7 @@
           "value": 1000,
           "clue": "Name this 1955 Fantasyland train ride.",
           "answer": "Casey Jr. Circus Train",
+          "prefix": "What is",
           "accept": [
             "casey jr circus train",
             "casey jr. circus train",
@@ -392,8 +407,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disneyland opened in 1955 in this sunny U.S. state.",
+          "clue": "In 1955, Disneyland opened in this sunny U.S. state.",
           "answer": "California",
+          "prefix": "Where is",
           "accept": [
             "california",
             "ca",
@@ -410,8 +426,9 @@
         },
         {
           "value": 400,
-          "clue": "Disneyland's famous nickname is The ___ Place on Earth. Fill in the blank, then name the whole thing.",
+          "clue": "Disneyland has long been billed by this full nickname, crowning it the most joyful spot on the planet.",
           "answer": "The Happiest Place on Earth",
+          "prefix": "What is",
           "accept": [
             "the happiest place on earth",
             "happiest place on earth"
@@ -429,6 +446,7 @@
           "value": 600,
           "clue": "On a scorching opening day, women's high heels sank into this freshly poured Main Street surface.",
           "answer": "Asphalt",
+          "prefix": "What is",
           "accept": [
             "asphalt",
             "fresh asphalt",
@@ -448,6 +466,7 @@
           "value": 800,
           "clue": "Opening day was broadcast live on TV, and this future U.S. president was one of the hosts.",
           "answer": "Ronald Reagan",
+          "prefix": "Who is",
           "accept": [
             "ronald reagan",
             "reagan"
@@ -463,8 +482,9 @@
         },
         {
           "value": 1000,
-          "clue": "Alongside Ronald Reagan and Bob Cummings, this host of TV's House Party anchored ABC's live opening-day broadcast.",
+          "clue": "Alongside a future president and Bob Cummings, this host of TV's House Party anchored ABC's live opening-day broadcast.",
           "answer": "Art Linkletter",
+          "prefix": "Who is",
           "accept": [
             "art linkletter",
             "linkletter"
@@ -493,8 +513,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Walt Disney was born in 1901 in this big Illinois city, home of the Cubs and the Bears.",
+          "clue": "In 1901, Walt Disney was born in this big Illinois city, home of the Cubs and the Bears.",
           "answer": "Chicago",
+          "prefix": "Where is",
           "accept": [
             "chicago",
             "chicago illinois"
@@ -510,8 +531,9 @@
         },
         {
           "value": 400,
-          "clue": "Walt's middle name, which he shared with his father.",
+          "clue": "Walt shared this middle name with his father.",
           "answer": "Elias",
+          "prefix": "What is",
           "accept": [
             "elias"
           ],
@@ -526,8 +548,9 @@
         },
         {
           "value": 600,
-          "clue": "This small Missouri farm town where Walt spent part of his childhood is said to have inspired Main Street, U.S.A.",
+          "clue": "This small Missouri farm town, where Walt spent part of his childhood, is said to have inspired Main Street, U.S.A.",
           "answer": "Marceline",
+          "prefix": "Where is",
           "accept": [
             "marceline",
             "marceline missouri"
@@ -543,8 +566,9 @@
         },
         {
           "value": 800,
-          "clue": "Walt built a backyard railroad, the Carolwood Pacific. His locomotive was named after his wife Lillian. Name the engine.",
+          "clue": "Walt named the locomotive of his backyard Carolwood Pacific railroad for his wife Lillian, calling it this.",
           "answer": "Lilly Belle",
+          "prefix": "What is",
           "accept": [
             "lilly belle",
             "lily belle",
@@ -562,8 +586,9 @@
         },
         {
           "value": 1000,
-          "clue": "Walt holds the record for the most competitive Academy Awards won by one person. How many?",
+          "clue": "Walt holds the record for the most competitive Academy Awards won by one person: this many.",
           "answer": "22",
+          "prefix": "What is",
           "accept": [
             "22",
             "twenty two",

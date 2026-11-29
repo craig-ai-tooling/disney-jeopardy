@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Up, Wilderness Explorer Russell needs one last badge, for doing this, before he can become a Senior Wilderness Explorer.",
+          "clue": "Wilderness Explorer Russell needs just one more badge, for this, before he can become a Senior Wilderness Explorer.",
           "answer": "Assisting the elderly",
+          "prefix": "What is",
           "accept": [
             "assisting the elderly",
             "helping the elderly",
@@ -47,8 +48,9 @@
         },
         {
           "value": 400,
-          "clue": "Carl's childhood hero, explorer Charles Muntz, travels the world in this giant airship.",
+          "clue": "Carl's childhood hero, explorer Charles Muntz, roams the world in this giant airship.",
           "answer": "The Spirit of Adventure",
+          "prefix": "What is",
           "accept": [
             "the spirit of adventure",
             "spirit of adventure"
@@ -66,6 +68,7 @@
           "value": 600,
           "clue": "Young Ellie makes Carl an honorary member of her club with a badge made from the cap of this drink.",
           "answer": "Grape soda",
+          "prefix": "What is",
           "accept": [
             "grape soda",
             "grape pop",
@@ -83,8 +86,9 @@
         },
         {
           "value": 800,
-          "clue": "In 2009, Up became the first animated film ever to open this famous film festival.",
+          "clue": "In 2009, Up made history as the first animated film ever to open this famous film festival.",
           "answer": "The Cannes Film Festival",
+          "prefix": "What is",
           "accept": [
             "cannes",
             "the cannes film festival",
@@ -101,8 +105,9 @@
         },
         {
           "value": 1000,
-          "clue": "This 2023 Pixar short shows a nervous Carl getting ready for his first date in years, with help from Dug.",
+          "clue": "Dug helps a nervous Carl get ready for his first date in years in this 2023 Pixar short.",
           "answer": "Carl's Date",
+          "prefix": "What is",
           "accept": [
             "carl's date",
             "carls date"
@@ -131,8 +136,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Dumbo learns to fly by flapping these.",
+          "clue": "Dumbo takes flight by flapping these.",
           "answer": "His ears",
+          "prefix": "What are",
           "accept": [
             "his ears",
             "ears",
@@ -150,8 +156,9 @@
         },
         {
           "value": 400,
-          "clue": "To fly to Neverland, it's second star to the right and straight on till this.",
+          "clue": "The way to Neverland: second star to the right and straight on till this.",
           "answer": "Morning",
+          "prefix": "What is",
           "accept": [
             "morning",
             "till morning",
@@ -168,8 +175,9 @@
         },
         {
           "value": 600,
-          "clue": "The magic feather that helps Dumbo believe he can fly comes from this flock of birds.",
+          "clue": "Dumbo's magic feather, which helps him believe he can fly, comes from this flock of birds.",
           "answer": "Crows",
+          "prefix": "What are",
           "accept": [
             "crows",
             "the crows",
@@ -186,8 +194,9 @@
         },
         {
           "value": 800,
-          "clue": "In 2013's Planes, Dusty Crophopper is trained by this grizzled WWII Navy Corsair voiced by Stacy Keach.",
+          "clue": "In 2013's Planes, Dusty Crophopper trains with this grizzled WWII Navy Corsair, voiced by Stacy Keach.",
           "answer": "Skipper Riley",
+          "prefix": "Who is",
           "accept": [
             "skipper riley",
             "skipper"
@@ -203,8 +212,9 @@
         },
         {
           "value": 1000,
-          "clue": "In the cartoon series TaleSpin, Baloo flies cargo in this seaplane.",
+          "clue": "Baloo flies cargo in this seaplane in the cartoon series TaleSpin.",
           "answer": "The Sea Duck",
+          "prefix": "What is",
           "accept": [
             "the sea duck",
             "sea duck"
@@ -233,8 +243,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoomed in. Name the Disney movie.",
+          "clue": "Name this Disney movie from a close-up.",
           "answer": "Up",
+          "prefix": "What is",
           "accept": [
             "up"
           ],
@@ -254,8 +265,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoomed in. Name the Disney movie.",
+          "clue": "Name this Disney movie from a close-up.",
           "answer": "Dumbo",
+          "prefix": "What is",
           "accept": [
             "dumbo"
           ],
@@ -277,6 +289,7 @@
           "value": 600,
           "clue": "Name this film from one frame.",
           "answer": "Tangled",
+          "prefix": "What is",
           "accept": [
             "tangled"
           ],
@@ -301,8 +314,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoomed in. Name the Disney movie.",
+          "clue": "Name this Disney movie from a close-up.",
           "answer": "James and the Giant Peach",
+          "prefix": "What is",
           "accept": [
             "james and the giant peach"
           ],
@@ -324,6 +338,7 @@
           "value": 1000,
           "clue": "Name this film from one frame.",
           "answer": "Treasure Planet",
+          "prefix": "What is",
           "accept": [
             "treasure planet"
           ],
@@ -361,8 +376,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "On this EPCOT attraction, you hang-glide above famous landmarks around the globe.",
+          "clue": "On this EPCOT attraction, guests hang-glide above famous landmarks around the globe.",
           "answer": "Soarin' Around the World",
+          "prefix": "What is",
           "accept": [
             "soarin' around the world",
             "soarin",
@@ -381,8 +397,9 @@
         },
         {
           "value": 400,
-          "clue": "This gondola system, which opened in 2019, links EPCOT and Disney's Hollywood Studios with several resorts.",
+          "clue": "Opened in 2019, this gondola system links EPCOT and Disney's Hollywood Studios with several resorts.",
           "answer": "Disney Skyliner",
+          "prefix": "What is",
           "accept": [
             "disney skyliner",
             "skyliner",
@@ -399,8 +416,9 @@
         },
         {
           "value": 600,
-          "clue": "Soarin' first took flight in 2001 as Soarin' Over California at this park.",
+          "clue": "Soarin' first took flight in 2001, as Soarin' Over California, at this park.",
           "answer": "Disney California Adventure",
+          "prefix": "Where is",
           "accept": [
             "disney california adventure",
             "california adventure",
@@ -418,8 +436,9 @@
         },
         {
           "value": 800,
-          "clue": "During the original Soarin' Over California, guests smelled the blossoms of this fruit as they flew over a grove.",
+          "clue": "On the original Soarin' Over California, guests smelled the blossoms of this fruit while flying over a grove.",
           "answer": "Oranges",
+          "prefix": "What are",
           "accept": [
             "oranges",
             "orange",
@@ -437,8 +456,9 @@
         },
         {
           "value": 1000,
-          "clue": "Disneyland's Skyway gondolas, which opened in 1956, carried guests between Fantasyland and this land.",
+          "clue": "Opened in 1956, Disneyland's Skyway gondolas carried guests between Fantasyland and this land.",
           "answer": "Tomorrowland",
+          "prefix": "Where is",
           "accept": [
             "tomorrowland"
           ],
@@ -466,8 +486,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Mary Poppins floats down to Cherry Tree Lane holding this.",
+          "clue": "Mary Poppins floats down to Cherry Tree Lane holding on to this.",
           "answer": "An umbrella",
+          "prefix": "What is",
           "accept": [
             "umbrella",
             "an umbrella",
@@ -485,8 +506,9 @@
         },
         {
           "value": 400,
-          "clue": "Woody insists Buzz isn't flying, he's just doing this.",
+          "clue": "According to Woody, Buzz isn't flying, he's just doing this.",
           "answer": "Falling with style",
+          "prefix": "What is",
           "accept": [
             "falling with style",
             "falling"
@@ -502,8 +524,9 @@
         },
         {
           "value": 600,
-          "clue": "In Bedknobs and Broomsticks, a magic spell on an enchanted knob lets this piece of furniture fly.",
+          "clue": "In Bedknobs and Broomsticks, a spell on an enchanted knob makes this piece of furniture fly.",
           "answer": "A bed",
+          "prefix": "What is",
           "accept": [
             "bed",
             "a bed",
@@ -521,8 +544,9 @@
         },
         {
           "value": 800,
-          "clue": "In The Rocketeer, Cliff Secord's rocket pack was built by this real-life aviation tycoon, played by Terry O'Quinn.",
+          "clue": "Cliff Secord's rocket pack in The Rocketeer was built by this real-life aviation tycoon, played by Terry O'Quinn.",
           "answer": "Howard Hughes",
+          "prefix": "Who is",
           "accept": [
             "howard hughes",
             "hughes"
@@ -538,8 +562,9 @@
         },
         {
           "value": 1000,
-          "clue": "Besides flying, Pete's dragon friend Elliott has this special power.",
+          "clue": "Besides flying, Pete's dragon pal Elliott has this special power.",
           "answer": "Turning invisible",
+          "prefix": "What is",
           "accept": [
             "turning invisible",
             "invisibility",

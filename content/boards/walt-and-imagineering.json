@@ -26,6 +26,7 @@
           "value": 200,
           "clue": "Name this 1928 cartoon from one frame.",
           "answer": "Steamboat Willie",
+          "prefix": "What is",
           "accept": [
             "steamboat willie"
           ],
@@ -50,8 +51,9 @@
         },
         {
           "value": 400,
-          "clue": "For nearly two decades, Walt Disney himself provided the voice of this character.",
+          "clue": "For nearly two decades, Walt Disney himself was the voice of this character.",
           "answer": "Mickey Mouse",
+          "prefix": "Who is",
           "accept": [
             "mickey mouse",
             "mickey"
@@ -67,8 +69,9 @@
         },
         {
           "value": 600,
-          "clue": "Before Mickey, Walt created this lucky character, but lost the rights to him in 1928.",
+          "clue": "Before Mickey, Walt created this lucky character, then lost the rights to him in 1928.",
           "answer": "Oswald the Lucky Rabbit",
+          "prefix": "Who is",
           "accept": [
             "oswald the lucky rabbit",
             "oswald"
@@ -84,8 +87,9 @@
         },
         {
           "value": 800,
-          "clue": "Steamboat Willie premiered on November 18, 1928, at this Broadway movie house.",
+          "clue": "Mickey's sound debut premiered on November 18, 1928, at this Broadway movie house.",
           "answer": "The Colony Theatre",
+          "prefix": "What is",
           "accept": [
             "colony theatre",
             "the colony theatre",
@@ -106,6 +110,7 @@
           "value": 1000,
           "clue": "Name this 1932 short from one frame.",
           "answer": "Flowers and Trees",
+          "prefix": "What is",
           "accept": [
             "flowers and trees"
           ],
@@ -143,8 +148,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Walt's older brother, who co-founded the company with him and handled all the money.",
+          "clue": "This older brother of Walt co-founded the company with him and handled all the money.",
           "answer": "Roy O. Disney",
+          "prefix": "Who is",
           "accept": [
             "roy",
             "roy disney",
@@ -162,8 +168,9 @@
         },
         {
           "value": 400,
-          "clue": "Walt Disney was born in 1901 in this big Midwestern city.",
+          "clue": "In 1901, Walt Disney was born in this big Midwestern city.",
           "answer": "Chicago",
+          "prefix": "Where is",
           "accept": [
             "chicago"
           ],
@@ -180,6 +187,7 @@
           "value": 600,
           "clue": "Before moving to Hollywood, Walt ran this Kansas City animation studio, which went bankrupt in 1923.",
           "answer": "Laugh-O-Gram Studio",
+          "prefix": "What is",
           "accept": [
             "laugh-o-gram",
             "laugh-o-gram studio",
@@ -198,8 +206,9 @@
         },
         {
           "value": 800,
-          "clue": "Walt's backyard miniature railroad at his Holmby Hills home was called this.",
+          "clue": "Walt's backyard miniature railroad at his Holmby Hills home went by this name.",
           "answer": "Carolwood Pacific Railroad",
+          "prefix": "What is",
           "accept": [
             "carolwood pacific railroad",
             "carolwood pacific",
@@ -216,8 +225,9 @@
         },
         {
           "value": 1000,
-          "clue": "When Walt and Roy opened their first Hollywood studio in 1923, it was called this.",
+          "clue": "Walt's first Hollywood studio, opened in 1923, went by this name.",
           "answer": "Disney Brothers Cartoon Studio",
+          "prefix": "What is",
           "accept": [
             "disney brothers cartoon studio",
             "disney brothers studio",
@@ -247,8 +257,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Walt's Florida resort meets EPCOT's lagoon ring of eleven nations.",
+          "clue": "Walt's Florida resort runs into EPCOT's lagoon-side ring of eleven nations.",
           "answer": "Walt Disney World Showcase",
+          "prefix": "What is",
           "accept": [
             "walt disney world showcase",
             "disney world showcase"
@@ -264,8 +275,9 @@
         },
         {
           "value": 400,
-          "clue": "A skipper-led boat ride full of terrible puns meets the company's fleet of ocean ships.",
+          "clue": "A skipper-led boat ride full of terrible puns runs into the company's fleet of ocean ships.",
           "answer": "Jungle Cruise Line",
+          "prefix": "What is",
           "accept": [
             "jungle cruise line",
             "the jungle cruise line"
@@ -281,8 +293,9 @@
         },
         {
           "value": 600,
-          "clue": "Mickey's 1928 sound debut meets the giant who steals the magic harp in a 1947 beanstalk tale.",
+          "clue": "Mickey's 1928 sound debut runs into the giant who steals the magic harp in a 1947 beanstalk tale.",
           "answer": "Steamboat Willie the Giant",
+          "prefix": "What is",
           "accept": [
             "steamboat willie the giant"
           ],
@@ -297,8 +310,9 @@
         },
         {
           "value": 800,
-          "clue": "Walt's 1955 TV show for kids with mouse ears meets Disneyland's secret, members-only dining spot in New Orleans Square.",
+          "clue": "Walt's 1955 TV show for kids in mouse ears runs into Disneyland's secret, members-only dining spot in New Orleans Square.",
           "answer": "Mickey Mouse Club 33",
+          "prefix": "What is",
           "accept": [
             "mickey mouse club 33"
           ],
@@ -313,8 +327,9 @@
         },
         {
           "value": 1000,
-          "clue": "Walt's rotating theater show from the 1964 World's Fair meets the giant scale model of his planned city of tomorrow, the original EPCOT.",
+          "clue": "Walt's rotating theater show from the 1964 World's Fair runs into the giant scale model of his planned city of tomorrow, the original EPCOT.",
           "answer": "Carousel of Progress City",
+          "prefix": "What is",
           "accept": [
             "carousel of progress city"
           ],
@@ -342,8 +357,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disneyland opened in 1955 in this Southern California city.",
+          "clue": "In 1955, Disneyland opened its gates in this Southern California city.",
           "answer": "Anaheim",
+          "prefix": "Where is",
           "accept": [
             "anaheim"
           ],
@@ -358,8 +374,9 @@
         },
         {
           "value": 400,
-          "clue": "The castle at the heart of Disneyland is named after this princess.",
+          "clue": "The castle at the heart of Disneyland is named for this princess.",
           "answer": "Sleeping Beauty",
+          "prefix": "Who is",
           "accept": [
             "sleeping beauty",
             "aurora",
@@ -376,8 +393,9 @@
         },
         {
           "value": 600,
-          "clue": "Along with Main Street, Adventureland, Frontierland, and Fantasyland, this was one of Disneyland's original lands.",
+          "clue": "Along with Main Street, Adventureland, Frontierland and Fantasyland, this was one of Disneyland's original lands.",
           "answer": "Tomorrowland",
+          "prefix": "Where is",
           "accept": [
             "tomorrowland"
           ],
@@ -392,8 +410,9 @@
         },
         {
           "value": 800,
-          "clue": "Sponsored by TWA, this 1955 Tomorrowland attraction sent guests on a simulated trip into space.",
+          "clue": "Sponsored by TWA, this 1955 Disneyland attraction took guests on a simulated trip into space.",
           "answer": "Rocket to the Moon",
+          "prefix": "What is",
           "accept": [
             "rocket to the moon"
           ],
@@ -408,8 +427,9 @@
         },
         {
           "value": 1000,
-          "clue": "Because of melting asphalt, broken drinking fountains, and huge crowds, Disney staff gave opening day this nickname.",
+          "clue": "Melting asphalt, broken drinking fountains and huge crowds led Disney staff to give opening day this nickname.",
           "answer": "Black Sunday",
+          "prefix": "What is",
           "accept": [
             "black sunday"
           ],
@@ -442,8 +462,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disney's theme park designers are called this, a mix of the words imagination and engineering.",
+          "clue": "Disney's theme park designers go by this name, a mix of the words imagination and engineering.",
           "answer": "Imagineers",
+          "prefix": "Who are",
           "accept": [
             "imagineers",
             "imagineer"
@@ -461,6 +482,7 @@
           "value": 400,
           "clue": "Imagineers invented these lifelike robotic figures, which first appeared in 1963 in the Enchanted Tiki Room.",
           "answer": "Audio-Animatronics",
+          "prefix": "What are",
           "accept": [
             "audio-animatronics",
             "audio animatronics",
@@ -480,6 +502,7 @@
           "value": 600,
           "clue": "Imagineers make Main Street buildings look taller by building each upper floor smaller than the one below, a trick called this.",
           "answer": "Forced perspective",
+          "prefix": "What is",
           "accept": [
             "forced perspective"
           ],
@@ -494,8 +517,9 @@
         },
         {
           "value": 800,
-          "clue": "Walt's word for a tall landmark, like a castle or a mountain, that pulls guests deeper into a park.",
+          "clue": "Walt used this word for a tall landmark, like a castle or a mountain, that pulls guests deeper into a park.",
           "answer": "Weenie",
+          "prefix": "What is",
           "accept": [
             "weenie",
             "a weenie",
@@ -512,8 +536,9 @@
         },
         {
           "value": 1000,
-          "clue": "Before it became Walt Disney Imagineering in 1986, the design company was WED Enterprises. WED stood for this.",
+          "clue": "Before it became Walt Disney Imagineering in 1986, the design company was WED Enterprises, its initials standing for this.",
           "answer": "Walter Elias Disney",
+          "prefix": "Who is",
           "accept": [
             "walter elias disney"
           ],

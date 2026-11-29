@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This snowman loves warm hugs and dreams of summer.",
+          "clue": "This lovable snowman adores warm hugs and dreams of summer.",
           "answer": "Olaf",
+          "prefix": "Who is",
           "accept": [
             "olaf"
           ],
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "Anna and Elsa are the royal sisters of this kingdom.",
+          "clue": "Royal sisters Anna and Elsa hail from this kingdom.",
           "answer": "Arendelle",
+          "prefix": "Where is",
           "accept": [
             "arendelle",
             "arendell"
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "Name this Frozen shopkeeper.",
           "answer": "Oaken",
+          "prefix": "Who is",
           "accept": [
             "oaken",
             "wandering oaken"
@@ -90,6 +93,7 @@
           "value": 800,
           "clue": "Idina Menzel voices Elsa, and this Broadway star of Spring Awakening voices Kristoff.",
           "answer": "Jonathan Groff",
+          "prefix": "Who is",
           "accept": [
             "jonathan groff",
             "groff"
@@ -107,6 +111,7 @@
           "value": 1000,
           "clue": "In this 2015 short, every sneeze Elsa lets out during Anna's birthday creates tiny snowmen called snowgies.",
           "answer": "Frozen Fever",
+          "prefix": "What is",
           "accept": [
             "frozen fever"
           ],
@@ -136,6 +141,7 @@
           "value": 200,
           "clue": "In Winnie the Pooh and the Blustery Day, this kind of weather lifts Piglet into the air like a kite.",
           "answer": "Wind",
+          "prefix": "What is",
           "accept": [
             "wind",
             "a windstorm",
@@ -152,8 +158,9 @@
         },
         {
           "value": 400,
-          "clue": "Mulan buries most of the Hun army under this snowy disaster by firing a rocket at a mountainside.",
+          "clue": "By firing a rocket at a mountainside, Mulan buries most of the Hun army under this snowy disaster.",
           "answer": "An avalanche",
+          "prefix": "What is",
           "accept": [
             "avalanche",
             "an avalanche"
@@ -169,8 +176,9 @@
         },
         {
           "value": 600,
-          "clue": "In Bambi, the forest animals take cover during this song about a spring rainstorm.",
+          "clue": "The forest animals of Bambi take cover during this song about a spring rainstorm.",
           "answer": "Little April Shower",
+          "prefix": "What is",
           "accept": [
             "little april shower",
             "april shower"
@@ -186,8 +194,9 @@
         },
         {
           "value": 800,
-          "clue": "In Fantasia, fairies paint autumn leaves and skate frost across a pond in this segment set to Tchaikovsky.",
+          "clue": "Fairies paint autumn leaves and skate frost across a pond in this Fantasia segment set to Tchaikovsky.",
           "answer": "The Nutcracker Suite",
+          "prefix": "What is",
           "accept": [
             "nutcracker suite",
             "the nutcracker suite",
@@ -204,8 +213,9 @@
         },
         {
           "value": 1000,
-          "clue": "In this 2009 Pixar short, a gloomy gray cloud named Gus sculpts dangerous babies for his stork partner, Peck.",
+          "clue": "Gus, a gloomy gray cloud, sculpts dangerous babies for his stork partner Peck in this 2009 Pixar short.",
           "answer": "Partly Cloudy",
+          "prefix": "What is",
           "accept": [
             "partly cloudy"
           ],
@@ -233,8 +243,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🎈🎈🏠☁️  Hint: a house takes to the sky.",
+          "clue": "🎈🎈🏠☁️  In this film, a house takes to the sky.",
           "answer": "Up",
+          "prefix": "What is",
           "accept": [
             "up"
           ],
@@ -249,8 +260,9 @@
         },
         {
           "value": 400,
-          "clue": "🌊⛵🌀🌺  Hint: the ocean chooses a voyager.",
+          "clue": "🌊⛵🌀🌺  In this film, the ocean chooses a voyager.",
           "answer": "Moana",
+          "prefix": "What is",
           "accept": [
             "moana"
           ],
@@ -265,8 +277,9 @@
         },
         {
           "value": 600,
-          "clue": "🐉💧🌧️⚔️  Hint: the last of her kind is a water dragon.",
+          "clue": "🐉💧🌧️⚔️  In this film, the last of her kind is a water dragon.",
           "answer": "Raya and the Last Dragon",
+          "prefix": "What is",
           "accept": [
             "raya and the last dragon",
             "raya"
@@ -282,8 +295,9 @@
         },
         {
           "value": 800,
-          "clue": "🌋❤️🌋🎶  Hint: a lonely singing Pixar short.",
+          "clue": "🌋❤️🌋🎶  This lonely, singing Pixar short.",
           "answer": "Lava",
+          "prefix": "What is",
           "accept": [
             "lava"
           ],
@@ -298,8 +312,9 @@
         },
         {
           "value": 1000,
-          "clue": "🌧️☂️💙❤️☂️  Hint: two umbrellas fall for each other on a rainy city street.",
+          "clue": "🌧️☂️💙❤️☂️  In this short, two umbrellas fall for each other on a rainy city street.",
           "answer": "The Blue Umbrella",
+          "prefix": "What is",
           "accept": [
             "blue umbrella",
             "the blue umbrella"
@@ -328,8 +343,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At the Twilight Zone Tower of Terror, the Hollywood Tower Hotel's guests vanished one stormy 1939 night after the building was struck by this.",
+          "clue": "At the Twilight Zone Tower of Terror, the Hollywood Tower Hotel's guests vanished one stormy 1939 night when the building was struck by this.",
           "answer": "Lightning",
+          "prefix": "What is",
           "accept": [
             "lightning",
             "a lightning bolt",
@@ -346,8 +362,9 @@
         },
         {
           "value": 400,
-          "clue": "This Walt Disney World water park's legend says a freak snowstorm built a Florida ski resort that quickly melted.",
+          "clue": "Legend says a freak snowstorm built a Florida ski resort that quickly melted into this Walt Disney World water park.",
           "answer": "Blizzard Beach",
+          "prefix": "Where is",
           "accept": [
             "blizzard beach",
             "disney's blizzard beach"
@@ -363,8 +380,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Blizzard Beach slide.",
+          "clue": "Name this water park slide.",
           "answer": "Summit Plummet",
+          "prefix": "What is",
           "accept": [
             "summit plummet"
           ],
@@ -391,6 +409,7 @@
           "value": 800,
           "clue": "Name this mountain at Typhoon Lagoon.",
           "answer": "Mount Mayday",
+          "prefix": "What is",
           "accept": [
             "mount mayday",
             "mt mayday",
@@ -417,8 +436,9 @@
         },
         {
           "value": 1000,
-          "clue": "Blizzard Beach's ski-loving, sunglasses-wearing alligator mascot goes by this name.",
+          "clue": "The ski-loving, sunglasses-wearing alligator mascot of Walt Disney World's snowiest water park goes by this name.",
           "answer": "Ice Gator",
+          "prefix": "Who is",
           "accept": [
             "ice gator",
             "ice"
@@ -447,8 +467,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Finish the lyric from Frozen: Let it go, let it go! The cold never bothered me ...",
+          "clue": "The Frozen lyric 'Let it go, let it go! The cold never bothered me ...' ends this way.",
           "answer": "Anyway",
+          "prefix": "What is",
           "accept": [
             "anyway"
           ],
@@ -463,8 +484,9 @@
         },
         {
           "value": 400,
-          "clue": "Finish the lyric from Mary Poppins: Let's go fly a kite, up to the ...",
+          "clue": "The Mary Poppins lyric 'Let's go fly a kite, up to the ...' ends this way.",
           "answer": "Highest height",
+          "prefix": "What is",
           "accept": [
             "highest height",
             "the highest height"
@@ -480,8 +502,9 @@
         },
         {
           "value": 600,
-          "clue": "Finish Olaf's lyric: Bees'll buzz, kids'll blow dandelion fuzz, and I'll be doing whatever snow does in ...",
+          "clue": "Olaf's lyric 'Bees'll buzz, kids'll blow dandelion fuzz, and I'll be doing whatever snow does in ...' ends this way.",
           "answer": "Summer",
+          "prefix": "What is",
           "accept": [
             "summer",
             "in summer"
@@ -497,8 +520,9 @@
         },
         {
           "value": 800,
-          "clue": "Finish Anna's lyric from For the First Time in Forever: Don't know if I'm elated or gassy, but I'm somewhere in that ...",
+          "clue": "Anna's For the First Time in Forever lyric 'Don't know if I'm elated or gassy, but I'm somewhere in that ...' ends this way.",
           "answer": "Zone",
+          "prefix": "What is",
           "accept": [
             "zone"
           ],
@@ -513,8 +537,9 @@
         },
         {
           "value": 1000,
-          "clue": "Finish the lyric from Winnie the Pooh and the Blustery Day: The rain, rain, rain came down, down, down, in rushing, rising ...",
+          "clue": "The Winnie the Pooh and the Blustery Day lyric 'The rain, rain, rain came down, down, down, in rushing, rising ...' ends this way.",
           "answer": "Rivulets",
+          "prefix": "What is",
           "accept": [
             "rivulets",
             "rivlets",
