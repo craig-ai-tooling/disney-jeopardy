@@ -50,8 +50,9 @@ Real Inside the Magic transcripts are in docs/research/*.txt (style + example cl
   "format": "text|picture|zoom|video|palette|quote|emoji",
   "clues": [ {
     "value": 200,
-    "clue": "Clue shown on screen and read aloud (<= 200 chars, TTS friendly)",
+    "clue": "Jeopardy answer form: a statement whose response is the answer (<= 200 chars, TTS friendly), e.g. \"This lovesick snowman just loves warm hugs.\"",
     "answer": "Canonical short answer",
+    "prefix": "Who is",                   // response wording shown on reveal: \"Who is Olaf?\" (What/Who/Where/When + is/are/was/were; default What is)
     "accept": ["lowercase alternates for typed answers"],
     "choices": ["correct answer (== answer)", "3 plausible wrong answers of the same type"],
     "reveal": "Chet's quip after the reveal: names the answer once + a fun fact / joke (<= 220 chars). Never start with 'The correct answer is' (the server cheers the answer first when someone gets it)",
@@ -63,7 +64,12 @@ Real Inside the Magic transcripts are in docs/research/*.txt (style + example cl
   } x5 values 200,400,600,800,1000 ]
 }
 
-## Finals (content/finals/<part>.json): array of {"film","category","clue","answer","accept","choices","reveal"} - one per wheel film.
+## Finals (content/finals/<part>.json): array of {"film","category","clue","answer","prefix","accept","choices","reveal"} - one per wheel film.
+
+## Jeopardy answer form
+Each clue is the "answer" and contestants respond with the question, as on the show. Write `clue` as a declarative statement that points at the answer with "this/these" ("This sheep, the assistant mayor, is Zootopia's secret villain."), never as a question: no trailing "?", no leading Which/What/Who/Where/When/How/Name. Picture, zoom and video clues may use short captions like "Name this ride." or "This attraction's queue winds past…".
+`prefix` gives the response wording the TV shows on reveal (`response()` in server/match.mjs builds "Who is Olaf?", "What is a rabbit?", "What are the Seven Dwarfs?"); use Who for people/characters, What for things/titles/songs/animals/numbers, Where for places, When for dates. Players don't have to say it: `judge()` accepts answers with or without "what is / who's / where are …".
+`node tools/validate-content.mjs --strict` turns the answer-form checks into errors and requires `prefix` on every clue.
 
 ## Real photos (Wikimedia Commons)
 Picture clues about real places (parks, attractions, castles, hotels, landmarks) may use a freely licensed photo from Wikimedia Commons instead of a prompt:
@@ -78,6 +84,6 @@ The Daily Double sits on a $600-$1000 clue. `node tools/reorder.mjs <board> <cat
 `node tools/difficulty-report.mjs [--board id] [--all]` flags categories whose ramp looks flat by rough heuristics (answer fame in the bank, deep-fact keywords, distractor closeness) and counts picture-only clues; treat it as a hint, not a judge.
 
 ## Picture-only clues (`"format": "picture"` on the clue)
-The image IS the clue and is shown nearly full-screen on TV; `clue` is a short caption (<= 80 chars) like "Name this character", "Which attraction is this?" or "Name this film from one frame".
+The image IS the clue and is shown nearly full-screen on TV; `clue` is a short caption (<= 80 chars) like "Name this character.", "This attraction's queue starts here." or "Name this film from one frame.".
 The image alone must identify the answer, and no title text, logo or signage may give it away. Difficulty comes from the crop: full frame at $200, tight crop / partial / unusual angle at $800-$1000.
 Every board has at least 2-3 picture-only clues; about 1 in 4 boards has a whole picture category (`format: "picture"` on the category and on all 5 clues), e.g. Name That Character, Frame Game, Where in the World Showcase, Cover Story.

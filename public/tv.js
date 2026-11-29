@@ -365,7 +365,7 @@ function clue() {
   else if (answerer) status = `<span style="color:${answerer.color}">${esc(answerer.name)}${c.buzzMs != null && !c.dailyDouble ? ` buzzed in (${(c.buzzMs / 1000).toFixed(2)}s)` : ''} — ${c.mode === 'mc' ? 'pick one!' : 'type or say it!'}</span>`;
   let reveal = '';
   if (ph === 'reveal') {
-    reveal = `<div class="answer">${esc(c.answer)}</div><div class="reveal">${esc(c.reveal)}</div>
+    reveal = `<div class="answer">${esc(c.response || c.answer)}</div><div class="reveal">${esc(c.reveal)}</div>
       <div class="results">${c.results.map((r) => `<div style="--c:${P(r.pid)?.color}">${pname(r.pid)}: “${esc(r.heard || '—')}” ${badge(r.verdict)} <button class="secondary" style="font-size:.9vw;padding:.2vw .6vw" data-nav data-act="override" data-pid="${r.pid}" data-c="${r.verdict === 'correct' ? 0 : 1}">${r.verdict === 'correct' ? 'undo' : 'accept'}</button></div>`).join('')}</div>
       ${S.ruling ? `<div class="ruling">${S.ruling.challenge ? 'Challenge! ' : ''}${pname(S.ruling.pid)} said “${esc(S.ruling.heard)}” — ${S.ruling.by === 'moderator' ? `waiting for moderator ${pname(S.ruling.voters[0])}` : `players are voting (${S.ruling.votes}/${S.ruling.voters.length})`}…</div>` : ''}
       ${S.lastRuling && !S.ruling && S.lastRuling.pid ? `<div class="ruling">Ruling: ${badge(S.lastRuling.accept ? 'correct' : 'wrong')} ${S.lastRuling.accept ? 'ACCEPTED' : 'REJECTED'}</div>` : ''}
@@ -406,7 +406,7 @@ function final() {
     const cur = F.results[F.results.length - 1];
     return `<div class="clue"><div class="meta"><span>Final Jeopardy · ${esc(F.film)}</span><span></span></div>
       <div class="text" style="font-size:2vw;opacity:.85">${esc(F.clue)}</div>
-      ${F.answerShown ? `<div class="answer">${esc(F.answer)}</div><div class="reveal">${esc(F.reveal || '')}</div>` : ''}
+      ${F.answerShown ? `<div class="answer">${esc(F.response || F.answer)}</div><div class="reveal">${esc(F.reveal || '')}</div>` : ''}
       <div class="results">${F.results.map((r) => `<div style="--c:${P(r.pid)?.color}">${pname(r.pid)}: “${esc(r.heard || '—')}” ${badge(r.verdict)} · wagered ${money(F.wagers[r.pid] || 0)}</div>`).join('')}</div>
       ${S.ruling ? `<div class="ruling">Close call! ${S.ruling.by === 'moderator' ? 'Moderator' : 'Players'} deciding…</div>` : ''}
       <button data-nav data-act="next" style="margin-top:1.2vw">${F.step + 1 < F.order.length ? 'Next player ▶' : F.answerShown ? 'Crown the champion! ★' : 'Reveal the answer ▶'}</button>${okHint()}
@@ -513,7 +513,7 @@ function hostReact() {
   const inFinal = !S.clue?.results?.includes(r);
   // Show the real score change: overrides and penalty settings make it differ from the clue value.
   const delta = (P(r.pid)?.score ?? 0) - (prev.players?.find((x) => x.id === r.pid)?.score ?? 0);
-  if (r.verdict === 'correct') verdictBanner(r, inFinal ? r.heard : S.clue?.answer || r.heard, Math.max(delta, 0));
+  if (r.verdict === 'correct') verdictBanner(r, inFinal ? r.heard : S.clue?.response || S.clue?.answer || r.heard, Math.max(delta, 0));
   else {
     document.body.classList.remove('glitching'); void document.body.offsetWidth; document.body.classList.add('glitching');
     setTimeout(() => document.body.classList.remove('glitching'), 800);

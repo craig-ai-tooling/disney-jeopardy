@@ -244,7 +244,7 @@ fun ClueScreen(ctl: Controller, s: GameState, mem: FocusMemory) {
                     }
                 }
                 if (ph == "reveal") {
-                    GoldText(c.answer ?: "", 3.6f)
+                    GoldText(c.response ?: c.answer ?: "", 3.6f)
                     if (!c.reveal.isNullOrBlank()) Txt(c.reveal, 1.6f, Modifier.padding(horizontal = 3.vw), weight = FontWeight.Bold, color = Color(0xE6FFFFFF))
                     FlowRow(horizontalArrangement = Arrangement.Center) {
                         for (r in c.results) ResultLine(s, r) {
@@ -346,7 +346,7 @@ fun FinalScreen(ctl: Controller, s: GameState, mem: FocusMemory) {
                 Meta("Final Jeopardy · ${f.film}", "")
                 Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.SpaceEvenly) {
                     Txt(f.clue ?: "", 2f, Modifier.alpha(.85f).padding(horizontal = 2.vw))
-                    if (f.answerShown) { GoldText(f.answer ?: "", 3.6f); if (!f.reveal.isNullOrBlank()) Txt(f.reveal, 1.6f, weight = FontWeight.Bold) }
+                    if (f.answerShown) { GoldText(f.response ?: f.answer ?: "", 3.6f); if (!f.reveal.isNullOrBlank()) Txt(f.reveal, 1.6f, weight = FontWeight.Bold) }
                     FlowRow(horizontalArrangement = Arrangement.Center) { for (r in f.results) ResultLine(s, r, " · wagered ${money(f.wagers[r.pid] ?: 0)}") }
                     if (s.ruling != null) Ruling("Close call! ${if (s.ruling.by == "moderator") "Moderator" else "Players"} deciding…")
                     TvButton(if (f.step + 1 < f.order.size) "Next player ▶" else if (f.answerShown) "Crown the champion! ★" else "Reveal the answer ▶", "next", mem) { ctl.send("next") }

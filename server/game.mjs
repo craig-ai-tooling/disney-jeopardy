@@ -1,6 +1,6 @@
 // Room state machine. The server is authoritative for buzzing, scoring and timing; the TV renders and narrates.
 import crypto from 'node:crypto';
-import { judge } from './match.mjs';
+import { judge, response } from './match.mjs';
 import { pick as line, plain } from './lines.mjs';
 import { coldOpen } from './coldopens.mjs';
 import { HOSTS, hostById, voiceFor } from './hosts.mjs';
@@ -702,7 +702,7 @@ export class Room {
       dailyDouble: Boolean(this.dd), wager: this.dd?.wager ?? null, ddPlayer: this.dd?.pid || null,
       choices: c.choices, eliminated: [...c.eliminated], attempted: [...c.attempted], answerer: c.answerer, mode: c.mode || null,
       buzzOpen: c.buzzOpen, buzzMs: c.buzzMs ?? null, buzzOrder: c.buzzOrder || [],
-      answer: revealed ? c.q.answer : null, reveal: revealed ? plain(c.q.reveal) : null,
+      answer: revealed ? c.q.answer : null, response: revealed ? response(c.q) : null, reveal: revealed ? plain(c.q.reveal) : null,
       results: c.results.map((r) => ({ ...r })),
     };
   }
@@ -750,7 +750,7 @@ export class Room {
       clue: showClue ? plain(F.chosen.clue) : null, choices: showClue ? F.choices : null,
       entrants: [...F.entrants], wagered: [...F.wagers.keys()], answered: [...F.answers.keys()],
       order: F.order, step: F.step, answerShown: Boolean(F.answerShown),
-      answer: F.answerShown ? F.chosen.answer : null, reveal: F.answerShown ? plain(F.chosen.reveal) : null,
+      answer: F.answerShown ? F.chosen.answer : null, response: F.answerShown ? response(F.chosen) : null, reveal: F.answerShown ? plain(F.chosen.reveal) : null,
       results: revealed ? shown.map((pid) => F.answers.get(pid)) : [],
       wagers: revealed ? Object.fromEntries(shown.map((pid) => [pid, F.wagers.get(pid) || 0])) : {},
     };
