@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Dwayne Johnson plays riverboat skipper Frank in this 2021 movie based on a classic Adventureland boat ride.",
+          "clue": "This 2021 movie, based on a classic Adventureland boat ride, stars Dwayne Johnson as skipper Frank.",
           "answer": "Jungle Cruise",
+          "prefix": "What is",
           "accept": [
             "jungle cruise",
             "the jungle cruise"
@@ -45,8 +46,9 @@
         },
         {
           "value": 400,
-          "clue": "Eddie Murphy starred in a 2003 movie based on this spooky Liberty Square ride.",
+          "clue": "A 2003 Eddie Murphy movie was based on this spooky Liberty Square ride.",
           "answer": "The Haunted Mansion",
+          "prefix": "What is",
           "accept": [
             "the haunted mansion",
             "haunted mansion"
@@ -62,8 +64,9 @@
         },
         {
           "value": 600,
-          "clue": "George Clooney starred in this 2015 movie named after an entire Magic Kingdom land.",
+          "clue": "This 2015 George Clooney movie is named after an entire Magic Kingdom land.",
           "answer": "Tomorrowland",
+          "prefix": "What is",
           "accept": [
             "tomorrowland"
           ],
@@ -78,8 +81,9 @@
         },
         {
           "value": 800,
-          "clue": "Frontierland's banjo-strumming bear band got their own live-action movie in 2002, called this.",
+          "clue": "Frontierland's banjo-strumming bear band got its own 2002 live-action movie, titled this.",
           "answer": "The Country Bears",
+          "prefix": "What is",
           "accept": [
             "the country bears",
             "country bears"
@@ -95,8 +99,9 @@
         },
         {
           "value": 1000,
-          "clue": "Brian De Palma's 2000 sci-fi film shares its name with this Tomorrowland ride that closed in 1993.",
+          "clue": "This Tomorrowland ride, closed in 1993, shares its name with Brian De Palma's 2000 sci-fi film.",
           "answer": "Mission to Mars",
+          "prefix": "What is",
           "accept": [
             "mission to mars"
           ],
@@ -124,8 +129,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Fans hunt all over the parks for these secret three-circle shapes tucked into designs and decorations.",
+          "clue": "Fans hunt the parks for these secret three-circle shapes tucked into designs and decorations.",
           "answer": "Hidden Mickeys",
+          "prefix": "What are",
           "accept": [
             "hidden mickeys",
             "hidden mickey",
@@ -143,8 +149,9 @@
         },
         {
           "value": 400,
-          "clue": "Liberty Square's Liberty Tree is hung with 13 lanterns representing these.",
+          "clue": "The 13 lanterns hung on Liberty Square's Liberty Tree represent these.",
           "answer": "The 13 original colonies",
+          "prefix": "What are",
           "accept": [
             "the 13 original colonies",
             "13 colonies",
@@ -164,8 +171,9 @@
         },
         {
           "value": 600,
-          "clue": "Magic Kingdom sits on top of a network of tunnels that cast members use to move around unseen. They're called these.",
+          "clue": "Cast members move around Magic Kingdom unseen through these tunnels beneath the park.",
           "answer": "Utilidors",
+          "prefix": "What are",
           "accept": [
             "utilidors",
             "the utilidors",
@@ -184,8 +192,9 @@
         },
         {
           "value": 800,
-          "clue": "In Liberty Square, a brownish strip down the middle of the walkway represents this, like streets in colonial times.",
+          "clue": "The brownish strip down the middle of Liberty Square's walkway represents this, like streets in colonial times.",
           "answer": "Sewage",
+          "prefix": "What is",
           "accept": [
             "sewage",
             "gutter sewage",
@@ -204,8 +213,9 @@
         },
         {
           "value": 1000,
-          "clue": "This Imagineer designed the five Cinderella Castle mosaics, made from more than 300,000 pieces of glass.",
+          "clue": "This Imagineer designed the five Cinderella Castle mosaics from more than 300,000 pieces of glass.",
           "answer": "Dorothea Redmond",
+          "prefix": "Who is",
           "accept": [
             "dorothea redmond",
             "redmond"
@@ -236,6 +246,7 @@
           "value": 200,
           "clue": "Name this Liberty Square replica.",
           "answer": "The Liberty Bell",
+          "prefix": "What is",
           "accept": [
             "the liberty bell",
             "liberty bell",
@@ -262,8 +273,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the show inside this theater.",
+          "clue": "This show plays inside the theater shown here.",
           "answer": "The Hall of Presidents",
+          "prefix": "What is",
           "accept": [
             "the hall of presidents",
             "hall of presidents"
@@ -291,6 +303,7 @@
           "value": 600,
           "clue": "Name this Adventureland show.",
           "answer": "Walt Disney's Enchanted Tiki Room",
+          "prefix": "What is",
           "accept": [
             "walt disney's enchanted tiki room",
             "enchanted tiki room",
@@ -318,8 +331,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the attraction in this tree.",
+          "clue": "This attraction is built in the tree shown here.",
           "answer": "Swiss Family Treehouse",
+          "prefix": "What is",
           "accept": [
             "swiss family treehouse",
             "swiss family robinson treehouse",
@@ -346,8 +360,9 @@
         },
         {
           "value": 1000,
-          "clue": "Harper's Mill stood on which attraction?",
+          "clue": "Harper's Mill stood on this attraction.",
           "answer": "Tom Sawyer Island",
+          "prefix": "What is",
           "accept": [
             "tom sawyer island",
             "tom sawyer",
@@ -387,8 +402,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At this Tomorrowland attraction, even little kids can steer a gas-powered car around a track.",
+          "clue": "Even little kids can steer a gas-powered car around a track at this Tomorrowland attraction.",
           "answer": "Tomorrowland Speedway",
+          "prefix": "What is",
           "accept": [
             "tomorrowland speedway",
             "grand prix raceway",
@@ -406,8 +422,9 @@
         },
         {
           "value": 400,
-          "clue": "On Buzz Lightyear's Space Ranger Spin, guests zap targets to defeat this evil emperor.",
+          "clue": "Guests on Buzz Lightyear's Space Ranger Spin zap targets to defeat this evil emperor.",
           "answer": "Emperor Zurg",
+          "prefix": "Who is",
           "accept": [
             "emperor zurg",
             "zurg"
@@ -423,8 +440,9 @@
         },
         {
           "value": 600,
-          "clue": "This Sherman Brothers song plays as the Carousel of Progress theater rotates.",
+          "clue": "The Carousel of Progress theater rotates to this Sherman Brothers song.",
           "answer": "There's a Great Big Beautiful Tomorrow",
+          "prefix": "What is",
           "accept": [
             "there's a great big beautiful tomorrow",
             "a great big beautiful tomorrow",
@@ -441,8 +459,9 @@
         },
         {
           "value": 800,
-          "clue": "Walt Disney's Carousel of Progress debuted at this event in 1964.",
+          "clue": "Walt Disney's Carousel of Progress debuted at this 1964 event.",
           "answer": "The New York World's Fair",
+          "prefix": "What is",
           "accept": [
             "the new york world's fair",
             "1964 world's fair",
@@ -461,8 +480,9 @@
         },
         {
           "value": 1000,
-          "clue": "Since 1994, the father in Carousel of Progress has been voiced by this narrator of A Christmas Story.",
+          "clue": "This narrator of A Christmas Story has voiced the Carousel of Progress father since 1994.",
           "answer": "Jean Shepherd",
+          "prefix": "Who is",
           "accept": [
             "jean shepherd"
           ],
@@ -490,8 +510,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "On Main Street, U.S.A., you can ride a streetcar pulled by one of these animals.",
+          "clue": "One of these animals pulls the streetcar you can ride on Main Street, U.S.A.",
           "answer": "A horse",
+          "prefix": "What is",
           "accept": [
             "a horse",
             "horse",
@@ -508,8 +529,9 @@
         },
         {
           "value": 400,
-          "clue": "Casey's Corner, named after a famous baseball poem, is best known for this ballpark food.",
+          "clue": "Casey's Corner, named for a famous baseball poem, is best known for this ballpark food.",
           "answer": "Hot dogs",
+          "prefix": "What are",
           "accept": [
             "hot dogs",
             "corn dogs",
@@ -529,6 +551,7 @@
           "value": 600,
           "clue": "The secret suite inside Cinderella Castle was originally planned for this group.",
           "answer": "The Disney family",
+          "prefix": "Who are",
           "accept": [
             "the disney family",
             "disney executives",
@@ -547,8 +570,9 @@
         },
         {
           "value": 800,
-          "clue": "This barbershop quartet in straw boater hats sings on Main Street, U.S.A.",
+          "clue": "Straw boater hats top this barbershop quartet that sings on Main Street, U.S.A.",
           "answer": "The Dapper Dans",
+          "prefix": "Who are",
           "accept": [
             "the dapper dans",
             "dapper dans"
@@ -564,8 +588,9 @@
         },
         {
           "value": 1000,
-          "clue": "The steam locomotives on the Walt Disney World Railroad were found in a train boneyard in this country and restored.",
+          "clue": "The Walt Disney World Railroad's steam locomotives were found in a train boneyard in this country, then restored.",
           "answer": "Mexico",
+          "prefix": "Where is",
           "accept": [
             "mexico"
           ],

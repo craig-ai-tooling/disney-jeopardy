@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At the start of Peter Pan, Peter comes back to the Darling house looking for this, which Wendy later sews back on.",
+          "clue": "Peter returns to the Darling house looking for this at the start of Peter Pan, and Wendy later sews it back on.",
           "answer": "His shadow",
+          "prefix": "What is",
           "accept": [
             "shadow",
             "his shadow"
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "Captain Hook lost his hand to this animal, which now follows him everywhere.",
+          "clue": "Having had a taste of Captain Hook's hand, this animal now follows him everywhere.",
           "answer": "A crocodile",
+          "prefix": "What is",
           "accept": [
             "crocodile",
             "a crocodile",
@@ -64,8 +66,9 @@
         },
         {
           "value": 600,
-          "clue": "Why does the crocodile go tick-tock? Because it swallowed one of these.",
+          "clue": "The crocodile goes tick-tock because it swallowed one of these.",
           "answer": "A clock",
+          "prefix": "What is",
           "accept": [
             "clock",
             "a clock",
@@ -83,8 +86,9 @@
         },
         {
           "value": 800,
-          "clue": "Peter Pan's gang of Lost Boys has this many members in the 1953 film.",
+          "clue": "In the 1953 film, Peter Pan's gang of Lost Boys numbers this many.",
           "answer": "Six",
+          "prefix": "What is",
           "accept": [
             "six",
             "6"
@@ -100,8 +104,9 @@
         },
         {
           "value": 1000,
-          "clue": "The Lost Boys' secret underground hideout is hidden inside this spooky-sounding tree.",
+          "clue": "This spooky-sounding tree hides the Lost Boys' secret underground hideout.",
           "answer": "Hangman's Tree",
+          "prefix": "Where is",
           "accept": [
             "hangman's tree",
             "hangmans tree",
@@ -131,8 +136,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Finding Nemo, Nemo is scooped up by a diver and ends up in a fish tank in this kind of office.",
+          "clue": "A diver scoops up Nemo, and he ends up in a fish tank in this kind of office.",
           "answer": "A dentist's office",
+          "prefix": "Where is",
           "accept": [
             "dentist",
             "a dentist",
@@ -151,8 +157,9 @@
         },
         {
           "value": 400,
-          "clue": "In Toy Story 2, Woody is taken by this greedy toy collector who dresses up as a chicken on TV.",
+          "clue": "This greedy toy collector, who dresses as a chicken on TV, takes Woody in Toy Story 2.",
           "answer": "Al",
+          "prefix": "Who is",
           "accept": [
             "al",
             "al mcwhiggin"
@@ -168,8 +175,9 @@
         },
         {
           "value": 600,
-          "clue": "In Coco, Miguel ends up in the Land of the Dead after taking this from Ernesto de la Cruz's tomb.",
+          "clue": "Miguel lands in the Land of the Dead after taking this from Ernesto de la Cruz's tomb in Coco.",
           "answer": "His guitar",
+          "prefix": "What is",
           "accept": [
             "guitar",
             "a guitar",
@@ -187,8 +195,9 @@
         },
         {
           "value": 800,
-          "clue": "In Moana, Maui's lost magical fishhook ends up in this realm of monsters.",
+          "clue": "Maui's lost magical fishhook ends up in this realm of monsters in Moana.",
           "answer": "Lalotai",
+          "prefix": "Where is",
           "accept": [
             "lalotai"
           ],
@@ -203,8 +212,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Atlantis: The Lost Empire, Milo uses this book to guide the expedition to the lost city.",
+          "clue": "In Atlantis: The Lost Empire, this book guides Milo's expedition to the lost city.",
           "answer": "The Shepherd's Journal",
+          "prefix": "What is",
           "accept": [
             "shepherd's journal",
             "shepherds journal",
@@ -235,8 +245,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Someone left this shiny gold oil lamp in the bin. Who lives inside it?",
+          "clue": "Someone left the shiny gold oil lamp shown here in the bin. This character lives inside it.",
           "answer": "Genie",
+          "prefix": "Who is",
           "accept": [
             "genie",
             "the genie"
@@ -257,8 +268,9 @@
         },
         {
           "value": 400,
-          "clue": "This heavy cookware was found in the bin. Who uses it as a weapon?",
+          "clue": "The heavy cookware shown here was found in the bin. This heroine uses it as a weapon.",
           "answer": "Rapunzel",
+          "prefix": "Who is",
           "accept": [
             "rapunzel"
           ],
@@ -278,8 +290,9 @@
         },
         {
           "value": 600,
-          "clue": "Someone lost this shiny dinglehopper. Who's it belong to?",
+          "clue": "Someone lost the shiny dinglehopper shown here. It belongs to this character.",
           "answer": "Ariel",
+          "prefix": "Who is",
           "accept": [
             "ariel"
           ],
@@ -299,8 +312,9 @@
         },
         {
           "value": 800,
-          "clue": "Found in the bin: this checked cap and magnifying glass. Who's the tiny detective?",
+          "clue": "Found in the bin: the checked cap and magnifying glass shown here, owned by this tiny detective.",
           "answer": "Basil of Baker Street",
+          "prefix": "Who is",
           "accept": [
             "basil",
             "basil of baker street"
@@ -321,8 +335,9 @@
         },
         {
           "value": 1000,
-          "clue": "This gold pocket watch, smeared with butter and jam, was left behind. Who lost it?",
+          "clue": "The gold pocket watch shown here, smeared with butter and jam, was left behind by this character.",
           "answer": "The White Rabbit",
+          "prefix": "Who is",
           "accept": [
             "white rabbit",
             "the white rabbit"
@@ -356,8 +371,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At Epcot's The Seas pavilion, you ride a clamshell to help find this lost clownfish.",
+          "clue": "You ride a clamshell to help find this lost clownfish at Epcot's The Seas pavilion.",
           "answer": "Nemo",
+          "prefix": "Who is",
           "accept": [
             "nemo"
           ],
@@ -372,8 +388,9 @@
         },
         {
           "value": 400,
-          "clue": "In Magic Kingdom's Adventureland, you can climb a giant treehouse built by this shipwrecked family.",
+          "clue": "This shipwrecked family built the giant treehouse you can climb in Magic Kingdom's Adventureland.",
           "answer": "The Swiss Family Robinson",
+          "prefix": "Who are",
           "accept": [
             "swiss family robinson",
             "the swiss family robinson",
@@ -391,8 +408,9 @@
         },
         {
           "value": 600,
-          "clue": "Disneyland's Indiana Jones Adventure takes you into a lost temple of this goddess.",
+          "clue": "A lost temple of this goddess is the setting of Disneyland's Indiana Jones Adventure.",
           "answer": "Mara",
+          "prefix": "Who is",
           "accept": [
             "mara"
           ],
@@ -407,8 +425,9 @@
         },
         {
           "value": 800,
-          "clue": "At Hong Kong Disneyland's Mystic Manor, Lord Henry Mystic's mischievous pet monkey is named this.",
+          "clue": "Lord Henry Mystic's mischievous pet monkey at Hong Kong Disneyland's Mystic Manor is this character.",
           "answer": "Albert",
+          "prefix": "Who is",
           "accept": [
             "albert"
           ],
@@ -423,8 +442,9 @@
         },
         {
           "value": 1000,
-          "clue": "Disneyland's Indiana Jones ride is the Temple of the Forbidden Eye. Tokyo DisneySea's is the Temple of this.",
+          "clue": "Disneyland's Indiana Jones ride is the Temple of the Forbidden Eye; Tokyo DisneySea's is the Temple of this.",
           "answer": "The Crystal Skull",
+          "prefix": "What is",
           "accept": [
             "the crystal skull",
             "crystal skull"
@@ -453,8 +473,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Encanto, the Madrigal family doesn't talk about this missing uncle.",
+          "clue": "The Madrigal family doesn't talk about this missing uncle in Encanto.",
           "answer": "Bruno",
+          "prefix": "Who is",
           "accept": [
             "bruno",
             "bruno madrigal",
@@ -473,6 +494,7 @@
           "value": 400,
           "clue": "Name this rare bird.",
           "answer": "Kevin",
+          "prefix": "Who is",
           "accept": [
             "kevin"
           ],
@@ -497,8 +519,9 @@
         },
         {
           "value": 600,
-          "clue": "In Hercules, baby Hercules is kidnapped from Mount Olympus on the orders of this god.",
+          "clue": "This god orders baby Hercules kidnapped from Mount Olympus.",
           "answer": "Hades",
+          "prefix": "Who is",
           "accept": [
             "hades"
           ],
@@ -515,6 +538,7 @@
           "value": 800,
           "clue": "Name this missing orphan.",
           "answer": "Penny",
+          "prefix": "Who is",
           "accept": [
             "penny"
           ],
@@ -539,8 +563,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Finding Dory, Dory searches for her long-lost parents. Name them.",
+          "clue": "Dory spends Finding Dory searching for these long-lost parents of hers.",
           "answer": "Jenny and Charlie",
+          "prefix": "Who are",
           "accept": [
             "jenny and charlie",
             "charlie and jenny",

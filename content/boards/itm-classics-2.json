@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This Disneyland dark ride, an opening-day attraction in 1955, is based on the film's half about a reckless amphibian.",
+          "clue": "This opening-day 1955 Disneyland dark ride is based on the film's half about a reckless amphibian.",
           "answer": "Mr. Toad's Wild Ride",
+          "prefix": "What is",
           "accept": [
             "mr toad's wild ride",
             "mr. toad's wild ride",
@@ -47,8 +48,9 @@
         },
         {
           "value": 400,
-          "clue": "Bing Crosby narrates the half of the film based on this Washington Irving story.",
+          "clue": "Bing Crosby narrates the film's half based on this Washington Irving tale.",
           "answer": "The Legend of Sleepy Hollow",
+          "prefix": "What is",
           "accept": [
             "the legend of sleepy hollow",
             "legend of sleepy hollow",
@@ -65,8 +67,9 @@
         },
         {
           "value": 600,
-          "clue": "In the film's big chase, the Headless Horseman hurls this flaming object at poor Ichabod Crane.",
+          "clue": "The Headless Horseman ends the big chase by hurling this flaming object at poor Ichabod Crane.",
           "answer": "A pumpkin",
+          "prefix": "What is",
           "accept": [
             "pumpkin",
             "a pumpkin",
@@ -86,8 +89,9 @@
         },
         {
           "value": 800,
-          "clue": "Toad's loyal and rather posh horse goes by this name.",
+          "clue": "Toad's loyal and rather posh horse is this character.",
           "answer": "Cyril Proudbottom",
+          "prefix": "Who is",
           "accept": [
             "cyril",
             "cyril proudbottom",
@@ -104,8 +108,9 @@
         },
         {
           "value": 1000,
-          "clue": "This sneaky tavern keeper is the real thief who steals the motorcar and lets Toad take the blame.",
+          "clue": "This sneaky tavern keeper really steals the motorcar and lets Toad take the blame.",
           "answer": "Mr. Winky",
+          "prefix": "Who is",
           "accept": [
             "winky",
             "mr winky",
@@ -135,8 +140,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disney owns this sports network, whose four letters originally stood for Entertainment and Sports Programming Network.",
+          "clue": "Disney owns this sports network, its four letters first standing for Entertainment and Sports Programming Network.",
           "answer": "ESPN",
+          "prefix": "What is",
           "accept": [
             "espn"
           ],
@@ -151,8 +157,9 @@
         },
         {
           "value": 400,
-          "clue": "Robin Roberts has co-anchored this ABC morning show since 2005.",
+          "clue": "Since 2005, Robin Roberts has co-anchored this ABC morning show.",
           "answer": "Good Morning America",
+          "prefix": "What is",
           "accept": [
             "good morning america",
             "gma"
@@ -168,8 +175,9 @@
         },
         {
           "value": 600,
-          "clue": "At the start of Up, young Carl watches a newsreel about this famous explorer, his childhood hero.",
+          "clue": "Young Carl watches a newsreel about this famous explorer, his childhood hero, at the start of Up.",
           "answer": "Charles Muntz",
+          "prefix": "Who is",
           "accept": [
             "muntz",
             "charles muntz",
@@ -187,8 +195,9 @@
         },
         {
           "value": 800,
-          "clue": "In the U.S. version of Zootopia, the ZNN news co-anchor is this antlered animal. In Japan, it's a raccoon dog instead.",
+          "clue": "Zootopia's U.S. ZNN news co-anchor is this antlered animal; in Japan, a raccoon dog takes the desk.",
           "answer": "A moose",
+          "prefix": "What is",
           "accept": [
             "moose",
             "a moose"
@@ -204,8 +213,9 @@
         },
         {
           "value": 1000,
-          "clue": "Disney comics turned this 1930s mouse into a newspaper reporter, Mickey's sister, and the mom of Morty and Ferdie.",
+          "clue": "Disney comics made this 1930s mouse a newspaper reporter, Mickey's sister, and mom to Morty and Ferdie.",
           "answer": "Felicity Fieldmouse",
+          "prefix": "Who is",
           "accept": [
             "felicity",
             "felicity fieldmouse",
@@ -239,6 +249,7 @@
           "value": 200,
           "clue": "Name this short from one frame.",
           "answer": "Steamboat Willie",
+          "prefix": "What is",
           "accept": [
             "steamboat willie"
           ],
@@ -263,8 +274,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the 1940 film where this hat causes a lot of trouble.",
+          "clue": "The hat shown here causes a lot of trouble in this 1940 film.",
           "answer": "Fantasia",
+          "prefix": "What is",
           "accept": [
             "fantasia"
           ],
@@ -288,8 +300,9 @@
         },
         {
           "value": 600,
-          "clue": "Mickey trades the family cow for these. Name the 1947 package film.",
+          "clue": "Mickey trades the family cow for what's shown here in this 1947 package film.",
           "answer": "Fun and Fancy Free",
+          "prefix": "What is",
           "accept": [
             "fun and fancy free",
             "mickey and the beanstalk"
@@ -312,6 +325,7 @@
           "value": 800,
           "clue": "Name this 1983 short from one frame.",
           "answer": "Mickey's Christmas Carol",
+          "prefix": "What is",
           "accept": [
             "mickey's christmas carol",
             "mickeys christmas carol",
@@ -340,6 +354,7 @@
           "value": 1000,
           "clue": "Name this 1990 short from one frame.",
           "answer": "The Prince and the Pauper",
+          "prefix": "What is",
           "accept": [
             "the prince and the pauper",
             "prince and the pauper"
@@ -378,8 +393,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Alphabetize this! Which comes first: Haunted Mansion, Space Mountain, Dumbo the Flying Elephant, Peter Pan's Flight?",
+          "clue": "Alphabetically, this attraction comes first: Haunted Mansion, Space Mountain, Dumbo the Flying Elephant, Peter Pan's Flight.",
           "answer": "Dumbo the Flying Elephant",
+          "prefix": "What is",
           "accept": [
             "dumbo the flying elephant",
             "dumbo the flying elephant"
@@ -395,8 +411,9 @@
         },
         {
           "value": 400,
-          "clue": "Alphabetize this! Which comes first: Soarin', Test Track, Mission: SPACE, Frozen Ever After?",
+          "clue": "Alphabetically, this attraction comes first: Soarin', Test Track, Mission: SPACE, Frozen Ever After.",
           "answer": "Frozen Ever After",
+          "prefix": "What is",
           "accept": [
             "frozen ever after",
             "frozen ever after"
@@ -412,8 +429,9 @@
         },
         {
           "value": 600,
-          "clue": "Alphabetize this! Which comes first: Kilimanjaro Safaris, Expedition Everest, Na'vi River Journey, DINOSAUR?",
+          "clue": "Alphabetically, this attraction comes first: Kilimanjaro Safaris, Expedition Everest, Na'vi River Journey, DINOSAUR.",
           "answer": "DINOSAUR",
+          "prefix": "What is",
           "accept": [
             "dinosaur",
             "dinosaur"
@@ -429,8 +447,9 @@
         },
         {
           "value": 800,
-          "clue": "Alphabetize this! Which comes first: Star Tours, Slinky Dog Dash, Spaceship Earth, Seven Dwarfs Mine Train?",
+          "clue": "Alphabetically, this attraction comes first: Star Tours, Slinky Dog Dash, Spaceship Earth, Seven Dwarfs Mine Train.",
           "answer": "Seven Dwarfs Mine Train",
+          "prefix": "What is",
           "accept": [
             "seven dwarfs mine train",
             "seven dwarfs mine train"
@@ -446,8 +465,9 @@
         },
         {
           "value": 1000,
-          "clue": "Alphabetize this! Which comes first: Mickey's PhilharMagic, Main Street Vehicles, Magic Carpets of Aladdin, Mad Tea Party?",
+          "clue": "Alphabetically, this attraction comes first: Mickey's PhilharMagic, Main Street Vehicles, Magic Carpets of Aladdin, Mad Tea Party.",
           "answer": "Mad Tea Party",
+          "prefix": "What is",
           "accept": [
             "mad tea party",
             "mad tea party"
@@ -476,8 +496,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Rhyme time: the scent of Beauty and the Beast's bookworm heroine.",
+          "clue": "Beauty and the Beast's bookworm heroine gives off this rhyming scent.",
           "answer": "Belle smell",
+          "prefix": "What is",
           "accept": [
             "belle smell",
             "belle's smell",
@@ -494,8 +515,9 @@
         },
         {
           "value": 400,
-          "clue": "Rhyme time: the sound Pooh's gloomy donkey pal makes while he naps.",
+          "clue": "Pooh's gloomy donkey pal makes this rhyming sound while he naps.",
           "answer": "Eeyore snore",
+          "prefix": "What is",
           "accept": [
             "eeyore snore",
             "eeyore's snore",
@@ -512,8 +534,9 @@
         },
         {
           "value": 600,
-          "clue": "Rhyme time: the reading material of Peter Pan's pirate enemy.",
+          "clue": "Peter Pan's pirate enemy curls up with this rhyming reading material.",
           "answer": "Hook book",
+          "prefix": "What is",
           "accept": [
             "hook book",
             "hook's book",
@@ -531,8 +554,9 @@
         },
         {
           "value": 800,
-          "clue": "Rhyme time: the place where the giggly hyena from The Lion King sleeps.",
+          "clue": "The giggly hyena from The Lion King sleeps in this rhyming spot.",
           "answer": "Ed's bed",
+          "prefix": "What is",
           "accept": [
             "ed bed",
             "ed's bed",
@@ -549,8 +573,9 @@
         },
         {
           "value": 1000,
-          "clue": "Rhyme time: a little gadget belonging to Ratigan's peg-legged bat in The Great Mouse Detective.",
+          "clue": "Ratigan's peg-legged bat in The Great Mouse Detective owns this rhyming little gadget.",
           "answer": "Fidget's widget",
+          "prefix": "What is",
           "accept": [
             "fidget widget",
             "fidget's widget",

@@ -31,6 +31,7 @@
           "value": 200,
           "clue": "Woody's Roundup gang includes Jessie, Stinky Pete and this loyal horse.",
           "answer": "Bullseye",
+          "prefix": "Who is",
           "accept": [
             "bullseye",
             "bulls-eye",
@@ -47,8 +48,9 @@
         },
         {
           "value": 400,
-          "clue": "In Toy Story 2, greedy Al plans to sell Woody to a toy museum in this country.",
+          "clue": "Greedy Al plans to sell Woody to a toy museum in this country in Toy Story 2.",
           "answer": "Japan",
+          "prefix": "Where is",
           "accept": [
             "japan",
             "tokyo"
@@ -64,8 +66,9 @@
         },
         {
           "value": 600,
-          "clue": "Lotso, the bear in charge of Sunnyside Daycare in Toy Story 3, smells like this fruit.",
+          "clue": "Lotso, Sunnyside Daycare's bear boss in Toy Story 3, smells like this fruit.",
           "answer": "Strawberries",
+          "prefix": "What are",
           "accept": [
             "strawberries",
             "strawberry"
@@ -81,8 +84,9 @@
         },
         {
           "value": 800,
-          "clue": "In Toy Story 2, the owner of this toy store stars in its TV ads wearing a chicken suit.",
+          "clue": "The owner of this toy store stars in its TV ads in a chicken suit in Toy Story 2.",
           "answer": "Al's Toy Barn",
+          "prefix": "What is",
           "accept": [
             "al's toy barn",
             "als toy barn",
@@ -99,8 +103,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Toy Story 4, Woody finds Gabby Gabby at this antique store.",
+          "clue": "Woody finds Gabby Gabby at this antique store in Toy Story 4.",
           "answer": "Second Chance Antiques",
+          "prefix": "What is",
           "accept": [
             "second chance antiques",
             "second chance"
@@ -131,6 +136,7 @@
           "value": 200,
           "clue": "Name this classic souvenir hat.",
           "answer": "Mickey Mouse ears",
+          "prefix": "What are",
           "accept": [
             "mickey ears",
             "mickey mouse ears",
@@ -157,6 +163,7 @@
           "value": 400,
           "clue": "Name this roomy fan-favorite shirt.",
           "answer": "A spirit jersey",
+          "prefix": "What is",
           "accept": [
             "spirit jersey",
             "a spirit jersey",
@@ -180,6 +187,7 @@
           "value": 600,
           "clue": "Name this wearable.",
           "answer": "MagicBand",
+          "prefix": "What is",
           "accept": [
             "magicband",
             "magic band",
@@ -207,8 +215,9 @@
         },
         {
           "value": 800,
-          "clue": "Name these souvenirs.",
+          "clue": "These souvenirs are shown here.",
           "answer": "Pressed pennies",
+          "prefix": "What are",
           "accept": [
             "pressed pennies",
             "pressed penny",
@@ -241,6 +250,7 @@
           "value": 1000,
           "clue": "Name this top-tier Disneyland ride ticket, retired in 1982.",
           "answer": "The E-ticket",
+          "prefix": "What is",
           "accept": [
             "e-ticket",
             "e ticket",
@@ -277,8 +287,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The first Mickey ears were worn by kids called Mouseketeers on this 1950s TV show.",
+          "clue": "Mouseketeers wore the first Mickey ears on this 1950s TV show.",
           "answer": "The Mickey Mouse Club",
+          "prefix": "What is",
           "accept": [
             "the mickey mouse club",
             "mickey mouse club",
@@ -295,8 +306,9 @@
         },
         {
           "value": 400,
-          "clue": "Minnie Mouse ears usually come with this accessory on top.",
+          "clue": "Minnie Mouse ears usually come topped with this accessory.",
           "answer": "A bow",
+          "prefix": "What is",
           "accept": [
             "bow",
             "a bow",
@@ -315,8 +327,9 @@
         },
         {
           "value": 600,
-          "clue": "At some Disney shops, cast members will stitch this onto the back of your classic ear hat for free or a small fee.",
+          "clue": "Some Disney shops will stitch this onto the back of your classic ear hat for free or a small fee.",
           "answer": "Your name",
+          "prefix": "What is",
           "accept": [
             "your name",
             "name",
@@ -335,8 +348,9 @@
         },
         {
           "value": 800,
-          "clue": "In 2012, Disney California Adventure sold light-up ears that sync with the World of Color show, called this.",
+          "clue": "Disney California Adventure sold these light-up ears in 2012, synced to the World of Color show.",
           "answer": "Glow with the Show ears",
+          "prefix": "What are",
           "accept": [
             "glow with the show",
             "glow with the show ears",
@@ -353,8 +367,9 @@
         },
         {
           "value": 1000,
-          "clue": "The original Mouseketeer ears were created by this Disney artist known as the Big Mooseketeer.",
+          "clue": "This Disney artist, known as the Big Mooseketeer, created the original Mouseketeer ears.",
           "answer": "Roy Williams",
+          "prefix": "Who is",
           "accept": [
             "roy williams"
           ],
@@ -382,8 +397,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Cast members wear pins for trading on this kind of neck cord.",
+          "clue": "Cast members wear their trading pins on this kind of neck cord.",
           "answer": "A lanyard",
+          "prefix": "What is",
           "accept": [
             "lanyard",
             "a lanyard",
@@ -400,8 +416,9 @@
         },
         {
           "value": 400,
-          "clue": "Official Disney pin trading began at Walt Disney World as part of this celebration that kicked off in 1999.",
+          "clue": "Official Disney pin trading began at Walt Disney World as part of this celebration, which kicked off in 1999.",
           "answer": "The Millennium Celebration",
+          "prefix": "What is",
           "accept": [
             "millennium celebration",
             "the millennium celebration",
@@ -418,8 +435,9 @@
         },
         {
           "value": 600,
-          "clue": "Cast-member-only pins with a tiny Mickey head icon on the front are called these kind of pins.",
+          "clue": "These cast-member-only pins have a tiny Mickey head icon on the front.",
           "answer": "Hidden Mickey pins",
+          "prefix": "What are",
           "accept": [
             "hidden mickey pins",
             "hidden mickey",
@@ -437,8 +455,9 @@
         },
         {
           "value": 800,
-          "clue": "Pin traders call fake or unauthorized Disney pins by this name.",
+          "clue": "Pin traders use this name for fake or unauthorized Disney pins.",
           "answer": "Scrappers",
+          "prefix": "What are",
           "accept": [
             "scrappers",
             "scrapper",
@@ -457,8 +476,9 @@
         },
         {
           "value": 1000,
-          "clue": "Many genuine Disney pins have a pattern of tiny Mickey heads on the back with this breakfast-food name.",
+          "clue": "Many genuine Disney pins have tiny Mickey heads on the back in this breakfast-food-named pattern.",
           "answer": "Waffle pattern",
+          "prefix": "What is",
           "accept": [
             "waffle",
             "waffle pattern",
@@ -491,6 +511,7 @@
           "value": 200,
           "clue": "This giant store at Disney Springs is one of the largest Disney stores in the world.",
           "answer": "World of Disney",
+          "prefix": "What is",
           "accept": [
             "world of disney"
           ],
@@ -507,6 +528,7 @@
           "value": 400,
           "clue": "This brand's mini backpacks and wallets are a huge hit with Disney fans.",
           "answer": "Loungefly",
+          "prefix": "What is",
           "accept": [
             "loungefly",
             "lounge fly"
@@ -522,8 +544,9 @@
         },
         {
           "value": 600,
-          "clue": "In 2024, a popcorn bucket of this little purple dragon from Epcot became a viral, hard-to-get souvenir.",
+          "clue": "A 2024 popcorn bucket shaped like this little purple Epcot dragon became a viral, hard-to-get souvenir.",
           "answer": "Figment",
+          "prefix": "Who is",
           "accept": [
             "figment"
           ],
@@ -538,8 +561,9 @@
         },
         {
           "value": 800,
-          "clue": "In 2017, this shiny pinkish metallic color became a huge Disney merch trend, appearing on Minnie ears and more.",
+          "clue": "This shiny pinkish metallic color became a huge Disney merch trend in 2017, showing up on Minnie ears and more.",
           "answer": "Rose gold",
+          "prefix": "What is",
           "accept": [
             "rose gold"
           ],
@@ -554,8 +578,9 @@
         },
         {
           "value": 1000,
-          "clue": "The very first Disney Store opened in 1987 inside a shopping mall in this Southern California city.",
+          "clue": "The very first Disney Store opened in 1987 in a shopping mall in this Southern California city.",
           "answer": "Glendale",
+          "prefix": "Where is",
           "accept": [
             "glendale",
             "glendale california",

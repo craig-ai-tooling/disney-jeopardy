@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "This Mad Titan wanted to wipe out half of all life in the universe.",
           "answer": "Thanos",
+          "prefix": "Who is",
           "accept": [
             "thanos"
           ],
@@ -43,8 +44,9 @@
         },
         {
           "value": 400,
-          "clue": "In Age of Ultron, Tony Stark's peacekeeping program becomes this rogue robot.",
+          "clue": "Tony Stark's peacekeeping program becomes this rogue robot in Age of Ultron.",
           "answer": "Ultron",
+          "prefix": "Who is",
           "accept": [
             "ultron"
           ],
@@ -61,6 +63,7 @@
           "value": 600,
           "clue": "Ego, Star-Lord's father, is a living one of these.",
           "answer": "Planet",
+          "prefix": "What is",
           "accept": [
             "planet",
             "a planet",
@@ -77,8 +80,9 @@
         },
         {
           "value": 800,
-          "clue": "Thor: Ragnarok's goddess of death, Hela, is this relation to Thor.",
+          "clue": "Thor: Ragnarok's goddess of death, Hela, turns out to be this relation to Thor.",
           "answer": "Older sister",
+          "prefix": "What is",
           "accept": [
             "older sister",
             "sister",
@@ -95,8 +99,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Black Panther, Killmonger's Wakandan birth name is this.",
+          "clue": "Killmonger's Wakandan birth name in Black Panther is this.",
           "answer": "N'Jadaka",
+          "prefix": "What is",
           "accept": [
             "n'jadaka",
             "njadaka"
@@ -127,6 +132,7 @@
           "value": 200,
           "clue": "This black alien symbiote with a white spider emblem became one of Spidey's fiercest foes.",
           "answer": "Venom",
+          "prefix": "Who is",
           "accept": [
             "venom",
             "eddie brock"
@@ -144,6 +150,7 @@
           "value": 400,
           "clue": "This masked monarch of Latveria is the Fantastic Four's greatest enemy.",
           "answer": "Doctor Doom",
+          "prefix": "Who is",
           "accept": [
             "doctor doom",
             "dr doom",
@@ -164,6 +171,7 @@
           "value": 600,
           "clue": "This planet-eating cosmic giant sends the Silver Surfer ahead as his herald.",
           "answer": "Galactus",
+          "prefix": "Who is",
           "accept": [
             "galactus"
           ],
@@ -178,8 +186,9 @@
         },
         {
           "value": 800,
-          "clue": "The Kingpin of crime goes by Wilson this.",
+          "clue": "The Kingpin of crime is Wilson this.",
           "answer": "Fisk",
+          "prefix": "What is",
           "accept": [
             "fisk",
             "wilson fisk"
@@ -197,6 +206,7 @@
           "value": 1000,
           "clue": "This gamma-powered genius with an enormous head is a classic Hulk foe.",
           "answer": "The Leader",
+          "prefix": "Who is",
           "accept": [
             "the leader",
             "leader",
@@ -226,8 +236,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which villain said this?",
+          "clue": "This villain delivers the line heard here.",
           "answer": "Thanos",
+          "prefix": "Who is",
           "accept": [
             "thanos"
           ],
@@ -243,8 +254,9 @@
         },
         {
           "value": 400,
-          "clue": "Which villain announced himself with this line on arriving at Earth?",
+          "clue": "This villain announces himself with the line heard here on arriving at Earth.",
           "answer": "Loki",
+          "prefix": "Who is",
           "accept": [
             "loki"
           ],
@@ -260,8 +272,9 @@
         },
         {
           "value": 600,
-          "clue": "This evil group, hidden inside S.H.I.E.L.D. for decades, lives by this motto. Name the group.",
+          "clue": "This evil group, hidden inside S.H.I.E.L.D. for decades, lives by the motto heard here.",
           "answer": "HYDRA",
+          "prefix": "What is",
           "accept": [
             "hydra"
           ],
@@ -277,8 +290,9 @@
         },
         {
           "value": 800,
-          "clue": "Which robot villain twisted a famous song lyric into this?",
+          "clue": "This robot villain twisted a famous song lyric into the line heard here.",
           "answer": "Ultron",
+          "prefix": "Who is",
           "accept": [
             "ultron"
           ],
@@ -294,8 +308,9 @@
         },
         {
           "value": 1000,
-          "clue": "Doctor Strange says this again and again to which dark lord?",
+          "clue": "Doctor Strange says the line heard here again and again to this dark lord.",
           "answer": "Dormammu",
+          "prefix": "Who is",
           "accept": [
             "dormammu"
           ],
@@ -326,6 +341,7 @@
           "value": 200,
           "clue": "Name this trash planet.",
           "answer": "Sakaar",
+          "prefix": "Where is",
           "accept": [
             "sakaar"
           ],
@@ -352,6 +368,7 @@
           "value": 400,
           "clue": "Name this mining town in a giant head.",
           "answer": "Knowhere",
+          "prefix": "Where is",
           "accept": [
             "knowhere"
           ],
@@ -376,8 +393,9 @@
         },
         {
           "value": 600,
-          "clue": "This gloomy castle country is ruled by which iron-masked monarch?",
+          "clue": "This iron-masked monarch rules the gloomy castle country shown here.",
           "answer": "Doctor Doom",
+          "prefix": "Who is",
           "accept": [
             "doctor doom",
             "dr doom",
@@ -404,8 +422,9 @@
         },
         {
           "value": 800,
-          "clue": "Loki was born in this frozen realm. Name it.",
+          "clue": "Loki was born in this frozen realm.",
           "answer": "Jotunheim",
+          "prefix": "Where is",
           "accept": [
             "jotunheim"
           ],
@@ -429,8 +448,9 @@
         },
         {
           "value": 1000,
-          "clue": "This hidden underwater kingdom is ruled by Namor in Wakanda Forever. Name it.",
+          "clue": "Namor rules this hidden underwater kingdom in Wakanda Forever.",
           "answer": "Talokan",
+          "prefix": "Where is",
           "accept": [
             "talokan"
           ],
@@ -467,8 +487,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Mission: BREAKOUT!, the Guardians are trapped in this villain's fortress of collectibles.",
+          "clue": "The Guardians are trapped in this villain's fortress of collectibles in Mission: BREAKOUT!",
           "answer": "The Collector",
+          "prefix": "Who is",
           "accept": [
             "the collector",
             "collector",
@@ -487,6 +508,7 @@
           "value": 400,
           "clue": "The Iron Man Experience sends riders soaring over the skyline of this city.",
           "answer": "Hong Kong",
+          "prefix": "Where is",
           "accept": [
             "hong kong"
           ],
@@ -503,6 +525,7 @@
           "value": 600,
           "clue": "This copycat villain from the Black Widow film has stalked the grounds of Avengers Campus.",
           "answer": "Taskmaster",
+          "prefix": "Who is",
           "accept": [
             "taskmaster"
           ],
@@ -517,8 +540,9 @@
         },
         {
           "value": 800,
-          "clue": "In Hong Kong's Nano Battle!, riders blast swarm bots sent by this HYDRA scientist.",
+          "clue": "Riders in Hong Kong's Nano Battle! blast swarm bots sent by this HYDRA scientist.",
           "answer": "Arnim Zola",
+          "prefix": "Who is",
           "accept": [
             "arnim zola",
             "zola"
@@ -534,8 +558,9 @@
         },
         {
           "value": 1000,
-          "clue": "On Cosmic Rewind, the Guardians race to stop a world-eating Celestial known as this, the Searcher.",
+          "clue": "The Guardians race to stop this world-eating Celestial, the Searcher, on Cosmic Rewind.",
           "answer": "Eson",
+          "prefix": "Who is",
           "accept": [
             "eson",
             "eson the searcher"

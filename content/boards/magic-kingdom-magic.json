@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Cinderella's Fairy Godmother turns this vegetable into a shining coach.",
+          "clue": "The Fairy Godmother turns this vegetable into Cinderella's shining coach.",
           "answer": "Pumpkin",
+          "prefix": "What is",
           "accept": [
             "pumpkin",
             "a pumpkin"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "Cinderella's magic spell wears off at this time.",
           "answer": "Midnight",
+          "prefix": "What is",
           "accept": [
             "midnight",
             "twelve o'clock",
@@ -62,8 +64,9 @@
         },
         {
           "value": 600,
-          "clue": "Cinderella's mean stepsisters are named this pair.",
+          "clue": "Cinderella's mean stepsisters are this pair.",
           "answer": "Anastasia and Drizella",
+          "prefix": "Who are",
           "accept": [
             "anastasia and drizella",
             "drizella and anastasia"
@@ -79,8 +82,9 @@
         },
         {
           "value": 800,
-          "clue": "Cinderella's loyal horse, whom the Fairy Godmother turns into a coachman, is named this.",
+          "clue": "The Fairy Godmother turns this loyal horse of Cinderella's into a coachman.",
           "answer": "Major",
+          "prefix": "Who is",
           "accept": [
             "major"
           ],
@@ -97,6 +101,7 @@
           "value": 1000,
           "clue": "This character actress voiced Cinderella's Fairy Godmother and, nine years later, the good fairy Flora.",
           "answer": "Verna Felton",
+          "prefix": "Who is",
           "accept": [
             "verna felton",
             "felton"
@@ -125,8 +130,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Guests walk down this turn-of-the-century street from the entrance toward Cinderella Castle.",
+          "clue": "Guests stroll this turn-of-the-century street from the entrance toward Cinderella Castle.",
           "answer": "Main Street, U.S.A.",
+          "prefix": "Where is",
           "accept": [
             "main street, u.s.a.",
             "main street usa",
@@ -144,8 +150,9 @@
         },
         {
           "value": 400,
-          "clue": "Space Mountain blasts off in this Magic Kingdom land.",
+          "clue": "Magic Kingdom's Space Mountain blasts off in this land.",
           "answer": "Tomorrowland",
+          "prefix": "Where is",
           "accept": [
             "tomorrowland"
           ],
@@ -160,8 +167,9 @@
         },
         {
           "value": 600,
-          "clue": "At Magic Kingdom, Pirates of the Caribbean sails in this land.",
+          "clue": "Pirates of the Caribbean sets sail in this Magic Kingdom land.",
           "answer": "Adventureland",
+          "prefix": "Where is",
           "accept": [
             "adventureland"
           ],
@@ -176,8 +184,9 @@
         },
         {
           "value": 800,
-          "clue": "Magic Kingdom's Haunted Mansion is spooking guests in this colonial-themed land.",
+          "clue": "Magic Kingdom's Haunted Mansion spooks guests in this colonial-themed land.",
           "answer": "Liberty Square",
+          "prefix": "Where is",
           "accept": [
             "liberty square"
           ],
@@ -192,8 +201,9 @@
         },
         {
           "value": 1000,
-          "clue": "Added to Magic Kingdom in 2012, this Fantasyland area is home to Dumbo and The Barnstormer.",
+          "clue": "This Fantasyland area, added to Magic Kingdom in 2012, is home to Dumbo and The Barnstormer.",
           "answer": "Storybook Circus",
+          "prefix": "Where is",
           "accept": [
             "storybook circus"
           ],
@@ -223,6 +233,7 @@
           "value": 200,
           "clue": "Name this Magic Kingdom landmark.",
           "answer": "Cinderella Castle",
+          "prefix": "What is",
           "accept": [
             "cinderella castle",
             "cinderella's castle"
@@ -249,6 +260,7 @@
           "value": 400,
           "clue": "Name this Magic Kingdom ride.",
           "answer": "Mad Tea Party",
+          "prefix": "What is",
           "accept": [
             "mad tea party",
             "the mad tea party",
@@ -277,6 +289,7 @@
           "value": 600,
           "clue": "Name this Magic Kingdom attraction.",
           "answer": "Haunted Mansion",
+          "prefix": "What is",
           "accept": [
             "haunted mansion",
             "the haunted mansion"
@@ -303,6 +316,7 @@
           "value": 800,
           "clue": "Name this Magic Kingdom attraction.",
           "answer": "Jungle Cruise",
+          "prefix": "What is",
           "accept": [
             "jungle cruise",
             "the jungle cruise"
@@ -325,6 +339,7 @@
           "value": 1000,
           "clue": "Name this Magic Kingdom ride.",
           "answer": "Prince Charming Regal Carrousel",
+          "prefix": "What is",
           "accept": [
             "prince charming regal carrousel",
             "prince charming carrousel",
@@ -366,6 +381,7 @@
           "value": 200,
           "clue": "Name this mountain.",
           "answer": "Space Mountain",
+          "prefix": "What is",
           "accept": [
             "space mountain"
           ],
@@ -392,6 +408,7 @@
           "value": 400,
           "clue": "Name this Fantasyland coaster.",
           "answer": "Seven Dwarfs Mine Train",
+          "prefix": "What is",
           "accept": [
             "seven dwarfs mine train",
             "seven dwarfs mine ride",
@@ -420,6 +437,7 @@
           "value": 600,
           "clue": "Name this mountain.",
           "answer": "Big Thunder Mountain Railroad",
+          "prefix": "What is",
           "accept": [
             "big thunder mountain railroad",
             "big thunder mountain",
@@ -446,8 +464,9 @@
         },
         {
           "value": 800,
-          "clue": "In 2024, Tiana's Bayou Adventure opened in the building that used to house this log flume ride.",
+          "clue": "Tiana's Bayou Adventure opened in 2024 in the building that once housed this log flume ride.",
           "answer": "Splash Mountain",
+          "prefix": "What is",
           "accept": [
             "splash mountain"
           ],
@@ -462,8 +481,9 @@
         },
         {
           "value": 1000,
-          "clue": "Magic Kingdom's Space Mountain has two side-by-side coaster tracks named for these Greek letters.",
+          "clue": "Space Mountain's two side-by-side coaster tracks at Magic Kingdom are named for these Greek letters.",
           "answer": "Alpha and Omega",
+          "prefix": "What are",
           "accept": [
             "alpha and omega",
             "alpha omega"
@@ -492,8 +512,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Aladdin and Jasmine fly over the world on this.",
+          "clue": "Aladdin and Jasmine soar over the world aboard this.",
           "answer": "Magic carpet",
+          "prefix": "What is",
           "accept": [
             "magic carpet",
             "carpet",
@@ -512,6 +533,7 @@
           "value": 400,
           "clue": "The Evil Queen asks this who is the fairest one of all.",
           "answer": "Magic mirror",
+          "prefix": "What is",
           "accept": [
             "magic mirror",
             "mirror",
@@ -528,8 +550,9 @@
         },
         {
           "value": 600,
-          "clue": "Mickey Mouse brings a broom to life, with very messy results, in this segment of Fantasia.",
+          "clue": "Mickey brings a broom to life, with very messy results, in this Fantasia segment.",
           "answer": "The Sorcerer's Apprentice",
+          "prefix": "What is",
           "accept": [
             "the sorcerer's apprentice",
             "sorcerer's apprentice",
@@ -546,8 +569,9 @@
         },
         {
           "value": 800,
-          "clue": "In Beauty and the Beast, the enchanted rose blooms until the Beast reaches this birthday.",
+          "clue": "The enchanted rose in Beauty and the Beast blooms until the Beast reaches this birthday.",
           "answer": "21st",
+          "prefix": "What is",
           "accept": [
             "21st",
             "21",
@@ -565,8 +589,9 @@
         },
         {
           "value": 1000,
-          "clue": "The sorcerer Mickey works for in Fantasia has this name, which is Walt Disney spelled backward.",
+          "clue": "This sorcerer Mickey works for in Fantasia has a name that's Walt Disney spelled backward.",
           "answer": "Yen Sid",
+          "prefix": "Who is",
           "accept": [
             "yen sid"
           ],
