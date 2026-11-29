@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Hank McCoy, one of the original five X-Men, goes by this name.",
+          "clue": "Hank McCoy, one of the original five X-Men, goes by this code name.",
           "answer": "Beast",
+          "prefix": "Who is",
           "accept": [
             "beast",
             "the beast"
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "Wolverine's first full appearance came in issue 181 of this hero's comic.",
+          "clue": "Wolverine made his first full appearance in issue 181 of this hero's comic.",
           "answer": "The Incredible Hulk",
+          "prefix": "What is",
           "accept": [
             "the incredible hulk",
             "incredible hulk",
@@ -64,6 +66,7 @@
           "value": 600,
           "clue": "1975's Giant-Size X-Men #1 introduced Storm, Nightcrawler and this metal-skinned Russian.",
           "answer": "Colossus",
+          "prefix": "Who is",
           "accept": [
             "colossus",
             "piotr rasputin",
@@ -80,8 +83,9 @@
         },
         {
           "value": 800,
-          "clue": "This writer guided Uncanny X-Men for about sixteen years starting in 1975.",
+          "clue": "Starting in 1975, this writer guided Uncanny X-Men for about sixteen years.",
           "answer": "Chris Claremont",
+          "prefix": "Who is",
           "accept": [
             "chris claremont",
             "claremont"
@@ -99,6 +103,7 @@
           "value": 1000,
           "clue": "Herb Trimpe drew Wolverine's first full appearance, but this Marvel art director designed his original costume.",
           "answer": "John Romita Sr.",
+          "prefix": "Who is",
           "accept": [
             "john romita sr",
             "john romita sr.",
@@ -128,8 +133,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In this 1980 storyline, Jean Grey's cosmic power turns deadly and ends on the moon.",
+          "clue": "Jean Grey's cosmic power turns deadly in this 1980 storyline that ends on the moon.",
           "answer": "The Dark Phoenix Saga",
+          "prefix": "What is",
           "accept": [
             "the dark phoenix saga",
             "dark phoenix saga",
@@ -146,8 +152,9 @@
         },
         {
           "value": 400,
-          "clue": "This 1981 two-part story shows a grim future of Sentinel-run camps.",
+          "clue": "A grim future of Sentinel-run camps unfolds in this 1981 two-part story.",
           "answer": "Days of Future Past",
+          "prefix": "What is",
           "accept": [
             "days of future past"
           ],
@@ -162,8 +169,9 @@
         },
         {
           "value": 600,
-          "clue": "In this 1995 event, Xavier dies in the past and Apocalypse rules the present.",
+          "clue": "Xavier dies in the past and Apocalypse rules the present in this 1995 event.",
           "answer": "Age of Apocalypse",
+          "prefix": "What is",
           "accept": [
             "age of apocalypse",
             "the age of apocalypse"
@@ -179,8 +187,9 @@
         },
         {
           "value": 800,
-          "clue": "In this 2005 event, the Scarlet Witch utters no more mutants.",
+          "clue": "The Scarlet Witch utters 'No more mutants' in this 2005 event.",
           "answer": "House of M",
+          "prefix": "What is",
           "accept": [
             "house of m"
           ],
@@ -195,8 +204,9 @@
         },
         {
           "value": 1000,
-          "clue": "In the 1982 graphic novel God Loves, Man Kills, the X-Men face this anti-mutant preacher.",
+          "clue": "The X-Men face this anti-mutant preacher in the 1982 graphic novel God Loves, Man Kills.",
           "answer": "William Stryker",
+          "prefix": "Who is",
           "accept": [
             "william stryker",
             "reverend stryker",
@@ -228,6 +238,7 @@
           "value": 200,
           "clue": "Name this original X-Man.",
           "answer": "Iceman",
+          "prefix": "Who is",
           "accept": [
             "iceman",
             "bobby drake"
@@ -255,6 +266,7 @@
           "value": 400,
           "clue": "Name this winged X-Man.",
           "answer": "Angel",
+          "prefix": "Who is",
           "accept": [
             "angel",
             "archangel"
@@ -280,8 +292,9 @@
         },
         {
           "value": 600,
-          "clue": "What's the nickname of this X-Men jet?",
+          "clue": "Name this X-Men jet by its nickname.",
           "answer": "The Blackbird",
+          "prefix": "What is",
           "accept": [
             "blackbird",
             "the blackbird",
@@ -309,8 +322,9 @@
         },
         {
           "value": 800,
-          "clue": "This Irish X-Man unleashes a sonic scream. Name him.",
+          "clue": "This Irish X-Man unleashes a sonic scream.",
           "answer": "Banshee",
+          "prefix": "Who is",
           "accept": [
             "banshee",
             "sean cassidy"
@@ -338,6 +352,7 @@
           "value": 1000,
           "clue": "Name this telepathic ninja.",
           "answer": "Psylocke",
+          "prefix": "Who is",
           "accept": [
             "psylocke",
             "betsy braddock"
@@ -378,6 +393,7 @@
           "value": 200,
           "clue": "In 2000's X-Men, this Star Trek captain played Professor Charles Xavier.",
           "answer": "Patrick Stewart",
+          "prefix": "Who is",
           "accept": [
             "patrick stewart",
             "sir patrick stewart",
@@ -396,6 +412,7 @@
           "value": 400,
           "clue": "Hugh Jackman's 2017 farewell film as Wolverine, before he returned, is titled this.",
           "answer": "Logan",
+          "prefix": "What is",
           "accept": [
             "logan"
           ],
@@ -410,8 +427,9 @@
         },
         {
           "value": 600,
-          "clue": "In Logan, young mutant Laura carries this code name from the comics.",
+          "clue": "Dafne Keen's young mutant Laura carries this code name from the comics.",
           "answer": "X-23",
+          "prefix": "What is",
           "accept": [
             "x-23",
             "x23",
@@ -430,6 +448,7 @@
           "value": 800,
           "clue": "X-Men: First Class is set during this 1962 standoff.",
           "answer": "Cuban Missile Crisis",
+          "prefix": "What is",
           "accept": [
             "cuban missile crisis",
             "the cuban missile crisis"
@@ -447,6 +466,7 @@
           "value": 1000,
           "clue": "After the Disney deal, The New Mutants was released in 2020 under this studio name.",
           "answer": "20th Century Studios",
+          "prefix": "What is",
           "accept": [
             "20th century studios",
             "20th century fox",
@@ -476,8 +496,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Xavier's school was renamed for this fallen X-Man in 2011.",
+          "clue": "In 2011, Xavier's school was renamed for this fallen X-Man.",
           "answer": "Jean Grey",
+          "prefix": "Who is",
           "accept": [
             "jean grey",
             "jean grey school",
@@ -494,8 +515,9 @@
         },
         {
           "value": 400,
-          "clue": "Kitty Pryde's loyal pet is this small purple alien dragon.",
+          "clue": "This small purple alien dragon is Kitty Pryde's loyal pet.",
           "answer": "Lockheed",
+          "prefix": "Who is",
           "accept": [
             "lockheed"
           ],
@@ -512,6 +534,7 @@
           "value": 600,
           "clue": "This Shi'ar empress is Charles Xavier's longtime love.",
           "answer": "Lilandra",
+          "prefix": "Who is",
           "accept": [
             "lilandra",
             "lilandra neramani"
@@ -529,6 +552,7 @@
           "value": 800,
           "clue": "Cyclops and Havok's long-lost father leads the space pirate Starjammers under this name.",
           "answer": "Corsair",
+          "prefix": "Who is",
           "accept": [
             "corsair",
             "christopher summers"
@@ -546,6 +570,7 @@
           "value": 1000,
           "clue": "In classic comics, Wolverine was engaged to this Japanese heiress.",
           "answer": "Mariko Yashida",
+          "prefix": "Who is",
           "accept": [
             "mariko yashida",
             "mariko"

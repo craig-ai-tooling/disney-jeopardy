@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This horned evil fairy curses baby Aurora after she is not invited to the royal christening.",
+          "clue": "This horned evil fairy curses baby Aurora after being left off the royal christening's guest list.",
           "answer": "Maleficent",
+          "prefix": "Who is",
           "accept": [
             "maleficent"
           ],
@@ -43,8 +44,9 @@
         },
         {
           "value": 400,
-          "clue": "Aurora is cursed to prick her finger on the spindle of one of these before the sun sets on her 16th birthday.",
+          "clue": "Aurora is cursed to prick her finger on the spindle of one of these before sunset on her 16th birthday.",
           "answer": "A spinning wheel",
+          "prefix": "What is",
           "accept": [
             "spinning wheel",
             "a spinning wheel",
@@ -64,6 +66,7 @@
           "value": 600,
           "clue": "To keep Aurora hidden in the forest cottage, the three good fairies raise her under this name.",
           "answer": "Briar Rose",
+          "prefix": "What is",
           "accept": [
             "briar rose",
             "briar"
@@ -79,8 +82,9 @@
         },
         {
           "value": 800,
-          "clue": "Prince Phillip rides to the rescue on this trusty horse, who was promised extra oats and carrots.",
+          "clue": "Promised extra oats and carrots, this trusty horse carries Prince Phillip to the rescue.",
           "answer": "Samson",
+          "prefix": "Who is",
           "accept": [
             "samson"
           ],
@@ -95,8 +99,9 @@
         },
         {
           "value": 1000,
-          "clue": "Eleanor Audley voiced Maleficent, and earlier she voiced this wicked stepmother in 1950's Cinderella.",
+          "clue": "Before voicing Maleficent, Eleanor Audley voiced this wicked stepmother in 1950's Cinderella.",
           "answer": "Lady Tremaine",
+          "prefix": "Who is",
           "accept": [
             "lady tremaine",
             "tremaine"
@@ -125,8 +130,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In 101 Dalmatians, this fur-loving villain wants to turn the puppies into a spotted coat.",
+          "clue": "This fur-loving 101 Dalmatians villain wants to turn the puppies into a spotted coat.",
           "answer": "Cruella de Vil",
+          "prefix": "Who is",
           "accept": [
             "cruella",
             "cruella de vil",
@@ -144,8 +150,9 @@
         },
         {
           "value": 400,
-          "clue": "Judge Claude Frollo is the villain of this 1996 Disney animated film.",
+          "clue": "The villain of this 1996 Disney animated film is Judge Claude Frollo.",
           "answer": "The Hunchback of Notre Dame",
+          "prefix": "What is",
           "accept": [
             "hunchback of notre dame",
             "the hunchback of notre dame",
@@ -162,8 +169,9 @@
         },
         {
           "value": 600,
-          "clue": "Jafar's final wish makes him the most powerful being on Earth, one of these, which sadly comes with a lamp.",
+          "clue": "Jafar's final wish makes him one of these, the most powerful being on Earth, but sadly it comes with a lamp.",
           "answer": "A genie",
+          "prefix": "What is",
           "accept": [
             "genie",
             "a genie"
@@ -179,8 +187,9 @@
         },
         {
           "value": 800,
-          "clue": "In Hercules, Hades' bumbling shape-shifting minions are Pain and this little blue imp.",
+          "clue": "Hades' bumbling, shape-shifting minions in Hercules are Pain and this little blue imp.",
           "answer": "Panic",
+          "prefix": "Who is",
           "accept": [
             "panic"
           ],
@@ -197,6 +206,7 @@
           "value": 1000,
           "clue": "Name this villain.",
           "answer": "The Horned King",
+          "prefix": "Who is",
           "accept": [
             "horned king",
             "the horned king"
@@ -235,8 +245,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the villain wearing these colors. Hint: she has eight arms and a deal for you.",
+          "clue": "This villain wears these colors. Hint: she has eight arms and a deal for you.",
           "answer": "Ursula",
+          "prefix": "Who is",
           "accept": [
             "ursula",
             "the sea witch",
@@ -260,8 +271,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the villain wearing these colors. Hint: he carries a cobra staff.",
+          "clue": "This villain wears these colors. Hint: he carries a cobra staff.",
           "answer": "Jafar",
+          "prefix": "Who is",
           "accept": [
             "jafar"
           ],
@@ -282,8 +294,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the villain wearing these colors. Hint: nobody fights like him.",
+          "clue": "This villain wears these colors. Hint: nobody fights like him.",
           "answer": "Gaston",
+          "prefix": "Who is",
           "accept": [
             "gaston"
           ],
@@ -304,8 +317,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the villain wearing these colors.",
+          "clue": "This villain wears these colors.",
           "answer": "Hades",
+          "prefix": "Who is",
           "accept": [
             "hades"
           ],
@@ -326,8 +340,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the villain wearing these colors.",
+          "clue": "This villain wears these colors.",
           "answer": "Captain Hook",
+          "prefix": "Who is",
           "accept": [
             "captain hook",
             "hook",
@@ -364,8 +379,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which attraction is this?",
+          "clue": "Name this attraction.",
           "answer": "The Haunted Mansion",
+          "prefix": "What is",
           "accept": [
             "haunted mansion",
             "the haunted mansion"
@@ -391,8 +407,9 @@
         },
         {
           "value": 400,
-          "clue": "According to the Ghost Host, the mansion is home to this many happy haunts, with room for one more.",
+          "clue": "The Ghost Host says the mansion is home to this many happy haunts, with room for one more.",
           "answer": "999",
+          "prefix": "What is",
           "accept": [
             "999",
             "nine hundred ninety nine",
@@ -409,8 +426,9 @@
         },
         {
           "value": 600,
-          "clue": "This fortune teller's head floats inside a crystal ball during the seance.",
+          "clue": "During the seance, this fortune teller's head floats inside a crystal ball.",
           "answer": "Madame Leota",
+          "prefix": "Who is",
           "accept": [
             "madame leota",
             "leota"
@@ -426,8 +444,9 @@
         },
         {
           "value": 800,
-          "clue": "This Wild West spin on the Haunted Mansion sits in Frontierland at Disneyland Paris.",
+          "clue": "This Wild West spin on the Haunted Mansion stands in Frontierland at Disneyland Paris.",
           "answer": "Phantom Manor",
+          "prefix": "What is",
           "accept": [
             "phantom manor"
           ],
@@ -442,8 +461,9 @@
         },
         {
           "value": 1000,
-          "clue": "This hat-toting ghost vanished from Disneyland's Haunted Mansion soon after its 1969 opening and finally returned in 2015.",
+          "clue": "Removed soon after Disneyland's Haunted Mansion opened in 1969, this hat-toting ghost finally returned in 2015.",
           "answer": "The Hatbox Ghost",
+          "prefix": "Who is",
           "accept": [
             "hatbox ghost",
             "the hatbox ghost"
@@ -472,8 +492,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which villain said this?",
+          "clue": "This villain says this line.",
           "answer": "The Evil Queen",
+          "prefix": "Who is",
           "accept": [
             "evil queen",
             "the evil queen",
@@ -494,8 +515,9 @@
         },
         {
           "value": 400,
-          "clue": "Which villain said this?",
+          "clue": "This villain says this line.",
           "answer": "The Queen of Hearts",
+          "prefix": "Who is",
           "accept": [
             "queen of hearts",
             "the queen of hearts"
@@ -512,8 +534,9 @@
         },
         {
           "value": 600,
-          "clue": "Which villain said this?",
+          "clue": "This villain says this line.",
           "answer": "Scar",
+          "prefix": "Who is",
           "accept": [
             "scar"
           ],
@@ -529,8 +552,9 @@
         },
         {
           "value": 800,
-          "clue": "Which villain said this?",
+          "clue": "This villain says this line.",
           "answer": "Yzma",
+          "prefix": "Who is",
           "accept": [
             "yzma"
           ],
@@ -546,8 +570,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which villain said this?",
+          "clue": "This villain says this line.",
           "answer": "Shan Yu",
+          "prefix": "Who is",
           "accept": [
             "shan yu"
           ],

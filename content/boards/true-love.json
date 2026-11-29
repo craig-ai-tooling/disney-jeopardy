@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The Beast keeps this enchanted flower under a glass dome in the West Wing.",
+          "clue": "Under a glass dome in the West Wing, the Beast guards this enchanted flower.",
           "answer": "A rose",
+          "prefix": "What is",
           "accept": [
             "rose",
             "a rose",
@@ -47,8 +48,9 @@
         },
         {
           "value": 400,
-          "clue": "Belle's inventor father is named this.",
+          "clue": "Belle's father, an eccentric inventor, is this man.",
           "answer": "Maurice",
+          "prefix": "Who is",
           "accept": [
             "maurice"
           ],
@@ -63,8 +65,9 @@
         },
         {
           "value": 600,
-          "clue": "The Beast wins Belle's heart by giving her this enormous room as a gift.",
+          "clue": "The Beast wins Belle's heart with the gift of this enormous room.",
           "answer": "The library",
+          "prefix": "What is",
           "accept": [
             "library",
             "the library",
@@ -81,8 +84,9 @@
         },
         {
           "value": 800,
-          "clue": "Lumière, the candelabra who sings Be Our Guest, is voiced by this Law & Order star in the 1991 film.",
+          "clue": "In the 1991 film, this Law & Order star voices Lumière, the candelabra who sings Be Our Guest.",
           "answer": "Jerry Orbach",
+          "prefix": "Who is",
           "accept": [
             "jerry orbach",
             "orbach"
@@ -98,8 +102,9 @@
         },
         {
           "value": 1000,
-          "clue": "Beauty and the Beast made history as the first animated feature ever nominated for this Oscar.",
+          "clue": "Beauty and the Beast made history as the first animated feature ever nominated in this Oscar category.",
           "answer": "Best Picture",
+          "prefix": "What is",
           "accept": [
             "best picture"
           ],
@@ -127,8 +132,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Mickey Mouse's longtime sweetheart, with a polka-dot bow.",
+          "clue": "With her polka-dot bow, this mouse has been Mickey's sweetheart for nearly a century.",
           "answer": "Minnie Mouse",
+          "prefix": "Who is",
           "accept": [
             "minnie",
             "minnie mouse"
@@ -146,6 +152,7 @@
           "value": 400,
           "clue": "Name this charming thief.",
           "answer": "Flynn Rider",
+          "prefix": "Who is",
           "accept": [
             "flynn",
             "flynn rider",
@@ -173,8 +180,9 @@
         },
         {
           "value": 600,
-          "clue": "In Cars, Lightning McQueen falls for this blue Porsche who runs the Cozy Cone Motel.",
+          "clue": "In Cars, Lightning McQueen falls for this blue Porsche, who runs the Cozy Cone Motel.",
           "answer": "Sally Carrera",
+          "prefix": "Who is",
           "accept": [
             "sally",
             "sally carrera"
@@ -192,6 +200,7 @@
           "value": 800,
           "clue": "Name this leading lady.",
           "answer": "Maid Marian",
+          "prefix": "Who is",
           "accept": [
             "maid marian",
             "marian"
@@ -217,8 +226,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Encanto, Dolores can hear everything, including the heartbeat of her secret crush, this suitor.",
+          "clue": "In Encanto, Dolores can hear everything, even the heartbeat of this handsome suitor, her secret crush.",
           "answer": "Mariano",
+          "prefix": "Who is",
           "accept": [
             "mariano",
             "mariano guzman",
@@ -248,8 +258,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the character who said this line.",
+          "clue": "This character delivers this sweet line.",
           "answer": "Olaf",
+          "prefix": "Who is",
           "accept": [
             "olaf"
           ],
@@ -265,8 +276,9 @@
         },
         {
           "value": 400,
-          "clue": "This scoundrel's answer when told 'I love you.'",
+          "clue": "This scoundrel gives this famous reply when told 'I love you.'",
           "answer": "Han Solo",
+          "prefix": "Who is",
           "accept": [
             "han",
             "han solo"
@@ -283,8 +295,9 @@
         },
         {
           "value": 600,
-          "clue": "Who wrote these words in a very special scrapbook?",
+          "clue": "This character wrote these words in a very special scrapbook.",
           "answer": "Ellie",
+          "prefix": "Who is",
           "accept": [
             "ellie",
             "ellie fredricksen"
@@ -301,8 +314,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the sassy character who said this line to her future hero.",
+          "clue": "This sassy character says this line to her future hero.",
           "answer": "Megara",
+          "prefix": "Who is",
           "accept": [
             "meg",
             "megara"
@@ -319,8 +333,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the character who said this line in 1995.",
+          "clue": "This character says this line in a 1995 film.",
           "answer": "John Smith",
+          "prefix": "Who is",
           "accept": [
             "john smith"
           ],
@@ -349,8 +364,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This Magic Kingdom nighttime spectacular shares its name with the way fairy tales end.",
+          "clue": "This Magic Kingdom nighttime spectacular is named for the way fairy tales end.",
           "answer": "Happily Ever After",
+          "prefix": "What is",
           "accept": [
             "happily ever after"
           ],
@@ -367,6 +383,7 @@
           "value": 400,
           "clue": "This Main Street restaurant at Magic Kingdom is themed to the Italian eatery where Lady and the Tramp share spaghetti.",
           "answer": "Tony's Town Square Restaurant",
+          "prefix": "What is",
           "accept": [
             "tony's",
             "tonys",
@@ -386,6 +403,7 @@
           "value": 600,
           "clue": "Name this Walt Disney World wedding venue.",
           "answer": "Disney's Wedding Pavilion",
+          "prefix": "What is",
           "accept": [
             "wedding pavilion",
             "disney's wedding pavilion",
@@ -412,8 +430,9 @@
         },
         {
           "value": 800,
-          "clue": "In the Haunted Mansion attic, this black widow bride says I do to husband after husband, each of whom loses his head.",
+          "clue": "In the Haunted Mansion attic, this black widow bride says I do again and again, and each husband loses his head.",
           "answer": "Constance Hatchaway",
+          "prefix": "Who is",
           "accept": [
             "constance",
             "constance hatchaway"
@@ -429,8 +448,9 @@
         },
         {
           "value": 1000,
-          "clue": "Walt and his wife Lillian stayed in a small apartment above this Disneyland Main Street building, where a lamp still glows in the window.",
+          "clue": "A lamp still glows in the window of Walt and Lillian's small apartment above this Disneyland Main Street building.",
           "answer": "The Fire Station",
+          "prefix": "What is",
           "accept": [
             "fire station",
             "the fire station",
@@ -461,8 +481,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Belle's furry, horned husband plus a giant holiday dinner.",
+          "clue": "A giant holiday dinner thrown by Belle's furry, horned husband.",
           "answer": "Beast Feast",
+          "prefix": "What is",
           "accept": [
             "beast feast"
           ],
@@ -477,8 +498,9 @@
         },
         {
           "value": 400,
-          "clue": "The thief who steals Rapunzel's heart plus a big happy smile.",
+          "clue": "The big happy smile of the thief who steals Rapunzel's heart.",
           "answer": "Flynn Grin",
+          "prefix": "What is",
           "accept": [
             "flynn grin"
           ],
@@ -493,8 +515,9 @@
         },
         {
           "value": 600,
-          "clue": "WALL-E's sleek robot crush plus the part of a shirt that covers your arm.",
+          "clue": "The arm of a shirt worn by WALL-E's sleek robot crush.",
           "answer": "EVE Sleeve",
+          "prefix": "What is",
           "accept": [
             "eve sleeve"
           ],
@@ -509,8 +532,9 @@
         },
         {
           "value": 800,
-          "clue": "Mulan's army captain and eventual love plus a group of troublemakers.",
+          "clue": "A group of troublemakers led by Mulan's army captain and eventual love.",
           "answer": "Shang Gang",
+          "prefix": "What is",
           "accept": [
             "shang gang",
             "li shang gang"
@@ -526,8 +550,9 @@
         },
         {
           "value": 1000,
-          "clue": "Linguini's tough-as-nails line cook girlfriend plus a spinning casino game.",
+          "clue": "A spinning casino game played by Linguini's tough-as-nails line-cook girlfriend.",
           "answer": "Colette Roulette",
+          "prefix": "What is",
           "accept": [
             "colette roulette"
           ],
