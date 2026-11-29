@@ -10,8 +10,8 @@ export const PREFIXES = ['What is', 'What are', 'What was', 'What were', 'Who is
 export function response(q) {
   const answer = String(q?.answer ?? '').trim();
   if (!answer) return '';
-  // "A rabbit" reads "What is a rabbit?"; titles like "A Bug's Life" keep their capital.
-  const body = answer.replace(/^(A|An) (?=[a-z])/, (m) => m.toLowerCase());
+  // "A rabbit"/"His shadow" read "What is a rabbit?"/"What is his shadow?"; titles like "A Bug's Life" keep their capital.
+  const body = answer.replace(/^(A|An|The|His|Her|Its|Their|Your|My|Our) (?=[a-z])/, (m) => m.toLowerCase());
   return `${q.prefix || 'What is'} ${body}${/[?!]$/.test(body) ? '' : '?'}`;
 }
 

@@ -67,7 +67,7 @@ Real Inside the Magic transcripts are in docs/research/*.txt (style + example cl
 ## Finals (content/finals/<part>.json): array of {"film","category","clue","answer","prefix","accept","choices","reveal"} - one per wheel film.
 
 ## Jeopardy answer form
-Each clue is the "answer" and contestants respond with the question, as on the show. Write `clue` as a declarative statement that points at the answer with "this/these" ("This sheep, the assistant mayor, is Zootopia's secret villain."), never as a question: no trailing "?", no leading Which/What/Who/Where/When/How/Name. Picture, zoom and video clues may use short captions like "Name this ride." or "This attraction's queue winds past…".
+Each clue is the "answer" and contestants respond with the question, as on the show. Write `clue` as a declarative statement that points at the answer with "this/these" ("This sheep, the assistant mayor, is Zootopia's secret villain."), never as a question: no trailing "?", no "?" mid-sentence, no leading Which/What/Who/Where/How/Name. Picture, zoom and video clues may use short captions like "Name this ride." / "Name these characters." or "This attraction's queue winds past…".
 `prefix` gives the response wording the TV shows on reveal (`response()` in server/match.mjs builds "Who is Olaf?", "What is a rabbit?", "What are the Seven Dwarfs?"); use Who for people/characters, What for things/titles/songs/animals/numbers, Where for places, When for dates. Players don't have to say it: `judge()` accepts answers with or without "what is / who's / where are …".
 `node tools/validate-content.mjs --strict` turns the answer-form checks into errors and requires `prefix` on every clue.
 
