@@ -398,7 +398,7 @@ function clue() {
 }
 
 function ddWager() {
-  return `<div class="dd"><h1 class="gold">DAILY DOUBLE!</h1><div class="subtitle" style="font-size:2.6vw;text-shadow:0 .2vw .5vw #000"><b>${pname(S.control)}</b> is making a wager…</div></div>`;
+  return `<div class="dd" style="padding-left:28vw"><h1 class="gold" style="font-size:6.5vw">DAILY DOUBLE!</h1><div class="subtitle" style="font-size:2.6vw;text-shadow:0 .2vw .5vw #000"><b>${pname(S.control)}</b> is making a wager…</div></div>`;
 }
 
 function wheel(F) {
