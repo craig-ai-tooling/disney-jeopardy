@@ -30,7 +30,7 @@ function checkAnswerBlock(f, where, c, format = 'text') {
     const t = c.clue.trim();
     // A "?" that ends a sentence (not one closing quoted speech, or the title What If...?) means the clue still asks a question, e.g. "Which film? Hint: …".
     const unquoted = t.replace(/What If\.\.\.\?/g, ' ');
-    if (/\?(\s|$)/.test(unquoted)) style(f, `${where}: clue asks a question ("?") (write a statement whose response is the answer)`);
+    if (/\?[!.…]*(\s|$)/.test(unquoted)) style(f, `${where}: clue asks a question ("?") (write a statement whose response is the answer)`);
     if (QUESTION_START.test(t) && !(NAME_THIS.test(t) && ['picture', 'zoom', 'video'].includes(format)))
       style(f, `${where}: clue starts like a question ("${t.split(/\s+/).slice(0, 2).join(' ')}…"); use answer form (only picture/zoom/video clues may start "Name this")`);
   }
