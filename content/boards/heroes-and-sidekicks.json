@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Hercules' loyal winged horse sidekick is named this.",
+          "clue": "Hercules' loyal winged horse sidekick goes by this name.",
           "answer": "Pegasus",
+          "prefix": "Who is",
           "accept": [
             "pegasus"
           ],
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the hero's short, grumpy trainer.",
+          "clue": "Seen here, the hero's short, grumpy trainer.",
           "answer": "Phil",
+          "prefix": "Who is",
           "accept": [
             "phil",
             "philoctetes"
@@ -71,8 +73,9 @@
         },
         {
           "value": 600,
-          "clue": "Hades' two bumbling, shape-shifting minions share these names.",
+          "clue": "Hades' two bumbling, shape-shifting minions go by these names.",
           "answer": "Pain and Panic",
+          "prefix": "Who are",
           "accept": [
             "pain and panic",
             "pain & panic",
@@ -91,6 +94,7 @@
           "value": 800,
           "clue": "The five Muses who narrate Hercules belt out their songs in this musical style.",
           "answer": "Gospel",
+          "prefix": "What is",
           "accept": [
             "gospel",
             "gospel music"
@@ -108,6 +112,7 @@
           "value": 1000,
           "clue": "After baby Hercules loses his godhood, he's raised by Amphitryon and this woman.",
           "answer": "Alcmene",
+          "prefix": "Who is",
           "accept": [
             "alcmene"
           ],
@@ -135,8 +140,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Ariel's yellow-and-blue fish best friend.",
+          "clue": "This yellow-and-blue fish is Ariel's best friend.",
           "answer": "Flounder",
+          "prefix": "Who is",
           "accept": [
             "flounder"
           ],
@@ -151,8 +157,9 @@
         },
         {
           "value": 400,
-          "clue": "Mulan's tiny red dragon guardian, voiced by Eddie Murphy.",
+          "clue": "Voiced by Eddie Murphy, this tiny red dragon guards Mulan.",
           "answer": "Mushu",
+          "prefix": "Who is",
           "accept": [
             "mushu"
           ],
@@ -167,8 +174,9 @@
         },
         {
           "value": 600,
-          "clue": "Rapunzel's color-changing chameleon companion in Tangled.",
+          "clue": "This color-changing chameleon is Rapunzel's companion in Tangled.",
           "answer": "Pascal",
+          "prefix": "Who is",
           "accept": [
             "pascal"
           ],
@@ -183,8 +191,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this hummingbird pal.",
+          "clue": "Seen here, this hummingbird pal.",
           "answer": "Flit",
+          "prefix": "Who is",
           "accept": [
             "flit"
           ],
@@ -209,8 +218,9 @@
         },
         {
           "value": 1000,
-          "clue": "In The Sword in the Stone, Merlin's grumpy, educated owl sidekick.",
+          "clue": "In The Sword in the Stone, Merlin's grumpy, educated owl sidekick is this bird.",
           "answer": "Archimedes",
+          "prefix": "Who is",
           "accept": [
             "archimedes"
           ],
@@ -238,8 +248,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which forgetful fish says this?",
+          "clue": "This forgetful fish lives by the motto heard here.",
           "answer": "Dory",
+          "prefix": "Who is",
           "accept": [
             "dory"
           ],
@@ -255,8 +266,9 @@
         },
         {
           "value": 400,
-          "clue": "Which snowman says this?",
+          "clue": "This snowman says the line heard here.",
           "answer": "Olaf",
+          "prefix": "Who is",
           "accept": [
             "olaf"
           ],
@@ -272,8 +284,9 @@
         },
         {
           "value": 600,
-          "clue": "Which wisecracking sidekick complains about this?",
+          "clue": "This wisecracking sidekick grumbles about life in a lamp with the line heard here.",
           "answer": "Genie",
+          "prefix": "Who is",
           "accept": [
             "genie",
             "the genie"
@@ -290,8 +303,9 @@
         },
         {
           "value": 800,
-          "clue": "Which wise mentor gives this advice?",
+          "clue": "This wise mentor gives the advice heard here.",
           "answer": "Rafiki",
+          "prefix": "Who is",
           "accept": [
             "rafiki"
           ],
@@ -307,8 +321,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which household sidekick says this?",
+          "clue": "This household sidekick says the line heard here.",
           "answer": "Cogsworth",
+          "prefix": "Who is",
           "accept": [
             "cogsworth"
           ],
@@ -337,8 +352,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Marvel land at Disney California Adventure.",
+          "clue": "This Marvel land at Disney California Adventure is seen here.",
           "answer": "Avengers Campus",
+          "prefix": "Where is",
           "accept": [
             "avengers campus"
           ],
@@ -358,8 +374,9 @@
         },
         {
           "value": 400,
-          "clue": "On this ride, guests help which hero catch Spider-Bots?",
+          "clue": "On the ride seen here, guests help this hero catch Spider-Bots.",
           "answer": "Spider-Man",
+          "prefix": "Who is",
           "accept": [
             "spider-man",
             "spiderman",
@@ -386,8 +403,9 @@
         },
         {
           "value": 600,
-          "clue": "This coaster is in which Walt Disney World park?",
+          "clue": "The coaster seen here is in this Walt Disney World park.",
           "answer": "EPCOT",
+          "prefix": "Where is",
           "accept": [
             "epcot"
           ],
@@ -407,8 +425,9 @@
         },
         {
           "value": 800,
-          "clue": "This ride's building first housed which drop ride?",
+          "clue": "The ride seen here took over the building of this drop ride.",
           "answer": "The Twilight Zone Tower of Terror",
+          "prefix": "What is",
           "accept": [
             "the twilight zone tower of terror",
             "twilight zone tower of terror",
@@ -434,8 +453,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which villain holds the Guardians captive on this ride?",
+          "clue": "On the ride seen here, this villain holds the Guardians captive.",
           "answer": "The Collector",
+          "prefix": "Who is",
           "accept": [
             "the collector",
             "collector",
@@ -476,6 +496,7 @@
           "value": 200,
           "clue": "Elsa's magical powers let her create this.",
           "answer": "Ice",
+          "prefix": "What is",
           "accept": [
             "ice",
             "snow",
@@ -494,6 +515,7 @@
           "value": 400,
           "clue": "In The Incredibles, this is Dash Parr's superpower.",
           "answer": "Super speed",
+          "prefix": "What is",
           "accept": [
             "super speed",
             "speed",
@@ -510,8 +532,9 @@
         },
         {
           "value": 600,
-          "clue": "In Big Hero 6, Hiro's inflatable healthcare robot is named this.",
+          "clue": "In Big Hero 6, Hiro's inflatable healthcare robot goes by this name.",
           "answer": "Baymax",
+          "prefix": "Who is",
           "accept": [
             "baymax"
           ],
@@ -528,6 +551,7 @@
           "value": 800,
           "clue": "In Encanto, this cousin of Mirabel's has the gift of hearing everything, even a pin drop in town.",
           "answer": "Dolores",
+          "prefix": "Who is",
           "accept": [
             "dolores",
             "dolores madrigal"
@@ -545,6 +569,7 @@
           "value": 1000,
           "clue": "Frozone, Mr. Incredible's ice-cool best friend, has this real name.",
           "answer": "Lucius Best",
+          "prefix": "Who is",
           "accept": [
             "lucius best",
             "lucius"

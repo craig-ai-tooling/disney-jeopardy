@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "At the start of The Sword in the Stone, young Arthur heads into the forest to fetch one of these that Kay shot.",
           "answer": "An arrow",
+          "prefix": "What is",
           "accept": [
             "arrow",
             "an arrow"
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "After Arthur upsets him, Merlin blasts off on vacation to this sunny place, and the 20th century.",
           "answer": "Bermuda",
+          "prefix": "Where is",
           "accept": [
             "bermuda"
           ],
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "Merlin's magic lessons turn Arthur into these three animals, in this order.",
           "answer": "A fish, a squirrel and a bird",
+          "prefix": "What are",
           "accept": [
             "fish squirrel bird",
             "fish, squirrel, bird",
@@ -82,6 +85,7 @@
           "value": 800,
           "clue": "Arthur's foster father, Sir Ector, keeps calling Merlin by this wrong name.",
           "answer": "Marvin",
+          "prefix": "What is",
           "accept": [
             "marvin"
           ],
@@ -98,6 +102,7 @@
           "value": 1000,
           "clue": "To win the Wizards' Duel, Merlin turns into this rare germ that gives Madam Mim spots and sniffles.",
           "answer": "Malignalitaloptereosis",
+          "prefix": "What is",
           "accept": [
             "malignalitaloptereosis",
             "a germ",
@@ -130,6 +135,7 @@
           "value": 200,
           "clue": "This rusty, buck-toothed tow truck from Cars loves sneaking out at night to go tractor tipping.",
           "answer": "Mater",
+          "prefix": "Who is",
           "accept": [
             "mater",
             "tow mater"
@@ -147,6 +153,7 @@
           "value": 400,
           "clue": "He doesn't own a single cow, but this man has been the voice of Goofy since 1987, and his last name is a farm job.",
           "answer": "Bill Farmer",
+          "prefix": "Who is",
           "accept": [
             "bill farmer",
             "farmer"
@@ -164,6 +171,7 @@
           "value": 600,
           "clue": "Three dairy cows try to save the Patch of Heaven farm in this 2004 film, with songs by Alan Menken.",
           "answer": "Home on the Range",
+          "prefix": "What is",
           "accept": [
             "home on the range"
           ],
@@ -180,6 +188,7 @@
           "value": 800,
           "clue": "Butch, Nash and Ramsey are T. rex ranchers herding longhorns in this Pixar film.",
           "answer": "The Good Dinosaur",
+          "prefix": "What is",
           "accept": [
             "the good dinosaur",
             "good dinosaur"
@@ -197,6 +206,7 @@
           "value": 1000,
           "clue": "In Strange World, Searcher Clade farms this glowing green plant that powers the land of Avalonia.",
           "answer": "Pando",
+          "prefix": "What is",
           "accept": [
             "pando"
           ],
@@ -224,8 +234,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the character who says this famous line.",
+          "clue": "This character says the famous line heard here.",
           "answer": "Buzz Lightyear",
+          "prefix": "Who is",
           "accept": [
             "buzz lightyear",
             "buzz"
@@ -242,8 +253,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the warm-hearted character who says this line.",
+          "clue": "This warm-hearted character says the line heard here.",
           "answer": "Olaf",
+          "prefix": "Who is",
           "accept": [
             "olaf"
           ],
@@ -259,8 +271,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the little girl who teaches her alien pet this line.",
+          "clue": "This little girl teaches her alien pet the line heard here.",
           "answer": "Lilo",
+          "prefix": "Who is",
           "accept": [
             "lilo",
             "lilo pelekai"
@@ -277,8 +290,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the skeleton who says this line to his songwriting partner.",
+          "clue": "This skeleton says the line heard here to his old songwriting partner.",
           "answer": "Hector",
+          "prefix": "Who is",
           "accept": [
             "hector",
             "héctor",
@@ -296,8 +310,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the chubby caterpillar from A Bug's Life who finally gets his wish with this line.",
+          "clue": "This chubby caterpillar from A Bug's Life finally gets his wish with the line heard here.",
           "answer": "Heimlich",
+          "prefix": "Who is",
           "accept": [
             "heimlich"
           ],
@@ -326,8 +341,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this water park.",
+          "clue": "Seen here, this water park.",
           "answer": "Typhoon Lagoon",
+          "prefix": "What is",
           "accept": [
             "typhoon lagoon",
             "disney's typhoon lagoon"
@@ -353,8 +369,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this EPCOT pavilion.",
+          "clue": "Seen here, this EPCOT pavilion.",
           "answer": "The Land",
+          "prefix": "What is",
           "accept": [
             "the land",
             "land",
@@ -381,8 +398,9 @@
         },
         {
           "value": 600,
-          "clue": "Which nighttime show splashes this stage?",
+          "clue": "This nighttime show splashes across the stage seen here.",
           "answer": "Fantasmic!",
+          "prefix": "What is",
           "accept": [
             "fantasmic",
             "fantasmic!"
@@ -408,8 +426,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this water park.",
+          "clue": "Seen here, this water park.",
           "answer": "Blizzard Beach",
+          "prefix": "What is",
           "accept": [
             "blizzard beach",
             "disney's blizzard beach"
@@ -435,8 +454,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this often-forgotten EPCOT building.",
+          "clue": "Seen here, this often-forgotten EPCOT building.",
           "answer": "Odyssey Pavilion",
+          "prefix": "What is",
           "accept": [
             "odyssey",
             "odyssey pavilion",
@@ -476,8 +496,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoom in on this sparkly object. Which film does it belong to?",
+          "clue": "This film features the sparkly object seen here, zoomed way in.",
           "answer": "Cinderella",
+          "prefix": "What is",
           "accept": [
             "cinderella"
           ],
@@ -501,8 +522,9 @@
         },
         {
           "value": 400,
-          "clue": "This enchanted object is losing its petals. Name the film.",
+          "clue": "This film features the enchanted object seen here, which is losing its petals.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast"
           ],
@@ -526,8 +548,9 @@
         },
         {
           "value": 600,
-          "clue": "This glowing green stone has a spiral carved in it. Name the film.",
+          "clue": "This film features the glowing green stone seen here, with a spiral carved in it.",
           "answer": "Moana",
+          "prefix": "What is",
           "accept": [
             "moana"
           ],
@@ -547,8 +570,9 @@
         },
         {
           "value": 800,
-          "clue": "Two golden halves of this beetle fit together to find a famous cave. Name the film.",
+          "clue": "In this film, two golden halves of the beetle seen here fit together to find a famous cave.",
           "answer": "Aladdin",
+          "prefix": "What is",
           "accept": [
             "aladdin"
           ],
@@ -568,8 +592,9 @@
         },
         {
           "value": 1000,
-          "clue": "This glowing blue gem has been broken into pieces. Name the film.",
+          "clue": "This film features the glowing blue gem seen here, which has been broken into pieces.",
           "answer": "Raya and the Last Dragon",
+          "prefix": "What is",
           "accept": [
             "raya and the last dragon",
             "raya"

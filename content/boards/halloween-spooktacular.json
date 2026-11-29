@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Hocus Pocus, the three witch sisters Winifred, Mary and Sarah share this last name",
+          "clue": "In Hocus Pocus, the three witch sisters Winifred, Mary and Sarah share this last name.",
           "answer": "Sanderson",
+          "prefix": "What is",
           "accept": [
             "sanderson",
             "the sanderson sisters",
@@ -45,8 +46,9 @@
         },
         {
           "value": 400,
-          "clue": "Thackery Binx is cursed to live forever as this animal after trying to save his sister",
+          "clue": "Thackery Binx is cursed to live forever as this animal after trying to save his sister.",
           "answer": "A black cat",
+          "prefix": "What is",
           "accept": [
             "black cat",
             "a black cat",
@@ -64,8 +66,9 @@
         },
         {
           "value": 600,
-          "clue": "Hocus Pocus is set on Halloween night in this Massachusetts town famous for its witch history",
+          "clue": "Hocus Pocus is set on Halloween night in this Massachusetts town famous for its witch history.",
           "answer": "Salem",
+          "prefix": "Where is",
           "accept": [
             "salem",
             "salem massachusetts"
@@ -81,8 +84,9 @@
         },
         {
           "value": 800,
-          "clue": "Max brings the witches back to life by lighting this enchanted candle",
+          "clue": "Max brings the witches back to life by lighting this enchanted candle.",
           "answer": "The Black Flame Candle",
+          "prefix": "What is",
           "accept": [
             "black flame candle",
             "the black flame candle",
@@ -99,8 +103,9 @@
         },
         {
           "value": 1000,
-          "clue": "This actor, famous for playing creatures under heavy makeup, played the zombie Billy Butcherson",
+          "clue": "This actor, famous for playing creatures under heavy makeup, played the zombie Billy Butcherson.",
           "answer": "Doug Jones",
+          "prefix": "Who is",
           "accept": [
             "doug jones"
           ],
@@ -128,8 +133,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Cruella De Vil wants to turn 99 of these spotted puppies into a fur coat",
+          "clue": "Cruella De Vil wants to turn 99 of these spotted puppies into a fur coat.",
           "answer": "Dalmatians",
+          "prefix": "What are",
           "accept": [
             "dalmatians",
             "dalmatian",
@@ -146,8 +152,9 @@
         },
         {
           "value": 400,
-          "clue": "This Sleeping Beauty villain with curved horns calls herself the 'Mistress of All Evil'",
+          "clue": "This Sleeping Beauty villain with curved horns calls herself the \"Mistress of All Evil.\"",
           "answer": "Maleficent",
+          "prefix": "Who is",
           "accept": [
             "maleficent"
           ],
@@ -162,8 +169,9 @@
         },
         {
           "value": 600,
-          "clue": "This smooth-talking New Orleans villain in The Princess and the Frog has 'friends on the other side'",
+          "clue": "This smooth-talking New Orleans villain in The Princess and the Frog has \"friends on the other side.\"",
           "answer": "Dr. Facilier",
+          "prefix": "Who is",
           "accept": [
             "dr. facilier",
             "dr facilier",
@@ -182,8 +190,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this pair of Hades' minions.",
+          "clue": "Seen here, this pair of Hades' minions.",
           "answer": "Pain and Panic",
+          "prefix": "Who are",
           "accept": [
             "pain and panic",
             "panic and pain"
@@ -209,8 +218,9 @@
         },
         {
           "value": 1000,
-          "clue": "The Headless Horseman gallops after Ichabod Crane in this 1949 Disney package film",
+          "clue": "The Headless Horseman gallops after Ichabod Crane in this 1949 Disney package film.",
           "answer": "The Adventures of Ichabod and Mr. Toad",
+          "prefix": "What is",
           "accept": [
             "the adventures of ichabod and mr. toad",
             "adventures of ichabod and mr toad",
@@ -241,8 +251,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoom out and name the film this spooky scene comes from",
+          "clue": "This film gave us the spooky scene seen here, zoomed way in.",
           "answer": "The Nightmare Before Christmas",
+          "prefix": "What is",
           "accept": [
             "the nightmare before christmas",
             "nightmare before christmas",
@@ -264,8 +275,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoom out and name the film this eerie workplace comes from",
+          "clue": "This film gave us the eerie workplace seen here, zoomed way in.",
           "answer": "Monsters, Inc.",
+          "prefix": "What is",
           "accept": [
             "monsters, inc.",
             "monsters inc",
@@ -292,8 +304,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoom out and name the film this cursed object comes from",
+          "clue": "This film gave us the cursed object seen here, zoomed way in.",
           "answer": "Sleeping Beauty",
+          "prefix": "What is",
           "accept": [
             "sleeping beauty"
           ],
@@ -313,8 +326,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoom out and name the film this ghostly river comes from",
+          "clue": "This film gave us the ghostly river seen here, zoomed way in.",
           "answer": "Hercules",
+          "prefix": "What is",
           "accept": [
             "hercules"
           ],
@@ -338,8 +352,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zoom out and name the film this haunted mountain comes from",
+          "clue": "This film gave us the haunted mountain seen here, zoomed way in.",
           "answer": "Fantasia",
+          "prefix": "What is",
           "accept": [
             "fantasia",
             "fantasia 1940"
@@ -377,8 +392,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This attraction is home to 999 happy haunts, with room for a thousand",
+          "clue": "This attraction is home to 999 happy haunts, with room for a thousand.",
           "answer": "The Haunted Mansion",
+          "prefix": "What is",
           "accept": [
             "the haunted mansion",
             "haunted mansion"
@@ -394,8 +410,9 @@
         },
         {
           "value": 400,
-          "clue": "Hollywood Studios' Tower of Terror is themed to this classic Rod Serling TV series",
+          "clue": "Hollywood Studios' Tower of Terror is themed to this classic Rod Serling TV series.",
           "answer": "The Twilight Zone",
+          "prefix": "What is",
           "accept": [
             "the twilight zone",
             "twilight zone"
@@ -411,8 +428,9 @@
         },
         {
           "value": 600,
-          "clue": "In the Haunted Mansion, Madame this floating head in a crystal ball chants to summon the spirits",
+          "clue": "In the Haunted Mansion, Madame this, a floating head in a crystal ball, chants to summon the spirits.",
           "answer": "Leota",
+          "prefix": "Who is",
           "accept": [
             "leota",
             "madame leota"
@@ -433,8 +451,9 @@
         },
         {
           "value": 800,
-          "clue": "This top-hatted ghost, removed shortly after the Disneyland Haunted Mansion opened in 1969, returned there in 2015",
+          "clue": "This top-hatted ghost, removed shortly after the Disneyland Haunted Mansion opened in 1969, returned there in 2015.",
           "answer": "The Hatbox Ghost",
+          "prefix": "Who is",
           "accept": [
             "hatbox ghost",
             "the hatbox ghost"
@@ -452,6 +471,7 @@
           "value": 1000,
           "clue": "Imagineer Leota Toombs, the face of Madame Leota, also plays this tiny ghost who bids guests to hurry back.",
           "answer": "Little Leota",
+          "prefix": "Who is",
           "accept": [
             "little leota"
           ],
@@ -479,8 +499,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Monsters, Inc., the monsters collect these from human kids to power the city of Monstropolis",
+          "clue": "In Monsters, Inc., the monsters collect these from human kids to power the city of Monstropolis.",
           "answer": "Screams",
+          "prefix": "What are",
           "accept": [
             "screams",
             "scream",
@@ -498,8 +519,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this monster.",
+          "clue": "Seen here, this Monsters, Inc. monster.",
           "answer": "Mike Wazowski",
+          "prefix": "Who is",
           "accept": [
             "mike wazowski",
             "mike",
@@ -526,8 +548,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this monster.",
+          "clue": "Seen here, this Monsters, Inc. monster.",
           "answer": "Randall Boggs",
+          "prefix": "Who is",
           "accept": [
             "randall boggs",
             "randall"
@@ -553,8 +576,9 @@
         },
         {
           "value": 800,
-          "clue": "Voiced by James Coburn, this crab-like CEO of Monsters, Inc. turns out to be a villain",
+          "clue": "Voiced by James Coburn, this crab-like CEO of Monsters, Inc. turns out to be a villain.",
           "answer": "Henry J. Waternoose",
+          "prefix": "Who is",
           "accept": [
             "henry j. waternoose",
             "waternoose",
@@ -572,8 +596,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Monsters University, Mike and Sulley join this lovable underdog fraternity",
+          "clue": "In Monsters University, Mike and Sulley join this lovable underdog fraternity.",
           "answer": "Oozma Kappa",
+          "prefix": "What is",
           "accept": [
             "oozma kappa",
             "ok",

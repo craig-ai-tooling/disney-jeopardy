@@ -24,8 +24,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Sleeping Beauty, Maleficent's curse says Princess Aurora will prick her finger on the spindle of one of these.",
+          "clue": "Maleficent's curse says Princess Aurora will prick her finger on the spindle of this.",
           "answer": "A spinning wheel",
+          "prefix": "What is",
           "accept": [
             "spinning wheel",
             "a spinning wheel",
@@ -42,8 +43,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this good fairy.",
+          "clue": "Seen here, this good fairy.",
           "answer": "Merryweather",
+          "prefix": "Who is",
           "accept": [
             "merryweather",
             "merry weather"
@@ -69,8 +71,9 @@
         },
         {
           "value": 600,
-          "clue": "While she is hidden away in the forest cottage, Aurora goes by this flowery name.",
+          "clue": "Hidden away in the forest cottage, Aurora goes by this flowery name.",
           "answer": "Briar Rose",
+          "prefix": "Who is",
           "accept": [
             "briar rose",
             "brier rose"
@@ -86,8 +89,9 @@
         },
         {
           "value": 800,
-          "clue": "Much of the music in Sleeping Beauty, including Once Upon a Dream, is adapted from a ballet by this Russian composer.",
+          "clue": "Much of Sleeping Beauty's music, including Once Upon a Dream, is adapted from a ballet by this Russian composer.",
           "answer": "Pyotr Ilyich Tchaikovsky",
+          "prefix": "Who is",
           "accept": [
             "tchaikovsky",
             "pyotr tchaikovsky",
@@ -107,6 +111,7 @@
           "value": 1000,
           "clue": "Sleeping Beauty was the first animated feature shot in this super-wide 70 millimeter format.",
           "answer": "Super Technirama 70",
+          "prefix": "What is",
           "accept": [
             "super technirama 70",
             "super technirama",
@@ -138,6 +143,7 @@
           "value": 200,
           "clue": "Released in 1937, this was Walt Disney's very first full-length animated feature film.",
           "answer": "Snow White and the Seven Dwarfs",
+          "prefix": "What is",
           "accept": [
             "snow white and the seven dwarfs",
             "snow white"
@@ -155,6 +161,7 @@
           "value": 400,
           "clue": "The Blue Fairy appoints this character to be Pinocchio's official conscience.",
           "answer": "Jiminy Cricket",
+          "prefix": "Who is",
           "accept": [
             "jiminy cricket",
             "jiminy"
@@ -172,6 +179,7 @@
           "value": 600,
           "clue": "This 1950 adventure about young Jim Hawkins and Long John Silver was Disney's first completely live-action feature.",
           "answer": "Treasure Island",
+          "prefix": "What is",
           "accept": [
             "treasure island"
           ],
@@ -188,6 +196,7 @@
           "value": 800,
           "clue": "Released in 1955, this romance was Disney's first animated feature filmed in widescreen CinemaScope.",
           "answer": "Lady and the Tramp",
+          "prefix": "What is",
           "accept": [
             "lady and the tramp"
           ],
@@ -204,6 +213,7 @@
           "value": 1000,
           "clue": "This 1961 film was the first Disney animated feature to use xerography throughout, copying the animators' drawings straight onto cels.",
           "answer": "One Hundred and One Dalmatians",
+          "prefix": "What is",
           "accept": [
             "101 dalmatians",
             "one hundred and one dalmatians",
@@ -234,8 +244,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Royal blue, sunny yellow, a splash of red, and a crisp white collar. Who wears it?",
+          "clue": "This fairest one of all wears royal blue, sunny yellow, a splash of red and a crisp white collar.",
           "answer": "Snow White",
+          "prefix": "Who is",
           "accept": [
             "snow white"
           ],
@@ -256,8 +267,9 @@
         },
         {
           "value": 400,
-          "clue": "Powder blue, a white pinafore, a black hair bow, and golden hair. Who wears it?",
+          "clue": "Powder blue, a white pinafore, a black hair bow and golden hair make up this curious girl's look.",
           "answer": "Alice",
+          "prefix": "Who is",
           "accept": [
             "alice"
           ],
@@ -278,8 +290,9 @@
         },
         {
           "value": 600,
-          "clue": "Forest green, a darker green cap, a bright red feather, and brown shoes. Who wears it?",
+          "clue": "This boy dresses in forest green, a darker green cap with a bright red feather, and brown shoes.",
           "answer": "Peter Pan",
+          "prefix": "Who is",
           "accept": [
             "peter pan",
             "peter"
@@ -301,8 +314,9 @@
         },
         {
           "value": 800,
-          "clue": "Snowy white fur, a black dress, long red gloves, and hair split right down the middle. Who wears it?",
+          "clue": "Snowy white fur, a black dress, long red gloves and hair split right down the middle belong to this villain.",
           "answer": "Cruella De Vil",
+          "prefix": "Who is",
           "accept": [
             "cruella de vil",
             "cruella",
@@ -327,8 +341,9 @@
         },
         {
           "value": 1000,
-          "clue": "Faded lavender dress, a magenta shawl, and wild, frizzy gray hair. Who wears it?",
+          "clue": "A faded lavender dress, a magenta shawl and wild, frizzy gray hair belong to this magical troublemaker.",
           "answer": "Madam Mim",
+          "prefix": "Who is",
           "accept": [
             "madam mim",
             "mad madam mim"
@@ -365,6 +380,7 @@
           "value": 200,
           "clue": "At Disneyland and Magic Kingdom, you fly over London aboard a pirate galleon on this Fantasyland dark ride.",
           "answer": "Peter Pan's Flight",
+          "prefix": "What is",
           "accept": [
             "peter pan's flight",
             "peter pans flight",
@@ -388,6 +404,7 @@
           "value": 400,
           "clue": "Guests spin themselves silly in giant teacups on this Fantasyland ride, inspired by a 1951 unbirthday party.",
           "answer": "Mad Tea Party",
+          "prefix": "What is",
           "accept": [
             "mad tea party",
             "the mad tea party",
@@ -407,6 +424,7 @@
           "value": 600,
           "clue": "This opening day Disneyland dark ride, based on a 1949 film, sends you on a reckless motorcar trip that ends in a very hot place.",
           "answer": "Mr. Toad's Wild Ride",
+          "prefix": "What is",
           "accept": [
             "mr. toad's wild ride",
             "mr toad's wild ride",
@@ -426,6 +444,7 @@
           "value": 800,
           "clue": "At Disneyland, these little boats sail past miniature fairy tale villages after floating right through the mouth of Monstro the whale.",
           "answer": "Storybook Land Canal Boats",
+          "prefix": "What are",
           "accept": [
             "storybook land canal boats",
             "storybook land",
@@ -442,8 +461,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this Disneyland dark ride, as reimagined in 2021.",
+          "clue": "This Disneyland dark ride, seen here as reimagined in 2021.",
           "answer": "Snow White's Enchanted Wish",
+          "prefix": "What is",
           "accept": [
             "snow white's enchanted wish",
             "snow whites enchanted wish",
@@ -485,6 +505,7 @@
           "value": 200,
           "clue": "The Fairy Godmother sings Bibbidi-Bobbidi-Boo as she whips up a pumpkin coach in this 1950 film.",
           "answer": "Cinderella",
+          "prefix": "What is",
           "accept": [
             "cinderella"
           ],
@@ -499,8 +520,9 @@
         },
         {
           "value": 400,
-          "clue": "When You Wish Upon a Star won the Academy Award for Best Original Song for this 1940 film.",
+          "clue": "Its song When You Wish Upon a Star won this 1940 film the Academy Award for Best Original Song.",
           "answer": "Pinocchio",
+          "prefix": "What is",
           "accept": [
             "pinocchio"
           ],
@@ -517,6 +539,7 @@
           "value": 600,
           "clue": "Baloo the bear teaches Mowgli to forget about his worries and his strife in The Bare Necessities, from this 1967 film.",
           "answer": "The Jungle Book",
+          "prefix": "What is",
           "accept": [
             "the jungle book",
             "jungle book"
@@ -534,6 +557,7 @@
           "value": 800,
           "clue": "Sung by Bert the chimney sweep, this Sherman Brothers song from Mary Poppins won the Oscar for Best Original Song.",
           "answer": "Chim Chim Cher-ee",
+          "prefix": "What is",
           "accept": [
             "chim chim cher-ee",
             "chim chim cheree",
@@ -552,6 +576,7 @@
           "value": 1000,
           "clue": "In Cinderella, Ilene Woods overdubbed her own voice into a soap-bubble chorus while scrubbing the floor in this song.",
           "answer": "Sing Sweet Nightingale",
+          "prefix": "What is",
           "accept": [
             "sing sweet nightingale",
             "sweet nightingale"

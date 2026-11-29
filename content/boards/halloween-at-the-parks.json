@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "Hocus Pocus takes place on Halloween night in this Massachusetts town famous for its witch history.",
           "answer": "Salem",
+          "prefix": "Where is",
           "accept": [
             "salem",
             "salem massachusetts"
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "In Hocus Pocus, young Thackery Binx is cursed to live forever as this animal.",
           "answer": "A black cat",
+          "prefix": "What is",
           "accept": [
             "black cat",
             "a black cat",
@@ -66,6 +68,7 @@
           "value": 600,
           "clue": "In Hocus Pocus, Winifred poisoned her old flame Billy Butcherson and then sewed this shut so he couldn't spill her secrets.",
           "answer": "His mouth",
+          "prefix": "What is",
           "accept": [
             "mouth",
             "his mouth",
@@ -83,8 +86,9 @@
         },
         {
           "value": 800,
-          "clue": "In the 2005 Disney Channel movie Twitches, real-life twin Tia Mowry plays one twin witch. This sister plays the other.",
+          "clue": "In 2005's Twitches, real-life twin Tia Mowry plays one twin witch, and this sister plays the other.",
           "answer": "Tamera Mowry",
+          "prefix": "Who is",
           "accept": [
             "tamera mowry",
             "tamera",
@@ -103,6 +107,7 @@
           "value": 1000,
           "clue": "In Halloweentown, Marnie learns she's a witch from her grandmother Aggie, played by this Singin' in the Rain legend.",
           "answer": "Debbie Reynolds",
+          "prefix": "Who is",
           "accept": [
             "debbie reynolds",
             "reynolds"
@@ -133,6 +138,7 @@
           "value": 200,
           "clue": "At Mickey's Not-So-Scary Halloween Party, guests in costume collect this from treat stations all around Magic Kingdom.",
           "answer": "Candy",
+          "prefix": "What is",
           "accept": [
             "candy",
             "treats",
@@ -152,6 +158,7 @@
           "value": 400,
           "clue": "Riding down Main Street on horseback with a flaming jack-o'-lantern, this rider gallops out just before the Boo-to-You Parade.",
           "answer": "The Headless Horseman",
+          "prefix": "Who is",
           "accept": [
             "headless horseman",
             "the headless horseman",
@@ -170,6 +177,7 @@
           "value": 600,
           "clue": "Since 2019, Disneyland Resort's after-hours Halloween party, Oogie Boogie Bash, has been held in this park.",
           "answer": "Disney California Adventure",
+          "prefix": "Where is",
           "accept": [
             "disney california adventure",
             "california adventure",
@@ -188,6 +196,7 @@
           "value": 800,
           "clue": "From 2005 to 2018, this Haunted Mansion-inspired fireworks show lit up the sky over Magic Kingdom during the party.",
           "answer": "HalloWishes",
+          "prefix": "What is",
           "accept": [
             "hallowishes",
             "happy hallowishes"
@@ -205,6 +214,7 @@
           "value": 1000,
           "clue": "From 2015 to 2019, the Sanderson Sisters headlined this stage show in front of Cinderella Castle during the party.",
           "answer": "Hocus Pocus Villain Spelltacular",
+          "prefix": "What is",
           "accept": [
             "hocus pocus villain spelltacular",
             "villain spelltacular",
@@ -236,6 +246,7 @@
           "value": 200,
           "clue": "The Ghost Host tells guests the Haunted Mansion is home to this many happy haunts.",
           "answer": "999",
+          "prefix": "What is",
           "accept": [
             "999"
           ],
@@ -252,6 +263,7 @@
           "value": 400,
           "clue": "In the stretching room, one portrait reveals a young woman with a parasol balanced on a tightrope above this snapping creature.",
           "answer": "An alligator",
+          "prefix": "What is",
           "accept": [
             "alligator",
             "an alligator",
@@ -272,6 +284,7 @@
           "value": 600,
           "clue": "Guests ride through the Haunted Mansion in black clamshell ride vehicles with this spooky name.",
           "answer": "Doom Buggies",
+          "prefix": "What are",
           "accept": [
             "doom buggies",
             "doom buggy",
@@ -290,6 +303,7 @@
           "value": 800,
           "clue": "Removed from Disneyland's attic soon after the ride opened in 1969, this ghost with a disappearing head returned in 2015.",
           "answer": "The Hatbox Ghost",
+          "prefix": "Who is",
           "accept": [
             "hatbox ghost",
             "the hatbox ghost"
@@ -307,6 +321,7 @@
           "value": 1000,
           "clue": "This voice actor, also known as the voice of Boris Badenov, recorded the Ghost Host's famous narration.",
           "answer": "Paul Frees",
+          "prefix": "Who is",
           "accept": [
             "paul frees",
             "frees"
@@ -335,8 +350,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the attraction inside this Disneyland mansion.",
+          "clue": "This attraction waits inside the Disneyland mansion seen here.",
           "answer": "Haunted Mansion",
+          "prefix": "What is",
           "accept": [
             "haunted mansion",
             "the haunted mansion"
@@ -362,8 +378,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this crumbling Hollywood Studios hotel.",
+          "clue": "Seen here, this crumbling Hollywood Studios hotel.",
           "answer": "The Hollywood Tower Hotel",
+          "prefix": "What is",
           "accept": [
             "hollywood tower hotel",
             "the hollywood tower hotel",
@@ -391,8 +408,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this haunted manor in Disneyland Paris.",
+          "clue": "Seen here, this haunted manor stands in Disneyland Paris.",
           "answer": "Phantom Manor",
+          "prefix": "What is",
           "accept": [
             "phantom manor"
           ],
@@ -417,8 +435,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Hong Kong Disneyland mansion.",
+          "clue": "Seen here, this mansion stands in Hong Kong Disneyland.",
           "answer": "Mystic Manor",
+          "prefix": "What is",
           "accept": [
             "mystic manor"
           ],
@@ -443,8 +462,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this Tokyo DisneySea hotel.",
+          "clue": "Seen here, this hotel stands in Tokyo DisneySea.",
           "answer": "Hotel Hightower",
+          "prefix": "What is",
           "accept": [
             "hotel hightower",
             "hightower hotel"
@@ -483,8 +503,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Hint: she bit a poisoned apple. Name the costume.",
+          "clue": "This costume belongs to a princess who bit a poisoned apple.",
           "answer": "Snow White",
+          "prefix": "Who is",
           "accept": [
             "snow white",
             "snow"
@@ -506,8 +527,9 @@
         },
         {
           "value": 400,
-          "clue": "Hint: this space ranger thinks he can fly. Name the costume.",
+          "clue": "This costume belongs to a space ranger who thinks he can fly.",
           "answer": "Buzz Lightyear",
+          "prefix": "Who is",
           "accept": [
             "buzz lightyear",
             "buzz"
@@ -529,8 +551,9 @@
         },
         {
           "value": 600,
-          "clue": "Hint: she wasn't invited to the christening. Name the costume.",
+          "clue": "This costume belongs to a villain who wasn't invited to the christening.",
           "answer": "Maleficent",
+          "prefix": "Who is",
           "accept": [
             "maleficent"
           ],
@@ -551,8 +574,9 @@
         },
         {
           "value": 800,
-          "clue": "Hint: her green glasses are iconic and her family's house is magical. Name the costume.",
+          "clue": "This costume belongs to a girl whose green glasses are iconic and whose family's house is magical.",
           "answer": "Mirabel",
+          "prefix": "Who is",
           "accept": [
             "mirabel",
             "mirabel madrigal"
@@ -575,8 +599,9 @@
         },
         {
           "value": 1000,
-          "clue": "Hint: this top-hatted villain has friends on the other side. Name the costume.",
+          "clue": "This costume belongs to a top-hatted villain who has friends on the other side.",
           "answer": "Dr. Facilier",
+          "prefix": "Who is",
           "accept": [
             "dr facilier",
             "dr. facilier",

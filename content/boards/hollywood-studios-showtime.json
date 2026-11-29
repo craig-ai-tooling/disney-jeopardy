@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Indiana Jones never leaves home without this long leather weapon, which he cracks to swing across pits.",
           "answer": "A bullwhip",
+          "prefix": "What is",
           "accept": [
             "a bullwhip",
             "a whip",
@@ -48,6 +49,7 @@
           "value": 400,
           "clue": "Indy is brave about almost everything except these slithering creatures.",
           "answer": "Snakes",
+          "prefix": "What are",
           "accept": [
             "snakes",
             "snake"
@@ -65,6 +67,7 @@
           "value": 600,
           "clue": "In the film's famous opening, Indy runs for his life from a giant rolling one of these.",
           "answer": "Boulder",
+          "prefix": "What is",
           "accept": [
             "boulder",
             "a boulder",
@@ -84,6 +87,7 @@
           "value": 800,
           "clue": "Indy races the Nazis to find this sacred chest, said to hold the stone tablets of the Ten Commandments.",
           "answer": "The Ark of the Covenant",
+          "prefix": "What is",
           "accept": [
             "the ark of the covenant",
             "ark",
@@ -104,6 +108,7 @@
           "value": 1000,
           "clue": "Indy finds his old flame Marion Ravenwood running a tough mountain bar in this country.",
           "answer": "Nepal",
+          "prefix": "Where is",
           "accept": [
             "nepal"
           ],
@@ -133,6 +138,7 @@
           "value": 200,
           "clue": "In this Toy Story Land ride, you wear 3D glasses and fire at carnival-style games with Woody and friends.",
           "answer": "Toy Story Mania!",
+          "prefix": "What is",
           "accept": [
             "toy story mania!",
             "toy story mania",
@@ -151,6 +157,7 @@
           "value": 400,
           "clue": "This dark coaster on Sunset Boulevard launches riders from 0 to 57 miles per hour in about 2.8 seconds.",
           "answer": "Rock 'n' Roller Coaster",
+          "prefix": "What is",
           "accept": [
             "rock 'n' roller coaster",
             "rock and roller coaster",
@@ -171,6 +178,7 @@
           "value": 600,
           "clue": "From 1999 until 2026, riders on Rock 'n' Roller Coaster raced through L.A. to catch a concert by this band.",
           "answer": "Aerosmith",
+          "prefix": "Who is",
           "accept": [
             "aerosmith"
           ],
@@ -187,6 +195,7 @@
           "value": 800,
           "clue": "In this Galaxy's Edge ride, you get captured by the First Order and must escape their Star Destroyer.",
           "answer": "Star Wars: Rise of the Resistance",
+          "prefix": "What is",
           "accept": [
             "star wars: rise of the resistance",
             "rise of the resistance",
@@ -205,6 +214,7 @@
           "value": 1000,
           "clue": "This 3D Muppet show played at the Studios from 1991 to 2025, and it was the final major project of Jim Henson.",
           "answer": "Muppet*Vision 3D",
+          "prefix": "What is",
           "accept": [
             "muppet*vision 3d",
             "muppet vision",
@@ -236,8 +246,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Toy Story Land coaster.",
+          "clue": "Seen here, this Toy Story Land coaster.",
           "answer": "Slinky Dog Dash",
+          "prefix": "What is",
           "accept": [
             "slinky dog dash",
             "slinky dog"
@@ -263,8 +274,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the scary ride inside this crumbling hotel.",
+          "clue": "This scary ride waits inside the crumbling hotel seen here.",
           "answer": "The Twilight Zone Tower of Terror",
+          "prefix": "What is",
           "accept": [
             "the twilight zone tower of terror",
             "the tower of terror",
@@ -292,8 +304,9 @@
         },
         {
           "value": 600,
-          "clue": "This movie palace copy houses which attraction today?",
+          "clue": "The movie palace copy seen here houses this attraction today.",
           "answer": "Mickey & Minnie's Runaway Railway",
+          "prefix": "What is",
           "accept": [
             "mickey & minnie's runaway railway",
             "mickey and minnie's runaway railway",
@@ -321,8 +334,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this giant icon that stood here from 2001 to 2015.",
+          "clue": "This giant icon stood on the spot seen here from 2001 to 2015.",
           "answer": "The Sorcerer's Hat",
+          "prefix": "What is",
           "accept": [
             "the sorcerer's hat",
             "mickey's sorcerer hat",
@@ -352,8 +366,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this eared water tower that stood here until 2016.",
+          "clue": "This eared water tower stood on the spot seen here until 2016.",
           "answer": "The Earffel Tower",
+          "prefix": "What is",
           "accept": [
             "the earffel tower",
             "earffel tower",
@@ -396,6 +411,7 @@
           "value": 200,
           "clue": "Guests enter Hollywood Studios onto this street, named for a famous road in Los Angeles.",
           "answer": "Hollywood Boulevard",
+          "prefix": "Where is",
           "accept": [
             "hollywood boulevard",
             "hollywood blvd"
@@ -413,6 +429,7 @@
           "value": 400,
           "clue": "Hollywood Studios first opened under this name, with a partner film studio in the title.",
           "answer": "Disney-MGM Studios",
+          "prefix": "What is",
           "accept": [
             "disney-mgm studios",
             "disney mgm studios",
@@ -432,6 +449,7 @@
           "value": 600,
           "clue": "Robin Williams and Walter Cronkite starred in Back to Neverland, the film that opened this 1989 animation studio tour.",
           "answer": "The Magic of Disney Animation",
+          "prefix": "What is",
           "accept": [
             "the magic of disney animation",
             "magic of disney animation"
@@ -449,6 +467,7 @@
           "value": 800,
           "clue": "Imported from Disneyland Paris, this car-and-motorcycle stunt show roared on the Studios backlot from 2005 to 2016.",
           "answer": "Lights, Motors, Action!",
+          "prefix": "What is",
           "accept": [
             "lights motors action",
             "lights motors action extreme stunt show"
@@ -466,6 +485,7 @@
           "value": 1000,
           "clue": "The Studio Backlot Tour's tram ride ended in this fiery flash-flood canyon until the tour closed in 2014.",
           "answer": "Catastrophe Canyon",
+          "prefix": "What is",
           "accept": [
             "catastrophe canyon"
           ],
@@ -495,6 +515,7 @@
           "value": 200,
           "clue": "Gertie, the giant green dinosaur by Echo Lake, is actually a stand that sells this sweet frozen treat.",
           "answer": "Ice cream",
+          "prefix": "What is",
           "accept": [
             "ice cream",
             "ice-cream",
@@ -513,6 +534,7 @@
           "value": 400,
           "clue": "At this Studios restaurant, you eat dinner sitting in a classic car while old sci-fi movies play on a giant screen.",
           "answer": "Sci-Fi Dine-In Theater Restaurant",
+          "prefix": "What is",
           "accept": [
             "sci-fi dine-in theater restaurant",
             "sci fi dine in",
@@ -533,6 +555,7 @@
           "value": 600,
           "clue": "At this Studios restaurant, servers act like your family members and nag you to keep your elbows off the table.",
           "answer": "50's Prime Time Café",
+          "prefix": "What is",
           "accept": [
             "50's prime time café",
             "50's prime time",
@@ -553,6 +576,7 @@
           "value": 800,
           "clue": "The Hollywood Brown Derby is famous for the Cobb salad and for this citrus-filled dessert cake.",
           "answer": "Grapefruit cake",
+          "prefix": "What is",
           "accept": [
             "grapefruit cake",
             "grapefruit"
@@ -570,6 +594,7 @@
           "value": 1000,
           "clue": "Until it closed in 2025 to make room for a Monsters, Inc. area, this Grand Avenue restaurant served Italian dishes like flatbreads and pasta.",
           "answer": "Mama Melrose's Ristorante Italiano",
+          "prefix": "What is",
           "accept": [
             "mama melrose's ristorante italiano",
             "mama melrose",
