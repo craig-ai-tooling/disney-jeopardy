@@ -28,9 +28,9 @@ function checkAnswerBlock(f, where, c, format = 'text') {
   if (!str(c.clue, 260)) err(f, `${where}: clue missing or > 260 chars`);
   else {
     const t = c.clue.trim();
-    // A "?" outside quoted speech or a title like What If...? means the clue still asks a question (e.g. "Which film? Hint: …").
-    const unquoted = t.replace(/"[^"]*"|“[^”]*”|(^|\s)'[^']*'(?=\W|$)|What If\.\.\.\?/g, ' ');
-    if (unquoted.includes('?')) style(f, `${where}: clue asks a question ("?") (write a statement whose response is the answer)`);
+    // A "?" that ends a sentence (not one closing quoted speech, or the title What If...?) means the clue still asks a question, e.g. "Which film? Hint: …".
+    const unquoted = t.replace(/What If\.\.\.\?/g, ' ');
+    if (/\?(\s|$)/.test(unquoted)) style(f, `${where}: clue asks a question ("?") (write a statement whose response is the answer)`);
     if (QUESTION_START.test(t) && !(NAME_THIS.test(t) && ['picture', 'zoom', 'video'].includes(format)))
       style(f, `${where}: clue starts like a question ("${t.split(/\s+/).slice(0, 2).join(' ')}…"); use answer form (only picture/zoom/video clues may start "Name this")`);
   }
