@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In The Mighty Ducks, the team's famous wedge-shaped play, shaped like a flock of birds in flight, is called this.",
+          "clue": "The Mighty Ducks' famous wedge-shaped play, shaped like a flock of birds in flight, is called this.",
           "answer": "The Flying V",
+          "prefix": "What is",
           "accept": [
             "the flying v",
             "flying v",
@@ -45,8 +46,9 @@
         },
         {
           "value": 400,
-          "clue": "Emilio Estevez plays this hotshot lawyer forced to coach a youth hockey team in The Mighty Ducks.",
+          "clue": "Emilio Estevez plays this hotshot lawyer, forced to coach a youth hockey team in The Mighty Ducks.",
           "answer": "Gordon Bombay",
+          "prefix": "Who is",
           "accept": [
             "gordon bombay",
             "bombay",
@@ -64,8 +66,9 @@
         },
         {
           "value": 600,
-          "clue": "The film's success inspired Disney to launch a real NHL expansion team in 1993 with this name.",
+          "clue": "The film's success led Disney to launch a real NHL expansion team in 1993 under this name.",
           "answer": "The Mighty Ducks of Anaheim",
+          "prefix": "Who are",
           "accept": [
             "mighty ducks of anaheim",
             "the mighty ducks of anaheim",
@@ -83,8 +86,9 @@
         },
         {
           "value": 800,
-          "clue": "In D2: The Mighty Ducks, Team USA faces this country's squad in the Junior Goodwill Games final.",
+          "clue": "In D2: The Mighty Ducks, Team USA meets this country's squad in the Junior Goodwill Games final.",
           "answer": "Iceland",
+          "prefix": "What is",
           "accept": [
             "iceland",
             "team iceland"
@@ -100,8 +104,9 @@
         },
         {
           "value": 1000,
-          "clue": "In D2: The Mighty Ducks, this lasso-twirling cowboy from Texas joins Team USA.",
+          "clue": "This lasso-twirling cowboy from Texas joins Team USA in D2: The Mighty Ducks.",
           "answer": "Dwayne Robertson",
+          "prefix": "Who is",
           "accept": [
             "dwayne robertson",
             "dwayne"
@@ -130,8 +135,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Air Bud, Buddy the golden retriever amazes everyone by playing this sport.",
+          "clue": "Buddy the golden retriever amazes everyone in Air Bud by playing this sport.",
           "answer": "Basketball",
+          "prefix": "What is",
           "accept": [
             "basketball",
             "hoops"
@@ -147,8 +153,9 @@
         },
         {
           "value": 400,
-          "clue": "Cool Runnings follows Jamaica's very first team in this Winter Olympic event at the 1988 Calgary Games.",
+          "clue": "Cool Runnings follows Jamaica's very first team in this Winter Olympic event to the 1988 Calgary Games.",
           "answer": "Bobsled",
+          "prefix": "What is",
           "accept": [
             "bobsled",
             "bobsledding",
@@ -168,6 +175,7 @@
           "value": 600,
           "clue": "Dennis Quaid plays Jim Morris, a high school science teacher who reaches the major leagues at age 35, in this 2002 film.",
           "answer": "The Rookie",
+          "prefix": "What is",
           "accept": [
             "the rookie",
             "rookie"
@@ -183,8 +191,9 @@
         },
         {
           "value": 800,
-          "clue": "Denzel Washington plays this real-life head coach of T.C. Williams High School in Remember the Titans.",
+          "clue": "In Remember the Titans, Denzel Washington plays this real-life head coach of T.C. Williams High School.",
           "answer": "Herman Boone",
+          "prefix": "Who is",
           "accept": [
             "herman boone",
             "coach boone",
@@ -201,8 +210,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Invincible, Mark Wahlberg plays Vince Papale, a 30-year-old substitute teacher and bartender who makes the roster of this NFL team.",
+          "clue": "In Invincible, Mark Wahlberg's Vince Papale, a 30-year-old substitute teacher and bartender, makes the roster of this NFL team.",
           "answer": "The Philadelphia Eagles",
+          "prefix": "Who are",
           "accept": [
             "philadelphia eagles",
             "the philadelphia eagles",
@@ -233,8 +243,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoomed in. Name the Disney sports movie.",
+          "clue": "Name this Disney sports movie from a close-up.",
           "answer": "Angels in the Outfield",
+          "prefix": "What is",
           "accept": [
             "angels in the outfield"
           ],
@@ -254,8 +265,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoomed in. Name the Disney sports movie.",
+          "clue": "Name this Disney sports movie from a close-up.",
           "answer": "Cool Runnings",
+          "prefix": "What is",
           "accept": [
             "cool runnings"
           ],
@@ -275,8 +287,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoomed in. Name the Disney sports movie.",
+          "clue": "Name this Disney sports movie from a close-up.",
           "answer": "Secretariat",
+          "prefix": "What is",
           "accept": [
             "secretariat"
           ],
@@ -296,8 +309,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoomed in. Name the Disney sports movie.",
+          "clue": "Name this Disney sports movie from a close-up.",
           "answer": "Million Dollar Arm",
+          "prefix": "What is",
           "accept": [
             "million dollar arm"
           ],
@@ -317,8 +331,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zoomed in. Name the Disney sports movie.",
+          "clue": "Name this Disney sports movie from a close-up.",
           "answer": "McFarland, USA",
+          "prefix": "What is",
           "accept": [
             "mcfarland usa",
             "mcfarland, usa",
@@ -353,8 +368,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which Walt Disney World resort has this giant helmet?",
+          "clue": "This Walt Disney World resort is home to this giant helmet.",
           "answer": "Disney's All-Star Sports Resort",
+          "prefix": "Where is",
           "accept": [
             "all-star sports",
             "all star sports",
@@ -383,8 +399,9 @@
         },
         {
           "value": 400,
-          "clue": "Which attraction is this?",
+          "clue": "Name this attraction.",
           "answer": "Matterhorn Bobsleds",
+          "prefix": "What is",
           "accept": [
             "matterhorn bobsleds",
             "matterhorn",
@@ -411,8 +428,9 @@
         },
         {
           "value": 600,
-          "clue": "This Major League Baseball team held spring training at Disney's Wide World of Sports complex from 1998 to 2019.",
+          "clue": "From 1998 to 2019, this Major League Baseball team held spring training at Disney's Wide World of Sports complex.",
           "answer": "The Atlanta Braves",
+          "prefix": "Who are",
           "accept": [
             "atlanta braves",
             "the atlanta braves",
@@ -430,8 +448,9 @@
         },
         {
           "value": 800,
-          "clue": "In 2020, the NBA finished its season in a bubble at Walt Disney World. This team won the championship there.",
+          "clue": "In 2020, the NBA finished its season in a bubble at Walt Disney World, and this team won the championship there.",
           "answer": "The Los Angeles Lakers",
+          "prefix": "Who are",
           "accept": [
             "los angeles lakers",
             "the los angeles lakers",
@@ -450,8 +469,9 @@
         },
         {
           "value": 1000,
-          "clue": "Disney owned the Anaheim Angels when they won the 2002 World Series in seven games over this team.",
+          "clue": "Disney owned the Anaheim Angels when they beat this team in seven games to win the 2002 World Series.",
           "answer": "The San Francisco Giants",
+          "prefix": "Who are",
           "accept": [
             "san francisco giants",
             "the san francisco giants",
@@ -483,8 +503,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the movie that features this line.",
+          "clue": "This movie features this line.",
           "answer": "Cars",
+          "prefix": "What is",
           "accept": [
             "cars"
           ],
@@ -500,8 +521,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the movie that features this chant.",
+          "clue": "This movie features this chant.",
           "answer": "Cool Runnings",
+          "prefix": "What is",
           "accept": [
             "cool runnings"
           ],
@@ -517,8 +539,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the movie that features this line.",
+          "clue": "This movie features this line.",
           "answer": "Air Bud",
+          "prefix": "What is",
           "accept": [
             "air bud"
           ],
@@ -534,8 +557,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the movie that features this line.",
+          "clue": "This movie features this line.",
           "answer": "Remember the Titans",
+          "prefix": "What is",
           "accept": [
             "remember the titans"
           ],
@@ -551,8 +575,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the movie that features this line.",
+          "clue": "This movie features this line.",
           "answer": "Miracle",
+          "prefix": "What is",
           "accept": [
             "miracle"
           ],

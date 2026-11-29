@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Flik, the clumsy inventor hero of A Bug's Life, is this kind of insect.",
+          "clue": "A Bug's Life hero Flik, a clumsy inventor, is this kind of insect.",
           "answer": "An ant",
+          "prefix": "What is",
           "accept": [
             "ant",
             "an ant"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "This bossy leader of the grasshopper gang demands food from the ants every summer.",
           "answer": "Hopper",
+          "prefix": "Who is",
           "accept": [
             "hopper"
           ],
@@ -60,8 +62,9 @@
         },
         {
           "value": 600,
-          "clue": "To scare off the grasshoppers, Flik and the circus bugs build a fake one of these.",
+          "clue": "Flik and the circus bugs build a fake one of these to scare off the grasshoppers.",
           "answer": "A bird",
+          "prefix": "What is",
           "accept": [
             "bird",
             "a bird",
@@ -78,8 +81,9 @@
         },
         {
           "value": 800,
-          "clue": "The ants' young royal, who becomes queen by the end of the film, is named this.",
+          "clue": "By the end of A Bug's Life, this young royal has become queen of the ant colony.",
           "answer": "Princess Atta",
+          "prefix": "Who is",
           "accept": [
             "atta",
             "princess atta",
@@ -98,6 +102,7 @@
           "value": 1000,
           "clue": "Dave Foley voices Flik in A Bug's Life, and this Seinfeld star voices the ants' anxious young princess.",
           "answer": "Julia Louis-Dreyfus",
+          "prefix": "Who is",
           "accept": [
             "julia louis-dreyfus",
             "julia louis dreyfus",
@@ -128,8 +133,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This nine-foot arcade bad guy with giant fists goes game-jumping to prove he can be a good guy.",
+          "clue": "Giant fists and all, this nine-foot arcade bad guy goes game-jumping to prove he can be a good guy.",
           "answer": "Wreck-It Ralph",
+          "prefix": "Who is",
           "accept": [
             "ralph",
             "wreck-it ralph",
@@ -146,8 +152,9 @@
         },
         {
           "value": 400,
-          "clue": "In Zootopia, she becomes the city's first bunny police officer.",
+          "clue": "This Zootopia rookie becomes the city's very first bunny police officer.",
           "answer": "Judy Hopps",
+          "prefix": "Who is",
           "accept": [
             "judy",
             "judy hopps",
@@ -164,8 +171,9 @@
         },
         {
           "value": 600,
-          "clue": "This little bird in a 2005 Disney film says the sky is falling. Nobody believes him, but he's sort of right.",
+          "clue": "This little bird in a 2005 Disney film insists the sky is falling. Nobody believes him, but he's sort of right.",
           "answer": "Chicken Little",
+          "prefix": "Who is",
           "accept": [
             "chicken little"
           ],
@@ -180,8 +188,9 @@
         },
         {
           "value": 800,
-          "clue": "In The Great Mouse Detective, this Baker Street mouse is the hero who matches wits with Ratigan.",
+          "clue": "This Baker Street mouse is the hero of The Great Mouse Detective.",
           "answer": "Basil",
+          "prefix": "Who is",
           "accept": [
             "basil",
             "basil of baker street"
@@ -197,8 +206,9 @@
         },
         {
           "value": 1000,
-          "clue": "In The Black Cauldron, the unlikely hero is this young Assistant Pig-Keeper.",
+          "clue": "The unlikely hero of The Black Cauldron is this young Assistant Pig-Keeper.",
           "answer": "Taran",
+          "prefix": "Who is",
           "accept": [
             "taran"
           ],
@@ -226,8 +236,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the unlikely hero linked to this object.",
+          "clue": "This object is linked to this unlikely hero.",
           "answer": "WALL-E",
+          "prefix": "Who is",
           "accept": [
             "wall-e",
             "walle",
@@ -254,8 +265,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the unlikely hero linked to this object.",
+          "clue": "This object is linked to this unlikely hero.",
           "answer": "Dumbo",
+          "prefix": "Who is",
           "accept": [
             "dumbo"
           ],
@@ -277,6 +289,7 @@
           "value": 600,
           "clue": "Name this unlikely hero.",
           "answer": "Remy",
+          "prefix": "Who is",
           "accept": [
             "remy",
             "remy the rat"
@@ -302,8 +315,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the unlikely hero linked to this object.",
+          "clue": "This object is linked to this unlikely hero.",
           "answer": "Bolt",
+          "prefix": "Who is",
           "accept": [
             "bolt"
           ],
@@ -323,8 +337,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the unlikely hero linked to this object.",
+          "clue": "This object is linked to this unlikely hero.",
           "answer": "Milo Thatch",
+          "prefix": "Who is",
           "accept": [
             "milo",
             "milo thatch"
@@ -363,8 +378,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At Magic Kingdom, guests spin their cars and zap Zurg as space rangers on this Tomorrowland ride.",
+          "clue": "Magic Kingdom guests spin their cars and zap Zurg as space rangers on this Tomorrowland ride.",
           "answer": "Buzz Lightyear's Space Ranger Spin",
+          "prefix": "What is",
           "accept": [
             "buzz lightyear's space ranger spin",
             "buzz lightyears space ranger spin",
@@ -382,8 +398,9 @@
         },
         {
           "value": 400,
-          "clue": "In 2025, a new 3D show starring Judy Hopps and Nick Wilde opened in the Tree of Life. It's based on this film.",
+          "clue": "A new 3D show starring Judy Hopps and Nick Wilde opened inside the Tree of Life in 2025, based on this film.",
           "answer": "Zootopia",
+          "prefix": "What is",
           "accept": [
             "zootopia",
             "zootopia better zoogether",
@@ -400,8 +417,9 @@
         },
         {
           "value": 600,
-          "clue": "This little circus engine from Dumbo puffs I think I can up a hill, and gives his name to a Disneyland train ride.",
+          "clue": "This little circus engine from Dumbo puffs 'I think I can' up a hill and lends his name to a Disneyland train ride.",
           "answer": "Casey Jr.",
+          "prefix": "Who is",
           "accept": [
             "casey jr",
             "casey jr.",
@@ -419,8 +437,9 @@
         },
         {
           "value": 800,
-          "clue": "Flik starred in this 3D show inside Animal Kingdom's Tree of Life from 1998 until it closed in 2025.",
+          "clue": "From 1998 until it closed in 2025, Flik starred in this 3D show inside Animal Kingdom's Tree of Life.",
           "answer": "It's Tough to Be a Bug!",
+          "prefix": "What is",
           "accept": [
             "it's tough to be a bug",
             "its tough to be a bug",
@@ -437,8 +456,9 @@
         },
         {
           "value": 1000,
-          "clue": "Pinocchio's Daring Journey, about a puppet who becomes a real boy, is at Disneyland, Tokyo Disneyland and this third park.",
+          "clue": "Pinocchio's Daring Journey, about a puppet who becomes a real boy, runs at Disneyland, Tokyo Disneyland and this third park.",
           "answer": "Disneyland Paris",
+          "prefix": "Where is",
           "accept": [
             "disneyland paris",
             "paris",
@@ -468,8 +488,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Mickey Mouse became a star in this 1928 cartoon, where he whistles at the wheel of a riverboat.",
+          "clue": "Mickey Mouse became a star in this 1928 cartoon, whistling at the wheel of a riverboat.",
           "answer": "Steamboat Willie",
+          "prefix": "What is",
           "accept": [
             "steamboat willie"
           ],
@@ -484,8 +505,9 @@
         },
         {
           "value": 400,
-          "clue": "In The Rescuers, Bernard's partner is this elegant Hungarian mouse.",
+          "clue": "Bernard's partner in The Rescuers is this elegant Hungarian mouse.",
           "answer": "Miss Bianca",
+          "prefix": "Who is",
           "accept": [
             "bianca",
             "miss bianca"
@@ -501,8 +523,9 @@
         },
         {
           "value": 600,
-          "clue": "In The Great Mouse Detective, Basil's archenemy, who insists he's a big mouse, is named this.",
+          "clue": "This archvillain of The Great Mouse Detective insists he's just a big mouse, not a rat.",
           "answer": "Professor Ratigan",
+          "prefix": "Who is",
           "accept": [
             "ratigan",
             "professor ratigan"
@@ -518,8 +541,9 @@
         },
         {
           "value": 800,
-          "clue": "The Rescue Aid Society holds its meetings secretly in the basement of this New York building.",
+          "clue": "The Rescue Aid Society holds its secret meetings in the basement of this New York building.",
           "answer": "The United Nations",
+          "prefix": "What is",
           "accept": [
             "united nations",
             "the united nations",
@@ -538,8 +562,9 @@
         },
         {
           "value": 1000,
-          "clue": "In The Rescuers, Bernard and Bianca fly to the swamp on Orville, an albatross. In the sequel, they fly with his brother, named this.",
+          "clue": "In The Rescuers, Bernard and Bianca fly to the swamp on Orville the albatross. In the sequel, they fly with this brother of his.",
           "answer": "Wilbur",
+          "prefix": "Who is",
           "accept": [
             "wilbur"
           ],

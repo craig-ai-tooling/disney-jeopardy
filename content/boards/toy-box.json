@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Woody's high-flying rival is this space ranger who thinks he can fly.",
+          "clue": "Woody's high-flying rival is this space ranger, who's convinced he can really fly.",
           "answer": "Buzz Lightyear",
+          "prefix": "Who is",
           "accept": [
             "buzz",
             "buzz lightyear"
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "Woody, Buzz and the gang belong to this boy, who writes his name on their boots.",
+          "clue": "Woody, Buzz and the gang belong to this boy, who writes his name on the bottom of their boots.",
           "answer": "Andy",
+          "prefix": "Who is",
           "accept": [
             "andy",
             "andy davis"
@@ -61,8 +63,9 @@
         },
         {
           "value": 600,
-          "clue": "Buzz meets a crowd of three-eyed squeaky aliens at this rocket-themed restaurant.",
+          "clue": "Buzz meets a crowd of three-eyed squeaky aliens inside this rocket-themed restaurant.",
           "answer": "Pizza Planet",
+          "prefix": "What is",
           "accept": [
             "pizza planet"
           ],
@@ -77,8 +80,9 @@
         },
         {
           "value": 800,
-          "clue": "The aliens inside the claw machine worship this, saying it chooses who will go and who will stay.",
+          "clue": "The squeaky aliens in the arcade prize machine worship this, which chooses who will go and who will stay.",
           "answer": "The Claw",
+          "prefix": "What is",
           "accept": [
             "the claw",
             "claw"
@@ -94,8 +98,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Toy Story 2, toy collector Al of Al's Toy Barn has this last name.",
+          "clue": "Toy Story 2's greedy toy collector Al, of Al's Toy Barn, goes by this last name.",
           "answer": "McWhiggin",
+          "prefix": "What is",
           "accept": [
             "mcwhiggin",
             "al mcwhiggin"
@@ -126,6 +131,7 @@
           "value": 200,
           "clue": "Name this film from one frame.",
           "answer": "Pinocchio",
+          "prefix": "What is",
           "accept": [
             "pinocchio"
           ],
@@ -150,8 +156,9 @@
         },
         {
           "value": 400,
-          "clue": "Winnie the Pooh and his friends are stuffed animals belonging to this boy.",
+          "clue": "Winnie the Pooh and his Hundred Acre Wood pals are the stuffed animals of this boy.",
           "answer": "Christopher Robin",
+          "prefix": "Who is",
           "accept": [
             "christopher robin",
             "christopher"
@@ -167,8 +174,9 @@
         },
         {
           "value": 600,
-          "clue": "Wreck-It Ralph is the bad guy in this arcade game, but the hero gets all the pies.",
+          "clue": "Wreck-It Ralph is the bad guy of this arcade game, where the hero gets all the pies.",
           "answer": "Fix-It Felix Jr.",
+          "prefix": "What is",
           "accept": [
             "fix-it felix jr",
             "fix it felix jr",
@@ -186,8 +194,9 @@
         },
         {
           "value": 800,
-          "clue": "This 1988 Pixar short about a one-man-band toy fleeing a baby was the first computer-animated film to win an Oscar.",
+          "clue": "The first computer-animated film to win an Oscar was this 1988 Pixar short about a one-man-band toy fleeing a baby.",
           "answer": "Tin Toy",
+          "prefix": "What is",
           "accept": [
             "tin toy"
           ],
@@ -202,8 +211,9 @@
         },
         {
           "value": 1000,
-          "clue": "Annette Funicello played Mary Contrary in this 1961 Disney live-action musical about a toy-filled land.",
+          "clue": "Annette Funicello played Mary Contrary in this 1961 Disney live-action musical set in a toy-filled land.",
           "answer": "Babes in Toyland",
+          "prefix": "What is",
           "accept": [
             "babes in toyland"
           ],
@@ -231,8 +241,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Alphabetize these toys: the cowboy, the piggy bank, the dinosaur.",
+          "clue": "In alphabetical order, these three toys: the cowboy, the piggy bank and the dinosaur.",
           "answer": "Hamm, Rex, Woody",
+          "prefix": "Who are",
           "accept": [
             "hamm rex woody",
             "hamm, rex, woody"
@@ -248,8 +259,9 @@
         },
         {
           "value": 400,
-          "clue": "Alphabetize these toys: the cowgirl, the space ranger, the horse.",
+          "clue": "In alphabetical order, these three toys: the cowgirl, the space ranger and the horse.",
           "answer": "Bullseye, Buzz Lightyear, Jessie",
+          "prefix": "Who are",
           "accept": [
             "bullseye buzz lightyear jessie",
             "bullseye buzz jessie",
@@ -267,8 +279,9 @@
         },
         {
           "value": 600,
-          "clue": "Alphabetize these toys: the spork, the pink bear that smells like strawberries, the Canadian stunt rider.",
+          "clue": "In alphabetical order, these three toys: the spork, the pink bear that smells like strawberries and the Canadian stunt rider.",
           "answer": "Duke Caboom, Forky, Lotso",
+          "prefix": "Who are",
           "accept": [
             "duke caboom forky lotso",
             "duke forky lotso",
@@ -285,8 +298,9 @@
         },
         {
           "value": 800,
-          "clue": "Alphabetize these toys: the penguin with a broken squeaker, the porcelain shepherdess, the coiled-spring dachshund.",
+          "clue": "In alphabetical order, these three toys: the penguin with a broken squeaker, the porcelain shepherdess and the coiled-spring dachshund.",
           "answer": "Bo Peep, Slinky Dog, Wheezy",
+          "prefix": "Who are",
           "accept": [
             "bo peep slinky dog wheezy",
             "bo peep slinky wheezy",
@@ -304,8 +318,9 @@
         },
         {
           "value": 1000,
-          "clue": "Alphabetize these toys: Buzz's evil emperor arch-enemy, the Woody's Roundup prospector, the 1950s pull-string doll with a broken voice box.",
+          "clue": "In alphabetical order, these three toys: Buzz's evil emperor arch-enemy, the Woody's Roundup prospector and the 1950s pull-string doll with a broken voice box.",
           "answer": "Gabby Gabby, Stinky Pete, Zurg",
+          "prefix": "Who are",
           "accept": [
             "gabby gabby stinky pete zurg",
             "gabby stinky pete zurg",
@@ -336,8 +351,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This coaster's train is shaped like which toy?",
+          "clue": "This coaster's train is built to look like this toy.",
           "answer": "Slinky Dog",
+          "prefix": "Who is",
           "accept": [
             "slinky dog",
             "slinky",
@@ -364,8 +380,9 @@
         },
         {
           "value": 400,
-          "clue": "Toy Story Land is found in this Walt Disney World park.",
+          "clue": "Walt Disney World's Toy Story Land sits inside this park.",
           "answer": "Disney's Hollywood Studios",
+          "prefix": "Where is",
           "accept": [
             "hollywood studios",
             "disney's hollywood studios",
@@ -382,8 +399,9 @@
         },
         {
           "value": 600,
-          "clue": "To play the carnival games on Toy Story Mania!, guests must wear these.",
+          "clue": "Toy Story Mania! guests must wear these to play its carnival games.",
           "answer": "3D glasses",
+          "prefix": "What are",
           "accept": [
             "3d glasses",
             "3-d glasses",
@@ -400,8 +418,9 @@
         },
         {
           "value": 800,
-          "clue": "This Toy Story Land quick-service spot serves grilled cheese and totchos from a giant lunch box.",
+          "clue": "Totchos and grilled cheese come from this Toy Story Land quick-service spot shaped like a giant lunch box.",
           "answer": "Woody's Lunch Box",
+          "prefix": "What is",
           "accept": [
             "woodys lunch box",
             "woody's lunch box",
@@ -419,8 +438,9 @@
         },
         {
           "value": 1000,
-          "clue": "Little green aliens pull guests in whirling rocket cars on this Toy Story Land ride.",
+          "clue": "On this Toy Story Land ride, little green aliens pull guests around in whirling rocket cars.",
           "answer": "Alien Swirling Saucers",
+          "prefix": "What is",
           "accept": [
             "alien swirling saucers",
             "swirling saucers"
@@ -449,8 +469,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This two-time Oscar winner voices Sheriff Woody.",
+          "clue": "This two-time Oscar winner gives Sheriff Woody his voice.",
           "answer": "Tom Hanks",
+          "prefix": "Who is",
           "accept": [
             "tom hanks",
             "hanks"
@@ -466,8 +487,9 @@
         },
         {
           "value": 400,
-          "clue": "To infinity and beyond! This comedian voices Buzz Lightyear in the main Toy Story films.",
+          "clue": "To infinity and beyond! This comedian is the voice of Buzz Lightyear in the main Toy Story films.",
           "answer": "Tim Allen",
+          "prefix": "Who is",
           "accept": [
             "tim allen",
             "allen"
@@ -483,8 +505,9 @@
         },
         {
           "value": 600,
-          "clue": "Yodel-ay-hee-hoo! Joan Cusack voices this cowgirl.",
+          "clue": "Yodel-ay-hee-hoo! Joan Cusack lends her voice to this Toy Story cowgirl.",
           "answer": "Jessie",
+          "prefix": "Who is",
           "accept": [
             "jessie",
             "jessie the yodeling cowgirl"
@@ -500,8 +523,9 @@
         },
         {
           "value": 800,
-          "clue": "The Matrix star Keanu Reeves voices this Canadian stuntman toy in Toy Story 4.",
+          "clue": "In Toy Story 4, The Matrix star Keanu Reeves voices this Canadian stuntman toy.",
           "answer": "Duke Caboom",
+          "prefix": "Who is",
           "accept": [
             "duke caboom",
             "duke"
@@ -517,8 +541,9 @@
         },
         {
           "value": 1000,
-          "clue": "Kelsey Grammer voices this mint-in-box prospector who schemes to ship Woody off to a Tokyo museum.",
+          "clue": "Kelsey Grammer voices this mint-in-box prospector, who schemes to ship Woody off to a museum in Tokyo.",
           "answer": "Stinky Pete",
+          "prefix": "Who is",
           "accept": [
             "stinky pete",
             "stinky pete the prospector",

@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Nemo and his dad Marlin are this orange-and-white kind of fish.",
+          "clue": "Orange with white stripes, Nemo and his dad Marlin are this kind of fish.",
           "answer": "Clownfish",
+          "prefix": "What is",
           "accept": [
             "clownfish",
             "clown fish",
@@ -45,8 +46,9 @@
         },
         {
           "value": 400,
-          "clue": "Marlin teams up with this forgetful blue tang to find his son.",
+          "clue": "Marlin's search for his son gets help from this forgetful blue tang.",
           "answer": "Dory",
+          "prefix": "Who is",
           "accept": [
             "dory"
           ],
@@ -61,8 +63,9 @@
         },
         {
           "value": 600,
-          "clue": "Dory can never forget this address written on the diver's mask.",
+          "clue": "Dory can never forget this address, written on the diver's lost mask.",
           "answer": "42 Wallaby Way, Sydney",
+          "prefix": "Where is",
           "accept": [
             "42 wallaby way sydney",
             "42 wallaby way",
@@ -80,8 +83,9 @@
         },
         {
           "value": 800,
-          "clue": "This scarred Moorish idol leads the Tank Gang in the dentist's office and plans the big escape.",
+          "clue": "This scarred Moorish idol leads the Tank Gang in the dentist's office and plots the big escape.",
           "answer": "Gill",
+          "prefix": "Who is",
           "accept": [
             "gill"
           ],
@@ -96,8 +100,9 @@
         },
         {
           "value": 1000,
-          "clue": "The totally chill sea turtle Crush tells Marlin he is this many years old, and still young, dude.",
+          "clue": "Totally chill sea turtle Crush tells Marlin he's this many years old, and still young, dude.",
           "answer": "150",
+          "prefix": "What is",
           "accept": [
             "150",
             "one hundred fifty",
@@ -128,8 +133,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Ariel's nervous yellow-and-blue best friend.",
+          "clue": "This nervous yellow-and-blue fish is Ariel's best friend.",
           "answer": "Flounder",
+          "prefix": "Who is",
           "accept": [
             "flounder"
           ],
@@ -146,6 +152,7 @@
           "value": 400,
           "clue": "Sebastian the crab serves as court composer to this ruler of Atlantica.",
           "answer": "King Triton",
+          "prefix": "Who is",
           "accept": [
             "king triton",
             "triton"
@@ -161,8 +168,9 @@
         },
         {
           "value": 600,
-          "clue": "This giant glittery crab from Moana sings about being Shiny.",
+          "clue": "This giant glittery crab from Moana sings all about being Shiny.",
           "answer": "Tamatoa",
+          "prefix": "Who is",
           "accept": [
             "tamatoa"
           ],
@@ -177,8 +185,9 @@
         },
         {
           "value": 800,
-          "clue": "These two slithery eels work for Ursula and spy on Ariel.",
+          "clue": "These two slithery eels spy on Ariel for Ursula.",
           "answer": "Flotsam and Jetsam",
+          "prefix": "Who are",
           "accept": [
             "flotsam and jetsam",
             "flotsam jetsam",
@@ -195,8 +204,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Finding Dory, Dory's nearsighted childhood pipe pal Destiny is this kind of animal.",
+          "clue": "Destiny, Dory's nearsighted childhood pipe pal in Finding Dory, is this kind of animal.",
           "answer": "A whale shark",
+          "prefix": "What is",
           "accept": [
             "whale shark",
             "a whale shark"
@@ -227,6 +237,7 @@
           "value": 200,
           "clue": "Name this film from one frame.",
           "answer": "The Little Mermaid",
+          "prefix": "What is",
           "accept": [
             "little mermaid",
             "the little mermaid"
@@ -254,6 +265,7 @@
           "value": 400,
           "clue": "Name this film from one frame.",
           "answer": "Finding Nemo",
+          "prefix": "What is",
           "accept": [
             "finding nemo",
             "nemo"
@@ -281,6 +293,7 @@
           "value": 600,
           "clue": "Name this film from one frame.",
           "answer": "Moana",
+          "prefix": "What is",
           "accept": [
             "moana"
           ],
@@ -307,6 +320,7 @@
           "value": 800,
           "clue": "Name this film from one frame.",
           "answer": "Luca",
+          "prefix": "What is",
           "accept": [
             "luca"
           ],
@@ -333,6 +347,7 @@
           "value": 1000,
           "clue": "Name this film from one frame.",
           "answer": "Atlantis: The Lost Empire",
+          "prefix": "What is",
           "accept": [
             "atlantis",
             "atlantis the lost empire"
@@ -371,8 +386,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "On Under the Sea, Journey of the Little Mermaid at Magic Kingdom, you ride through Ariel's story in one of these.",
+          "clue": "On Magic Kingdom's Under the Sea, Journey of the Little Mermaid, you ride through Ariel's story in one of these.",
           "answer": "A clamshell",
+          "prefix": "What is",
           "accept": [
             "clamshell",
             "a clamshell",
@@ -393,6 +409,7 @@
           "value": 400,
           "clue": "Epcot's giant saltwater aquarium pavilion is called The Seas with Nemo and these.",
           "answer": "Friends",
+          "prefix": "Who are",
           "accept": [
             "friends",
             "the seas with nemo and friends",
@@ -411,6 +428,7 @@
           "value": 600,
           "clue": "At Epcot you can chat live with this totally tubular sea turtle.",
           "answer": "Crush",
+          "prefix": "Who is",
           "accept": [
             "crush",
             "turtle talk",
@@ -427,8 +445,9 @@
         },
         {
           "value": 800,
-          "clue": "This private Bahamian island has been a regular stop for Disney Cruise Line since 1998.",
+          "clue": "Disney Cruise Line ships have called on this private Bahamian island since 1998.",
           "answer": "Castaway Cay",
+          "prefix": "Where is",
           "accept": [
             "castaway cay",
             "castaway key"
@@ -446,6 +465,7 @@
           "value": 1000,
           "clue": "At Tokyo DisneySea, King Triton's coral castle anchors this themed port.",
           "answer": "Mermaid Lagoon",
+          "prefix": "Where is",
           "accept": [
             "mermaid lagoon"
           ],
@@ -473,8 +493,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Under the sea, under the sea, darling it's better down where it's ...",
+          "clue": "The Little Mermaid lyric 'Under the sea, under the sea, darling it's better down where it's ...' ends this way.",
           "answer": "Wetter",
+          "prefix": "What is",
           "accept": [
             "wetter",
             "wetter take it from me"
@@ -490,8 +511,9 @@
         },
         {
           "value": 400,
-          "clue": "I wanna be where the people are, I wanna see, wanna see 'em ...",
+          "clue": "Ariel's lyric 'I wanna be where the people are, I wanna see, wanna see 'em ...' ends this way.",
           "answer": "Dancin'",
+          "prefix": "What is",
           "accept": [
             "dancing",
             "dancin",
@@ -508,8 +530,9 @@
         },
         {
           "value": 600,
-          "clue": "My oh my, look like the boy too shy, ain't gonna ...",
+          "clue": "Sebastian's lyric 'My oh my, look like the boy too shy, ain't gonna ...' ends this way.",
           "answer": "Kiss the girl",
+          "prefix": "What is",
           "accept": [
             "kiss the girl"
           ],
@@ -524,8 +547,9 @@
         },
         {
           "value": 800,
-          "clue": "In Part of Your World, Ariel sings: I've got gadgets and gizmos a-plenty, I've got whozits and whatzits ...",
+          "clue": "The Part of Your World lyric 'I've got gadgets and gizmos a-plenty, I've got whozits and whatzits ...' ends this way.",
           "answer": "Galore",
+          "prefix": "What is",
           "accept": [
             "galore"
           ],
@@ -540,8 +564,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Poor Unfortunate Souls, Ursula sings: and don't underestimate the importance of ...",
+          "clue": "Ursula's Poor Unfortunate Souls lyric 'And don't underestimate the importance of ...' ends this way.",
           "answer": "Body language",
+          "prefix": "What is",
           "accept": [
             "body language"
           ],

@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Pirates of the Caribbean: The Curse of the Black Pearl, Johnny Depp plays this rum-loving captain",
+          "clue": "Johnny Depp plays this rum-loving captain in 2003's first Pirates of the Caribbean film.",
           "answer": "Jack Sparrow",
+          "prefix": "Who is",
           "accept": [
             "jack sparrow",
             "captain jack sparrow",
@@ -46,8 +47,9 @@
         },
         {
           "value": 400,
-          "clue": "Captain Barbossa sails this ship with the famous black sails",
+          "clue": "Captain Barbossa sails this ship with its famous black sails.",
           "answer": "The Black Pearl",
+          "prefix": "What is",
           "accept": [
             "black pearl",
             "the black pearl",
@@ -64,8 +66,9 @@
         },
         {
           "value": 600,
-          "clue": "In the moonlight, Barbossa's cursed crew is revealed to be these",
+          "clue": "In the moonlight, Barbossa's cursed crew is revealed to be these.",
           "answer": "Skeletons",
+          "prefix": "What are",
           "accept": [
             "skeletons",
             "skeleton",
@@ -82,8 +85,9 @@
         },
         {
           "value": 800,
-          "clue": "In The Curse of the Black Pearl, this superstitious old sailor finds Jack a crew in Tortuga and becomes his loyal first mate.",
+          "clue": "In the first Pirates film, this superstitious old sailor finds the captain a crew in Tortuga and becomes his loyal first mate.",
           "answer": "Joshamee Gibbs",
+          "prefix": "Who is",
           "accept": [
             "joshamee gibbs",
             "gibbs",
@@ -101,8 +105,9 @@
         },
         {
           "value": 1000,
-          "clue": "The cursed Aztec gold is hidden in a cave on this island, which cannot be found except by those who already know where it is",
+          "clue": "The cursed Aztec gold lies hidden in a cave on this island, which can only be found by those who already know where it is.",
           "answer": "Isla de Muerta",
+          "prefix": "Where is",
           "accept": [
             "isla de muerta",
             "isla de la muerta",
@@ -132,8 +137,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Aladdin, Jafar needs a diamond in the rough to enter this tiger-headed cave full of treasure",
+          "clue": "In Aladdin, Jafar needs a diamond in the rough to enter this tiger-headed cavern full of treasure.",
           "answer": "Cave of Wonders",
+          "prefix": "What is",
           "accept": [
             "cave of wonders",
             "the cave of wonders"
@@ -149,8 +155,9 @@
         },
         {
           "value": 400,
-          "clue": "In Peter Pan, Captain Hook kidnaps this princess to find out where Peter's hideout is",
+          "clue": "Captain Hook kidnaps this princess in Peter Pan to find out where Peter's hideout is.",
           "answer": "Tiger Lily",
+          "prefix": "Who is",
           "accept": [
             "tiger lily"
           ],
@@ -165,8 +172,9 @@
         },
         {
           "value": 600,
-          "clue": "In Atlantis: The Lost Empire, Milo uses this ancient book to find the lost city",
+          "clue": "Milo uses this ancient book to find the lost city in Atlantis: The Lost Empire.",
           "answer": "The Shepherd's Journal",
+          "prefix": "What is",
           "accept": [
             "shepherds journal",
             "the shepherds journal",
@@ -185,8 +193,9 @@
         },
         {
           "value": 800,
-          "clue": "In The Rescuers, Madame Medusa makes little Penny search a pirate cave for this giant diamond",
+          "clue": "In The Rescuers, Madame Medusa makes little Penny search a pirate cave for this giant diamond.",
           "answer": "The Devil's Eye",
+          "prefix": "What is",
           "accept": [
             "devils eye",
             "the devils eye",
@@ -204,8 +213,9 @@
         },
         {
           "value": 1000,
-          "clue": "In this 1990 animated movie, Scrooge McDuck hunts for the lost treasure of the thief Collie Baba",
+          "clue": "Scrooge McDuck hunts for the lost treasure of the thief Collie Baba in this 1990 animated movie.",
           "answer": "DuckTales the Movie: Treasure of the Lost Lamp",
+          "prefix": "What is",
           "accept": [
             "ducktales the movie",
             "ducktales",
@@ -236,8 +246,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the film this treasure comes from.",
+          "clue": "Name this film from the treasure shown.",
           "answer": "Cinderella",
+          "prefix": "What is",
           "accept": [
             "cinderella"
           ],
@@ -262,8 +273,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoom out... which Disney film is hiding in this picture?",
+          "clue": "This Disney film is hiding in this zoomed-in picture.",
           "answer": "Pinocchio",
+          "prefix": "What is",
           "accept": [
             "pinocchio"
           ],
@@ -283,8 +295,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoom out... which Disney film is hiding in this picture?",
+          "clue": "This Disney film is hiding in this zoomed-in picture.",
           "answer": "Tangled",
+          "prefix": "What is",
           "accept": [
             "tangled"
           ],
@@ -304,8 +317,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoom out... which Disney film is hiding in this picture?",
+          "clue": "This Disney film is hiding in this zoomed-in picture.",
           "answer": "Encanto",
+          "prefix": "What is",
           "accept": [
             "encanto"
           ],
@@ -325,8 +339,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the film this treasure comes from.",
+          "clue": "Name this film from the treasure shown.",
           "answer": "The Sword in the Stone",
+          "prefix": "What is",
           "accept": [
             "sword in the stone",
             "the sword in the stone"
@@ -365,8 +380,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Imagineers hide these three-circle shapes all over the parks for eagle-eyed guests to spot",
+          "clue": "Imagineers hide these three-circle shapes all over the parks for eagle-eyed guests to spot.",
           "answer": "Hidden Mickeys",
+          "prefix": "What are",
           "accept": [
             "hidden mickeys",
             "hidden mickey",
@@ -384,8 +400,9 @@
         },
         {
           "value": 400,
-          "clue": "Over 300 animal carvings hide in this icon. Name it.",
+          "clue": "Over 300 animal carvings hide in this park icon.",
           "answer": "The Tree of Life",
+          "prefix": "What is",
           "accept": [
             "tree of life",
             "the tree of life"
@@ -411,8 +428,9 @@
         },
         {
           "value": 600,
-          "clue": "A members-only club with its own restaurant hides behind an unmarked door in Disneyland's New Orleans Square",
+          "clue": "This members-only club with its own restaurant hides behind an unmarked door in Disneyland's New Orleans Square.",
           "answer": "Club 33",
+          "prefix": "What is",
           "accept": [
             "club 33",
             "club thirty three",
@@ -429,8 +447,9 @@
         },
         {
           "value": 800,
-          "clue": "Disneyland's Indiana Jones Adventure takes you into the Temple of this",
+          "clue": "Disneyland's Indiana Jones Adventure takes riders into the Temple of this.",
           "answer": "The Forbidden Eye",
+          "prefix": "What is",
           "accept": [
             "forbidden eye",
             "the forbidden eye",
@@ -449,6 +468,7 @@
           "value": 1000,
           "clue": "On Disneyland's Pirates of the Caribbean, the treasure hunt begins as your boat drifts past diners at this candlelit bayou restaurant.",
           "answer": "Blue Bayou",
+          "prefix": "What is",
           "accept": [
             "blue bayou",
             "the blue bayou",
@@ -478,8 +498,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Peter Pan and the Lost Boys live on this island",
+          "clue": "Peter Pan and the Lost Boys live on this island.",
           "answer": "Neverland",
+          "prefix": "Where is",
           "accept": [
             "neverland",
             "never land",
@@ -496,8 +517,9 @@
         },
         {
           "value": 400,
-          "clue": "In Hercules, Zeus and the other gods live on top of this mountain",
+          "clue": "Zeus and the other gods of Hercules live on top of this mountain.",
           "answer": "Mount Olympus",
+          "prefix": "Where is",
           "accept": [
             "mount olympus",
             "olympus",
@@ -514,8 +536,9 @@
         },
         {
           "value": 600,
-          "clue": "Ariel grows up in this undersea kingdom ruled by her father, King Triton",
+          "clue": "Ariel grows up in this undersea kingdom ruled by her father, King Triton.",
           "answer": "Atlantica",
+          "prefix": "Where is",
           "accept": [
             "atlantica"
           ],
@@ -530,8 +553,9 @@
         },
         {
           "value": 800,
-          "clue": "Lilo and Stitch live on this Hawaiian island",
+          "clue": "Lilo and Stitch live on this Hawaiian island.",
           "answer": "Kauai",
+          "prefix": "Where is",
           "accept": [
             "kauai",
             "kaua'i"
@@ -547,8 +571,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Treasure Planet, Jim Hawkins' mother runs this inn on the planet Montressor.",
+          "clue": "Jim Hawkins' mother runs this inn on the planet Montressor in Treasure Planet.",
           "answer": "The Benbow Inn",
+          "prefix": "Where is",
           "accept": [
             "benbow inn",
             "the benbow inn",

@@ -31,6 +31,7 @@
           "value": 200,
           "clue": "In The Emperor's New Groove, Kuzco is turned into this animal.",
           "answer": "A llama",
+          "prefix": "What is",
           "accept": [
             "a llama",
             "llama"
@@ -48,6 +49,7 @@
           "value": 400,
           "clue": "In Lilo & Stitch, Stitch's original name is Experiment this number.",
           "answer": "626",
+          "prefix": "What is",
           "accept": [
             "626",
             "experiment 626",
@@ -67,6 +69,7 @@
           "value": 600,
           "clue": "In Brother Bear, Kenai becomes a bear and travels with this talkative young cub.",
           "answer": "Koda",
+          "prefix": "Who is",
           "accept": [
             "koda"
           ],
@@ -81,8 +84,9 @@
         },
         {
           "value": 800,
-          "clue": "In Bolt, the super dog teams up with this TV-loving hamster who rolls around in a plastic ball.",
+          "clue": "Bolt, the super dog, teams up with this TV-loving hamster who rolls around in a plastic ball.",
           "answer": "Rhino",
+          "prefix": "Who is",
           "accept": [
             "rhino"
           ],
@@ -97,8 +101,9 @@
         },
         {
           "value": 1000,
-          "clue": "Meet the Robinsons ends with this Walt Disney quote, which is also the family's motto.",
+          "clue": "This Walt Disney quote ends Meet the Robinsons and doubles as the family's motto.",
           "answer": "Keep moving forward",
+          "prefix": "What is",
           "accept": [
             "keep moving forward",
             "keep moving"
@@ -129,6 +134,7 @@
           "value": 200,
           "clue": "Miley Stewart secretly lives a double life as this pop star.",
           "answer": "Hannah Montana",
+          "prefix": "Who is",
           "accept": [
             "hannah montana",
             "hannah"
@@ -146,6 +152,7 @@
           "value": 400,
           "clue": "Troy and Gabriella sing Start of Something New in this 2006 Disney Channel movie.",
           "answer": "High School Musical",
+          "prefix": "What is",
           "accept": [
             "high school musical",
             "hsm"
@@ -161,8 +168,9 @@
         },
         {
           "value": 600,
-          "clue": "Kim Possible's sidekick Ron Stoppable carries a naked mole rat named this.",
+          "clue": "Kim Possible's sidekick Ron Stoppable carries this naked mole rat in his pocket.",
           "answer": "Rufus",
+          "prefix": "Who is",
           "accept": [
             "rufus"
           ],
@@ -179,6 +187,7 @@
           "value": 800,
           "clue": "On The Suite Life of Zack & Cody, this fussy manager of the Tipton Hotel is forever shouting, No running in my lobby!",
           "answer": "Mr. Moseby",
+          "prefix": "Who is",
           "accept": [
             "mr moseby",
             "mr. moseby",
@@ -196,8 +205,9 @@
         },
         {
           "value": 1000,
-          "clue": "On Lizzie McGuire, her best friend Gordo's real first name is this.",
+          "clue": "On Lizzie McGuire, best friend Gordo's real first name is this.",
           "answer": "David",
+          "prefix": "What is",
           "accept": [
             "david",
             "david gordon"
@@ -228,6 +238,7 @@
           "value": 200,
           "clue": "Name this 2000s Pixar film from one frame.",
           "answer": "Finding Nemo",
+          "prefix": "What is",
           "accept": [
             "finding nemo",
             "nemo"
@@ -255,6 +266,7 @@
           "value": 400,
           "clue": "Name this 2000s Pixar film from one frame.",
           "answer": "The Incredibles",
+          "prefix": "What is",
           "accept": [
             "the incredibles",
             "incredibles"
@@ -282,6 +294,7 @@
           "value": 600,
           "clue": "Name this 2000s Pixar film from one frame.",
           "answer": "Cars",
+          "prefix": "What is",
           "accept": [
             "cars"
           ],
@@ -308,6 +321,7 @@
           "value": 800,
           "clue": "Name this 2000s Pixar film from one frame.",
           "answer": "Ratatouille",
+          "prefix": "What is",
           "accept": [
             "ratatouille",
             "ratatouie",
@@ -336,6 +350,7 @@
           "value": 1000,
           "clue": "Name this 2000s Pixar film from one frame.",
           "answer": "WALL-E",
+          "prefix": "What is",
           "accept": [
             "wall-e",
             "wall e",
@@ -375,8 +390,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This 2006 Animal Kingdom coaster has a yeti waiting inside the mountain.",
+          "clue": "A yeti waits inside the mountain on this 2006 Animal Kingdom coaster.",
           "answer": "Expedition Everest",
+          "prefix": "What is",
           "accept": [
             "expedition everest",
             "everest"
@@ -394,6 +410,7 @@
           "value": 400,
           "clue": "This 2001 hang-gliding ride debuted at Disney California Adventure, then came to EPCOT in 2005.",
           "answer": "Soarin'",
+          "prefix": "What is",
           "accept": [
             "soarin'",
             "soarin",
@@ -414,6 +431,7 @@
           "value": 600,
           "clue": "This Disney park opened on Lantau Island in 2005.",
           "answer": "Hong Kong Disneyland",
+          "prefix": "Where is",
           "accept": [
             "hong kong disneyland",
             "hong kong"
@@ -431,6 +449,7 @@
           "value": 800,
           "clue": "Disney California Adventure opened in 2001 on land that had been this for Disneyland guests since 1955.",
           "answer": "The parking lot",
+          "prefix": "What is",
           "accept": [
             "parking lot",
             "the parking lot",
@@ -450,6 +469,7 @@
           "value": 1000,
           "clue": "This EPCOT ride, a spinning centrifuge, opened in 2003 where Horizons used to stand.",
           "answer": "Mission: SPACE",
+          "prefix": "What is",
           "accept": [
             "mission: space",
             "mission space"
@@ -478,8 +498,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Johnny Depp plays this pirate captain. Make sure you say Captain.",
+          "clue": "Johnny Depp plays this pirate. Make sure you call him Captain.",
           "answer": "Jack Sparrow",
+          "prefix": "Who is",
           "accept": [
             "jack sparrow",
             "captain jack",
@@ -498,6 +519,7 @@
           "value": 400,
           "clue": "Barbossa's cursed crew sails this ship with black sails.",
           "answer": "The Black Pearl",
+          "prefix": "What is",
           "accept": [
             "the black pearl",
             "black pearl"
@@ -515,6 +537,7 @@
           "value": 600,
           "clue": "This actor plays the blacksmith Will Turner.",
           "answer": "Orlando Bloom",
+          "prefix": "Who is",
           "accept": [
             "orlando bloom",
             "bloom"
@@ -530,8 +553,9 @@
         },
         {
           "value": 800,
-          "clue": "After Jack and Elizabeth are marooned, her rum-fueled signal fire brings Commodore Norrington to the rescue aboard this Royal Navy flagship.",
+          "clue": "After Elizabeth is marooned with a certain pirate, her rum-fueled signal fire brings Commodore Norrington to the rescue aboard this Royal Navy flagship.",
           "answer": "HMS Dauntless",
+          "prefix": "What is",
           "accept": [
             "hms dauntless",
             "the dauntless",
@@ -548,8 +572,9 @@
         },
         {
           "value": 1000,
-          "clue": "Barbossa's pet monkey has the same name as this person.",
+          "clue": "Barbossa's pet monkey has this name, which it shares with a certain pirate captain.",
           "answer": "Jack",
+          "prefix": "Who is",
           "accept": [
             "jack",
             "jack sparrow",
