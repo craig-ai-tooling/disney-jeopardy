@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this character.",
+          "clue": "Seen here, this Hercules character.",
           "answer": "Pegasus",
+          "prefix": "Who is",
           "accept": [
             "pegasus"
           ],
@@ -53,8 +54,9 @@
         },
         {
           "value": 400,
-          "clue": "This grumpy satyr trains heroes, including Hercules.",
+          "clue": "This grumpy satyr trains would-be heroes, Hercules included.",
           "answer": "Phil",
+          "prefix": "Who is",
           "accept": [
             "phil",
             "philoctetes"
@@ -70,8 +72,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this character.",
+          "clue": "Seen here, this Hercules character.",
           "answer": "Hades",
+          "prefix": "Who is",
           "accept": [
             "hades"
           ],
@@ -96,8 +99,9 @@
         },
         {
           "value": 800,
-          "clue": "The gospel-singing Muses narrate Hercules. How many of them are there in the film?",
+          "clue": "It's the number of gospel-singing Muses who narrate Hercules.",
           "answer": "Five",
+          "prefix": "What is",
           "accept": [
             "five",
             "5"
@@ -115,6 +119,7 @@
           "value": 1000,
           "clue": "This actor gives Phil his gravelly voice.",
           "answer": "Danny DeVito",
+          "prefix": "Who is",
           "accept": [
             "danny devito",
             "devito",
@@ -146,6 +151,7 @@
           "value": 200,
           "clue": "In Monsters University, Mike and Sulley join Oozma Kappa to compete in these campus games.",
           "answer": "The Scare Games",
+          "prefix": "What are",
           "accept": [
             "the scare games",
             "scare games"
@@ -163,6 +169,7 @@
           "value": 400,
           "clue": "Emilio Estevez coaches a hockey team of misfits in this 1992 Disney film.",
           "answer": "The Mighty Ducks",
+          "prefix": "What is",
           "accept": [
             "the mighty ducks",
             "mighty ducks"
@@ -180,6 +187,7 @@
           "value": 600,
           "clue": "This 1993 Disney comedy follows Jamaica's first Olympic bobsled team.",
           "answer": "Cool Runnings",
+          "prefix": "What is",
           "accept": [
             "cool runnings"
           ],
@@ -194,8 +202,9 @@
         },
         {
           "value": 800,
-          "clue": "In 2000's Remember the Titans, Denzel Washington's coach takes the team to preseason camp at this Pennsylvania college.",
+          "clue": "In Remember the Titans, Denzel Washington's coach takes the team to preseason camp at this Pennsylvania college.",
           "answer": "Gettysburg College",
+          "prefix": "Where is",
           "accept": [
             "gettysburg college",
             "gettysburg"
@@ -213,6 +222,7 @@
           "value": 1000,
           "clue": "Kurt Russell plays coach Herb Brooks in this 2004 Disney film about the 1980 US Olympic hockey team.",
           "answer": "Miracle",
+          "prefix": "What is",
           "accept": [
             "miracle"
           ],
@@ -240,8 +250,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Red shorts, black, bright yellow shoes, and white gloves. Hint: he started it all.",
+          "clue": "This character who started it all suits up in red shorts, black, bright yellow shoes and white gloves.",
           "answer": "Mickey Mouse",
+          "prefix": "Who is",
           "accept": [
             "mickey mouse",
             "mickey"
@@ -263,8 +274,9 @@
         },
         {
           "value": 400,
-          "clue": "A blue bodice, a yellow skirt, and a red bow. Hint: she whistles while she works.",
+          "clue": "She whistles while she works in this kit: a blue bodice, a yellow skirt and a red bow.",
           "answer": "Snow White",
+          "prefix": "Who is",
           "accept": [
             "snow white",
             "snow"
@@ -285,8 +297,9 @@
         },
         {
           "value": 600,
-          "clue": "White, lime green, and purple. Hint: he's a space ranger.",
+          "clue": "This space ranger's uniform comes in white, lime green and purple.",
           "answer": "Buzz Lightyear",
+          "prefix": "Who is",
           "accept": [
             "buzz lightyear",
             "buzz"
@@ -307,8 +320,9 @@
         },
         {
           "value": 800,
-          "clue": "Black, deep purple, and a sickly green glow. Hint: she was NOT invited to the party.",
+          "clue": "She was NOT invited to the party, and she showed up in black, deep purple and a sickly green glow.",
           "answer": "Maleficent",
+          "prefix": "Who is",
           "accept": [
             "maleficent"
           ],
@@ -328,8 +342,9 @@
         },
         {
           "value": 1000,
-          "clue": "A yellow cap with a red feather, red shorts, a blue bow tie, and white gloves. Hint: always let your conscience be your guide.",
+          "clue": "Always letting his conscience be his guide, this character wears a yellow cap with a red feather, red shorts, a blue bow tie and white gloves.",
           "answer": "Pinocchio",
+          "prefix": "Who is",
           "accept": [
             "pinocchio"
           ],
@@ -363,8 +378,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This Disney World mini golf spot has a summer course and a winter course, and is themed to Santa's Florida vacation.",
+          "clue": "Themed to Santa's Florida vacation, this Disney World mini golf spot has a summer course and a winter course.",
           "answer": "Winter Summerland",
+          "prefix": "What is",
           "accept": [
             "winter summerland",
             "winter summerland miniature golf",
@@ -383,6 +399,7 @@
           "value": 400,
           "clue": "This Disney World sports complex shares its name with a Disney-owned sports TV network.",
           "answer": "ESPN Wide World of Sports",
+          "prefix": "What is",
           "accept": [
             "espn wide world of sports",
             "espn wide world of sports complex",
@@ -402,6 +419,7 @@
           "value": 600,
           "clue": "The runDisney challenge for running a half marathon and a full marathon on back-to-back days is named for this character.",
           "answer": "Goofy",
+          "prefix": "Who is",
           "accept": [
             "goofy",
             "goofy's race and a half",
@@ -418,8 +436,9 @@
         },
         {
           "value": 800,
-          "clue": "Blizzard Beach's super-steep ski jump body slide, one of the tallest free-fall slides in the world.",
+          "clue": "Blizzard Beach's super-steep ski jump body slide is one of the tallest free-fall slides in the world.",
           "answer": "Summit Plummet",
+          "prefix": "What is",
           "accept": [
             "summit plummet"
           ],
@@ -436,6 +455,7 @@
           "value": 1000,
           "clue": "Blizzard Beach is built around this snowy mountain that supposedly melted into a water park.",
           "answer": "Mount Gushmore",
+          "prefix": "What is",
           "accept": [
             "mount gushmore",
             "mt gushmore",
@@ -468,6 +488,7 @@
           "value": 200,
           "clue": "In Wreck-It Ralph, Vanellope races in this candy-coated video game.",
           "answer": "Sugar Rush",
+          "prefix": "What is",
           "accept": [
             "sugar rush"
           ],
@@ -484,6 +505,7 @@
           "value": 400,
           "clue": "In Alice in Wonderland, the Queen of Hearts plays croquet using these birds as mallets.",
           "answer": "Flamingos",
+          "prefix": "What are",
           "accept": [
             "flamingos",
             "flamingo"
@@ -501,6 +523,7 @@
           "value": 600,
           "clue": "In Inside Out, Riley loves to play this sport.",
           "answer": "Hockey",
+          "prefix": "What is",
           "accept": [
             "hockey",
             "ice hockey"
@@ -516,8 +539,9 @@
         },
         {
           "value": 800,
-          "clue": "In Pirates of the Caribbean: Dead Man's Chest, Will Turner bets his soul against Davy Jones in this dice game.",
+          "clue": "In Dead Man's Chest, Will Turner bets his soul against Davy Jones in this dice game.",
           "answer": "Liar's Dice",
+          "prefix": "What is",
           "accept": [
             "liar's dice",
             "liars dice"
@@ -535,6 +559,7 @@
           "value": 1000,
           "clue": "In the 1982 film Tron, Kevin Flynn is a former engineer at this software company.",
           "answer": "ENCOM",
+          "prefix": "What is",
           "accept": [
             "encom"
           ],

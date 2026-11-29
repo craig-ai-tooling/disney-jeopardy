@@ -31,6 +31,7 @@
           "value": 200,
           "clue": "T'Challa is king of this hidden African nation in Black Panther.",
           "answer": "Wakanda",
+          "prefix": "Where is",
           "accept": [
             "wakanda"
           ],
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "Wakanda's incredible technology is powered by this rare metal from a meteorite.",
           "answer": "Vibranium",
+          "prefix": "What is",
           "accept": [
             "vibranium"
           ],
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "Black Panther's powers come from eating this glowing purple plant.",
           "answer": "The heart-shaped herb",
+          "prefix": "What is",
           "accept": [
             "the heart-shaped herb",
             "heart-shaped herb",
@@ -80,8 +83,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this ritual battleground.",
+          "clue": "Seen here, this Wakandan ritual battleground.",
           "answer": "Warrior Falls",
+          "prefix": "Where is",
           "accept": [
             "warrior falls"
           ],
@@ -108,6 +112,7 @@
           "value": 1000,
           "clue": "This Swedish composer won the Oscar for Black Panther's score.",
           "answer": "Ludwig Göransson",
+          "prefix": "Who is",
           "accept": [
             "ludwig göransson",
             "ludwig goransson",
@@ -140,6 +145,7 @@
           "value": 200,
           "clue": "This Marvel god of thunder is a prince of Asgard.",
           "answer": "Thor",
+          "prefix": "Who is",
           "accept": [
             "thor"
           ],
@@ -156,6 +162,7 @@
           "value": 400,
           "clue": "Nicknamed Wart, this boy becomes king by pulling a sword from a stone.",
           "answer": "Arthur",
+          "prefix": "Who is",
           "accept": [
             "arthur",
             "king arthur",
@@ -172,8 +179,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this warrior princess.",
+          "clue": "Seen here, this warrior princess.",
           "answer": "Raya",
+          "prefix": "Who is",
           "accept": [
             "raya",
             "princess raya"
@@ -199,8 +207,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this underwater king.",
+          "clue": "Seen here, this underwater king.",
           "answer": "Namor",
+          "prefix": "Who is",
           "accept": [
             "namor",
             "k'uk'ulkan"
@@ -228,6 +237,7 @@
           "value": 1000,
           "clue": "In the MCU, Loki's birth father is this king of the Frost Giants.",
           "answer": "Laufey",
+          "prefix": "Who is",
           "accept": [
             "laufey"
           ],
@@ -255,8 +265,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Whose sparkling treasure is this?",
+          "clue": "This heroine owns the sparkling treasure seen here.",
           "answer": "Cinderella",
+          "prefix": "Who is",
           "accept": [
             "cinderella"
           ],
@@ -280,8 +291,9 @@
         },
         {
           "value": 400,
-          "clue": "Whose island treasure is this?",
+          "clue": "This heroine carries the island treasure seen here across the ocean.",
           "answer": "Moana",
+          "prefix": "Who is",
           "accept": [
             "moana"
           ],
@@ -305,8 +317,9 @@
         },
         {
           "value": 600,
-          "clue": "Whose heavenly keepsake is this?",
+          "clue": "This hero owns the heavenly keepsake seen here.",
           "answer": "Hercules",
+          "prefix": "Who is",
           "accept": [
             "hercules",
             "herc"
@@ -327,8 +340,9 @@
         },
         {
           "value": 800,
-          "clue": "Whose imperial reward is this?",
+          "clue": "This heroine earned the imperial reward seen here.",
           "answer": "Mulan",
+          "prefix": "Who is",
           "accept": [
             "mulan",
             "fa mulan"
@@ -349,8 +363,9 @@
         },
         {
           "value": 1000,
-          "clue": "Whose glowing heirloom is this?",
+          "clue": "This heroine owns the glowing heirloom seen here.",
           "answer": "Kida",
+          "prefix": "Who is",
           "accept": [
             "kida",
             "kidagakash",
@@ -387,6 +402,7 @@
           "value": 200,
           "clue": "At Magic Kingdom, kids get royal makeovers inside Cinderella Castle at this salon.",
           "answer": "Bibbidi Bobbidi Boutique",
+          "prefix": "What is",
           "accept": [
             "bibbidi bobbidi boutique",
             "bibbidi bobbidi"
@@ -404,6 +420,7 @@
           "value": 400,
           "clue": "This EPCOT coaster lets guests help the Guardians of the Galaxy with spinning ride vehicles and a reverse launch.",
           "answer": "Guardians of the Galaxy: Cosmic Rewind",
+          "prefix": "What is",
           "accept": [
             "guardians of the galaxy cosmic rewind",
             "cosmic rewind",
@@ -422,6 +439,7 @@
           "value": 600,
           "clue": "At Avengers Campus, this restaurant uses shrinking and growing science to serve tiny and giant food.",
           "answer": "Pym Test Kitchen",
+          "prefix": "What is",
           "accept": [
             "pym test kitchen",
             "pym kitchen"
@@ -439,6 +457,7 @@
           "value": 800,
           "clue": "At EPCOT's Norway pavilion, guests meet Anna and Elsa at this royal summer house.",
           "answer": "Royal Sommerhus",
+          "prefix": "What is",
           "accept": [
             "royal sommerhus",
             "sommerhus"
@@ -456,6 +475,7 @@
           "value": 1000,
           "clue": "At Disneyland Paris's Avengers Campus, Iron Man and Captain Marvel need your help on this launched coaster.",
           "answer": "Avengers Assemble: Flight Force",
+          "prefix": "What is",
           "accept": [
             "avengers assemble flight force",
             "flight force",
@@ -485,8 +505,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "King of the gods on Mount Olympus and father of Hercules.",
+          "clue": "This king of the gods on Mount Olympus is Hercules' father.",
           "answer": "Zeus",
+          "prefix": "Who is",
           "accept": [
             "zeus"
           ],
@@ -503,6 +524,7 @@
           "value": 400,
           "clue": "In the Kingdom Hearts video games, Donald and Goofy serve this king.",
           "answer": "King Mickey",
+          "prefix": "Who is",
           "accept": [
             "king mickey",
             "mickey",
@@ -521,6 +543,7 @@
           "value": 600,
           "clue": "Prince Naveen comes to New Orleans from this faraway kingdom.",
           "answer": "Maldonia",
+          "prefix": "Where is",
           "accept": [
             "maldonia"
           ],
@@ -537,6 +560,7 @@
           "value": 800,
           "clue": "Elsa gives Kristoff this official royal title at the end of Frozen.",
           "answer": "Official Arendelle Ice Master and Deliverer",
+          "prefix": "What is",
           "accept": [
             "official arendelle ice master and deliverer",
             "ice master and deliverer",
@@ -556,6 +580,7 @@
           "value": 1000,
           "clue": "In this 2005 Disney movie set at a floating high school for teen superheroes, the villain calls herself Royal Pain.",
           "answer": "Sky High",
+          "prefix": "What is",
           "accept": [
             "sky high"
           ],
