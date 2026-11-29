@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "Name this East High Wildcat.",
           "answer": "Troy Bolton",
+          "prefix": "Who is",
           "accept": [
             "troy bolton",
             "troy"
@@ -55,8 +56,9 @@
         },
         {
           "value": 400,
-          "clue": "Troy and Gabriella first meet when they are pulled up to sing karaoke at a ski lodge party on this holiday.",
+          "clue": "Troy and Gabriella first meet when they're pulled up to sing karaoke at a ski lodge party on this holiday.",
           "answer": "New Year's Eve",
+          "prefix": "What is",
           "accept": [
             "new year's eve",
             "new years eve",
@@ -73,8 +75,9 @@
         },
         {
           "value": 600,
-          "clue": "Sharpay Evans's twin brother, who co-stars with her in every show and owns a LOT of hats.",
+          "clue": "Sharpay Evans's twin brother is this co-star of every one of her shows, who owns a LOT of hats.",
           "answer": "Ryan Evans",
+          "prefix": "Who is",
           "accept": [
             "ryan evans",
             "ryan"
@@ -92,6 +95,7 @@
           "value": 800,
           "clue": "In High School Musical 2, the Wildcats spend their summer working at this fancy country club owned by Sharpay's family.",
           "answer": "Lava Springs",
+          "prefix": "What is",
           "accept": [
             "lava springs",
             "lava springs country club"
@@ -109,6 +113,7 @@
           "value": 1000,
           "clue": "East High is a real school, and much of the original High School Musical was filmed there, in this state capital.",
           "answer": "Salt Lake City",
+          "prefix": "Where is",
           "accept": [
             "salt lake city",
             "salt lake",
@@ -140,6 +145,7 @@
           "value": 200,
           "clue": "Name this Disney Channel Original Movie from one frame.",
           "answer": "Halloweentown",
+          "prefix": "What is",
           "accept": [
             "halloweentown",
             "halloween town"
@@ -167,6 +173,7 @@
           "value": 400,
           "clue": "Zenon Kar, the Girl of the 21st Century, lives in the year 2049 aboard one of these.",
           "answer": "A space station",
+          "prefix": "What is",
           "accept": [
             "a space station",
             "space station"
@@ -184,6 +191,7 @@
           "value": 600,
           "clue": "In Johnny Tsunami, a Hawaiian surfer moves to Vermont, where the skiers are feuding with kids who do this.",
           "answer": "Snowboarding",
+          "prefix": "What is",
           "accept": [
             "snowboarding",
             "snowboard",
@@ -200,8 +208,9 @@
         },
         {
           "value": 800,
-          "clue": "In 1999's Smart House, the computer program that runs the house and goes WAY too far is named this.",
+          "clue": "In 1999's Smart House, the computer program that runs the house and goes WAY too far has this name.",
           "answer": "PAT",
+          "prefix": "Who is",
           "accept": [
             "pat",
             "p.a.t.",
@@ -220,6 +229,7 @@
           "value": 1000,
           "clue": "Released in 1997 and starring a friendly mummy, this is considered the very first Disney Channel Original Movie.",
           "answer": "Under Wraps",
+          "prefix": "What is",
           "accept": [
             "under wraps"
           ],
@@ -247,8 +257,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoom out on this pop-star secret. Which Disney Channel show is it?",
+          "clue": "Zoom out on this pop-star secret from this Disney Channel show.",
           "answer": "Hannah Montana",
+          "prefix": "What is",
           "accept": [
             "hannah montana"
           ],
@@ -268,8 +279,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoom out on this fancy lobby. Which Disney Channel show is it?",
+          "clue": "Zoom out on this fancy hotel lobby from this Disney Channel show.",
           "answer": "The Suite Life of Zack & Cody",
+          "prefix": "What is",
           "accept": [
             "the suite life of zack and cody",
             "suite life of zack and cody",
@@ -292,8 +304,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoom out on this vision. Which Disney Channel show is it?",
+          "clue": "Zoom out on this vision from this Disney Channel show.",
           "answer": "That's So Raven",
+          "prefix": "What is",
           "accept": [
             "that's so raven",
             "thats so raven",
@@ -319,8 +332,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoom out on this summer project. Which Disney Channel show is it?",
+          "clue": "Zoom out on this summer project from this Disney Channel show.",
           "answer": "Phineas and Ferb",
+          "prefix": "What is",
           "accept": [
             "phineas and ferb",
             "phineas & ferb"
@@ -341,8 +355,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zoom out on this tourist trap. Which Disney Channel show is it?",
+          "clue": "Zoom out on this tourist trap from this Disney Channel show.",
           "answer": "Gravity Falls",
+          "prefix": "What is",
           "accept": [
             "gravity falls"
           ],
@@ -377,6 +392,7 @@
           "value": 200,
           "clue": "The original Mouseketeers made this headgear famous, and guests still buy it at every Disney park.",
           "answer": "Mouse ears",
+          "prefix": "What is",
           "accept": [
             "mouse ears",
             "mickey ears",
@@ -396,6 +412,7 @@
           "value": 400,
           "clue": "Disney's Hollywood Studios' Tower of Terror is themed to this classic TV series hosted by Rod Serling.",
           "answer": "The Twilight Zone",
+          "prefix": "What is",
           "accept": [
             "the twilight zone",
             "twilight zone"
@@ -413,6 +430,7 @@
           "value": 600,
           "clue": "In 2009, EPCOT launched an interactive spy game across World Showcase starring this teen crime-fighter from Disney Channel.",
           "answer": "Kim Possible",
+          "prefix": "Who is",
           "accept": [
             "kim possible",
             "kim"
@@ -430,6 +448,7 @@
           "value": 800,
           "clue": "In 2012, the World Showcase spy game switched to missions for this secret agent, the pet of two stepbrothers.",
           "answer": "Perry the Platypus",
+          "prefix": "Who is",
           "accept": [
             "perry the platypus",
             "perry",
@@ -448,6 +467,7 @@
           "value": 1000,
           "clue": "Future stars like Britney Spears, Justin Timberlake and Ryan Gosling taped the 1989 All New Mickey Mouse Club at this Walt Disney World park.",
           "answer": "Disney-MGM Studios",
+          "prefix": "What is",
           "accept": [
             "disney-mgm studios",
             "disney mgm studios",
@@ -479,8 +499,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which Disney Channel character says this?",
+          "clue": "This Disney Channel character says the line you just heard.",
           "answer": "Raven Baxter",
+          "prefix": "Who is",
           "accept": [
             "raven baxter",
             "raven"
@@ -497,8 +518,9 @@
         },
         {
           "value": 400,
-          "clue": "Which Disney Channel villain says this, over and over?",
+          "clue": "This Disney Channel villain says the line you just heard, over and over.",
           "answer": "Dr. Heinz Doofenshmirtz",
+          "prefix": "Who is",
           "accept": [
             "dr. heinz doofenshmirtz",
             "doofenshmirtz",
@@ -518,8 +540,9 @@
         },
         {
           "value": 600,
-          "clue": "Which Disney Channel character says this?",
+          "clue": "This Disney Channel character says the line you just heard.",
           "answer": "Miley Stewart",
+          "prefix": "Who is",
           "accept": [
             "miley stewart",
             "miley",
@@ -538,8 +561,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Disney Channel hotel manager says this?",
+          "clue": "This Disney Channel hotel manager says the line you just heard.",
           "answer": "Mr. Moseby",
+          "prefix": "Who is",
           "accept": [
             "mr. moseby",
             "mr moseby",
@@ -558,8 +582,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which Disney Channel sidekick shouts this when he's excited?",
+          "clue": "This Disney Channel sidekick shouts the line you just heard when he's excited.",
           "answer": "Ron Stoppable",
+          "prefix": "Who is",
           "accept": [
             "ron stoppable",
             "ron"

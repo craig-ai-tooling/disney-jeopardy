@@ -29,8 +29,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Fire-engine red, lightning-bolt yellow and a touch of orange. Ka-chow!",
+          "clue": "Fire-engine red, lightning-bolt yellow and a touch of orange belong to this racer. Ka-chow!",
           "answer": "Lightning McQueen",
+          "prefix": "Who is",
           "accept": [
             "lightning",
             "lightning mcqueen",
@@ -53,8 +54,9 @@
         },
         {
           "value": 400,
-          "clue": "Fluffy teal fur, big purple spots and two little horns. He's the top scarer.",
+          "clue": "Fluffy teal fur, big purple spots and two little horns belong to this top scarer.",
           "answer": "Sulley",
+          "prefix": "Who is",
           "accept": [
             "james p sullivan",
             "james p. sullivan",
@@ -79,8 +81,9 @@
         },
         {
           "value": 600,
-          "clue": "Layers of pale and deep lily-pad green with a golden flower crown. She's almost there.",
+          "clue": "Layers of pale and deep lily-pad green with a golden flower crown dress this princess. She's almost there.",
           "answer": "Tiana",
+          "prefix": "Who is",
           "accept": [
             "princess tiana",
             "tiana"
@@ -102,8 +105,9 @@
         },
         {
           "value": 800,
-          "clue": "Dark forest-teal gown, a quiver of brown arrows and a giant mane of wild red-orange curls.",
+          "clue": "This princess wears a dark forest-teal gown, a quiver of brown arrows and a giant mane of wild red-orange curls.",
           "answer": "Merida",
+          "prefix": "Who is",
           "accept": [
             "merida",
             "princess merida"
@@ -125,8 +129,9 @@
         },
         {
           "value": 1000,
-          "clue": "Soft lavender chiton, a purple sash and a high auburn ponytail. She won't say she's in love.",
+          "clue": "Soft lavender chiton, a purple sash and a high auburn ponytail suit this heroine, who won't say she's in love.",
           "answer": "Megara",
+          "prefix": "Who is",
           "accept": [
             "meg",
             "megara"
@@ -161,8 +166,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Marigold orange, glowing magenta and deep purple. Remember me?",
+          "clue": "Marigold orange, glowing magenta and deep purple color this film. Remember Me!",
           "answer": "Coco",
+          "prefix": "What is",
           "accept": [
             "coco"
           ],
@@ -183,8 +189,9 @@
         },
         {
           "value": 400,
-          "clue": "Yellow, blue, red, green and purple. One color for each feeling running Riley's mind.",
+          "clue": "Yellow, blue, red, green and purple: this film gives one color to each feeling running Riley's mind.",
           "answer": "Inside Out",
+          "prefix": "What is",
           "accept": [
             "inside out"
           ],
@@ -206,8 +213,9 @@
         },
         {
           "value": 600,
-          "clue": "Glowing electric cyan and orange lines on pure black. Welcome to the Grid.",
+          "clue": "Glowing electric cyan and orange lines on pure black welcome you to the Grid in this film.",
           "answer": "Tron",
+          "prefix": "What is",
           "accept": [
             "tron",
             "tron legacy",
@@ -230,8 +238,9 @@
         },
         {
           "value": 800,
-          "clue": "Big red fluffy panda, bubblegum pink and boy-band teal. Toronto, 2002.",
+          "clue": "Big red fluffy panda, bubblegum pink and boy-band teal paint this film set in Toronto, 2002.",
           "answer": "Turning Red",
+          "prefix": "What is",
           "accept": [
             "turning red"
           ],
@@ -252,8 +261,9 @@
         },
         {
           "value": 1000,
-          "clue": "Hot pink, acid green and inky black. A 1941 nightmare sequence marching across the screen.",
+          "clue": "Hot pink, acid green and inky black march across the screen in this 1941 film's nightmare sequence.",
           "answer": "Dumbo",
+          "prefix": "What is",
           "accept": [
             "dumbo"
           ],
@@ -287,8 +297,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which happy boat ride hides behind this facade?",
+          "clue": "This happy boat ride hides behind the facade shown here.",
           "answer": "it's a small world",
+          "prefix": "What is",
           "accept": [
             "it's a small world",
             "it's a small world after all",
@@ -315,8 +326,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Walt Disney World resort",
+          "clue": "Name this Walt Disney World resort.",
           "answer": "Grand Floridian",
+          "prefix": "What is",
           "accept": [
             "disney's grand floridian resort",
             "grand floridian",
@@ -343,8 +355,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this monorail resort",
+          "clue": "Name this monorail resort.",
           "answer": "Contemporary Resort",
+          "prefix": "What is",
           "accept": [
             "contemporary",
             "contemporary resort",
@@ -371,8 +384,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Walt Disney World value resort",
+          "clue": "Name this Walt Disney World value resort.",
           "answer": "Pop Century",
+          "prefix": "What is",
           "accept": [
             "disney's pop century resort",
             "pop century",
@@ -398,8 +412,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this Seven Seas Lagoon resort",
+          "clue": "Name this Seven Seas Lagoon resort.",
           "answer": "Polynesian Village Resort",
+          "prefix": "What is",
           "accept": [
             "disney's polynesian village resort",
             "polynesian",
@@ -440,8 +455,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Pocahontas sings that you can paint with all the colors of the wind in this film.",
+          "clue": "In this film, the heroine sings that you can paint with all the colors of the wind.",
           "answer": "Pocahontas",
+          "prefix": "What is",
           "accept": [
             "pocahontas"
           ],
@@ -458,6 +474,7 @@
           "value": 400,
           "clue": "In Inside Out, Disgust is this color.",
           "answer": "Green",
+          "prefix": "What is",
           "accept": [
             "green"
           ],
@@ -474,6 +491,7 @@
           "value": 600,
           "clue": "This glowing, starry-gowned fairy brings Pinocchio to life.",
           "answer": "The Blue Fairy",
+          "prefix": "Who is",
           "accept": [
             "blue fairy",
             "the blue fairy"
@@ -491,6 +509,7 @@
           "value": 800,
           "clue": "In Sleeping Beauty, Flora wants Aurora's gown pink, but Merryweather keeps zapping it this color.",
           "answer": "Blue",
+          "prefix": "What is",
           "accept": [
             "blue"
           ],
@@ -505,8 +524,9 @@
         },
         {
           "value": 1000,
-          "clue": "Released in 1935, this was the first Mickey Mouse cartoon made in color.",
+          "clue": "This 1935 short was the first Mickey Mouse cartoon made in color.",
           "answer": "The Band Concert",
+          "prefix": "What is",
           "accept": [
             "band concert",
             "the band concert"
@@ -537,6 +557,7 @@
           "value": 200,
           "clue": "Mickey Mouse's classic shorts are this color.",
           "answer": "Red",
+          "prefix": "What is",
           "accept": [
             "red"
           ],
@@ -551,8 +572,9 @@
         },
         {
           "value": 400,
-          "clue": "Minnie Mouse's classic bow is red with these white decorations.",
+          "clue": "Minnie Mouse's classic red bow is covered in these white decorations.",
           "answer": "Polka dots",
+          "prefix": "What are",
           "accept": [
             "dots",
             "polka dots",
@@ -570,8 +592,9 @@
         },
         {
           "value": 600,
-          "clue": "Imagineers paint fences and utility boxes in this shade so guests don't notice them. Name the color.",
+          "clue": "Imagineers paint fences and utility boxes in this aptly named shade so guests don't notice them.",
           "answer": "Go Away Green",
+          "prefix": "What is",
           "accept": [
             "go away gray",
             "go away green",
@@ -589,8 +612,9 @@
         },
         {
           "value": 800,
-          "clue": "For Walt Disney World's 25th anniversary in 1996, Cinderella Castle was turned into a giant birthday cake in this color.",
+          "clue": "For Walt Disney World's 25th anniversary in 1996, Cinderella Castle became a giant birthday cake in this color.",
           "answer": "Pink",
+          "prefix": "What is",
           "accept": [
             "pink"
           ],
@@ -605,8 +629,9 @@
         },
         {
           "value": 1000,
-          "clue": "The 1932 Silly Symphony Flowers and Trees was the first film released in full-color three-strip this.",
+          "clue": "The 1932 Silly Symphony Flowers and Trees was the first film released in full-color, three-strip this.",
           "answer": "Technicolor",
+          "prefix": "What is",
           "accept": [
             "technicolor",
             "three-strip technicolor"

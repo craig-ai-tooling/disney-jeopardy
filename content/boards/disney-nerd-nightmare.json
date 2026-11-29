@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Released in 1995, Toy Story was the first feature made entirely with computer animation. Name its director.",
+          "clue": "This man directed 1995's Toy Story, the first feature made entirely with computer animation.",
           "answer": "John Lasseter",
+          "prefix": "Who is",
           "accept": [
             "john lasseter",
             "lasseter"
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "This 1961 film was the first Disney feature to use the Xerox process, copying drawings straight onto cels.",
           "answer": "One Hundred and One Dalmatians",
+          "prefix": "What is",
           "accept": [
             "one hundred and one dalmatians",
             "101 dalmatians",
@@ -66,6 +68,7 @@
           "value": 600,
           "clue": "This Nine Old Men animator, who designed Jiminy Cricket, played trombone in the Disney jazz band Firehouse Five Plus Two.",
           "answer": "Ward Kimball",
+          "prefix": "Who is",
           "accept": [
             "ward kimball",
             "kimball"
@@ -83,6 +86,7 @@
           "value": 800,
           "clue": "Walt Disney voiced Mickey Mouse until 1947, when this Disney sound-effects man took over the role.",
           "answer": "Jimmy MacDonald",
+          "prefix": "Who is",
           "accept": [
             "jimmy macdonald",
             "james macdonald",
@@ -102,6 +106,7 @@
           "value": 1000,
           "clue": "Disney's digital CAPS system was first used to ink and paint an entire feature on this 1990 film.",
           "answer": "The Rescuers Down Under",
+          "prefix": "What is",
           "accept": [
             "the rescuers down under",
             "rescuers down under"
@@ -132,6 +137,7 @@
           "value": 200,
           "clue": "This members-only club in Disneyland's New Orleans Square is named for its street address.",
           "answer": "Club 33",
+          "prefix": "What is",
           "accept": [
             "club 33",
             "club thirty three",
@@ -150,6 +156,7 @@
           "value": 400,
           "clue": "Walt Disney had a private apartment above this Main Street building at Disneyland, and a lamp still burns in its window.",
           "answer": "The Fire Station",
+          "prefix": "What is",
           "accept": [
             "the fire station",
             "fire house",
@@ -168,8 +175,9 @@
         },
         {
           "value": 600,
-          "clue": "Magic Kingdom's network of service tunnels has a nickname that joins utility and corridors.",
+          "clue": "Magic Kingdom's network of service tunnels goes by this nickname, joining \"utility\" and \"corridors.\"",
           "answer": "Utilidors",
+          "prefix": "What are",
           "accept": [
             "utilidors",
             "utilidoors",
@@ -186,8 +194,9 @@
         },
         {
           "value": 800,
-          "clue": "Walt planned a second private apartment above this New Orleans Square attraction. It later became the Disneyland Dream Suite.",
+          "clue": "Walt planned a second private apartment above this New Orleans Square attraction; it later became the Disneyland Dream Suite.",
           "answer": "Pirates of the Caribbean",
+          "prefix": "What is",
           "accept": [
             "pirates of the caribbean",
             "pirates"
@@ -205,6 +214,7 @@
           "value": 1000,
           "clue": "Climbers in Disneyland's Matterhorn can take a break with this piece of sports gear hidden inside the mountain.",
           "answer": "A basketball hoop",
+          "prefix": "What is",
           "accept": [
             "a basketball hoop",
             "basketball",
@@ -236,8 +246,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Magic Kingdom closed its version of this wild motorcar ride in 1998. It still drives at Disneyland.",
+          "clue": "Magic Kingdom closed its version of this wild motorcar ride in 1998, but it still drives at Disneyland.",
           "answer": "Mr. Toad's Wild Ride",
+          "prefix": "What is",
           "accept": [
             "mr. toad's wild ride",
             "mr toad",
@@ -266,6 +277,7 @@
           "value": 400,
           "clue": "Name this extinct EPCOT attraction.",
           "answer": "Horizons",
+          "prefix": "What is",
           "accept": [
             "horizons"
           ],
@@ -292,6 +304,7 @@
           "value": 600,
           "clue": "Name this extinct Magic Kingdom attraction.",
           "answer": "20,000 Leagues Under the Sea: Submarine Voyage",
+          "prefix": "What is",
           "accept": [
             "20,000 leagues under the sea: submarine voyage",
             "20,000 leagues",
@@ -324,6 +337,7 @@
           "value": 800,
           "clue": "From 1967 to 1985, this Disneyland ride let guests shrink small enough to fly into a snowflake.",
           "answer": "Adventure Thru Inner Space",
+          "prefix": "What is",
           "accept": [
             "adventure thru inner space",
             "adventure through inner space",
@@ -347,6 +361,7 @@
           "value": 1000,
           "clue": "This EPCOT simulator, open from 1989 to 2007, sent guests into a human bloodstream.",
           "answer": "Body Wars",
+          "prefix": "What is",
           "accept": [
             "body wars"
           ],
@@ -383,8 +398,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Magic Kingdom's Cinderella Castle stands this many feet tall.",
+          "clue": "Magic Kingdom's Cinderella Castle stands this tall.",
           "answer": "189 feet",
+          "prefix": "What is",
           "accept": [
             "189 feet",
             "189",
@@ -402,8 +418,9 @@
         },
         {
           "value": 400,
-          "clue": "Disneyland's smaller Sleeping Beauty Castle rises about this many feet.",
+          "clue": "Disneyland's smaller Sleeping Beauty Castle rises about this high.",
           "answer": "77 feet",
+          "prefix": "What is",
           "accept": [
             "77 feet",
             "77",
@@ -424,6 +441,7 @@
           "value": 600,
           "clue": "The Hollywood Tower Hotel at Disney's Hollywood Studios is this tall, just short of needing aircraft warning lights.",
           "answer": "199 feet",
+          "prefix": "What is",
           "accept": [
             "199 feet",
             "199",
@@ -441,8 +459,9 @@
         },
         {
           "value": 800,
-          "clue": "Tokyo Disneyland opened in 1983, but Disney doesn't own it. This Japanese company does, and licenses the name.",
+          "clue": "Tokyo Disneyland opened in 1983, but Disney doesn't own it; this Japanese company does, and licenses the name.",
           "answer": "Oriental Land Company",
+          "prefix": "What is",
           "accept": [
             "oriental land company",
             "oriental land",
@@ -461,6 +480,7 @@
           "value": 1000,
           "clue": "Disneyland Railroad engine number one is named for this Santa Fe Railway founder.",
           "answer": "C. K. Holliday",
+          "prefix": "Who is",
           "accept": [
             "c. k. holliday",
             "c k holliday",
@@ -496,6 +516,7 @@
           "value": 200,
           "clue": "This man was the original voice of Donald Duck, for about fifty years.",
           "answer": "Clarence Nash",
+          "prefix": "Who is",
           "accept": [
             "clarence nash",
             "clarence ducky nash",
@@ -515,6 +536,7 @@
           "value": 400,
           "clue": "Goofy's first voice, and his famous holler, came from this performer.",
           "answer": "Pinto Colvig",
+          "prefix": "Who is",
           "accept": [
             "pinto colvig",
             "colvig"
@@ -530,8 +552,9 @@
         },
         {
           "value": 600,
-          "clue": "He voiced Winnie the Pooh, Kaa the snake and the Cheshire Cat.",
+          "clue": "This voice actor gave voice to Winnie the Pooh, Kaa the snake and the Cheshire Cat.",
           "answer": "Sterling Holloway",
+          "prefix": "Who is",
           "accept": [
             "sterling holloway",
             "holloway"
@@ -547,8 +570,9 @@
         },
         {
           "value": 800,
-          "clue": "His deep bass sings Grim Grinning Ghosts in the Haunted Mansion, and he gave Tony the Tiger his roar.",
+          "clue": "His deep bass sings Grim Grinning Ghosts in the Haunted Mansion, and this singer also gave Tony the Tiger his roar.",
           "answer": "Thurl Ravenscroft",
+          "prefix": "Who is",
           "accept": [
             "thurl ravenscroft",
             "ravenscroft"
@@ -566,6 +590,7 @@
           "value": 1000,
           "clue": "This voice actor is the Ghost Host of the Haunted Mansion and also voiced Ludwig Von Drake.",
           "answer": "Paul Frees",
+          "prefix": "Who is",
           "accept": [
             "paul frees",
             "frees"

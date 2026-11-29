@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "Snow White takes one bite of this poisoned fruit and falls into a deep sleep.",
           "answer": "An apple",
+          "prefix": "What is",
           "accept": [
             "apple",
             "an apple",
@@ -47,8 +48,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this dwarf",
+          "clue": "Name this dwarf.",
           "answer": "Dopey",
+          "prefix": "Who is",
           "accept": [
             "dopey"
           ],
@@ -75,6 +77,7 @@
           "value": 600,
           "clue": "The Queen orders the Huntsman to bring back this in a box as proof that Snow White is gone.",
           "answer": "Her heart",
+          "prefix": "What is",
           "accept": [
             "heart",
             "her heart",
@@ -93,6 +96,7 @@
           "value": 800,
           "clue": "Snow White sings this song into the wishing well right before the Prince appears.",
           "answer": "I'm Wishing",
+          "prefix": "What is",
           "accept": [
             "i'm wishing",
             "im wishing",
@@ -111,6 +115,7 @@
           "value": 1000,
           "clue": "Walt Disney's special honorary Oscar for Snow White came with one full-size statuette and this many miniature ones.",
           "answer": "Seven",
+          "prefix": "What is",
           "accept": [
             "7",
             "seven"
@@ -141,6 +146,7 @@
           "value": 200,
           "clue": "1928: Mickey Mouse whistles his way into history at the wheel in this cartoon.",
           "answer": "Steamboat Willie",
+          "prefix": "What is",
           "accept": [
             "steamboat willie"
           ],
@@ -157,6 +163,7 @@
           "value": 400,
           "clue": "1995: This Pixar movie becomes the first feature film made entirely with computer animation.",
           "answer": "Toy Story",
+          "prefix": "What is",
           "accept": [
             "toy story"
           ],
@@ -173,6 +180,7 @@
           "value": 600,
           "clue": "1989: This film makes a splash and kicks off the Disney Renaissance.",
           "answer": "The Little Mermaid",
+          "prefix": "What is",
           "accept": [
             "the little mermaid",
             "little mermaid"
@@ -190,6 +198,7 @@
           "value": 800,
           "clue": "1940: Fantasia premieres with this custom multi-speaker stereo system built just for the film.",
           "answer": "Fantasound",
+          "prefix": "What is",
           "accept": [
             "fantasound"
           ],
@@ -206,6 +215,7 @@
           "value": 1000,
           "clue": "1964: it's a small world, Carousel of Progress and Great Moments with Mr. Lincoln all debut at this event.",
           "answer": "The New York World's Fair",
+          "prefix": "What is",
           "accept": [
             "new york world's fair",
             "new york worlds fair",
@@ -236,8 +246,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "1920s: Big black ears, bright red shorts, yellow shoes and white gloves.",
+          "clue": "1920s: Big black ears, bright red shorts, yellow shoes and white gloves dress this star.",
           "answer": "Mickey Mouse",
+          "prefix": "Who is",
           "accept": [
             "mickey",
             "mickey mouse"
@@ -259,8 +270,9 @@
         },
         {
           "value": 400,
-          "clue": "1950s: A shimmering silvery blue ball gown, a black choker and a blonde updo.",
+          "clue": "1950s: This princess wears a shimmering silvery blue ball gown, a black choker and a blonde updo.",
           "answer": "Cinderella",
+          "prefix": "Who is",
           "accept": [
             "cinderella",
             "cinderelly"
@@ -282,8 +294,9 @@
         },
         {
           "value": 600,
-          "clue": "1980s: A shimmering green tail, a purple seashell top and bright red hair.",
+          "clue": "1980s: A shimmering green tail, a purple seashell top and bright red hair belong to this heroine.",
           "answer": "Ariel",
+          "prefix": "Who is",
           "accept": [
             "ariel"
           ],
@@ -304,8 +317,9 @@
         },
         {
           "value": 800,
-          "clue": "1990s: A yellow plaid shirt, a black and white cow-print vest, blue jeans and a brown hat.",
+          "clue": "1990s: This hero wears a yellow plaid shirt, a black and white cow-print vest, blue jeans and a brown hat.",
           "answer": "Woody",
+          "prefix": "Who is",
           "accept": [
             "woody",
             "sheriff woody"
@@ -329,8 +343,9 @@
         },
         {
           "value": 1000,
-          "clue": "2000s: A crisp white top and skirt, sky-blue tattoo markings, warm tan skin and snowy white hair. She's royalty from a lost city.",
+          "clue": "2000s: A crisp white top and skirt, sky-blue markings and snowy white hair mark this royal from a lost city.",
           "answer": "Kida",
+          "prefix": "Who is",
           "accept": [
             "kida",
             "kidagakash",
@@ -366,8 +381,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Opened in 1955 in Anaheim, California, it's the only park Walt himself walked through.",
+          "clue": "Opened in 1955 in Anaheim, California, this is the only park Walt himself walked through.",
           "answer": "Disneyland",
+          "prefix": "What is",
           "accept": [
             "disneyland",
             "disneyland park"
@@ -383,8 +399,9 @@
         },
         {
           "value": 400,
-          "clue": "Opened in 1971 as the very first park at Walt Disney World.",
+          "clue": "This park opened in 1971 as the very first park at Walt Disney World.",
           "answer": "Magic Kingdom",
+          "prefix": "What is",
           "accept": [
             "magic kingdom",
             "the magic kingdom"
@@ -400,8 +417,9 @@
         },
         {
           "value": 600,
-          "clue": "This icon anchors which park?",
+          "clue": "The icon shown here anchors this park.",
           "answer": "Epcot",
+          "prefix": "What is",
           "accept": [
             "epcot",
             "epcot center"
@@ -427,8 +445,9 @@
         },
         {
           "value": 800,
-          "clue": "Opened in 1983, it was the first Disney park built outside the United States.",
+          "clue": "Opened in 1983, this was the first Disney park built outside the United States.",
           "answer": "Tokyo Disneyland",
+          "prefix": "What is",
           "accept": [
             "tokyo disneyland"
           ],
@@ -443,8 +462,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the park built around this volcano",
+          "clue": "This park is built around the volcano shown here.",
           "answer": "Tokyo DisneySea",
+          "prefix": "What is",
           "accept": [
             "tokyo disneysea",
             "disneysea",
@@ -485,8 +505,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which came out first: Dumbo, Frozen, Moana or Encanto?",
+          "clue": "Of Dumbo, Frozen, Moana and Encanto, this film came out first.",
           "answer": "Dumbo",
+          "prefix": "What is",
           "accept": [
             "dumbo"
           ],
@@ -501,8 +522,9 @@
         },
         {
           "value": 400,
-          "clue": "Which came out first: Aladdin, Lilo and Stitch, Ratatouille or Wreck-It Ralph?",
+          "clue": "Of Aladdin, Lilo and Stitch, Ratatouille and Wreck-It Ralph, this film came out first.",
           "answer": "Aladdin",
+          "prefix": "What is",
           "accept": [
             "aladdin"
           ],
@@ -517,8 +539,9 @@
         },
         {
           "value": 600,
-          "clue": "Which came out first: The Lion King, Toy Story, Pocahontas or Mulan?",
+          "clue": "Of The Lion King, Toy Story, Pocahontas and Mulan, this film came out first.",
           "answer": "The Lion King",
+          "prefix": "What is",
           "accept": [
             "lion king",
             "the lion king"
@@ -534,8 +557,9 @@
         },
         {
           "value": 800,
-          "clue": "Which came out first: Peter Pan, Lady and the Tramp, Sleeping Beauty or One Hundred and One Dalmatians?",
+          "clue": "Of Peter Pan, Lady and the Tramp, Sleeping Beauty and One Hundred and One Dalmatians, this film came out first.",
           "answer": "Peter Pan",
+          "prefix": "What is",
           "accept": [
             "peter pan"
           ],
@@ -550,8 +574,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which came out first: Pinocchio, Fantasia, Dumbo or Bambi?",
+          "clue": "Of Pinocchio, Fantasia, Dumbo and Bambi, this film came out first.",
           "answer": "Pinocchio",
+          "prefix": "What is",
           "accept": [
             "pinocchio"
           ],

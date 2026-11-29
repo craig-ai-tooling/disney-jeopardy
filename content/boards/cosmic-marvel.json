@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "This shimmering rainbow bridge links Asgard to other realms.",
           "answer": "Bifrost",
+          "prefix": "What is",
           "accept": [
             "bifrost",
             "the bifrost",
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "This all-seeing guardian watches over Asgard's gate.",
           "answer": "Heimdall",
+          "prefix": "Who is",
           "accept": [
             "heimdall"
           ],
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "In Thor: Ragnarok, this gentle rock-bodied gladiator leads a revolution.",
           "answer": "Korg",
+          "prefix": "Who is",
           "accept": [
             "korg"
           ],
@@ -79,6 +82,7 @@
           "value": 800,
           "clue": "In Thor: Love and Thunder, this villain swears to slay every god.",
           "answer": "Gorr the God Butcher",
+          "prefix": "Who is",
           "accept": [
             "gorr",
             "gorr the god butcher"
@@ -96,6 +100,7 @@
           "value": 1000,
           "clue": "This giant fire demon brings Ragnarok to Asgard.",
           "answer": "Surtur",
+          "prefix": "Who is",
           "accept": [
             "surtur"
           ],
@@ -123,8 +128,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Before her powers, Carol Danvers was a pilot in this U.S. military branch.",
+          "clue": "Before her powers, Carol Danvers flew as a pilot in this U.S. military branch.",
           "answer": "Air Force",
+          "prefix": "What is",
           "accept": [
             "air force",
             "us air force",
@@ -143,8 +149,9 @@
         },
         {
           "value": 400,
-          "clue": "Carol was trained as a soldier by this blue-blooded alien empire.",
+          "clue": "Carol was trained as a soldier by these blue-blooded alien imperialists.",
           "answer": "Kree",
+          "prefix": "Who are",
           "accept": [
             "kree",
             "the kree",
@@ -163,6 +170,7 @@
           "value": 600,
           "clue": "This shape-shifting Skrull general becomes Carol's unexpected ally.",
           "answer": "Talos",
+          "prefix": "Who is",
           "accept": [
             "talos"
           ],
@@ -179,6 +187,7 @@
           "value": 800,
           "clue": "Carol's best friend and fellow pilot is this woman, Monica's mother.",
           "answer": "Maria Rambeau",
+          "prefix": "Who is",
           "accept": [
             "maria rambeau",
             "maria"
@@ -196,6 +205,7 @@
           "value": 1000,
           "clue": "In Captain Marvel, Carol crash-lands on 1990s Earth right through the roof of this video-rental store.",
           "answer": "Blockbuster",
+          "prefix": "What is",
           "accept": [
             "blockbuster",
             "blockbuster video"
@@ -226,6 +236,7 @@
           "value": 200,
           "clue": "The Eternals were created by these colossal space beings.",
           "answer": "Celestials",
+          "prefix": "Who are",
           "accept": [
             "celestials",
             "the celestials"
@@ -243,6 +254,7 @@
           "value": 400,
           "clue": "The Eternals battle these monstrous predators, also made by the Celestials.",
           "answer": "Deviants",
+          "prefix": "Who are",
           "accept": [
             "deviants",
             "the deviants"
@@ -258,8 +270,9 @@
         },
         {
           "value": 600,
-          "clue": "In the classic comics, the original Silver Surfer's real name is this.",
+          "clue": "In the classic comics, the original Silver Surfer goes by this real name.",
           "answer": "Norrin Radd",
+          "prefix": "Who is",
           "accept": [
             "norrin radd",
             "norrin"
@@ -277,6 +290,7 @@
           "value": 800,
           "clue": "In The Fantastic Four: First Steps, the Silver Surfer is this herald of Galactus.",
           "answer": "Shalla-Bal",
+          "prefix": "Who is",
           "accept": [
             "shalla-bal",
             "shalla bal",
@@ -295,6 +309,7 @@
           "value": 1000,
           "clue": "In The Fantastic Four: First Steps, this actor gives Galactus his booming voice and towering presence.",
           "answer": "Ralph Ineson",
+          "prefix": "Who is",
           "accept": [
             "ralph ineson",
             "ineson"
@@ -323,8 +338,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Whose ride through the cosmos is this?",
+          "clue": "This herald rides through the cosmos on the board shown here.",
           "answer": "Silver Surfer",
+          "prefix": "Who is",
           "accept": [
             "silver surfer",
             "the silver surfer",
@@ -350,8 +366,9 @@
         },
         {
           "value": 400,
-          "clue": "Name these Xandar officers",
+          "clue": "These officers keep the peace on Xandar.",
           "answer": "Nova Corps",
+          "prefix": "Who are",
           "accept": [
             "nova corps",
             "the nova corps"
@@ -376,8 +393,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this dwarf forge world",
+          "clue": "Name this dwarf forge world.",
           "answer": "Nidavellir",
+          "prefix": "Where is",
           "accept": [
             "nidavellir"
           ],
@@ -397,8 +415,9 @@
         },
         {
           "value": 800,
-          "clue": "Who is this world-devouring giant?",
+          "clue": "Name this world-devouring giant.",
           "answer": "Galactus",
+          "prefix": "Who is",
           "accept": [
             "galactus"
           ],
@@ -422,8 +441,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the golden being from this cocoon",
+          "clue": "This golden being emerges from the cocoon shown here.",
           "answer": "Adam Warlock",
+          "prefix": "Who is",
           "accept": [
             "adam warlock",
             "adam"
@@ -463,6 +483,7 @@
           "value": 200,
           "clue": "Stan Lee and Jack Kirby kicked off the Marvel Age in 1961 with issue #1 of this team's comic.",
           "answer": "Fantastic Four",
+          "prefix": "What is",
           "accept": [
             "fantastic four",
             "the fantastic four"
@@ -478,8 +499,9 @@
         },
         {
           "value": 400,
-          "clue": "This rocky Fantastic Four member yells it's clobberin' time.",
+          "clue": "This rocky Fantastic Four member yells that it's clobberin' time.",
           "answer": "The Thing",
+          "prefix": "Who is",
           "accept": [
             "the thing",
             "thing",
@@ -498,6 +520,7 @@
           "value": 600,
           "clue": "This writer-artist created Thanos, who debuted in 1973.",
           "answer": "Jim Starlin",
+          "prefix": "Who is",
           "accept": [
             "jim starlin",
             "starlin"
@@ -515,6 +538,7 @@
           "value": 800,
           "clue": "Thor first appeared in 1962 in this anthology comic.",
           "answer": "Journey into Mystery",
+          "prefix": "What is",
           "accept": [
             "journey into mystery"
           ],
@@ -531,6 +555,7 @@
           "value": 1000,
           "clue": "Carol Danvers took the Captain Marvel title in a 2012 series written by this author.",
           "answer": "Kelly Sue DeConnick",
+          "prefix": "Who is",
           "accept": [
             "kelly sue deconnick",
             "deconnick"

@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Loki is arrested by this agency that polices the timeline.",
           "answer": "Time Variance Authority",
+          "prefix": "What is",
           "accept": [
             "time variance authority",
             "tva",
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "The TVA's chirpy cartoon clock mascot goes by this name.",
           "answer": "Miss Minutes",
+          "prefix": "Who is",
           "accept": [
             "miss minutes"
           ],
@@ -61,8 +63,9 @@
         },
         {
           "value": 600,
-          "clue": "This rebellious female Loki variant, who spent her life running from the TVA, goes by this name.",
+          "clue": "This rebellious female Loki variant has spent her life running from the TVA.",
           "answer": "Sylvie",
+          "prefix": "Who is",
           "accept": [
             "sylvie",
             "lady loki"
@@ -80,6 +83,7 @@
           "value": 800,
           "clue": "Variants the TVA prunes don't vanish; they land in this wasteland at the end of time.",
           "answer": "The Void",
+          "prefix": "What is",
           "accept": [
             "the void",
             "void"
@@ -95,17 +99,18 @@
         },
         {
           "value": 1000,
-          "clue": "The mysterious man at the end of time in Season 1 calls himself He Who this.",
-          "answer": "Remains",
+          "clue": "The mysterious man at the end of time in Season 1 calls himself this.",
+          "answer": "He Who Remains",
+          "prefix": "Who is",
           "accept": [
             "remains",
             "he who remains"
           ],
           "choices": [
-            "Remains",
-            "Conquers",
-            "Waits",
-            "Watches"
+            "He Who Remains",
+            "He Who Conquers",
+            "He Who Waits",
+            "He Who Watches"
           ],
           "reveal": "[dramatically] He Who Remains had a castle at the end of time. And a lot of snacks.",
           "dailyDouble": false
@@ -125,8 +130,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Each early episode of WandaVision lovingly parodies this kind of TV show.",
+          "clue": "Each early episode of WandaVision lovingly parodies these kinds of TV shows.",
           "answer": "Sitcoms",
+          "prefix": "What are",
           "accept": [
             "sitcoms",
             "sitcom",
@@ -146,6 +152,7 @@
           "value": 400,
           "clue": "Wanda's nosy neighbor Agnes is secretly this witch.",
           "answer": "Agatha Harkness",
+          "prefix": "Who is",
           "accept": [
             "agatha harkness",
             "agatha"
@@ -163,6 +170,7 @@
           "value": 600,
           "clue": "WandaVision takes place in this New Jersey town.",
           "answer": "Westview",
+          "prefix": "Where is",
           "accept": [
             "westview"
           ],
@@ -177,8 +185,9 @@
         },
         {
           "value": 800,
-          "clue": "These are the names of Wanda and Vision's twin boys.",
+          "clue": "Wanda and Vision's twin boys go by these names.",
           "answer": "Billy and Tommy",
+          "prefix": "Who are",
           "accept": [
             "billy and tommy",
             "tommy and billy"
@@ -196,6 +205,7 @@
           "value": 1000,
           "clue": "In Agatha All Along, a coven sets off down this magical path of trials.",
           "answer": "The Witches' Road",
+          "prefix": "What is",
           "accept": [
             "the witches' road",
             "witches' road",
@@ -228,6 +238,7 @@
           "value": 200,
           "clue": "Sam Wilson and Bucky Barnes team up in this 2021 series.",
           "answer": "The Falcon and the Winter Soldier",
+          "prefix": "What is",
           "accept": [
             "the falcon and the winter soldier",
             "falcon and the winter soldier",
@@ -246,6 +257,7 @@
           "value": 400,
           "clue": "Kamala Khan, a superfan from Jersey City, becomes this hero.",
           "answer": "Ms. Marvel",
+          "prefix": "Who is",
           "accept": [
             "ms marvel",
             "ms. marvel"
@@ -263,6 +275,7 @@
           "value": 600,
           "clue": "Jennifer Walters practices law as this hero.",
           "answer": "She-Hulk",
+          "prefix": "Who is",
           "accept": [
             "she-hulk",
             "she hulk",
@@ -281,6 +294,7 @@
           "value": 800,
           "clue": "Nick Fury battles shape-shifting Skrulls in this 2023 series.",
           "answer": "Secret Invasion",
+          "prefix": "What is",
           "accept": [
             "secret invasion"
           ],
@@ -297,6 +311,7 @@
           "value": 1000,
           "clue": "Jeffrey Wright narrates What If...? as the Watcher. In its first episode, this agent becomes the first Avenger instead of Steve Rogers.",
           "answer": "Peggy Carter",
+          "prefix": "Who is",
           "accept": [
             "peggy carter",
             "captain carter",
@@ -328,6 +343,7 @@
           "value": 200,
           "clue": "Name this Disney+ series from one frame.",
           "answer": "WandaVision",
+          "prefix": "What is",
           "accept": [
             "wandavision",
             "wanda vision",
@@ -356,6 +372,7 @@
           "value": 400,
           "clue": "In Loki's Season 2 finale, the god of mischief holds all the timelines together in this shape. Pictured: a gigantic glowing tree of green and gold branches made of light.",
           "answer": "A tree",
+          "prefix": "What is",
           "accept": [
             "tree",
             "a tree",
@@ -381,6 +398,7 @@
           "value": 600,
           "clue": "Name this Disney+ series from one frame.",
           "answer": "Hawkeye",
+          "prefix": "What is",
           "accept": [
             "hawkeye"
           ],
@@ -407,6 +425,7 @@
           "value": 800,
           "clue": "Kamala Khan's powers are unlocked by a family heirloom shaped like this.",
           "answer": "A bangle",
+          "prefix": "What is",
           "accept": [
             "bangle",
             "a bangle",
@@ -434,8 +453,9 @@
         },
         {
           "value": 1000,
-          "clue": "This friendly hippo goddess helps Marc and Steven in the afterlife in Moon Knight. Name her. Pictured: a friendly hippopotamus wearing ancient Egyptian gold jewelry and a headdress.",
+          "clue": "This friendly hippo goddess helps Marc and Steven in the afterlife in Moon Knight. Pictured: a friendly hippopotamus wearing ancient Egyptian gold jewelry and a headdress.",
           "answer": "Taweret",
+          "prefix": "Who is",
           "accept": [
             "taweret",
             "tawaret"
@@ -469,8 +489,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "When Disney+ launched in 2019, its home screen had five brand tiles: Disney, Pixar, Marvel, Star Wars, and this one.",
+          "clue": "At its 2019 launch, the Disney+ home screen had five brand tiles: Disney, Pixar, Marvel, Star Wars and this one.",
           "answer": "National Geographic",
+          "prefix": "What is",
           "accept": [
             "national geographic",
             "nat geo",
@@ -489,6 +510,7 @@
           "value": 400,
           "clue": "Daredevil: Born Again returns Matt Murdock to this Manhattan neighborhood.",
           "answer": "Hell's Kitchen",
+          "prefix": "Where is",
           "accept": [
             "hell's kitchen",
             "hells kitchen"
@@ -506,6 +528,7 @@
           "value": 600,
           "clue": "The catchy song Agatha All Along comes from this married songwriting duo, also behind Let It Go.",
           "answer": "Kristen Anderson-Lopez and Robert Lopez",
+          "prefix": "Who are",
           "accept": [
             "kristen anderson-lopez and robert lopez",
             "the lopezes",
@@ -526,6 +549,7 @@
           "value": 800,
           "clue": "In X-Men '97, the card-throwing Gambit has this real first name.",
           "answer": "Remy",
+          "prefix": "What is",
           "accept": [
             "remy",
             "remy lebeau"
@@ -543,6 +567,7 @@
           "value": 1000,
           "clue": "In Echo, Maya Lopez reconnects with her family and roots in this Native American nation.",
           "answer": "Choctaw",
+          "prefix": "What is",
           "accept": [
             "choctaw",
             "choctaw nation"

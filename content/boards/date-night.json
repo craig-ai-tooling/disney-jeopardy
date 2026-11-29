@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "In Lady and the Tramp's famous dinner date, the two dogs share a plate of this pasta.",
           "answer": "Spaghetti",
+          "prefix": "What is",
           "accept": [
             "spaghetti",
             "spaghetti and meatballs",
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "Restaurant owner Tony serenades the dogs with Bella Notte alongside this cook.",
           "answer": "Joe",
+          "prefix": "Who is",
           "accept": [
             "joe"
           ],
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "During the spaghetti dinner, Tramp politely pushes the last meatball over to Lady using this.",
           "answer": "His nose",
+          "prefix": "What is",
           "accept": [
             "nose",
             "his nose",
@@ -81,6 +84,7 @@
           "value": 800,
           "clue": "Translated from Italian, the song title Bella Notte means this.",
           "answer": "Beautiful night",
+          "prefix": "What is",
           "accept": [
             "beautiful night",
             "a beautiful night",
@@ -99,6 +103,7 @@
           "value": 1000,
           "clue": "Released in 1955, Lady and the Tramp was Disney's first animated feature filmed in this widescreen process.",
           "answer": "CinemaScope",
+          "prefix": "What is",
           "accept": [
             "cinemascope",
             "cinema scope"
@@ -129,6 +134,7 @@
           "value": 200,
           "clue": "In Frozen, Anna agrees to marry this prince on the very same day she meets him.",
           "answer": "Hans",
+          "prefix": "Who is",
           "accept": [
             "hans",
             "prince hans"
@@ -146,6 +152,7 @@
           "value": 400,
           "clue": "In The Princess and the Frog, Tiana and Prince Naveen get married while they're both still these.",
           "answer": "Frogs",
+          "prefix": "What are",
           "accept": [
             "frogs",
             "frog",
@@ -164,6 +171,7 @@
           "value": 600,
           "clue": "In Aladdin, the law says Princess Jasmine must marry a prince by this upcoming day.",
           "answer": "Her birthday",
+          "prefix": "What is",
           "accept": [
             "her birthday",
             "birthday",
@@ -182,6 +190,7 @@
           "value": 800,
           "clue": "Princess Aurora was promised in marriage at birth to Prince Phillip, the son of this king.",
           "answer": "King Hubert",
+          "prefix": "Who is",
           "accept": [
             "hubert",
             "king hubert"
@@ -199,6 +208,7 @@
           "value": 1000,
           "clue": "In Brave, the scrawny heir of this clan accidentally hits the bullseye while competing for Merida's hand.",
           "answer": "Dingwall",
+          "prefix": "What is",
           "accept": [
             "dingwall",
             "clan dingwall",
@@ -228,8 +238,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Finish the Lion King lyric: Can you feel the love blank?",
+          "clue": "This word finishes the Lion King lyric \"Can you feel the love...\"",
           "answer": "Tonight",
+          "prefix": "What is",
           "accept": [
             "tonight"
           ],
@@ -244,8 +255,9 @@
         },
         {
           "value": 400,
-          "clue": "Finish the Beauty and the Beast lyric: Tale as old as time, true as it can blank.",
+          "clue": "This word finishes the Beauty and the Beast lyric \"Tale as old as time, true as it can...\"",
           "answer": "Be",
+          "prefix": "What is",
           "accept": [
             "be"
           ],
@@ -260,8 +272,9 @@
         },
         {
           "value": 600,
-          "clue": "Finish the Tangled lyric: All those blank outside looking in.",
+          "clue": "This word fills the gap in the Tangled lyric \"All those ___ outside looking in.\"",
           "answer": "Years",
+          "prefix": "What is",
           "accept": [
             "years"
           ],
@@ -276,8 +289,9 @@
         },
         {
           "value": 800,
-          "clue": "Finish the Cinderella lyric: So this is love, so this is what makes life blank.",
+          "clue": "This word finishes the Cinderella lyric \"So this is love, so this is what makes life...\"",
           "answer": "Divine",
+          "prefix": "What is",
           "accept": [
             "divine"
           ],
@@ -292,8 +306,9 @@
         },
         {
           "value": 1000,
-          "clue": "Finish the Frozen lyric: Our mental synchronization can have but one blank.",
+          "clue": "This word finishes the Frozen lyric \"Our mental synchronization can have but one...\"",
           "answer": "Explanation",
+          "prefix": "What is",
           "accept": [
             "explanation"
           ],
@@ -321,8 +336,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which Disneyland restaurant is this?",
+          "clue": "Name this Disneyland restaurant.",
           "answer": "Blue Bayou Restaurant",
+          "prefix": "What is",
           "accept": [
             "blue bayou",
             "blue bayou restaurant",
@@ -348,8 +364,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this rooftop restaurant",
+          "clue": "Name this rooftop restaurant.",
           "answer": "Topolino's Terrace",
+          "prefix": "What is",
           "accept": [
             "topolino's terrace",
             "topolinos terrace",
@@ -376,8 +393,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Hollywood Studios restaurant",
+          "clue": "Name this Hollywood Studios restaurant.",
           "answer": "Sci-Fi Dine-In Theater Restaurant",
+          "prefix": "What is",
           "accept": [
             "sci-fi dine-in theater",
             "sci-fi dine-in",
@@ -404,8 +422,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this restaurant atop the Contemporary",
+          "clue": "Name this restaurant atop the Contemporary.",
           "answer": "California Grill",
+          "prefix": "What is",
           "accept": [
             "california grill"
           ],
@@ -425,8 +444,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this Grand Floridian restaurant",
+          "clue": "Name this Grand Floridian restaurant.",
           "answer": "Victoria & Albert's",
+          "prefix": "What is",
           "accept": [
             "victoria and albert's",
             "victoria and alberts",
@@ -466,8 +486,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🧜‍♀️❤️🤴🦀 Hint: she gave up her voice for legs.",
+          "clue": "🧜‍♀️❤️🤴🦀 In this film, she gives up her voice for legs.",
           "answer": "The Little Mermaid",
+          "prefix": "What is",
           "accept": [
             "the little mermaid",
             "little mermaid"
@@ -483,8 +504,9 @@
         },
         {
           "value": 400,
-          "clue": "👸🕳️🗽💍 Hint: a cartoon princess pops out of a manhole into real New York City.",
+          "clue": "👸🕳️🗽💍 In this film, a cartoon princess pops out of a manhole into real New York City.",
           "answer": "Enchanted",
+          "prefix": "What is",
           "accept": [
             "enchanted"
           ],
@@ -499,8 +521,9 @@
         },
         {
           "value": 600,
-          "clue": "🏮🏮👸🍳 Hint: a tower, a thief and a very handy kitchen tool.",
+          "clue": "🏮🏮👸🍳 A tower, a thief and a very handy kitchen tool star in this film.",
           "answer": "Tangled",
+          "prefix": "What is",
           "accept": [
             "tangled"
           ],
@@ -515,8 +538,9 @@
         },
         {
           "value": 800,
-          "clue": "🤖❤️🤖🌱 Hint: a trash-compacting robot falls for a sleek probe.",
+          "clue": "🤖❤️🤖🌱 In this film, a trash-compacting robot falls for a sleek probe.",
           "answer": "WALL-E",
+          "prefix": "What is",
           "accept": [
             "wall-e",
             "walle",
@@ -533,8 +557,9 @@
         },
         {
           "value": 1000,
-          "clue": "☔💙☔❤️🌧️ Hint: a Pixar short about two umbrellas falling in love on a rainy city street.",
+          "clue": "☔💙☔❤️🌧️ Two umbrellas fall in love on a rainy city street in this Pixar short.",
           "answer": "The Blue Umbrella",
+          "prefix": "What is",
           "accept": [
             "the blue umbrella",
             "blue umbrella"

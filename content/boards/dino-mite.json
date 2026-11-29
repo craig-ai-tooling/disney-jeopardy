@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "In The Good Dinosaur, this little human boy acts a lot like a pet dog.",
           "answer": "Spot",
+          "prefix": "Who is",
           "accept": [
             "spot"
           ],
@@ -43,8 +44,9 @@
         },
         {
           "value": 400,
-          "clue": "Arlo is this kind of long-necked plant-eating dinosaur.",
+          "clue": "Arlo is this kind of long-necked, plant-eating dinosaur.",
           "answer": "Apatosaurus",
+          "prefix": "What is",
           "accept": [
             "apatosaurus"
           ],
@@ -61,6 +63,7 @@
           "value": 600,
           "clue": "Arlo's family are farmers who store this crop in their silo.",
           "answer": "Corn",
+          "prefix": "What is",
           "accept": [
             "corn",
             "maize"
@@ -76,8 +79,9 @@
         },
         {
           "value": 800,
-          "clue": "This gruff Tyrannosaurus rancher in The Good Dinosaur is voiced by Sam Elliott.",
+          "clue": "Sam Elliott voices this gruff Tyrannosaurus rancher in The Good Dinosaur.",
           "answer": "Butch",
+          "prefix": "Who is",
           "accept": [
             "butch"
           ],
@@ -94,6 +98,7 @@
           "value": 1000,
           "clue": "This director, who also voices Forrest Woodbush, is credited with directing The Good Dinosaur.",
           "answer": "Peter Sohn",
+          "prefix": "Who is",
           "accept": [
             "peter sohn",
             "sohn"
@@ -124,6 +129,7 @@
           "value": 200,
           "clue": "In Toy Story, this nervous green Tyrannosaurus toy just wants to be scary.",
           "answer": "Rex",
+          "prefix": "Who is",
           "accept": [
             "rex"
           ],
@@ -140,6 +146,7 @@
           "value": 400,
           "clue": "Disney's 2000 film Dinosaur stars this young Iguanodon hero.",
           "answer": "Aladar",
+          "prefix": "Who is",
           "accept": [
             "aladar"
           ],
@@ -156,6 +163,7 @@
           "value": 600,
           "clue": "Fantasia's dinosaur segment is set to this ballet score by Igor Stravinsky.",
           "answer": "The Rite of Spring",
+          "prefix": "What is",
           "accept": [
             "the rite of spring",
             "rite of spring"
@@ -173,6 +181,7 @@
           "value": 800,
           "clue": "In the movie Dinosaur, Aladar is raised on an island by a family of these primates.",
           "answer": "Lemurs",
+          "prefix": "What are",
           "accept": [
             "lemurs",
             "lemur"
@@ -190,6 +199,7 @@
           "value": 1000,
           "clue": "This ABC sitcom from 1991 to 1994, made with the Jim Henson Company, followed the Sinclair family of dinosaurs.",
           "answer": "Dinosaurs",
+          "prefix": "What is",
           "accept": [
             "dinosaurs",
             "dinosaurs the sitcom"
@@ -218,8 +228,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🦖🤠🚀 Hint: playtime with a timid T. rex.",
+          "clue": "🦖🤠🚀 Playtime with a timid T. rex happens in this film.",
           "answer": "Toy Story",
+          "prefix": "What is",
           "accept": [
             "toy story"
           ],
@@ -234,8 +245,9 @@
         },
         {
           "value": 400,
-          "clue": "🦕🌽👦 Hint: a farm boy meets a wild boy.",
+          "clue": "🦕🌽👦 A farm boy meets a wild boy in this film.",
           "answer": "The Good Dinosaur",
+          "prefix": "What is",
           "accept": [
             "the good dinosaur",
             "good dinosaur"
@@ -251,8 +263,9 @@
         },
         {
           "value": 600,
-          "clue": "🦕🐒☄️ Hint: a herd's long trek after a fiery fall from the sky.",
+          "clue": "🦕🐒☄️ A herd makes a long trek after a fiery fall from the sky in this film.",
           "answer": "Dinosaur",
+          "prefix": "What is",
           "accept": [
             "dinosaur",
             "disney's dinosaur"
@@ -268,8 +281,9 @@
         },
         {
           "value": 800,
-          "clue": "🦖🎩⏰ Hint: a time-traveling orphan and a bowler-hat villain.",
+          "clue": "🦖🎩⏰ A time-traveling orphan takes on a bowler-hat villain in this film.",
           "answer": "Meet the Robinsons",
+          "prefix": "What is",
           "accept": [
             "meet the robinsons",
             "the robinsons"
@@ -285,8 +299,9 @@
         },
         {
           "value": 1000,
-          "clue": "🦖🎼🌋 Hint: no words, just an orchestra.",
+          "clue": "🦖🎼🌋 No words, just an orchestra, in this film.",
           "answer": "Fantasia",
+          "prefix": "What is",
           "accept": [
             "fantasia"
           ],
@@ -314,8 +329,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This ice cream dino stands in which park?",
+          "clue": "This ice cream dino stands in this Walt Disney World park.",
           "answer": "Disney's Hollywood Studios",
+          "prefix": "What is",
           "accept": [
             "disney's hollywood studios",
             "hollywood studios",
@@ -342,8 +358,9 @@
         },
         {
           "value": 400,
-          "clue": "This land was in which Disney World park?",
+          "clue": "The land shown here was in this Walt Disney World park.",
           "answer": "Disney's Animal Kingdom",
+          "prefix": "What is",
           "accept": [
             "disney's animal kingdom",
             "animal kingdom",
@@ -369,8 +386,9 @@
         },
         {
           "value": 600,
-          "clue": "Which dinosaur is this skeleton?",
+          "clue": "The skeleton shown here belongs to this kind of dinosaur.",
           "answer": "Brachiosaurus",
+          "prefix": "What is",
           "accept": [
             "brachiosaurus"
           ],
@@ -394,8 +412,9 @@
         },
         {
           "value": 800,
-          "clue": "Which time-travel ride lived in this building?",
+          "clue": "This time-travel ride lives in the building shown here.",
           "answer": "DINOSAUR",
+          "prefix": "What is",
           "accept": [
             "dinosaur",
             "dinosaur the ride",
@@ -421,8 +440,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this DinoLand quick-service restaurant",
+          "clue": "Name this DinoLand quick-service restaurant.",
           "answer": "Restaurantosaurus",
+          "prefix": "What is",
           "accept": [
             "restaurantosaurus"
           ],
@@ -459,8 +479,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "What color is Rex from Toy Story?",
+          "clue": "Rex from Toy Story is this color.",
           "answer": "Green",
+          "prefix": "What is",
           "accept": [
             "green"
           ],
@@ -475,8 +496,9 @@
         },
         {
           "value": 400,
-          "clue": "This actor, famous for saying Inconceivable in The Princess Bride, voices Rex.",
+          "clue": "This actor, famous for saying \"Inconceivable!\" in The Princess Bride, voices Rex.",
           "answer": "Wallace Shawn",
+          "prefix": "Who is",
           "accept": [
             "wallace shawn",
             "shawn"
@@ -492,8 +514,9 @@
         },
         {
           "value": 600,
-          "clue": "Bonnie's blue Triceratops toy, who becomes Rex's dino pal.",
+          "clue": "Bonnie's blue Triceratops toy becomes Rex's dino pal as this character.",
           "answer": "Trixie",
+          "prefix": "Who is",
           "accept": [
             "trixie"
           ],
@@ -510,6 +533,7 @@
           "value": 800,
           "clue": "In Toy Story 3, Rex and pals get stuck in this rough toddler room at Sunnyside Daycare.",
           "answer": "The Caterpillar Room",
+          "prefix": "What is",
           "accept": [
             "the caterpillar room",
             "caterpillar room",
@@ -528,6 +552,7 @@
           "value": 1000,
           "clue": "In the 2014 TV special Toy Story That Time Forgot, Trixie meets a line of warrior dinosaur toys called these.",
           "answer": "Battlesaurs",
+          "prefix": "What are",
           "accept": [
             "battlesaurs",
             "the battlesaurs"
