@@ -723,7 +723,8 @@ export class Room {
     if (!m) return this.say(fallback, wait, tag);
     // A line still waiting on ElevenLabs must not land after (and replace) this clip.
     this.momentGen = this.sayGen = (this.sayGen || 0) + 1;
-    this.sendTo(this.tv, { t: 'say', text: plain(m.text), tag: tag || null, url: null, moment: { id: m.id, src: m.src, w: m.w, h: m.h, ms: m.ms, side: m.side } });
+    // `url` is the same clip, so TV apps that predate moments still play the line's audio.
+    this.sendTo(this.tv, { t: 'say', text: plain(m.text), tag: tag || null, url: m.src, moment: { id: m.id, src: m.src, w: m.w, h: m.h, ms: m.ms, side: m.side } });
     return null;
   }
 
