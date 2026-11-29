@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "Peter Quill insists on being called by this outlaw name.",
           "answer": "Star-Lord",
+          "prefix": "Who is",
           "accept": [
             "star-lord",
             "star lord",
@@ -46,8 +47,9 @@
         },
         {
           "value": 400,
-          "clue": "Gamora's blue cybernetic sister.",
+          "clue": "This blue cybernetic warrior is Gamora's sister.",
           "answer": "Nebula",
+          "prefix": "Who is",
           "accept": [
             "nebula"
           ],
@@ -64,6 +66,7 @@
           "value": 600,
           "clue": "This literal-minded warrior once claimed he could stand so still he was invisible.",
           "answer": "Drax",
+          "prefix": "Who is",
           "accept": [
             "drax",
             "drax the destroyer"
@@ -81,6 +84,7 @@
           "value": 800,
           "clue": "This kind empath with antennae was raised on Ego's planet.",
           "answer": "Mantis",
+          "prefix": "Who is",
           "accept": [
             "mantis"
           ],
@@ -95,8 +99,9 @@
         },
         {
           "value": 1000,
-          "clue": "Yondu controls his whistling arrow, made of this rare metal.",
+          "clue": "Yondu's whistling arrow is made of this rare metal.",
           "answer": "Yaka",
+          "prefix": "What is",
           "accept": [
             "yaka",
             "yaka arrow"
@@ -127,6 +132,7 @@
           "value": 200,
           "clue": "Star-Lord dances across an alien planet to this Redbone song in the first film's opening.",
           "answer": "Come and Get Your Love",
+          "prefix": "What is",
           "accept": [
             "come and get your love"
           ],
@@ -143,6 +149,7 @@
           "value": 400,
           "clue": "Baby Groot dances to this ELO song during Vol. 2's opening battle.",
           "answer": "Mr. Blue Sky",
+          "prefix": "What is",
           "accept": [
             "mr blue sky",
             "mr. blue sky",
@@ -161,6 +168,7 @@
           "value": 600,
           "clue": "This Swedish band recorded the ooga-chaka version of Hooked on a Feeling.",
           "answer": "Blue Swede",
+          "prefix": "Who is",
           "accept": [
             "blue swede"
           ],
@@ -177,6 +185,7 @@
           "value": 800,
           "clue": "Vol. 3 opens with Rocket listening to an acoustic cover of this Radiohead song.",
           "answer": "Creep",
+          "prefix": "What is",
           "accept": [
             "creep"
           ],
@@ -193,6 +202,7 @@
           "value": 1000,
           "clue": "At the end of Vol. 2, Kraglin hands Peter this Microsoft music player loaded with 300 songs.",
           "answer": "Zune",
+          "prefix": "What is",
           "accept": [
             "zune",
             "microsoft zune"
@@ -223,6 +233,7 @@
           "value": 200,
           "clue": "This Earth, Wind and Fire hit is one of Cosmic Rewind's possible soundtracks.",
           "answer": "September",
+          "prefix": "What is",
           "accept": [
             "september"
           ],
@@ -239,6 +250,7 @@
           "value": 400,
           "clue": "Cosmic Rewind sits in this EPCOT neighborhood, which used to be part of Future World.",
           "answer": "World Discovery",
+          "prefix": "What is",
           "accept": [
             "world discovery"
           ],
@@ -255,6 +267,7 @@
           "value": 600,
           "clue": "Cosmic Rewind's show building once housed this attraction full of dinosaurs and solar panels.",
           "answer": "Universe of Energy",
+          "prefix": "What is",
           "accept": [
             "universe of energy",
             "ellen's energy adventure",
@@ -273,6 +286,7 @@
           "value": 800,
           "clue": "Each ride on Cosmic Rewind is set to one of this many classic songs.",
           "answer": "Six",
+          "prefix": "What is",
           "accept": [
             "6",
             "six"
@@ -290,6 +304,7 @@
           "value": 1000,
           "clue": "Disney calls Cosmic Rewind's rotating ride system this.",
           "answer": "Omnicoaster",
+          "prefix": "What is",
           "accept": [
             "omnicoaster",
             "omni coaster",
@@ -321,6 +336,7 @@
           "value": 200,
           "clue": "In Mission: BREAKOUT!, this raccoon plans the jailbreak.",
           "answer": "Rocket",
+          "prefix": "Who is",
           "accept": [
             "rocket",
             "rocket raccoon"
@@ -338,6 +354,7 @@
           "value": 400,
           "clue": "The fortress belongs to the Collector, whose full name is Taneleer this.",
           "answer": "Tivan",
+          "prefix": "What is",
           "accept": [
             "tivan",
             "taneleer tivan"
@@ -353,8 +370,9 @@
         },
         {
           "value": 600,
-          "clue": "Each fall, the ride turns into this Halloween overlay.",
+          "clue": "Each fall, Mission: BREAKOUT! turns into this Halloween overlay.",
           "answer": "Monsters After Dark",
+          "prefix": "What is",
           "accept": [
             "monsters after dark",
             "guardians of the galaxy monsters after dark"
@@ -370,8 +388,9 @@
         },
         {
           "value": 800,
-          "clue": "Mission: BREAKOUT! took over the building of this Twilight Zone drop ride at Disney California Adventure.",
+          "clue": "Mission: BREAKOUT! took over the building of this drop ride at Disney California Adventure.",
           "answer": "The Twilight Zone Tower of Terror",
+          "prefix": "What is",
           "accept": [
             "tower of terror",
             "the twilight zone tower of terror",
@@ -390,6 +409,7 @@
           "value": 1000,
           "clue": "This Oscar-winning actor reprised his role as Taneleer Tivan on video in Mission: BREAKOUT!",
           "answer": "Benicio del Toro",
+          "prefix": "Who is",
           "accept": [
             "benicio del toro",
             "del toro"
@@ -418,8 +438,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this format of Star-Lord's music.",
+          "clue": "Star-Lord's music comes on this format, seen here.",
           "answer": "Cassette tape",
+          "prefix": "What is",
           "accept": [
             "cassette",
             "cassette tape",
@@ -448,8 +469,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this little Guardian.",
+          "clue": "Seen here, this little Guardian.",
           "answer": "Groot",
+          "prefix": "Who is",
           "accept": [
             "groot",
             "baby groot"
@@ -475,8 +497,9 @@
         },
         {
           "value": 600,
-          "clue": "Name Star-Lord's ship.",
+          "clue": "Star-Lord flies this ship, seen here.",
           "answer": "The Milano",
+          "prefix": "What is",
           "accept": [
             "milano",
             "the milano"
@@ -502,8 +525,9 @@
         },
         {
           "value": 800,
-          "clue": "Name these golden, easily offended aliens who chase the Guardians.",
+          "clue": "These golden, easily offended aliens chase the Guardians.",
           "answer": "The Sovereign",
+          "prefix": "Who are",
           "accept": [
             "sovereign",
             "the sovereign"
@@ -524,8 +548,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name these power cells Rocket swipes from the Sovereign.",
+          "clue": "Rocket swipes these power cells from the Sovereign.",
           "answer": "Anulax batteries",
+          "prefix": "What are",
           "accept": [
             "anulax batteries",
             "anulax",

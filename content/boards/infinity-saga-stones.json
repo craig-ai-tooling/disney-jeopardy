@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "The glowing blue Tesseract was hiding this Infinity Stone.",
           "answer": "Space Stone",
+          "prefix": "What is",
           "accept": [
             "space stone",
             "space"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "Vision's life is powered by this stone set in his forehead.",
           "answer": "Mind Stone",
+          "prefix": "What is",
           "accept": [
             "mind stone",
             "mind"
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "Doctor Strange keeps this stone inside the Eye of Agamotto.",
           "answer": "Time Stone",
+          "prefix": "What is",
           "accept": [
             "time stone",
             "time"
@@ -80,6 +83,7 @@
           "value": 800,
           "clue": "In Thor: The Dark World, the swirling Aether turns out to be this stone.",
           "answer": "Reality Stone",
+          "prefix": "What is",
           "accept": [
             "reality stone",
             "reality"
@@ -97,6 +101,7 @@
           "value": 1000,
           "clue": "Thanos claims the Soul Stone on this grim planet, at a terrible cost.",
           "answer": "Vormir",
+          "prefix": "Where is",
           "accept": [
             "vormir"
           ],
@@ -126,6 +131,7 @@
           "value": 200,
           "clue": "In Captain America: The First Avenger, Steve battles this crimson-faced HYDRA leader.",
           "answer": "Red Skull",
+          "prefix": "Who is",
           "accept": [
             "red skull",
             "the red skull",
@@ -144,6 +150,7 @@
           "value": 400,
           "clue": "Tony Stark's loyal assistant, who later runs his company, is this woman.",
           "answer": "Pepper Potts",
+          "prefix": "Who is",
           "accept": [
             "pepper potts",
             "pepper",
@@ -162,6 +169,7 @@
           "value": 600,
           "clue": "Agent Coulson, the S.H.I.E.L.D. agent who connected Phase One, has this first name.",
           "answer": "Phil",
+          "prefix": "Who is",
           "accept": [
             "phil",
             "phillip",
@@ -181,6 +189,7 @@
           "value": 800,
           "clue": "In The Incredible Hulk, soldier Emil Blonsky transforms into this monster.",
           "answer": "Abomination",
+          "prefix": "Who is",
           "accept": [
             "abomination",
             "the abomination"
@@ -198,6 +207,7 @@
           "value": 1000,
           "clue": "In the first Thor movie, this archer makes his MCU debut, perched above Mjolnir's crater with a bow.",
           "answer": "Hawkeye",
+          "prefix": "Who is",
           "accept": [
             "hawkeye",
             "clint barton"
@@ -228,6 +238,7 @@
           "value": 200,
           "clue": "Thanos comes from this ruined moon-sized world.",
           "answer": "Titan",
+          "prefix": "Where is",
           "accept": [
             "titan"
           ],
@@ -244,6 +255,7 @@
           "value": 400,
           "clue": "This many years pass between the Snap and the Avengers' time heist in Endgame.",
           "answer": "Five",
+          "prefix": "What is",
           "accept": [
             "5",
             "five",
@@ -262,6 +274,7 @@
           "value": 600,
           "clue": "In Avengers: Endgame, the heroes travel through time by way of this tiny realm.",
           "answer": "Quantum Realm",
+          "prefix": "What is",
           "accept": [
             "quantum realm",
             "the quantum realm"
@@ -279,6 +292,7 @@
           "value": 800,
           "clue": "Thor forges this new axe at Nidavellir in Infinity War.",
           "answer": "Stormbreaker",
+          "prefix": "What is",
           "accept": [
             "stormbreaker",
             "storm breaker"
@@ -296,6 +310,7 @@
           "value": 1000,
           "clue": "Played by Tom Vaughan-Lawlor, this telekinetic Black Order member tortures Doctor Strange aboard his ship.",
           "answer": "Ebony Maw",
+          "prefix": "Who is",
           "accept": [
             "ebony maw"
           ],
@@ -323,8 +338,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this glowing cube.",
+          "clue": "Seen here, this glowing cube.",
           "answer": "Tesseract",
+          "prefix": "What is",
           "accept": [
             "tesseract",
             "the tesseract",
@@ -351,8 +367,9 @@
         },
         {
           "value": 400,
-          "clue": "Whose scepter is this?",
+          "clue": "The scepter seen here belongs to this character.",
           "answer": "Loki",
+          "prefix": "Who is",
           "accept": [
             "loki",
             "loki laufeyson"
@@ -378,8 +395,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this mystical amulet.",
+          "clue": "Seen here, this mystical amulet.",
           "answer": "Eye of Agamotto",
+          "prefix": "What is",
           "accept": [
             "eye of agamotto",
             "the eye of agamotto",
@@ -406,8 +424,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Infinity Stone hides inside this orb?",
+          "clue": "This Infinity Stone hides inside the orb seen here.",
           "answer": "Power Stone",
+          "prefix": "What is",
           "accept": [
             "power stone",
             "power"
@@ -433,8 +452,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this crimson substance.",
+          "clue": "Seen here, this crimson substance.",
           "answer": "Aether",
+          "prefix": "What is",
           "accept": [
             "aether",
             "the aether"
@@ -475,6 +495,7 @@
           "value": 200,
           "clue": "At Avengers Campus, guests sling webs alongside this friendly neighborhood hero on WEB SLINGERS.",
           "answer": "Spider-Man",
+          "prefix": "Who is",
           "accept": [
             "spider-man",
             "spiderman",
@@ -494,6 +515,7 @@
           "value": 400,
           "clue": "Doctor Strange performs mystic arts at this temple-like spot in Avengers Campus.",
           "answer": "Ancient Sanctum",
+          "prefix": "What is",
           "accept": [
             "ancient sanctum",
             "the ancient sanctum"
@@ -511,6 +533,7 @@
           "value": 600,
           "clue": "The queue for EPCOT's Cosmic Rewind is a gallery celebrating this planet, home of the Nova Corps.",
           "answer": "Xandar",
+          "prefix": "Where is",
           "accept": [
             "xandar"
           ],
@@ -527,6 +550,7 @@
           "value": 800,
           "clue": "This Marvel-themed restaurant on the Disney Wish lets diners join a hero mission.",
           "answer": "Worlds of Marvel",
+          "prefix": "What is",
           "accept": [
             "worlds of marvel"
           ],
@@ -543,6 +567,7 @@
           "value": 1000,
           "clue": "At Worlds of Marvel, the dinner show is called Avengers: this Encounter.",
           "answer": "Quantum",
+          "prefix": "What is",
           "accept": [
             "quantum",
             "quantum encounter",

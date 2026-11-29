@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Baymax asks patients to rate their pain on a scale of 1 to this number.",
           "answer": "10",
+          "prefix": "What is",
           "accept": [
             "10",
             "ten"
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "Hiro's caring older brother, who invented Baymax.",
+          "clue": "This caring older brother of Hiro's invented Baymax.",
           "answer": "Tadashi",
+          "prefix": "Who is",
           "accept": [
             "tadashi",
             "tadashi hamada"
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "Hiro's swarms of tiny magnetic robots, controlled by a neural headband, are called these.",
           "answer": "Microbots",
+          "prefix": "What are",
           "accept": [
             "microbots",
             "micro bots",
@@ -82,6 +85,7 @@
           "value": 800,
           "clue": "This Big Hero 6 member is a neat freak who fights with laser-induction plasma blades.",
           "answer": "Wasabi",
+          "prefix": "Who is",
           "accept": [
             "wasabi"
           ],
@@ -98,6 +102,7 @@
           "value": 1000,
           "clue": "In Big Hero 6's post-credits scene, Stan Lee appears as the father of this team member.",
           "answer": "Fred",
+          "prefix": "Who is",
           "accept": [
             "fred",
             "fredzilla"
@@ -126,8 +131,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Belle's father, an eccentric inventor, gets lost on his way to the fair in Beauty and the Beast.",
+          "clue": "Belle's father, this eccentric inventor, gets lost on his way to the fair in Beauty and the Beast.",
           "answer": "Maurice",
+          "prefix": "Who is",
           "accept": [
             "maurice"
           ],
@@ -142,8 +148,9 @@
         },
         {
           "value": 400,
-          "clue": "Meet the Robinsons' inventor family lives by this motto, the title of Walt Disney's favorite saying.",
+          "clue": "Meet the Robinsons' inventor family lives by this motto, taken from Walt Disney's favorite saying.",
           "answer": "Keep moving forward",
+          "prefix": "What is",
           "accept": [
             "keep moving forward",
             "keep moving forward!"
@@ -161,6 +168,7 @@
           "value": 600,
           "clue": "Meet the Robinsons' villain, Bowler Hat Guy, is really Lewis's sleepy former orphanage roommate, nicknamed this.",
           "answer": "Goob",
+          "prefix": "Who is",
           "accept": [
             "goob",
             "michael yagoobian",
@@ -180,6 +188,7 @@
           "value": 800,
           "clue": "In 1997's Flubber, Robin Williams plays absent-minded professor Philip Brainard, who teaches at this college.",
           "answer": "Medfield College",
+          "prefix": "Where is",
           "accept": [
             "medfield college",
             "medfield",
@@ -198,6 +207,7 @@
           "value": 1000,
           "clue": "This actor played Professor Ned Brainard, inventor of flubber, in 1961's The Absent-Minded Professor.",
           "answer": "Fred MacMurray",
+          "prefix": "Who is",
           "accept": [
             "fred macmurray",
             "macmurray"
@@ -226,8 +236,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This invention comes from which Disney movie?",
+          "clue": "The invention seen here comes from this Disney movie.",
           "answer": "Flubber",
+          "prefix": "What is",
           "accept": [
             "flubber"
           ],
@@ -247,8 +258,9 @@
         },
         {
           "value": 400,
-          "clue": "This invention comes from which Disney movie?",
+          "clue": "The invention seen here comes from this Disney movie.",
           "answer": "Honey, I Shrunk the Kids",
+          "prefix": "What is",
           "accept": [
             "honey, i shrunk the kids",
             "honey i shrunk the kids"
@@ -269,8 +281,9 @@
         },
         {
           "value": 600,
-          "clue": "This invention comes from which Disney movie?",
+          "clue": "The invention seen here comes from this Disney movie.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast"
           ],
@@ -290,8 +303,9 @@
         },
         {
           "value": 800,
-          "clue": "This invention comes from which Disney movie?",
+          "clue": "The invention seen here comes from this Disney movie.",
           "answer": "Meet the Robinsons",
+          "prefix": "What is",
           "accept": [
             "meet the robinsons"
           ],
@@ -311,8 +325,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the film from this frame.",
+          "clue": "The frame seen here comes from this Disney film.",
           "answer": "20,000 Leagues Under the Sea",
+          "prefix": "What is",
           "accept": [
             "20,000 leagues under the sea",
             "20000 leagues under the sea",
@@ -354,6 +369,7 @@
           "value": 200,
           "clue": "At EPCOT's Mission: SPACE, guests train to become these.",
           "answer": "Astronauts",
+          "prefix": "What are",
           "accept": [
             "astronauts",
             "astronaut",
@@ -372,6 +388,7 @@
           "value": 400,
           "clue": "The 3D show Honey, I Shrunk the Audience played at EPCOT in this pavilion, home of Figment.",
           "answer": "Imagination!",
+          "prefix": "What is",
           "accept": [
             "imagination",
             "imagination!",
@@ -391,6 +408,7 @@
           "value": 600,
           "clue": "Disneyland's Monsanto House of the Future, from 1957 to 1967, was built almost entirely from this material.",
           "answer": "Plastic",
+          "prefix": "What is",
           "accept": [
             "plastic",
             "plastics"
@@ -408,6 +426,7 @@
           "value": 800,
           "clue": "Mission: SPACE uses these spinning machines to create the G-forces of a rocket launch.",
           "answer": "Centrifuges",
+          "prefix": "What are",
           "accept": [
             "centrifuges",
             "centrifuge",
@@ -426,6 +445,7 @@
           "value": 1000,
           "clue": "Disneyland's 1967 attraction Adventure Thru Inner Space shrank guests in Atomobiles down to the size of this.",
           "answer": "An atom",
+          "prefix": "What is",
           "accept": [
             "atom",
             "an atom",
@@ -456,8 +476,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Duckburg inventor.",
+          "clue": "Seen here, this Duckburg inventor.",
           "answer": "Gyro Gearloose",
+          "prefix": "Who is",
           "accept": [
             "gyro gearloose",
             "gyro"
@@ -483,8 +504,9 @@
         },
         {
           "value": 400,
-          "clue": "Gyro's tiny robot assistant has a lightbulb for a head and is called this.",
+          "clue": "Gyro's tiny robot assistant has a lightbulb for a head and goes by this name.",
           "answer": "Little Helper",
+          "prefix": "Who is",
           "accept": [
             "little helper",
             "helper",
@@ -503,6 +525,7 @@
           "value": 600,
           "clue": "In the original DuckTales, Gyro builds this armored robotic suit for Scrooge's accountant, Fenton Crackshell.",
           "answer": "Gizmoduck",
+          "prefix": "Who is",
           "accept": [
             "gizmoduck",
             "gizmo duck"
@@ -520,6 +543,7 @@
           "value": 800,
           "clue": "This brainy, German-accented scientist duck, Donald's uncle, debuted on TV in 1961.",
           "answer": "Ludwig Von Drake",
+          "prefix": "Who is",
           "accept": [
             "ludwig von drake",
             "professor ludwig von drake",
@@ -538,6 +562,7 @@
           "value": 1000,
           "clue": "This legendary Disney comic book artist created Gyro Gearloose in 1952.",
           "answer": "Carl Barks",
+          "prefix": "Who is",
           "accept": [
             "carl barks",
             "barks"
