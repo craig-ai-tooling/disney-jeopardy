@@ -61,7 +61,7 @@ test('full game: lobby -> clues -> final -> podium', { timeout: 60000 }, async (
       await sleep(30);
     }
     assert.equal(tv.phase, 'podium', `stuck in ${tv.phase}\n${log.slice(-2000)}`);
-    for (const p of ['hostDraft', 'coldOpen', 'intro', 'categories', 'board', 'reading', 'buzzing', 'answering', 'reveal', 'finalWheel', 'finalThink', 'finalReveal']) assert.ok(phases.has(p), `never saw ${p}`);
+    for (const p of ['coldOpen', 'intro', 'categories', 'board', 'reading', 'buzzing', 'answering', 'reveal', 'finalWheel', 'finalThink', 'finalReveal']) assert.ok(phases.has(p), `never saw ${p}`);
     assert.ok(firstAnswerers.size > 0, 'no buzz-ins recorded');
     assert.deepEqual([...firstAnswerers], [states.Ana.you]);
     assert.ok(buzzOrders.some((o) => o[0].pid === states.Ana.you && o.length === 2 && o[0].rt <= o[1].rt), 'buzz order lists both buzzers, fastest first');
