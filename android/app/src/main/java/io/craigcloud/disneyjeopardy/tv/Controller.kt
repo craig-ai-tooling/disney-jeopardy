@@ -126,6 +126,7 @@ class Controller(private val ctx: Context, tvId: String) {
         val prev = state
         state = s
         if (overlay != null && s.phase != "lobby") overlay = null
+        if (s.phase == "lobby" && prev?.phase != "lobby") chet?.let { chetEnded(it, true) }
         deadlineTotal = s.deadline
         deadlineAt = if (s.deadline > 0) SystemClock.elapsedRealtime() + s.deadline else 0
         effects(s, prev)

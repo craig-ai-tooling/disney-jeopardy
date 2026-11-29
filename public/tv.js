@@ -398,7 +398,7 @@ function clue() {
 }
 
 function ddWager() {
-  return `<div class="dd" style="padding-left:28vw"><h1 class="gold" style="font-size:6.5vw">DAILY DOUBLE!</h1><div class="subtitle" style="font-size:2.6vw;text-shadow:0 .2vw .5vw #000"><b>${pname(S.control)}</b> is making a wager…</div></div>`;
+  return `<div class="dd" style="padding-left:44vw"><h1 class="gold" style="font-size:5.6vw">DAILY DOUBLE!</h1><div class="subtitle" style="font-size:2.6vw;text-shadow:0 .2vw .5vw #000"><b>${pname(S.control)}</b> is making a wager…</div></div>`;
 }
 
 function wheel(F) {
@@ -539,6 +539,7 @@ function effects() {
   const ph = S.phase, pp = prev.phase;
   if (S.players.length > (prev.players?.length || 0) && pp) sfx('join');
   if (ph !== pp) {
+    if (ph === 'lobby' && chet.video) { chetExit(); if (speaking?.moment) { speaking = null; duckBed(); } }
     if (ph === 'buzzing') sfx('open');
     if (ph === 'ddWager') sting('daily-double.mp3');
     if (ph === 'finalWager') sting('final-reveal.mp3');
