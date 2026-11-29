@@ -6,9 +6,9 @@ const olaf = { answer: 'Olaf', prefix: 'Who is', accept: ['olaf'], choices: ['Ol
 const sm = { answer: 'Space Mountain', accept: ['space mountain'], choices: ['Space Mountain', 'Big Thunder Mountain', 'Splash Mountain', 'Matterhorn'] };
 
 test('answers count with or without the question phrasing', () => {
-  for (const s of ['Olaf', 'who is olaf', 'Who is Olaf?', "Who's Olaf", 'whos olaf', 'what is olaf', 'Who was Olaf'])
+  for (const s of ['Olaf', 'who is olaf', 'Who is Olaf?', "Who's Olaf", 'whos olaf', 'what is olaf', 'Who was Olaf', 'Who’s Olaf'])
     assert.equal(judge(s, olaf).verdict, 'correct', s);
-  for (const s of ['Space Mountain', 'What is Space Mountain?', "what's space mountain", 'where is space mountain', 'What are Space Mountain'])
+  for (const s of ['Space Mountain', 'What is Space Mountain?', "what's space mountain", 'where is space mountain', 'What are Space Mountain', 'What’re Space Mountain'])
     assert.equal(judge(s, sm).verdict, 'correct', s);
   assert.equal(judge('who is sven', olaf).verdict, 'wrong');
   assert.equal(judge('what is big thunder mountain', sm).verdict, 'wrong');
