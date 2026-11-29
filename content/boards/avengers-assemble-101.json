@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Marvel character",
+          "clue": "Name this Marvel character.",
           "answer": "Loki",
+          "prefix": "Who is",
           "accept": [
             "loki",
             "loki laufeyson"
@@ -54,8 +55,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Guardian of the Galaxy",
+          "clue": "Name this Guardian of the Galaxy.",
           "answer": "Groot",
+          "prefix": "Who is",
           "accept": [
             "groot",
             "baby groot"
@@ -81,8 +83,9 @@
         },
         {
           "value": 600,
-          "clue": "Natasha Romanoff, a master spy, fights under this code name.",
+          "clue": "Master spy Natasha Romanoff fights under this code name.",
           "answer": "Black Widow",
+          "prefix": "Who is",
           "accept": [
             "black widow"
           ],
@@ -97,8 +100,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this hero",
+          "clue": "Name this hero.",
           "answer": "Scarlet Witch",
+          "prefix": "Who is",
           "accept": [
             "scarlet witch",
             "the scarlet witch"
@@ -126,6 +130,7 @@
           "value": 1000,
           "clue": "Shuri, T'Challa's genius little sister, later takes on this royal hero title.",
           "answer": "Black Panther",
+          "prefix": "Who is",
           "accept": [
             "black panther",
             "the black panther"
@@ -154,8 +159,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🕷️🧑🏙️ Name this hero from the emoji.",
+          "clue": "🕷️🧑🏙️ These emoji spell out this hero.",
           "answer": "Spider-Man",
+          "prefix": "Who is",
           "accept": [
             "spider-man",
             "spider man",
@@ -173,8 +179,9 @@
         },
         {
           "value": 400,
-          "clue": "🐜🧑🔬 Name this tiny hero.",
+          "clue": "🐜🧑🔬 These emoji spell out this tiny hero.",
           "answer": "Ant-Man",
+          "prefix": "Who is",
           "accept": [
             "ant-man",
             "ant man",
@@ -192,8 +199,9 @@
         },
         {
           "value": 600,
-          "clue": "🦝🔫🚀 Name this furry Guardian.",
+          "clue": "🦝🔫🚀 These emoji spell out this furry Guardian.",
           "answer": "Rocket",
+          "prefix": "Who is",
           "accept": [
             "rocket",
             "rocket raccoon"
@@ -209,8 +217,9 @@
         },
         {
           "value": 800,
-          "clue": "🧙‍♂️🔮🩺 Name this hero, a surgeon turned sorcerer.",
+          "clue": "🧙‍♂️🔮🩺 These emoji spell out this surgeon turned sorcerer.",
           "answer": "Doctor Strange",
+          "prefix": "Who is",
           "accept": [
             "doctor strange",
             "dr strange",
@@ -228,8 +237,9 @@
         },
         {
           "value": 1000,
-          "clue": "🌙🪦🦅 Name this hero, the fist of an Egyptian moon god.",
+          "clue": "🌙🪦🦅 These emoji spell out this hero, the fist of an Egyptian moon god.",
           "answer": "Moon Knight",
+          "prefix": "Who is",
           "accept": [
             "moon knight",
             "marc spector",
@@ -259,8 +269,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which armored hero wears these colors?",
+          "clue": "This armored hero suits up in these colors.",
           "answer": "Iron Man",
+          "prefix": "Who is",
           "accept": [
             "iron man",
             "ironman",
@@ -282,8 +293,9 @@
         },
         {
           "value": 400,
-          "clue": "Whose big look is built from these colors?",
+          "clue": "This hero's big look is built from these colors.",
           "answer": "Hulk",
+          "prefix": "Who is",
           "accept": [
             "hulk",
             "the hulk",
@@ -305,8 +317,9 @@
         },
         {
           "value": 600,
-          "clue": "Whose sleek suit glows in these shades?",
+          "clue": "This hero's sleek suit glows in these shades.",
           "answer": "Black Panther",
+          "prefix": "Who is",
           "accept": [
             "black panther",
             "the black panther",
@@ -329,8 +342,9 @@
         },
         {
           "value": 800,
-          "clue": "Which cosmic hero flies in these colors?",
+          "clue": "This cosmic hero flies in these colors.",
           "answer": "Captain Marvel",
+          "prefix": "Who is",
           "accept": [
             "captain marvel",
             "carol danvers"
@@ -351,8 +365,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which tricky Asgardian struts in these colors?",
+          "clue": "This tricky Asgardian struts in these colors.",
           "answer": "Loki",
+          "prefix": "Who is",
           "accept": [
             "loki",
             "loki laufeyson"
@@ -388,6 +403,7 @@
           "value": 200,
           "clue": "Hong Kong Disneyland's first Marvel ride lets guests soar beside this armored hero.",
           "answer": "Iron Man",
+          "prefix": "Who is",
           "accept": [
             "iron man",
             "ironman",
@@ -405,8 +421,9 @@
         },
         {
           "value": 400,
-          "clue": "Hong Kong Disneyland's Nano Battle! stars Ant-Man and this winged partner.",
+          "clue": "Ant-Man shares the spotlight on Hong Kong Disneyland's Nano Battle! with this winged partner.",
           "answer": "The Wasp",
+          "prefix": "Who is",
           "accept": [
             "wasp",
             "the wasp",
@@ -423,8 +440,9 @@
         },
         {
           "value": 600,
-          "clue": "On some Disney Cruise Line sailings, heroes take over the ship for this special themed day.",
+          "clue": "Heroes take over the ship on some Disney Cruise Line sailings for this special themed day.",
           "answer": "Marvel Day at Sea",
+          "prefix": "What is",
           "accept": [
             "marvel day at sea",
             "day at sea"
@@ -440,8 +458,9 @@
         },
         {
           "value": 800,
-          "clue": "Marvel heroes can't appear at Walt Disney World because this rival Orlando resort already has Marvel Super Hero Island.",
+          "clue": "This rival Orlando resort already has Marvel Super Hero Island, so Marvel heroes can't appear at Walt Disney World.",
           "answer": "Universal Orlando",
+          "prefix": "What is",
           "accept": [
             "universal orlando",
             "universal",
@@ -459,8 +478,9 @@
         },
         {
           "value": 1000,
-          "clue": "Disneyland's Avengers Campus tells a story that it was built on the old site of this famous hero's company.",
+          "clue": "Disneyland's Avengers Campus is said to stand on the old site of this famous hero's company.",
           "answer": "Stark Industries",
+          "prefix": "What is",
           "accept": [
             "stark industries",
             "stark"
@@ -489,8 +509,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The very first movie of the Marvel Cinematic Universe, from 2008, was titled this.",
+          "clue": "This 2008 movie kicked off the Marvel Cinematic Universe.",
           "answer": "Iron Man",
+          "prefix": "What is",
           "accept": [
             "iron man"
           ],
@@ -505,8 +526,9 @@
         },
         {
           "value": 400,
-          "clue": "Thor and his family come from this golden realm.",
+          "clue": "Thor and his family hail from this golden realm.",
           "answer": "Asgard",
+          "prefix": "Where is",
           "accept": [
             "asgard"
           ],
@@ -521,8 +543,9 @@
         },
         {
           "value": 600,
-          "clue": "Nick Fury runs this spy agency.",
+          "clue": "Nick Fury is the boss of this spy agency.",
           "answer": "S.H.I.E.L.D.",
+          "prefix": "What is",
           "accept": [
             "shield",
             "s.h.i.e.l.d.",
@@ -541,6 +564,7 @@
           "value": 800,
           "clue": "In the first Avengers movie, Loki leads an invading army of these aliens through a portal over New York.",
           "answer": "The Chitauri",
+          "prefix": "Who are",
           "accept": [
             "chitauri",
             "the chitauri"
@@ -556,8 +580,9 @@
         },
         {
           "value": 1000,
-          "clue": "Steve Rogers wakes up in modern times after being frozen in ice for nearly this many years.",
+          "clue": "Steve Rogers wakes up in modern times after nearly this many years frozen in ice.",
           "answer": "70",
+          "prefix": "What is",
           "accept": [
             "70",
             "seventy",

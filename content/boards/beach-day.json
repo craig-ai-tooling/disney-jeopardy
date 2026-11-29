@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Moana's accidental stowaway on her voyage is Heihei, a hilariously clueless one of these birds",
+          "clue": "Moana's accidental stowaway, Heihei, is a hilariously clueless one of these birds.",
           "answer": "A rooster",
+          "prefix": "What is",
           "accept": [
             "rooster",
             "chicken",
@@ -45,8 +46,9 @@
         },
         {
           "value": 400,
-          "clue": "This shape-shifting demigod with a magical fishhook, voiced by Dwayne Johnson, stole the heart of Te Fiti",
+          "clue": "Voiced by Dwayne Johnson, this shape-shifting demigod with a magical fishhook stole the heart of Te Fiti.",
           "answer": "Maui",
+          "prefix": "Who is",
           "accept": [
             "maui"
           ],
@@ -61,8 +63,9 @@
         },
         {
           "value": 600,
-          "clue": "Moana is the daughter of the chief of this island, which she must leave to restore the heart of Te Fiti",
+          "clue": "Moana is the daughter of the chief of this island, which she must leave to restore the heart of Te Fiti.",
           "answer": "Motunui",
+          "prefix": "Where is",
           "accept": [
             "motunui",
             "motu nui"
@@ -78,8 +81,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Moana character",
+          "clue": "Name this Moana character.",
           "answer": "Tamatoa",
+          "prefix": "Who is",
           "accept": [
             "tamatoa"
           ],
@@ -104,8 +108,9 @@
         },
         {
           "value": 1000,
-          "clue": "Lin-Manuel Miranda and Mark Mancina wrote Moana's songs with this frontman of the Pacific band Te Vaka",
+          "clue": "Lin-Manuel Miranda and Mark Mancina wrote Moana's songs with this frontman of the Pacific band Te Vaka.",
           "answer": "Opetaia Foa'i",
+          "prefix": "Who is",
           "accept": [
             "opetaia foa'i",
             "opetaia foai",
@@ -137,8 +142,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Sebastian, King Triton's court composer in The Little Mermaid, is this kind of sea creature",
+          "clue": "Sebastian, King Triton's court composer in The Little Mermaid, is this kind of sea creature.",
           "answer": "A crab",
+          "prefix": "What is",
           "accept": [
             "crab",
             "a crab"
@@ -154,8 +160,9 @@
         },
         {
           "value": 400,
-          "clue": "In Finding Nemo, this laid-back 150-year-old sea turtle rides the East Australian Current",
+          "clue": "In Finding Nemo, this laid-back 150-year-old sea turtle rides the East Australian Current.",
           "answer": "Crush",
+          "prefix": "Who is",
           "accept": [
             "crush"
           ],
@@ -170,8 +177,9 @@
         },
         {
           "value": 600,
-          "clue": "This know-it-all seagull tells Ariel that a fork is called a 'dinglehopper'",
+          "clue": "This know-it-all seagull tells Ariel that a fork is called a 'dinglehopper'.",
           "answer": "Scuttle",
+          "prefix": "Who is",
           "accept": [
             "scuttle"
           ],
@@ -186,8 +194,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Finding Dory character",
+          "clue": "Name this Finding Dory character.",
           "answer": "Hank",
+          "prefix": "Who is",
           "accept": [
             "hank"
           ],
@@ -212,8 +221,9 @@
         },
         {
           "value": 1000,
-          "clue": "Ariel has six older sisters. Which of these names does NOT belong to one of them?",
+          "clue": "Ariel has six older sisters, but none of them goes by this name.",
           "answer": "Alexa",
+          "prefix": "What is",
           "accept": [
             "alexa"
           ],
@@ -241,8 +251,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Sea-green fin, a lilac seashell top and bright red hair. Who's ready for a swim?",
+          "clue": "Sea-green fin, a lilac seashell top and bright red hair: this swimmer is ready for the water.",
           "answer": "Ariel",
+          "prefix": "Who is",
           "accept": [
             "ariel"
           ],
@@ -263,8 +274,9 @@
         },
         {
           "value": 400,
-          "clue": "Fuzzy blue fur, a lighter blue tummy, big dark eyes and pink inside those huge ears.",
+          "clue": "Fuzzy blue fur, a lighter blue tummy, big dark eyes and pink inside huge ears belong to this beach buddy.",
           "answer": "Stitch",
+          "prefix": "Who is",
           "accept": [
             "stitch",
             "experiment 626"
@@ -286,8 +298,9 @@
         },
         {
           "value": 600,
-          "clue": "A red-orange woven top, a tan leafy skirt, a shell necklace and long dark curls.",
+          "clue": "A red-orange woven top, a tan leafy skirt, a shell necklace and long dark curls dress this voyager.",
           "answer": "Moana",
+          "prefix": "Who is",
           "accept": [
             "moana"
           ],
@@ -308,8 +321,9 @@
         },
         {
           "value": 800,
-          "clue": "Lavender skin, a black strapless gown, white swept-up hair and bold red lips.",
+          "clue": "Lavender skin, a black strapless gown, white swept-up hair and bold red lips belong to this sea witch.",
           "answer": "Ursula",
+          "prefix": "Who is",
           "accept": [
             "ursula",
             "the sea witch"
@@ -331,8 +345,9 @@
         },
         {
           "value": 1000,
-          "clue": "Snowy white hair, sun-kissed skin, blue face markings and a glowing blue crystal necklace.",
+          "clue": "Snowy white hair, sun-kissed skin, blue face markings and a glowing blue crystal necklace belong to this princess.",
           "answer": "Kida",
+          "prefix": "Who is",
           "accept": [
             "kida",
             "kidagakash",
@@ -369,8 +384,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which Disney water park is this?",
+          "clue": "Name this Disney water park.",
           "answer": "Blizzard Beach",
+          "prefix": "What is",
           "accept": [
             "blizzard beach",
             "blizzard"
@@ -396,8 +412,9 @@
         },
         {
           "value": 400,
-          "clue": "Opened in 1998, this was the first private island in the Bahamas for Disney Cruise Line guests",
+          "clue": "Opened in 1998, this was Disney Cruise Line's first private island in the Bahamas.",
           "answer": "Castaway Cay",
+          "prefix": "Where is",
           "accept": [
             "castaway cay",
             "castaway key",
@@ -414,8 +431,9 @@
         },
         {
           "value": 600,
-          "clue": "This Disney resort and spa on Oahu's Ko Olina coast opened in 2011",
+          "clue": "This Disney resort and spa on Oahu's Ko Olina coast opened in 2011.",
           "answer": "Aulani",
+          "prefix": "Where is",
           "accept": [
             "aulani"
           ],
@@ -430,8 +448,9 @@
         },
         {
           "value": 800,
-          "clue": "At Typhoon Lagoon, this shipwrecked shrimp boat sits atop Mount Mayday and blasts a geyser of water into the air",
+          "clue": "At Typhoon Lagoon, this shipwrecked shrimp boat sits atop Mount Mayday and blasts a geyser of water into the air.",
           "answer": "Miss Tilly",
+          "prefix": "What is",
           "accept": [
             "miss tilly",
             "tilly"
@@ -452,8 +471,9 @@
         },
         {
           "value": 1000,
-          "clue": "Shared by Disney's Yacht Club and Beach Club, this three-acre pool area has a sandy bottom and a shipwreck slide",
+          "clue": "Shared by Disney's Yacht Club and Beach Club, this three-acre pool area has a sandy bottom and a shipwreck slide.",
           "answer": "Stormalong Bay",
+          "prefix": "What is",
           "accept": [
             "stormalong bay",
             "stormalong"
@@ -482,8 +502,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "A bedtime tale all about Finding Nemo's forgetful blue tang",
+          "clue": "This rhyming bedtime tale is all about Finding Nemo's forgetful blue tang.",
           "answer": "Dory Story",
+          "prefix": "What is",
           "accept": [
             "dory story",
             "dory's story"
@@ -499,8 +520,9 @@
         },
         {
           "value": 400,
-          "clue": "A little bus that drives The Little Mermaid's know-it-all seagull around",
+          "clue": "This rhyming little bus drives The Little Mermaid's know-it-all seagull around.",
           "answer": "Scuttle Shuttle",
+          "prefix": "What is",
           "accept": [
             "scuttle shuttle"
           ],
@@ -515,8 +537,9 @@
         },
         {
           "value": 600,
-          "clue": "A big hurry made by Finding Nemo's surfer-dude sea turtle",
+          "clue": "This rhyming big hurry is made by Finding Nemo's surfer-dude sea turtle.",
           "answer": "Crush Rush",
+          "prefix": "What is",
           "accept": [
             "crush rush"
           ],
@@ -531,8 +554,9 @@
         },
         {
           "value": 800,
-          "clue": "An invoice from the scarred Moorish idol who leads the Tank Gang",
+          "clue": "This rhyming invoice comes from the scarred Moorish idol who leads the Tank Gang.",
           "answer": "Gill Bill",
+          "prefix": "What is",
           "accept": [
             "gill bill"
           ],
@@ -547,8 +571,9 @@
         },
         {
           "value": 1000,
-          "clue": "A holiday honoring Nemo's singing manta-ray schoolteacher",
+          "clue": "This rhyming holiday honors Nemo's singing manta-ray schoolteacher.",
           "answer": "Ray Day",
+          "prefix": "What is",
           "accept": [
             "ray day"
           ],

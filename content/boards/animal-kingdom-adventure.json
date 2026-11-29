@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Judy Hopps is the very first of this kind of animal to join the Zootopia Police Department.",
+          "clue": "Judy Hopps proudly becomes the first of this species to wear a Zootopia Police Department badge.",
           "answer": "A rabbit",
+          "prefix": "What is",
           "accept": [
             "a rabbit",
             "a bunny",
@@ -47,8 +48,9 @@
         },
         {
           "value": 400,
-          "clue": "Nick Wilde, the smooth-talking hustler who teams up with Judy, is this kind of animal.",
+          "clue": "Smooth-talking hustler Nick Wilde, Judy's unlikely partner, is this kind of animal.",
           "answer": "A red fox",
+          "prefix": "What is",
           "accept": [
             "a red fox",
             "a fox",
@@ -66,8 +68,9 @@
         },
         {
           "value": 600,
-          "clue": "The secret villain of Zootopia turns out to be this sheep, the assistant mayor.",
+          "clue": "This woolly assistant mayor turns out to be Zootopia's secret villain.",
           "answer": "Dawn Bellwether",
+          "prefix": "Who is",
           "accept": [
             "dawn bellwether",
             "assistant mayor bellwether",
@@ -84,8 +87,9 @@
         },
         {
           "value": 800,
-          "clue": "Judy Hopps grew up on a carrot farm in this small country town.",
+          "clue": "Judy Hopps left her family's carrot farm in this small country town to chase her big-city dream.",
           "answer": "Bunnyburrow",
+          "prefix": "Where is",
           "accept": [
             "bunnyburrow",
             "bunny burrow"
@@ -101,8 +105,9 @@
         },
         {
           "value": 1000,
-          "clue": "Flash, the speedy-as-molasses sloth at the DMV, was voiced by this Zootopia story artist.",
+          "clue": "This Zootopia story artist gave voice to Flash, the DMV's slower-than-molasses sloth.",
           "answer": "Raymond S. Persi",
+          "prefix": "Who is",
           "accept": [
             "raymond s. persi",
             "raymond persi",
@@ -132,8 +137,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Pandora is famous for its mountains, which look like they do this high above the land.",
+          "clue": "Pandora's famous mountains seem to do this, high above the land.",
           "answer": "Float",
+          "prefix": "What is",
           "accept": [
             "float",
             "float in the air",
@@ -152,8 +158,9 @@
         },
         {
           "value": 400,
-          "clue": "On Avatar Flight of Passage, you ride on the back of this flying creature.",
+          "clue": "Riders on Avatar Flight of Passage climb onto the back of this flying creature.",
           "answer": "A banshee",
+          "prefix": "What is",
           "accept": [
             "a banshee",
             "banshee",
@@ -171,8 +178,9 @@
         },
         {
           "value": 600,
-          "clue": "The glowing Na'vi River Journey boat ride ends with this huge, lifelike Na'vi figure singing to the forest.",
+          "clue": "Na'vi River Journey's glowing boat ride ends with this huge, lifelike Na'vi figure singing to the forest.",
           "answer": "The Shaman of Songs",
+          "prefix": "Who is",
           "accept": [
             "the shaman of songs",
             "shaman",
@@ -189,8 +197,9 @@
         },
         {
           "value": 800,
-          "clue": "Pandora's quick-service restaurant, serving bowls under Na'vi-style ceilings, is called Satu'li this.",
+          "clue": "Pandora's quick-service restaurant, serving bowls under Na'vi-style ceilings, is Satu'li this.",
           "answer": "Canteen",
+          "prefix": "What is",
           "accept": [
             "satu'li canteen",
             "satuli canteen",
@@ -207,8 +216,9 @@
         },
         {
           "value": 1000,
-          "clue": "Pandora's floating-mountain area is named the Valley of this.",
+          "clue": "Pandora's floating-mountain area goes by the name the Valley of this.",
           "answer": "Mo'ara",
+          "prefix": "What is",
           "accept": [
             "mo'ara",
             "mo ara",
@@ -238,8 +248,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Animal Kingdom icon",
+          "clue": "Name this Animal Kingdom icon.",
           "answer": "The Tree of Life",
+          "prefix": "What is",
           "accept": [
             "the tree of life",
             "tree of life"
@@ -265,8 +276,9 @@
         },
         {
           "value": 400,
-          "clue": "Which Animal Kingdom ride is this?",
+          "clue": "Name this Animal Kingdom ride.",
           "answer": "Kali River Rapids",
+          "prefix": "What is",
           "accept": [
             "kali river rapids",
             "kali",
@@ -293,8 +305,9 @@
         },
         {
           "value": 600,
-          "clue": "This train carries guests to which Animal Kingdom area?",
+          "clue": "This train carries guests out to this Animal Kingdom area.",
           "answer": "Rafiki's Planet Watch",
+          "prefix": "Where is",
           "accept": [
             "rafiki's planet watch",
             "conservation station",
@@ -322,8 +335,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Animal Kingdom walking trail is this?",
+          "clue": "Name this Animal Kingdom walking trail.",
           "answer": "Maharajah Jungle Trek",
+          "prefix": "What is",
           "accept": [
             "maharajah jungle trek",
             "jungle trek",
@@ -350,8 +364,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this Animal Kingdom village",
+          "clue": "Name this Animal Kingdom village.",
           "answer": "Harambe",
+          "prefix": "Where is",
           "accept": [
             "harambe",
             "harambe village"
@@ -390,8 +405,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Feathered Friends in Flight is an Animal Kingdom show starring these animals.",
+          "clue": "These animals are the stars of Animal Kingdom's Feathered Friends in Flight show.",
           "answer": "Birds",
+          "prefix": "What are",
           "accept": [
             "birds",
             "bird"
@@ -407,8 +423,9 @@
         },
         {
           "value": 400,
-          "clue": "Animal Kingdom's entrance area, full of waterfalls and small animals, is called this.",
+          "clue": "Full of waterfalls and small animals, this lush entrance area welcomes you to Animal Kingdom.",
           "answer": "The Oasis",
+          "prefix": "Where is",
           "accept": [
             "the oasis",
             "oasis"
@@ -426,6 +443,7 @@
           "value": 600,
           "clue": "Animal Kingdom's Asia section is set in this fictional kingdom, whose name means place of many delights.",
           "answer": "Anandapur",
+          "prefix": "Where is",
           "accept": [
             "anandapur"
           ],
@@ -440,8 +458,9 @@
         },
         {
           "value": 800,
-          "clue": "After Expedition Everest's Yeti stopped moving, a flashing strobe light earned it this fan nickname.",
+          "clue": "A flashing strobe light on Expedition Everest's stalled Yeti earned it this fan nickname.",
           "answer": "Disco Yeti",
+          "prefix": "What is",
           "accept": [
             "disco yeti"
           ],
@@ -456,8 +475,9 @@
         },
         {
           "value": 1000,
-          "clue": "This land of dragons, unicorns and other mythical creatures was planned for Animal Kingdom but never built.",
+          "clue": "Planned for Animal Kingdom but never built, this land would have been home to dragons, unicorns and other mythical creatures.",
           "answer": "Beastly Kingdom",
+          "prefix": "What is",
           "accept": [
             "beastly kingdom",
             "beastly kingdomme"
@@ -486,8 +506,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The tallest animals you'll see on safari, munching leaves from the treetops.",
+          "clue": "These are the tallest animals you'll see on safari, munching leaves right from the treetops.",
           "answer": "Giraffes",
+          "prefix": "What are",
           "accept": [
             "giraffes",
             "giraffe"
@@ -503,8 +524,9 @@
         },
         {
           "value": 400,
-          "clue": "Animal Kingdom's Wilderness Explorers badge game is based on the scout troop from this Pixar movie.",
+          "clue": "Animal Kingdom's Wilderness Explorers badge game borrows its scout troop from this Pixar movie.",
           "answer": "Up",
+          "prefix": "What is",
           "accept": [
             "up"
           ],
@@ -521,6 +543,7 @@
           "value": 600,
           "clue": "Spotted on Maharajah Jungle Trek, this giant lizard is named after an island in Indonesia.",
           "answer": "Komodo dragon",
+          "prefix": "What is",
           "accept": [
             "komodo dragon",
             "komodo",
@@ -537,8 +560,9 @@
         },
         {
           "value": 800,
-          "clue": "Hanging upside down on Maharajah Jungle Trek, these flying mammals have wingspans up to about six feet.",
+          "clue": "These flying mammals hang upside down on Maharajah Jungle Trek, with wingspans up to about six feet.",
           "answer": "Fruit bats",
+          "prefix": "What are",
           "accept": [
             "fruit bats",
             "bats",
@@ -558,8 +582,9 @@
         },
         {
           "value": 1000,
-          "clue": "Seen on safari, this shy African animal has zebra-like striped legs, but its closest relative is the giraffe.",
+          "clue": "This shy African safari animal has zebra-like striped legs, but its closest relative is the giraffe.",
           "answer": "Okapi",
+          "prefix": "What is",
           "accept": [
             "okapi",
             "an okapi",

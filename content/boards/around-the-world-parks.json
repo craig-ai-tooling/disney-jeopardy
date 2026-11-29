@@ -31,8 +31,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zootopia's hero Judy Hopps, the city's first officer of her kind, is this kind of animal.",
+          "clue": "Zootopia hero Judy Hopps is the city's first police officer of this species.",
           "answer": "A rabbit",
+          "prefix": "What is",
           "accept": [
             "rabbit",
             "a rabbit",
@@ -50,8 +51,9 @@
         },
         {
           "value": 400,
-          "clue": "Shakira voices this pop-star gazelle who sings Try Everything.",
+          "clue": "Shakira lends her voice to this pop-star gazelle, who sings Try Everything.",
           "answer": "Gazelle",
+          "prefix": "Who is",
           "accept": [
             "gazelle"
           ],
@@ -66,8 +68,9 @@
         },
         {
           "value": 600,
-          "clue": "Judy grew up on a carrot farm in this rural hometown, far from the big city.",
+          "clue": "Far from the big city, Judy grew up on a carrot farm in this rural hometown.",
           "answer": "Bunnyburrow",
+          "prefix": "Where is",
           "accept": [
             "bunnyburrow",
             "bunny burrow"
@@ -83,8 +86,9 @@
         },
         {
           "value": 800,
-          "clue": "Chief Bogo, the no-nonsense Cape buffalo who runs the Zootopia Police Department, is voiced by this British actor.",
+          "clue": "This British actor voices Chief Bogo, the no-nonsense Cape buffalo who runs the Zootopia Police Department.",
           "answer": "Idris Elba",
+          "prefix": "Who is",
           "accept": [
             "idris elba",
             "elba"
@@ -102,6 +106,7 @@
           "value": 1000,
           "clue": "Shanghai's Zootopia land, the world's first, opened in 2023 with this ride, Zootopia: ___ ___.",
           "answer": "Hot Pursuit",
+          "prefix": "What is",
           "accept": [
             "hot pursuit",
             "zootopia hot pursuit"
@@ -132,6 +137,7 @@
           "value": 200,
           "clue": "Instead of Main Street, U.S.A., Shanghai Disneyland welcomes you on this street named after a very famous mouse.",
           "answer": "Mickey Avenue",
+          "prefix": "Where is",
           "accept": [
             "mickey avenue",
             "mickey ave"
@@ -149,6 +155,7 @@
           "value": 400,
           "clue": "Disneyland Paris swaps Tomorrowland for this retro-futuristic land inspired by Jules Verne and H.G. Wells.",
           "answer": "Discoveryland",
+          "prefix": "Where is",
           "accept": [
             "discoveryland",
             "discovery land"
@@ -164,8 +171,9 @@
         },
         {
           "value": 600,
-          "clue": "Shanghai Disneyland's Pirates of the Caribbean ride has this subtitle, with an epic underwater battle.",
+          "clue": "Shanghai Disneyland's Pirates of the Caribbean ride carries this subtitle, with an epic underwater battle to match.",
           "answer": "Battle for the Sunken Treasure",
+          "prefix": "What is",
           "accept": [
             "battle for the sunken treasure",
             "battle for sunken treasure"
@@ -183,6 +191,7 @@
           "value": 800,
           "clue": "In Tokyo DisneySea, this port is home to the smoking volcano Mount Prometheus and Journey to the Center of the Earth.",
           "answer": "Mysterious Island",
+          "prefix": "Where is",
           "accept": [
             "mysterious island"
           ],
@@ -197,8 +206,9 @@
         },
         {
           "value": 1000,
-          "clue": "Hong Kong Disneyland's gold-rush land, home of Big Grizzly Mountain Runaway Mine Cars, is called this.",
+          "clue": "Home of Big Grizzly Mountain Runaway Mine Cars, this gold-rush land is found at Hong Kong Disneyland.",
           "answer": "Grizzly Gulch",
+          "prefix": "Where is",
           "accept": [
             "grizzly gulch"
           ],
@@ -226,8 +236,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This castle anchors the Disney park in which city?",
+          "clue": "This castle anchors the Disney park in this city.",
           "answer": "Shanghai",
+          "prefix": "Where is",
           "accept": [
             "shanghai",
             "shanghai disneyland"
@@ -253,8 +264,9 @@
         },
         {
           "value": 400,
-          "clue": "This glass-roofed entrance street belongs to which park?",
+          "clue": "This glass-roofed entrance street belongs to this park.",
           "answer": "Tokyo Disneyland",
+          "prefix": "Where is",
           "accept": [
             "tokyo disneyland",
             "tokyo"
@@ -280,8 +292,9 @@
         },
         {
           "value": 600,
-          "clue": "This volcano is the icon of which Disney park?",
+          "clue": "This volcano is the icon of this Disney park.",
           "answer": "Tokyo DisneySea",
+          "prefix": "Where is",
           "accept": [
             "tokyo disneysea",
             "disneysea",
@@ -309,8 +322,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Hong Kong Disneyland attraction",
+          "clue": "Name this Hong Kong Disneyland attraction.",
           "answer": "Mystic Manor",
+          "prefix": "What is",
           "accept": [
             "mystic manor"
           ],
@@ -335,8 +349,9 @@
         },
         {
           "value": 1000,
-          "clue": "This lightcycle coaster debuted in 2016 at which park?",
+          "clue": "This lightcycle coaster debuted in 2016 at this park.",
           "answer": "Shanghai Disneyland",
+          "prefix": "Where is",
           "accept": [
             "shanghai disneyland",
             "shanghai"
@@ -377,6 +392,7 @@
           "value": 200,
           "clue": "The very first Disney park outside the United States opened in 1983 in this country.",
           "answer": "Japan",
+          "prefix": "Where is",
           "accept": [
             "japan"
           ],
@@ -391,8 +407,9 @@
         },
         {
           "value": 400,
-          "clue": "When it opened in 1992, Disneyland Paris went by this name.",
+          "clue": "Disneyland Paris went by this name when it opened in 1992.",
           "answer": "Euro Disneyland",
+          "prefix": "What is",
           "accept": [
             "euro disneyland",
             "euro disney",
@@ -411,6 +428,7 @@
           "value": 600,
           "clue": "Hong Kong Disneyland opened in 2005 on this island, a short train ride from the city.",
           "answer": "Lantau Island",
+          "prefix": "Where is",
           "accept": [
             "lantau island",
             "lantau"
@@ -426,8 +444,9 @@
         },
         {
           "value": 800,
-          "clue": "Disney does not own Tokyo Disney Resort. It's owned and run by this Japanese company, which licenses the magic from Disney.",
+          "clue": "Disney doesn't own Tokyo Disney Resort; this Japanese company owns and runs it, licensing the magic from Disney.",
           "answer": "The Oriental Land Company",
+          "prefix": "What is",
           "accept": [
             "oriental land company",
             "the oriental land company",
@@ -444,8 +463,9 @@
         },
         {
           "value": 1000,
-          "clue": "In 2026, Disneyland Paris's second park, Walt Disney Studios Park, reopened under this new name.",
+          "clue": "In 2026, Walt Disney Studios Park, Disneyland Paris's second park, reopened under this new name.",
           "answer": "Disney Adventure World",
+          "prefix": "What is",
           "accept": [
             "disney adventure world",
             "adventure world"
@@ -474,8 +494,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Tokyo Disney Resort is famous for selling this snack in flavors like curry, honey, and soy sauce and butter.",
+          "clue": "Tokyo Disney Resort is famous for this snack, sold in flavors like curry, honey, and soy sauce and butter.",
           "answer": "Popcorn",
+          "prefix": "What is",
           "accept": [
             "popcorn"
           ],
@@ -492,6 +513,7 @@
           "value": 400,
           "clue": "Hong Kong Disneyland makes a Mickey-shaped version of this bubbly, crispy Hong Kong street-food treat.",
           "answer": "Egg waffle",
+          "prefix": "What is",
           "accept": [
             "egg waffle",
             "egg waffles",
@@ -512,6 +534,7 @@
           "value": 600,
           "clue": "Tokyo DisneySea opened this port in 2024, with lands themed to Frozen, Tangled and Peter Pan.",
           "answer": "Fantasy Springs",
+          "prefix": "Where is",
           "accept": [
             "fantasy springs"
           ],
@@ -528,6 +551,7 @@
           "value": 800,
           "clue": "In Paris, Remy's Ratatouille Adventure exits into this restaurant, where diners feel rat-sized among giant plates and bottles.",
           "answer": "Bistrot Chez Remy",
+          "prefix": "What is",
           "accept": [
             "bistrot chez remy",
             "bistro chez remy",
@@ -545,8 +569,9 @@
         },
         {
           "value": 1000,
-          "clue": "Tokyo DisneySea's cult-favorite Mysterious Island snack stuffs dumpling filling into a long bun. It's called this.",
+          "clue": "This cult-favorite Tokyo DisneySea snack from Mysterious Island stuffs dumpling filling into a long bun.",
           "answer": "Gyoza Dog",
+          "prefix": "What is",
           "accept": [
             "gyoza dog",
             "gyoza dogs",

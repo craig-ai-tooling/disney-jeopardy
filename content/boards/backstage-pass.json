@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Saving Mr. Banks, Tom Hanks plays this famous studio boss who wants to make a movie from a beloved book.",
+          "clue": "In Saving Mr. Banks, Tom Hanks plays this famous studio boss, who wants to make a movie from a beloved book.",
           "answer": "Walt Disney",
+          "prefix": "Who is",
           "accept": [
             "walt disney",
             "walt"
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "Emma Thompson plays P. L. Travers, the author who created this magical nanny.",
+          "clue": "Emma Thompson plays P. L. Travers, the author who dreamed up this magical nanny.",
           "answer": "Mary Poppins",
+          "prefix": "Who is",
           "accept": [
             "mary poppins",
             "poppins"
@@ -61,8 +63,9 @@
         },
         {
           "value": 600,
-          "clue": "In the film, Travers works on the songs with this famous pair of songwriting brothers.",
+          "clue": "In the film, Travers battles over the songs with this famous pair of songwriting brothers.",
           "answer": "The Sherman Brothers",
+          "prefix": "Who are",
           "accept": [
             "the sherman brothers",
             "sherman brothers",
@@ -81,8 +84,9 @@
         },
         {
           "value": 800,
-          "clue": "Travers makes a famous demand that this colour must not appear anywhere in the movie.",
+          "clue": "Travers famously demands that this colour must not appear anywhere in the movie.",
           "answer": "Red",
+          "prefix": "What is",
           "accept": [
             "red"
           ],
@@ -97,8 +101,9 @@
         },
         {
           "value": 1000,
-          "clue": "Saving Mr. Banks, the 2013 film about the making of Mary Poppins, was directed by this filmmaker.",
+          "clue": "This filmmaker directed Saving Mr. Banks, the 2013 film about the making of Mary Poppins.",
           "answer": "John Lee Hancock",
+          "prefix": "Who is",
           "accept": [
             "john lee hancock",
             "hancock"
@@ -127,8 +132,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At Disney parks, people who come to visit aren't called customers. They're called this.",
+          "clue": "At Disney parks, the people who come to visit aren't customers; they're these.",
           "answer": "Guests",
+          "prefix": "Who are",
           "accept": [
             "guests",
             "guest"
@@ -144,8 +150,9 @@
         },
         {
           "value": 400,
-          "clue": "Disney park employees are called this, because they're part of the show.",
+          "clue": "Because they're part of the show, Disney park employees go by this title.",
           "answer": "Cast members",
+          "prefix": "Who are",
           "accept": [
             "cast members",
             "cast member",
@@ -162,8 +169,9 @@
         },
         {
           "value": 600,
-          "clue": "Cast members don't wear uniforms. Instead, Disney calls their outfits these.",
+          "clue": "Cast members don't wear uniforms; Disney calls their work outfits these.",
           "answer": "Costumes",
+          "prefix": "What are",
           "accept": [
             "costumes",
             "costume"
@@ -181,6 +189,7 @@
           "value": 800,
           "clue": "Fences and walls Disney wants you to ignore are painted a dull colour nicknamed Go Away this.",
           "answer": "Green",
+          "prefix": "What is",
           "accept": [
             "green",
             "go away green"
@@ -196,8 +205,9 @@
         },
         {
           "value": 1000,
-          "clue": "In cast member radio lingo, a ride that breaks down is '101.' This code means it's back up and running.",
+          "clue": "In cast member radio lingo, a broken-down ride is 101, and this code means it's back up and running.",
           "answer": "102",
+          "prefix": "What is",
           "accept": [
             "102",
             "one oh two",
@@ -228,8 +238,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which secret shape hides in this shop door?",
+          "clue": "This secret shape hides in this shop door.",
           "answer": "Hidden Mickey",
+          "prefix": "What is",
           "accept": [
             "hidden mickey",
             "hidden mickeys",
@@ -258,6 +269,7 @@
           "value": 400,
           "clue": "This classic illusion uses angled glass to make see-through ghosts dance in a haunted ballroom.",
           "answer": "Pepper's ghost",
+          "prefix": "What is",
           "accept": [
             "pepper's ghost",
             "peppers ghost",
@@ -281,6 +293,7 @@
           "value": 600,
           "clue": "Disneyland is surrounded by this raised wall of earth and trees, so guests can't see the outside world.",
           "answer": "Berm",
+          "prefix": "What is",
           "accept": [
             "berm",
             "the berm",
@@ -305,6 +318,7 @@
           "value": 800,
           "clue": "This Imagineering device puffs scents like vanilla and fresh cookies into the air.",
           "answer": "Smellitzer",
+          "prefix": "What is",
           "accept": [
             "smellitzer",
             "smell-itzer",
@@ -328,6 +342,7 @@
           "value": 1000,
           "clue": "Magic Kingdom whisks trash away through underground pneumatic tubes in this system known by a four-letter acronym.",
           "answer": "AVAC",
+          "prefix": "What is",
           "accept": [
             "avac",
             "a v a c",
@@ -364,6 +379,7 @@
           "value": 200,
           "clue": "To keep sidewalks clean, Disney World and Disneyland famously don't sell this sticky treat.",
           "answer": "Chewing gum",
+          "prefix": "What is",
           "accept": [
             "gum",
             "chewing gum",
@@ -380,8 +396,9 @@
         },
         {
           "value": 400,
-          "clue": "Instead of pointing with one finger, cast members point with an open hand or using this many fingers.",
+          "clue": "Instead of pointing with one finger, cast members point with an open hand or with this many fingers.",
           "answer": "Two",
+          "prefix": "What is",
           "accept": [
             "two",
             "2",
@@ -398,8 +415,9 @@
         },
         {
           "value": 600,
-          "clue": "Besides their first name, a cast member's name tag often lists this.",
+          "clue": "Besides a first name, a cast member's name tag often shows this.",
           "answer": "Their hometown",
+          "prefix": "What is",
           "accept": [
             "hometown",
             "their hometown",
@@ -417,8 +435,9 @@
         },
         {
           "value": 800,
-          "clue": "Magic Kingdom sits on top of these tunnels that let cast members move around unseen.",
+          "clue": "Magic Kingdom sits on top of these tunnels, which let cast members move around unseen.",
           "answer": "Utilidors",
+          "prefix": "What are",
           "accept": [
             "utilidors",
             "utilidor",
@@ -436,8 +455,9 @@
         },
         {
           "value": 1000,
-          "clue": "Disneyland's exclusive members-only club, hidden in New Orleans Square, is called Club this number.",
+          "clue": "Disneyland's exclusive members-only club, hidden in New Orleans Square, is Club this number.",
           "answer": "33",
+          "prefix": "What is",
           "accept": [
             "33",
             "thirty three",
@@ -468,8 +488,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disney calls the areas guests can see, like park streets and rides, this.",
+          "clue": "Disney's word for the areas guests can see, like park streets and rides, is this.",
           "answer": "Onstage",
+          "prefix": "What is",
           "accept": [
             "onstage",
             "on stage"
@@ -485,8 +506,9 @@
         },
         {
           "value": 400,
-          "clue": "Walt's hot-dog nickname for a landmark like this?",
+          "clue": "Walt's hot-dog nickname for a landmark like this one.",
           "answer": "Wienie",
+          "prefix": "What is",
           "accept": [
             "wienie",
             "weenie",
@@ -513,8 +535,9 @@
         },
         {
           "value": 600,
-          "clue": "Before it was renamed Walt Disney Imagineering in 1986, Disney's design company spent decades under this name, made from Walt's initials.",
+          "clue": "Before becoming Walt Disney Imagineering in 1986, Disney's design company spent decades under this name, made from Walt's initials.",
           "answer": "WED Enterprises",
+          "prefix": "What is",
           "accept": [
             "wed enterprises",
             "wed",
@@ -533,6 +556,7 @@
           "value": 800,
           "clue": "This longtime Imagineering leader wrote Mickey's Ten Commandments, rules for great theme park design.",
           "answer": "Marty Sklar",
+          "prefix": "Who is",
           "accept": [
             "marty sklar",
             "sklar",
@@ -549,8 +573,9 @@
         },
         {
           "value": 1000,
-          "clue": "Disney's famous Traditions orientation class for new cast members was started by this man in 1955.",
+          "clue": "This man started Disney's famous Traditions orientation class for new cast members in 1955.",
           "answer": "Van France",
+          "prefix": "Who is",
           "accept": [
             "van france",
             "van arsdale france"

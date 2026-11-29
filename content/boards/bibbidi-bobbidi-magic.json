@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The Fairy Godmother turns this vegetable into a shining coach.",
+          "clue": "With a wave of her wand, the Fairy Godmother turns this vegetable into a shining coach.",
           "answer": "A pumpkin",
+          "prefix": "What is",
           "accept": [
             "pumpkin",
             "a pumpkin"
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "The Fairy Godmother warns that her spell will break at the stroke of this hour.",
           "answer": "Midnight",
+          "prefix": "What is",
           "accept": [
             "midnight",
             "12 midnight",
@@ -65,6 +67,7 @@
           "value": 600,
           "clue": "Cinderella's stepsisters are Anastasia and this sister.",
           "answer": "Drizella",
+          "prefix": "Who is",
           "accept": [
             "drizella",
             "drizzella"
@@ -82,6 +85,7 @@
           "value": 800,
           "clue": "For the ball, Cinderella's horse, Major, is magically transformed into this.",
           "answer": "The coachman",
+          "prefix": "Who is",
           "accept": [
             "coachman",
             "the coachman",
@@ -98,8 +102,9 @@
         },
         {
           "value": 1000,
-          "clue": "Verna Felton voiced Cinderella's Fairy Godmother, and two years later she voiced this Alice in Wonderland ruler.",
+          "clue": "Verna Felton voiced Cinderella's Fairy Godmother, and two years later this Alice in Wonderland ruler.",
           "answer": "The Queen of Hearts",
+          "prefix": "Who is",
           "accept": [
             "queen of hearts",
             "the queen of hearts"
@@ -130,6 +135,7 @@
           "value": 200,
           "clue": "Ursula's spell takes Ariel's voice in exchange for a pair of these.",
           "answer": "Legs",
+          "prefix": "What are",
           "accept": [
             "legs",
             "human legs",
@@ -148,6 +154,7 @@
           "value": 400,
           "clue": "The Genie in Aladdin grants his master this many wishes.",
           "answer": "Three",
+          "prefix": "What is",
           "accept": [
             "3",
             "three"
@@ -163,8 +170,9 @@
         },
         {
           "value": 600,
-          "clue": "The sorcerer in The Sorcerer's Apprentice has a name that is Disney spelled backward.",
+          "clue": "The sorcerer in Fantasia's The Sorcerer's Apprentice has this name, which is Disney spelled backward.",
           "answer": "Yen Sid",
+          "prefix": "Who is",
           "accept": [
             "yen sid",
             "yensid"
@@ -182,6 +190,7 @@
           "value": 800,
           "clue": "In The Sword in the Stone, Merlin battles this marvelous, magnificent witch in a shape-shifting wizards' duel.",
           "answer": "Madam Mim",
+          "prefix": "Who is",
           "accept": [
             "madam mim",
             "mad madam mim"
@@ -199,6 +208,7 @@
           "value": 1000,
           "clue": "In Brave, Merida must mend the bond torn by pride before this moment, or her mother stays a bear forever.",
           "answer": "The second sunrise",
+          "prefix": "What is",
           "accept": [
             "second sunrise",
             "the second sunrise",
@@ -228,8 +238,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Icy blue gown, a sparkling cape and a platinum braid. She's got powers she can't hide.",
+          "clue": "Icy blue gown, a sparkling cape and a platinum braid dress this queen, whose powers she can't hide.",
           "answer": "Elsa",
+          "prefix": "Who is",
           "accept": [
             "elsa",
             "queen elsa"
@@ -251,8 +262,9 @@
         },
         {
           "value": 400,
-          "clue": "A black robe with purple lining, pale green skin and a pair of horns. She curses at christenings.",
+          "clue": "A black robe with purple lining, pale green skin and a pair of horns belong to this fairy, who curses at christenings.",
           "answer": "Maleficent",
+          "prefix": "Who is",
           "accept": [
             "maleficent"
           ],
@@ -273,8 +285,9 @@
         },
         {
           "value": 600,
-          "clue": "A bright red robe and a tall blue hat covered in stars and moons. He's an apprentice with ambition.",
+          "clue": "A bright red robe and a tall blue hat covered in stars and moons dress this apprentice with ambition.",
           "answer": "Sorcerer Mickey",
+          "prefix": "Who is",
           "accept": [
             "sorcerer mickey",
             "mickey",
@@ -298,8 +311,9 @@
         },
         {
           "value": 800,
-          "clue": "A white blouse with colourful embroidery, a teal skirt and round green glasses. Her whole family has magic.",
+          "clue": "A white blouse with colourful embroidery, a teal skirt and round green glasses belong to this girl, whose whole family has magic.",
           "answer": "Mirabel",
+          "prefix": "Who is",
           "accept": [
             "mirabel",
             "mirabel madrigal"
@@ -322,8 +336,9 @@
         },
         {
           "value": 1000,
-          "clue": "A deep purple gown, a towering lilac headdress, grey skin and a whole secret lab full of potions.",
+          "clue": "A deep purple gown, a towering lilac headdress, grey skin and a secret lab full of potions belong to this villain.",
           "answer": "Yzma",
+          "prefix": "Who is",
           "accept": [
             "yzma"
           ],
@@ -357,8 +372,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which Disney ride is this?",
+          "clue": "Name this Disney ride.",
           "answer": "The Magic Carpets of Aladdin",
+          "prefix": "What is",
           "accept": [
             "magic carpets of aladdin",
             "the magic carpets of aladdin",
@@ -387,8 +403,9 @@
         },
         {
           "value": 400,
-          "clue": "Which Fantasyland dark ride is this?",
+          "clue": "Name this Fantasyland dark ride.",
           "answer": "Peter Pan's Flight",
+          "prefix": "What is",
           "accept": [
             "peter pan's flight",
             "peter pans flight",
@@ -414,8 +431,9 @@
         },
         {
           "value": 600,
-          "clue": "Which Fantasyland attraction is this?",
+          "clue": "Name this Fantasyland attraction.",
           "answer": "The Sword in the Stone",
+          "prefix": "What is",
           "accept": [
             "sword in the stone",
             "the sword in the stone",
@@ -441,8 +459,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Adventureland show stars this bird?",
+          "clue": "This bird stars in this Adventureland show.",
           "answer": "Walt Disney's Enchanted Tiki Room",
+          "prefix": "What is",
           "accept": [
             "enchanted tiki room",
             "tiki room",
@@ -469,8 +488,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this Magic Kingdom carousel",
+          "clue": "Name this Magic Kingdom carousel.",
           "answer": "Prince Charming Regal Carrousel",
+          "prefix": "What is",
           "accept": [
             "prince charming regal carrousel",
             "prince charming regal carousel",
@@ -511,8 +531,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The Genie lives inside this golden object until someone rubs it.",
+          "clue": "The Genie lives inside this golden object until someone gives it a rub.",
           "answer": "A lamp",
+          "prefix": "What is",
           "accept": [
             "lamp",
             "a lamp",
@@ -533,6 +554,7 @@
           "value": 400,
           "clue": "The Evil Queen asks this, on the wall, who's the fairest one of all.",
           "answer": "The Magic Mirror",
+          "prefix": "What is",
           "accept": [
             "mirror",
             "magic mirror",
@@ -552,6 +574,7 @@
           "value": 600,
           "clue": "In Tangled, Rapunzel's magic hair comes from a single drop of sunlight that grew into this.",
           "answer": "A golden flower",
+          "prefix": "What is",
           "accept": [
             "golden flower",
             "a golden flower",
@@ -572,6 +595,7 @@
           "value": 800,
           "clue": "In Beauty and the Beast, the enchanted rose glows under glass in this forbidden part of the castle.",
           "answer": "The West Wing",
+          "prefix": "Where is",
           "accept": [
             "west wing",
             "the west wing"
@@ -589,6 +613,7 @@
           "value": 1000,
           "clue": "In Moana, the heart of Te Fiti is a small spiral of this kind of stone.",
           "answer": "Greenstone",
+          "prefix": "What is",
           "accept": [
             "greenstone",
             "pounamu",

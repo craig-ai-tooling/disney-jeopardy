@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "In Mickey's Christmas Carol, Mickey Mouse plays this loyal, underpaid clerk who works for Scrooge.",
           "answer": "Bob Cratchit",
+          "prefix": "Who is",
           "accept": [
             "bob cratchit",
             "cratchit",
@@ -48,6 +49,7 @@
           "value": 400,
           "clue": "In The Santa Clause, Scott Calvin becomes Santa after he puts on this.",
           "answer": "Santa's suit",
+          "prefix": "What is",
           "accept": [
             "santa's suit",
             "santas suit",
@@ -68,6 +70,7 @@
           "value": 600,
           "clue": "In The Muppet Christmas Carol, this Muppet narrates the story as Charles Dickens himself.",
           "answer": "Gonzo",
+          "prefix": "Who is",
           "accept": [
             "gonzo",
             "the great gonzo"
@@ -85,6 +88,7 @@
           "value": 800,
           "clue": "In Noelle, Santa's daughter searches for her runaway brother Nick in this sunny U.S. city.",
           "answer": "Phoenix",
+          "prefix": "Where is",
           "accept": [
             "phoenix",
             "phoenix arizona"
@@ -102,6 +106,7 @@
           "value": 1000,
           "clue": "In The Santa Clause, this elf serves Scott Calvin hot cocoa she says took 1,200 years to perfect.",
           "answer": "Judy",
+          "prefix": "Who is",
           "accept": [
             "judy",
             "judy the elf"
@@ -132,6 +137,7 @@
           "value": 200,
           "clue": "At Mickey's Very Merry Christmas Party, guests get free cookies and cups of this warm drink.",
           "answer": "Hot cocoa",
+          "prefix": "What is",
           "accept": [
             "hot cocoa",
             "cocoa",
@@ -150,6 +156,7 @@
           "value": 400,
           "clue": "It actually 'snows' every party night on this Magic Kingdom street.",
           "answer": "Main Street, U.S.A.",
+          "prefix": "Where is",
           "accept": [
             "main street usa",
             "main street, u.s.a.",
@@ -169,6 +176,7 @@
           "value": 600,
           "clue": "This jolly figure rides on the last float of Mickey's Once Upon a Christmastime Parade.",
           "answer": "Santa Claus",
+          "prefix": "Who is",
           "accept": [
             "santa claus",
             "santa",
@@ -189,6 +197,7 @@
           "value": 800,
           "clue": "The very first Mickey's Very Merry Christmas Party, held at Magic Kingdom in 1983, lasted only this long.",
           "answer": "One night",
+          "prefix": "What is",
           "accept": [
             "one night",
             "a single night",
@@ -207,6 +216,7 @@
           "value": 1000,
           "clue": "Debuting in 2019, Minnie's Wonderful Christmastime Fireworks replaced this long-running party fireworks show.",
           "answer": "Holiday Wishes",
+          "prefix": "What is",
           "accept": [
             "holiday wishes",
             "holiday wishes: celebrate the spirit of the season"
@@ -237,6 +247,7 @@
           "value": 200,
           "clue": "A celebrity narrator at EPCOT's Candlelight Processional reads this story aloud.",
           "answer": "The Christmas story",
+          "prefix": "What is",
           "accept": [
             "christmas story",
             "the christmas story",
@@ -258,6 +269,7 @@
           "value": 400,
           "clue": "The Candlelight Processional is held at America Gardens Theatre, part of this World Showcase pavilion.",
           "answer": "The American Adventure",
+          "prefix": "What is",
           "accept": [
             "american adventure",
             "the american adventure",
@@ -276,8 +288,9 @@
         },
         {
           "value": 600,
-          "clue": "The choir members, in green robes, stand on risers to form this living holiday decoration.",
+          "clue": "Choir members in green robes stand on risers to form this living holiday decoration.",
           "answer": "A Christmas tree",
+          "prefix": "What is",
           "accept": [
             "christmas tree",
             "a christmas tree",
@@ -298,6 +311,7 @@
           "value": 800,
           "clue": "Guests can guarantee a seat for the processional by booking a meal deal called a Candlelight this.",
           "answer": "Dining Package",
+          "prefix": "What is",
           "accept": [
             "dining package",
             "dinner package",
@@ -318,6 +332,7 @@
           "value": 1000,
           "clue": "The processional's grand finale is the Hallelujah chorus, from this oratorio by George Frideric Handel.",
           "answer": "Messiah",
+          "prefix": "What is",
           "accept": [
             "messiah",
             "the messiah",
@@ -347,8 +362,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this castle in its holiday icicle lights",
+          "clue": "Name this castle in its holiday icicle lights.",
           "answer": "Cinderella Castle",
+          "prefix": "What is",
           "accept": [
             "cinderella castle",
             "cinderella's castle",
@@ -374,8 +390,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Disneyland ride in its holiday finery",
+          "clue": "Name this Disneyland ride in its holiday finery.",
           "answer": "it's a small world",
+          "prefix": "What is",
           "accept": [
             "it's a small world",
             "its a small world",
@@ -403,8 +420,9 @@
         },
         {
           "value": 600,
-          "clue": "Which Tim Burton-produced film themes this holiday overlay?",
+          "clue": "This Tim Burton-produced film themes this holiday overlay.",
           "answer": "The Nightmare Before Christmas",
+          "prefix": "What is",
           "accept": [
             "the nightmare before christmas",
             "nightmare before christmas",
@@ -430,8 +448,9 @@
         },
         {
           "value": 800,
-          "clue": "This frosty castle is in which park?",
+          "clue": "This frosty castle stands in this park.",
           "answer": "Disneyland",
+          "prefix": "Where is",
           "accept": [
             "disneyland",
             "disneyland park",
@@ -458,8 +477,9 @@
         },
         {
           "value": 1000,
-          "clue": "Disneyland's Main Street tree stands in this spot. Name it.",
+          "clue": "Disneyland's Main Street tree stands in this spot.",
           "answer": "Town Square",
+          "prefix": "Where is",
           "accept": [
             "town square",
             "main street town square",
@@ -498,8 +518,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "❄️👭⛄👑 Hint: a coronation goes wrong and a snowman is born.",
+          "clue": "❄️👭⛄👑 These emoji spell out this film, where a coronation goes wrong and a snowman is born.",
           "answer": "Frozen",
+          "prefix": "What is",
           "accept": [
             "frozen"
           ],
@@ -514,8 +535,9 @@
         },
         {
           "value": 400,
-          "clue": "🎅🧥🦌👦 Hint: a dad puts on the red suit and his son's belief saves Christmas.",
+          "clue": "🎅🧥🦌👦 These emoji spell out this film, where a dad puts on the red suit and his son's belief saves Christmas.",
           "answer": "The Santa Clause",
+          "prefix": "What is",
           "accept": [
             "the santa clause",
             "santa clause"
@@ -531,8 +553,9 @@
         },
         {
           "value": 600,
-          "clue": "🦆💰👻👻👻 Hint: a rich, stingy duck meets three spirits.",
+          "clue": "🦆💰👻👻👻 These emoji spell out this film, where a rich, stingy duck meets three spirits.",
           "answer": "Mickey's Christmas Carol",
+          "prefix": "What is",
           "accept": [
             "mickey's christmas carol",
             "mickeys christmas carol",
@@ -549,8 +572,9 @@
         },
         {
           "value": 800,
-          "clue": "🎃💀➡️🎄🎁 Hint: a skeleton king tries his hand at Santa's job.",
+          "clue": "🎃💀➡️🎄🎁 These emoji spell out this film, where a skeleton king tries his hand at Santa's job.",
           "answer": "The Nightmare Before Christmas",
+          "prefix": "What is",
           "accept": [
             "the nightmare before christmas",
             "nightmare before christmas"
@@ -566,8 +590,9 @@
         },
         {
           "value": 1000,
-          "clue": "🧝🧝🏠✅🎅 Hint: this 2009 TV special follows elves who get houses ready before Santa arrives.",
+          "clue": "🧝🧝🏠✅🎅 These emoji spell out this 2009 TV special about elves who get houses ready before Santa arrives.",
           "answer": "Prep & Landing",
+          "prefix": "What is",
           "accept": [
             "prep & landing",
             "prep and landing"

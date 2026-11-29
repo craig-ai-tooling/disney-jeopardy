@@ -29,8 +29,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Built for King Ludwig II of Bavaria, this castle helped inspire Disneyland's Sleeping Beauty Castle. Name it.",
+          "clue": "Built for King Ludwig II of Bavaria, this castle helped inspire Disneyland's Sleeping Beauty Castle.",
           "answer": "Neuschwanstein Castle",
+          "prefix": "What is",
           "accept": [
             "neuschwanstein",
             "neuschwanstein castle",
@@ -56,8 +57,9 @@
         },
         {
           "value": 400,
-          "clue": "This French island abbey with a village spiraling up its sides helped inspire the kingdom of Corona in Tangled.",
+          "clue": "This French island abbey, with a village spiraling up its sides, helped inspire the kingdom of Corona in Tangled.",
           "answer": "Mont-Saint-Michel",
+          "prefix": "What is",
           "accept": [
             "mont saint michel",
             "mont st michel",
@@ -86,6 +88,7 @@
           "value": 600,
           "clue": "This ship-shaped Spanish fortress in Segovia is often said to have inspired Disney castle designs.",
           "answer": "Alcázar of Segovia",
+          "prefix": "What is",
           "accept": [
             "alcazar",
             "alcazar de segovia",
@@ -116,6 +119,7 @@
           "value": 800,
           "clue": "This Loire Valley château is famous for a double-helix staircase and is often linked to Beast's castle in Beauty and the Beast.",
           "answer": "Château de Chambord",
+          "prefix": "What is",
           "accept": [
             "chambord",
             "chateau chambord",
@@ -142,8 +146,9 @@
         },
         {
           "value": 1000,
-          "clue": "Pixar artists visited this clifftop Scottish ruin while designing Clan DunBroch's castle in Brave. Name it.",
+          "clue": "Pixar artists visited this clifftop Scottish ruin while designing Clan DunBroch's castle in Brave.",
           "answer": "Dunnottar Castle",
+          "prefix": "What is",
           "accept": [
             "dunnottar",
             "dunnottar castle"
@@ -181,8 +186,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Disney park castle",
+          "clue": "Name this Disney park castle.",
           "answer": "Cinderella Castle",
+          "prefix": "What is",
           "accept": [
             "cinderella castle",
             "cinderella's castle",
@@ -208,8 +214,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Disney park castle",
+          "clue": "Name this Disney park castle.",
           "answer": "Sleeping Beauty Castle",
+          "prefix": "What is",
           "accept": [
             "sleeping beauty castle",
             "sleeping beauty's castle",
@@ -235,8 +242,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Disney park castle",
+          "clue": "Name this Disney park castle.",
           "answer": "Castle of Magical Dreams",
+          "prefix": "What is",
           "accept": [
             "castle of magical dreams",
             "the castle of magical dreams"
@@ -261,8 +269,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Disney park castle",
+          "clue": "Name this Disney park castle.",
           "answer": "Enchanted Storybook Castle",
+          "prefix": "What is",
           "accept": [
             "enchanted storybook castle",
             "shanghai castle",
@@ -288,8 +297,9 @@
         },
         {
           "value": 1000,
-          "clue": "This castle stands in which Disney park?",
+          "clue": "This castle stands in this Disney park.",
           "answer": "Tokyo Disneyland",
+          "prefix": "Where is",
           "accept": [
             "tokyo",
             "tokyo disney",
@@ -329,8 +339,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "A magic mirror on the wall of a queen's castle. Name the 1937 film.",
+          "clue": "A magic mirror on the wall of a queen's castle comes from this 1937 film.",
           "answer": "Snow White and the Seven Dwarfs",
+          "prefix": "What is",
           "accept": [
             "snow white",
             "snow white and the seven dwarfs"
@@ -355,8 +366,9 @@
         },
         {
           "value": 400,
-          "clue": "A tiger lounging in a sultan's palace garden beside a fountain. Name the film.",
+          "clue": "A tiger lounging in a sultan's palace garden beside a fountain comes from this film.",
           "answer": "Aladdin",
+          "prefix": "What is",
           "accept": [
             "aladdin"
           ],
@@ -376,8 +388,9 @@
         },
         {
           "value": 600,
-          "clue": "A lever in an emperor's throne room. Pull it and you fall into a trapdoor. Name the film.",
+          "clue": "Pull this lever in an emperor's throne room and you fall through a trapdoor in this film.",
           "answer": "The Emperor's New Groove",
+          "prefix": "What is",
           "accept": [
             "emperor's new groove",
             "emperors new groove",
@@ -399,8 +412,9 @@
         },
         {
           "value": 800,
-          "clue": "A torn family tapestry in a Scottish castle hall, with the cut running between mother and daughter. Name the film.",
+          "clue": "A torn family tapestry in a Scottish castle hall, the cut running between mother and daughter, is from this film.",
           "answer": "Brave",
+          "prefix": "What is",
           "accept": [
             "brave"
           ],
@@ -424,8 +438,9 @@
         },
         {
           "value": 1000,
-          "clue": "A cauldron glowing in the dungeon of an evil king's castle. Name this 1985 film.",
+          "clue": "A cauldron glowing in the dungeon of an evil king's castle comes from this 1985 film.",
           "answer": "The Black Cauldron",
+          "prefix": "What is",
           "accept": [
             "black cauldron",
             "the black cauldron"
@@ -461,6 +476,7 @@
           "value": 200,
           "clue": "In Beauty and the Beast, this candelabra is the castle's charming maître d'.",
           "answer": "Lumière",
+          "prefix": "Who is",
           "accept": [
             "lumiere",
             "lumière"
@@ -478,6 +494,7 @@
           "value": 400,
           "clue": "In Frozen, Elsa builds her ice palace on this mountain.",
           "answer": "The North Mountain",
+          "prefix": "Where is",
           "accept": [
             "north mountain",
             "the north mountain"
@@ -495,6 +512,7 @@
           "value": 600,
           "clue": "In Tangled, Rapunzel's royal parents rule this kingdom.",
           "answer": "Corona",
+          "prefix": "Where is",
           "accept": [
             "corona",
             "kingdom of corona"
@@ -512,6 +530,7 @@
           "value": 800,
           "clue": "In Robin Hood, this thumb-sucking lion sits on England's throne while King Richard is away.",
           "answer": "Prince John",
+          "prefix": "Who is",
           "accept": [
             "john",
             "prince john"
@@ -529,6 +548,7 @@
           "value": 1000,
           "clue": "In Sleeping Beauty, King Stefan's old friend and Prince Phillip's father is this jolly king.",
           "answer": "King Hubert",
+          "prefix": "Who is",
           "accept": [
             "king hubert",
             "hubert"
@@ -559,6 +579,7 @@
           "value": 200,
           "clue": "Beneath the castle at Disneyland Paris, this giant fire-breathing creature sleeps in a hidden lair.",
           "answer": "A dragon",
+          "prefix": "What is",
           "accept": [
             "a dragon",
             "dragon",
@@ -575,8 +596,9 @@
         },
         {
           "value": 400,
-          "clue": "A luxury room hidden inside Magic Kingdom's castle, given to lucky guests, is called the Cinderella Castle what?",
+          "clue": "A luxury room hidden inside Magic Kingdom's castle, given to lucky guests, is the Cinderella Castle this.",
           "answer": "Suite",
+          "prefix": "What is",
           "accept": [
             "cinderella castle suite",
             "suite",
@@ -595,6 +617,7 @@
           "value": 600,
           "clue": "Upstairs in Cinderella Castle you can dine at Cinderella's Royal this.",
           "answer": "Table",
+          "prefix": "What is",
           "accept": [
             "cinderella's royal table",
             "royal table",
@@ -613,6 +636,7 @@
           "value": 800,
           "clue": "Sleeping Beauty Castle's drawbridge has been lowered only twice: on opening day in 1955, and in 1983 to reopen this land.",
           "answer": "Fantasyland",
+          "prefix": "Where is",
           "accept": [
             "fantasyland",
             "new fantasyland"
@@ -630,6 +654,7 @@
           "value": 1000,
           "clue": "The upper stones and windows of Disney castles get smaller as they rise, an illusion called this.",
           "answer": "Forced perspective",
+          "prefix": "What is",
           "accept": [
             "forced perspective"
           ],

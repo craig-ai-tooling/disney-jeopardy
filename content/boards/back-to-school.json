@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "At Monsters University, one-eyed Mike Wazowski starts out as rivals with this big, blue, furry legacy student.",
           "answer": "Sulley",
+          "prefix": "Who is",
           "accept": [
             "sulley",
             "sully",
@@ -46,8 +47,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Monsters University dean",
+          "clue": "Name this Monsters University dean.",
           "answer": "Dean Hardscrabble",
+          "prefix": "Who is",
           "accept": [
             "hardscrabble",
             "dean hardscrabble",
@@ -76,6 +78,7 @@
           "value": 600,
           "clue": "Mike and Sulley compete in the Scare Games for this underdog fraternity full of misfits.",
           "answer": "Oozma Kappa",
+          "prefix": "What is",
           "accept": [
             "oozma kappa",
             "ok",
@@ -93,8 +96,9 @@
         },
         {
           "value": 800,
-          "clue": "To get into the cool fraternity, Sulley swipes Archie, the scare pig mascot of this rival school, and Mike ends up chasing it across campus.",
+          "clue": "Sulley swipes Archie, the scare pig mascot of this rival school, and Mike ends up chasing it across campus.",
           "answer": "Fear Tech",
+          "prefix": "What is",
           "accept": [
             "fear tech"
           ],
@@ -111,6 +115,7 @@
           "value": 1000,
           "clue": "Mike and Sulley's bickering ends with them knocking over Dean Hardscrabble's prized canister holding this.",
           "answer": "Her record-breaking scream",
+          "prefix": "What is",
           "accept": [
             "scream",
             "her scream",
@@ -146,6 +151,7 @@
           "value": 200,
           "clue": "In The Lion King, this wise mandrill bonks Simba on the head with his stick to teach him a lesson about the past.",
           "answer": "Rafiki",
+          "prefix": "Who is",
           "accept": [
             "rafiki"
           ],
@@ -160,8 +166,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this hero trainer",
+          "clue": "Name this hero trainer.",
           "answer": "Phil",
+          "prefix": "Who is",
           "accept": [
             "phil",
             "philoctetes"
@@ -189,6 +196,7 @@
           "value": 600,
           "clue": "In Ratatouille, Remy learns to cook from a cookbook and the imaginary spirit of this late chef.",
           "answer": "Gusteau",
+          "prefix": "Who is",
           "accept": [
             "gusteau",
             "auguste gusteau",
@@ -205,8 +213,9 @@
         },
         {
           "value": 800,
-          "clue": "In Moana, this grandmother who proudly calls herself the village crazy lady helps Moana answer the call of the ocean.",
+          "clue": "In Moana, this grandmother, who proudly calls herself the village crazy lady, helps Moana answer the call of the ocean.",
           "answer": "Gramma Tala",
+          "prefix": "Who is",
           "accept": [
             "tala",
             "gramma tala",
@@ -225,6 +234,7 @@
           "value": 1000,
           "clue": "In Big Hero 6, Hiro is inspired to apply to his brother's tech school after meeting this famous robotics professor.",
           "answer": "Robert Callaghan",
+          "prefix": "Who is",
           "accept": [
             "callaghan",
             "professor callaghan",
@@ -254,8 +264,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Who gave this advice?",
+          "clue": "This character gave this advice.",
           "answer": "Dory",
+          "prefix": "Who is",
           "accept": [
             "dory"
           ],
@@ -271,8 +282,9 @@
         },
         {
           "value": 400,
-          "clue": "Who gave this advice?",
+          "clue": "This character shared these wise words.",
           "answer": "Mufasa",
+          "prefix": "Who is",
           "accept": [
             "mufasa"
           ],
@@ -288,8 +300,9 @@
         },
         {
           "value": 600,
-          "clue": "Who gave this advice?",
+          "clue": "This character offered this advice.",
           "answer": "Yoda",
+          "prefix": "Who is",
           "accept": [
             "yoda",
             "master yoda"
@@ -306,8 +319,9 @@
         },
         {
           "value": 800,
-          "clue": "Who gave this advice?",
+          "clue": "This character delivered these words of wisdom.",
           "answer": "The Emperor",
+          "prefix": "Who is",
           "accept": [
             "the emperor",
             "emperor",
@@ -325,8 +339,9 @@
         },
         {
           "value": 1000,
-          "clue": "Who gave this advice?",
+          "clue": "This character passed along this advice.",
           "answer": "The Fairy Godmother",
+          "prefix": "Who is",
           "accept": [
             "fairy godmother",
             "the fairy godmother",
@@ -357,8 +372,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which EPCOT attraction is this?",
+          "clue": "Name this EPCOT attraction.",
           "answer": "Spaceship Earth",
+          "prefix": "What is",
           "accept": [
             "spaceship earth"
           ],
@@ -383,8 +399,9 @@
         },
         {
           "value": 400,
-          "clue": "In this EPCOT show, kids can ask questions to a surfer dude sea turtle who answers them in real time.",
+          "clue": "At this EPCOT show, kids ask questions of a surfer-dude sea turtle who answers them in real time.",
           "answer": "Turtle Talk with Crush",
+          "prefix": "What is",
           "accept": [
             "turtle talk with crush",
             "turtle talk"
@@ -402,6 +419,7 @@
           "value": 600,
           "clue": "At EPCOT's The Land pavilion, this gentle boat ride floats you through real greenhouses growing crops.",
           "answer": "Living with the Land",
+          "prefix": "What is",
           "accept": [
             "living with the land"
           ],
@@ -418,6 +436,7 @@
           "value": 800,
           "clue": "At EPCOT's The American Adventure, Benjamin Franklin co-hosts the history lesson with this famous author.",
           "answer": "Mark Twain",
+          "prefix": "Who is",
           "accept": [
             "mark twain",
             "twain",
@@ -436,6 +455,7 @@
           "value": 1000,
           "clue": "Since 2008, this Oscar-winning British actress has narrated EPCOT's Spaceship Earth.",
           "answer": "Judi Dench",
+          "prefix": "Who is",
           "accept": [
             "judi dench",
             "dame judi dench",
@@ -467,6 +487,7 @@
           "value": 200,
           "clue": "In Inside Out, Riley has a rough first day at a new school after her family moves from Minnesota to this city.",
           "answer": "San Francisco",
+          "prefix": "Where is",
           "accept": [
             "san francisco",
             "sf"
@@ -484,6 +505,7 @@
           "value": 400,
           "clue": "In High School Musical, Troy Bolton and Gabriella sing their way through East High, home of these team mascots.",
           "answer": "The Wildcats",
+          "prefix": "Who are",
           "accept": [
             "wildcats",
             "the wildcats",
@@ -502,6 +524,7 @@
           "value": 600,
           "clue": "In Zootopia, Judy Hopps graduates at the top of her class from this academy.",
           "answer": "The Police Academy",
+          "prefix": "What is",
           "accept": [
             "police academy",
             "the police academy",
@@ -519,8 +542,9 @@
         },
         {
           "value": 800,
-          "clue": "In The Emperor's New School, Kuzco heads to Kuzco Academy with this actor taking over his voice from David Spade.",
+          "clue": "In The Emperor's New School, this actor takes over Kuzco's voice from David Spade as Kuzco heads to Kuzco Academy.",
           "answer": "J.P. Manoux",
+          "prefix": "Who is",
           "accept": [
             "j.p. manoux",
             "jp manoux",
@@ -538,8 +562,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Bedknobs and Broomsticks, Eglantine Price is learning witchcraft through this kind of course run by Professor Emelius Browne.",
+          "clue": "In Bedknobs and Broomsticks, Eglantine Price learns witchcraft through this kind of course run by Professor Emelius Browne.",
           "answer": "A correspondence course",
+          "prefix": "What is",
           "accept": [
             "correspondence course",
             "a correspondence course",

@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this hungry circus bug",
+          "clue": "Name this hungry circus bug.",
           "answer": "Heimlich",
+          "prefix": "Who is",
           "accept": [
             "heimlich"
           ],
@@ -54,8 +55,9 @@
         },
         {
           "value": 400,
-          "clue": "Flik's love interest is this princess, who is next in line to become queen of the colony",
+          "clue": "Flik's love interest is this princess, next in line to become queen of the colony.",
           "answer": "Atta",
+          "prefix": "Who is",
           "accept": [
             "atta",
             "princess atta"
@@ -71,8 +73,9 @@
         },
         {
           "value": 600,
-          "clue": "Flik recruits a group of 'warrior' bugs who turn out to be performers from this",
+          "clue": "Flik recruits a group of 'warrior' bugs who turn out to be performers from this.",
           "answer": "A flea circus",
+          "prefix": "What is",
           "accept": [
             "circus",
             "a circus",
@@ -91,8 +94,9 @@
         },
         {
           "value": 800,
-          "clue": "To scare off Hopper, the ants build a fake one of these predators",
+          "clue": "To scare off Hopper, the ants build a fake one of these predators.",
           "answer": "A bird",
+          "prefix": "What is",
           "accept": [
             "bird",
             "a bird",
@@ -111,6 +115,7 @@
           "value": 1000,
           "clue": "Dave Foley voiced Flik, and this Seinfeld star voiced Princess Atta.",
           "answer": "Julia Louis-Dreyfus",
+          "prefix": "Who is",
           "accept": [
             "julia louis-dreyfus",
             "julia louis dreyfus"
@@ -139,8 +144,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Pinocchio, this top-hatted insect sings When You Wish Upon a Star",
+          "clue": "In Pinocchio, this top-hatted insect sings When You Wish Upon a Star.",
           "answer": "Jiminy Cricket",
+          "prefix": "Who is",
           "accept": [
             "jiminy cricket",
             "jiminy",
@@ -157,8 +163,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this lucky cricket",
+          "clue": "Name this lucky cricket.",
           "answer": "Cri-Kee",
+          "prefix": "Who is",
           "accept": [
             "cri-kee",
             "crikee",
@@ -188,6 +195,7 @@
           "value": 600,
           "clue": "In Alice in Wonderland, this blue bug blows smoke letters and asks Alice, 'Who are you?'",
           "answer": "The Caterpillar",
+          "prefix": "Who is",
           "accept": [
             "caterpillar",
             "the caterpillar",
@@ -204,8 +212,9 @@
         },
         {
           "value": 800,
-          "clue": "In The Rescuers, Bernard and Bianca's swamp boat is powered by this hard-working dragonfly",
+          "clue": "In The Rescuers, Bernard and Bianca's swamp boat is powered by this hard-working dragonfly.",
           "answer": "Evinrude",
+          "prefix": "Who is",
           "accept": [
             "evinrude"
           ],
@@ -220,8 +229,9 @@
         },
         {
           "value": 1000,
-          "clue": "In James and the Giant Peach, this nervous, gloomy critter travels with James, the Centipede and the Ladybug",
+          "clue": "In James and the Giant Peach, this nervous, gloomy critter travels with James, the Centipede and the Ladybug.",
           "answer": "The Earthworm",
+          "prefix": "Who is",
           "accept": [
             "earthworm",
             "the earthworm",
@@ -251,8 +261,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Bug's-eye view! Which Disney film is this?",
+          "clue": "Bug's-eye view! This Disney film is hiding in this close-up.",
           "answer": "Cars",
+          "prefix": "What is",
           "accept": [
             "cars"
           ],
@@ -272,8 +283,9 @@
         },
         {
           "value": 400,
-          "clue": "Bug's-eye view! Which Disney film is this?",
+          "clue": "Bug's-eye view! This Disney film is hiding in this close-up.",
           "answer": "The Many Adventures of Winnie the Pooh",
+          "prefix": "What is",
           "accept": [
             "winnie the pooh",
             "the many adventures of winnie the pooh",
@@ -296,8 +308,9 @@
         },
         {
           "value": 600,
-          "clue": "Bug's-eye view! Which Disney film is this?",
+          "clue": "Bug's-eye view! This Disney film is hiding in this close-up.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast"
           ],
@@ -317,8 +330,9 @@
         },
         {
           "value": 800,
-          "clue": "Bug's-eye view! Which Disney film is this?",
+          "clue": "Bug's-eye view! This Disney film is hiding in this close-up.",
           "answer": "The Princess and the Frog",
+          "prefix": "What is",
           "accept": [
             "princess and the frog",
             "the princess and the frog"
@@ -339,8 +353,9 @@
         },
         {
           "value": 1000,
-          "clue": "Bug's-eye view! Which Disney film is this?",
+          "clue": "Bug's-eye view! This Disney film is hiding in this close-up.",
           "answer": "Fantasia",
+          "prefix": "What is",
           "accept": [
             "fantasia"
           ],
@@ -373,8 +388,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Before it closed in 2025, this 3D show inside Animal Kingdom's Tree of Life starred Flik and Hopper",
+          "clue": "Before it closed in 2025, this 3D show inside Animal Kingdom's Tree of Life starred Flik and Hopper.",
           "answer": "It's Tough to Be a Bug!",
+          "prefix": "What is",
           "accept": [
             "its tough to be a bug",
             "it's tough to be a bug",
@@ -391,8 +407,9 @@
         },
         {
           "value": 400,
-          "clue": "It's Tough to Be a Bug was replaced in 2025 by a 4D show based on this animal-city film",
+          "clue": "It's Tough to Be a Bug! was replaced in 2025 by a 4D show based on this animal-city film.",
           "answer": "Zootopia",
+          "prefix": "What is",
           "accept": [
             "zootopia",
             "zootopia better zoogether",
@@ -409,8 +426,9 @@
         },
         {
           "value": 600,
-          "clue": "During the EPCOT International Flower and Garden Festival, guests can walk through a tent full of these fluttering insects",
+          "clue": "During the EPCOT International Flower and Garden Festival, guests can walk through a tent full of these fluttering insects.",
           "answer": "Butterflies",
+          "prefix": "What are",
           "accept": [
             "butterflies",
             "butterfly"
@@ -426,8 +444,9 @@
         },
         {
           "value": 800,
-          "clue": "Disney California Adventure's A Bug's Land closed in 2018 to make room for this Marvel land",
+          "clue": "Disney California Adventure's A Bug's Land closed in 2018 to make room for this Marvel land.",
           "answer": "Avengers Campus",
+          "prefix": "What is",
           "accept": [
             "avengers campus",
             "avengers"
@@ -443,8 +462,9 @@
         },
         {
           "value": 1000,
-          "clue": "A Bug's Land had this kiddie train ride, named after a hungry German caterpillar",
+          "clue": "A Bug's Land had this kiddie train ride, named after a hungry German caterpillar.",
           "answer": "Heimlich's Chew Chew Train",
+          "prefix": "What is",
           "accept": [
             "heimlichs chew chew train",
             "heimlich's chew chew train",
@@ -474,8 +494,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Pocahontas, this mischievous raccoon loves to steal food",
+          "clue": "In Pocahontas, this mischievous raccoon loves to steal food.",
           "answer": "Meeko",
+          "prefix": "Who is",
           "accept": [
             "meeko"
           ],
@@ -490,8 +511,9 @@
         },
         {
           "value": 400,
-          "clue": "In Dumbo, this brave little mouse becomes Dumbo's best friend and manager",
+          "clue": "In Dumbo, this brave little mouse becomes Dumbo's best friend and manager.",
           "answer": "Timothy Q. Mouse",
+          "prefix": "Who is",
           "accept": [
             "timothy",
             "timothy mouse",
@@ -509,8 +531,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this little salamander",
+          "clue": "Name this little salamander.",
           "answer": "Bruni",
+          "prefix": "Who is",
           "accept": [
             "bruni"
           ],
@@ -535,8 +558,9 @@
         },
         {
           "value": 800,
-          "clue": "In The Great Mouse Detective, Basil's arch-enemy is this sewer rat who insists he's a big mouse",
+          "clue": "In The Great Mouse Detective, Basil's arch-enemy is this sewer rat who insists he's a big mouse.",
           "answer": "Professor Ratigan",
+          "prefix": "Who is",
           "accept": [
             "ratigan",
             "professor ratigan"
@@ -552,8 +576,9 @@
         },
         {
           "value": 1000,
-          "clue": "Ratigan's sneaky henchman with a peg leg is this kind of animal",
+          "clue": "Ratigan's sneaky henchman with a peg leg is this kind of animal.",
           "answer": "A bat",
+          "prefix": "What is",
           "accept": [
             "bat",
             "a bat",

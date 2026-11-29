@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "This pull-string cowboy doll is Andy's favorite toy... at least until a space ranger shows up.",
           "answer": "Woody",
+          "prefix": "Who is",
           "accept": [
             "woody",
             "sheriff woody"
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "This space ranger's famous catchphrase is To infinity and beyond!",
+          "clue": "To infinity and beyond! is the famous catchphrase of this space ranger.",
           "answer": "Buzz Lightyear",
+          "prefix": "Who is",
           "accept": [
             "buzz lightyear",
             "buzz"
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "Woody and Buzz both have this kid's name written on the bottom of their boots.",
           "answer": "Andy",
+          "prefix": "Who is",
           "accept": [
             "andy",
             "andy davis"
@@ -80,6 +83,7 @@
           "value": 800,
           "clue": "This singer-songwriter wrote and performed the Toy Story theme, You've Got a Friend in Me.",
           "answer": "Randy Newman",
+          "prefix": "Who is",
           "accept": [
             "randy newman",
             "newman"
@@ -97,6 +101,7 @@
           "value": 1000,
           "clue": "In Toy Story 4, Bo Peep's three-headed sheep are named Billy, Goat, and this.",
           "answer": "Gruff",
+          "prefix": "Who is",
           "accept": [
             "gruff"
           ],
@@ -124,8 +129,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this sidekick",
+          "clue": "Name this sidekick.",
           "answer": "Flounder",
+          "prefix": "Who is",
           "accept": [
             "flounder"
           ],
@@ -152,6 +158,7 @@
           "value": 400,
           "clue": "Pumbaa's best friend is this wisecracking meerkat.",
           "answer": "Timon",
+          "prefix": "Who is",
           "accept": [
             "timon"
           ],
@@ -166,8 +173,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this sidekick",
+          "clue": "Name this sidekick.",
           "answer": "Mushu",
+          "prefix": "Who is",
           "accept": [
             "mushu"
           ],
@@ -192,8 +200,9 @@
         },
         {
           "value": 800,
-          "clue": "Tiana's lovesick firefly friend, who's head over heels for the Evening Star.",
+          "clue": "This lovesick firefly friend of Tiana's is head over heels for the Evening Star.",
           "answer": "Ray",
+          "prefix": "Who is",
           "accept": [
             "ray",
             "raymond"
@@ -209,8 +218,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this tiny sidekick",
+          "clue": "Name this tiny sidekick.",
           "answer": "Flit",
+          "prefix": "Who is",
           "accept": [
             "flit"
           ],
@@ -248,8 +258,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoom out on this scene. Which movie about an old man and a Wilderness Explorer does it come from?",
+          "clue": "Zoom out on this scene from this movie about an old man and a Wilderness Explorer.",
           "answer": "Up",
+          "prefix": "What is",
           "accept": [
             "up"
           ],
@@ -269,8 +280,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoom out on this beach scene. Which film's friendship teaches us that ohana means family?",
+          "clue": "Zoom out on this beach scene from this film, whose friendship teaches us that ohana means family.",
           "answer": "Lilo & Stitch",
+          "prefix": "What is",
           "accept": [
             "lilo & stitch",
             "lilo and stitch",
@@ -292,8 +304,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoom out on this city scene. Which movie pairs a bunny cop with a fox con artist?",
+          "clue": "Zoom out on this city scene from this movie that pairs a bunny cop with a fox con artist.",
           "answer": "Zootopia",
+          "prefix": "What is",
           "accept": [
             "zootopia",
             "zootropolis"
@@ -318,8 +331,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoom out on this seaside scene. In which film do two sea monster friends dream of owning this?",
+          "clue": "Zoom out on this seaside scene; in this film, two sea monster friends dream of owning one.",
           "answer": "Luca",
+          "prefix": "What is",
           "accept": [
             "luca"
           ],
@@ -339,8 +353,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zoom out on this farm scene. Which 1981 Disney film is about two pals who are told they're supposed to be enemies?",
+          "clue": "Zoom out on this farm scene from this 1981 Disney film about two pals told they're supposed to be enemies.",
           "answer": "The Fox and the Hound",
+          "prefix": "What is",
           "accept": [
             "the fox and the hound",
             "fox and the hound",
@@ -375,8 +390,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Mickey's tall, clumsy best pal has his own kid coaster in Magic Kingdom's Storybook Circus, called this character's Barnstormer.",
+          "clue": "Mickey's tall, clumsy best pal has his own kid coaster in Magic Kingdom's Storybook Circus: this character's Barnstormer.",
           "answer": "Goofy",
+          "prefix": "Who is",
           "accept": [
             "goofy",
             "the great goofini",
@@ -395,6 +411,7 @@
           "value": 400,
           "clue": "Mike and Sulley host this comedy show in Magic Kingdom's Tomorrowland, where your laughs power the city.",
           "answer": "Monsters, Inc. Laugh Floor",
+          "prefix": "What is",
           "accept": [
             "monsters, inc. laugh floor",
             "monsters inc laugh floor",
@@ -413,6 +430,7 @@
           "value": 600,
           "clue": "These two chipmunk best friends have their names on a kid coaster in Disneyland's Mickey's Toontown.",
           "answer": "Chip 'n' Dale",
+          "prefix": "Who are",
           "accept": [
             "chip 'n' dale",
             "chip n dale",
@@ -429,8 +447,9 @@
         },
         {
           "value": 800,
-          "clue": "Mickey and his sweetheart take a wild train ride through cartoon world in this attraction inside Hollywood Studios' Chinese Theater.",
+          "clue": "Mickey and his sweetheart take a wild train ride through a cartoon world in this attraction inside Hollywood Studios' Chinese Theater.",
           "answer": "Mickey & Minnie's Runaway Railway",
+          "prefix": "What is",
           "accept": [
             "mickey & minnie's runaway railway",
             "mickey and minnie's runaway railway",
@@ -447,8 +466,9 @@
         },
         {
           "value": 1000,
-          "clue": "The famous statue of Walt Disney holding hands with his best pal Mickey Mouse in front of the castle has this one-word name.",
+          "clue": "The famous statue of Walt Disney holding hands with Mickey Mouse in front of the castle has this one-word name.",
           "answer": "Partners",
+          "prefix": "What is",
           "accept": [
             "partners",
             "the partners statue",
@@ -478,8 +498,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Mickey Mouse's loyal pup.",
+          "clue": "This loyal pup belongs to Mickey Mouse.",
           "answer": "Pluto",
+          "prefix": "Who is",
           "accept": [
             "pluto"
           ],
@@ -494,8 +515,9 @@
         },
         {
           "value": 400,
-          "clue": "Winnie the Pooh's very small, very nervous best friend.",
+          "clue": "This very small, very nervous little fellow is Winnie the Pooh's best friend.",
           "answer": "Piglet",
+          "prefix": "Who is",
           "accept": [
             "piglet"
           ],
@@ -512,6 +534,7 @@
           "value": 600,
           "clue": "Kristoff's best friend is this reindeer, who's better than people.",
           "answer": "Sven",
+          "prefix": "Who is",
           "accept": [
             "sven"
           ],
@@ -528,6 +551,7 @@
           "value": 800,
           "clue": "These two grumpy old pals heckle everyone from their balcony seats on The Muppet Show.",
           "answer": "Statler and Waldorf",
+          "prefix": "Who are",
           "accept": [
             "statler and waldorf",
             "statler & waldorf",
@@ -546,6 +570,7 @@
           "value": 1000,
           "clue": "In The Rescuers, mice Bernard and Miss Bianca are agents of this international mouse organization.",
           "answer": "Rescue Aid Society",
+          "prefix": "What is",
           "accept": [
             "rescue aid society",
             "the rescue aid society",
