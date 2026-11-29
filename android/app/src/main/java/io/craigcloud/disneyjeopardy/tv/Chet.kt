@@ -54,11 +54,11 @@ fun ChetOverlay(ctl: Controller) {
     val live = ctl.chet
     LaunchedEffect(live) {
         if (live != null) { if (shown !== live) { slide.snapTo(1f); shown = live } }
-        else if (shown != null) { slide.animateTo(1f, tween(450)); shown = null }
+        else if (shown != null) { try { slide.animateTo(1f, tween(450)) } finally { shown = null } }
     }
     val c = shown ?: return
     var started by remember(c) { mutableStateOf(false) }
-    LaunchedEffect(c, started) { if (started) slide.animateTo(0f, spring(dampingRatio = .55f, stiffness = Spring.StiffnessLow)) }
+    LaunchedEffect(c, started) { if (started && ctl.chet === c) slide.animateTo(0f, spring(dampingRatio = .55f, stiffness = Spring.StiffnessLow)) }
     val right = c.moment.side != "left"
     val ratio = if (c.moment.w > 0 && c.moment.h > 0) c.moment.w.toFloat() / c.moment.h else .64f
     Box(Modifier.fillMaxSize()) {
