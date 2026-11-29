@@ -4,6 +4,7 @@ import { judge, response } from './match.mjs';
 import { pick as line, plain } from './lines.mjs';
 import { coldOpen } from './coldopens.mjs';
 import { HOSTS, hostById, voiceFor } from './hosts.mjs';
+import { pickMoment } from './moments.mjs';
 
 const VALUES = [200, 400, 600, 800, 1000];
 const COLORS = ['#ffcf3f', '#4fc3ff', '#ff6fae', '#7dff8a', '#c08cff', '#ff8a3d', '#3dffe0', '#ff4f4f', '#b6ff3d', '#ffffff', '#ffa8e0', '#8ab4ff'];
@@ -232,7 +233,7 @@ export class Room {
     this.phase = 'coldOpen';
     this.prefetchBoard();
     if (this.settings.narration === 'off') { this.broadcast(); return this.setTimer(1500, () => this.advance()); }
-    this.say(coldOpen({ host: this.host.name, players: [...this.players.values()].map((p) => p.name), theme: this.board.theme }), true, 'cold');
+    this.moment('cold', coldOpen({ host: this.host.name, players: [...this.players.values()].map((p) => p.name), theme: this.board.theme }), true, 'cold');
     this.broadcast();
   }
 
@@ -299,7 +300,7 @@ export class Room {
       this.phase = 'ddWager';
       const cp = this.players.get(this.control);
       this.dd = { pid: cp.id, max: Math.max(cp.score, 1000), wager: null };
-      this.afterPickZoom(() => this.phase === 'ddWager' && this.say(line('dailyDouble'), true), T.ddSting);
+      this.afterPickZoom(() => this.phase === 'ddWager' && this.moment('dailyDouble', line('dailyDouble'), true), T.ddSting);
       this.setTimer(T.ddWager, () => this.wager(cp, Math.min(this.dd.max, Math.max(5, Math.floor(cp.score / 4) || 200))));
     } else {
       this.phase = 'reading';
@@ -612,7 +613,7 @@ export class Room {
     const broke = [...this.players.values()].filter((p) => p.score <= 0).map((p) => [p.id, 0]);
     this.final = { wheel: wheel.map((f) => f.film), chosen, entrants: new Set(entrants), wagers: new Map(broke), answers: new Map(), order: [], step: -1, choices: shuffle(chosen.choices) };
     this.phase = 'finalWheel';
-    this.say(line('finalIntro'), true);
+    this.moment('finalIntro', line('finalIntro'), true);
     this.rooms.voice.prefetch([[hype(chosen.clue), voiceFor(this.host)], [chosen.reveal, voiceFor(this.host)]]);
     this.setTimer(12000, () => this.finalWagerPhase());
     this.broadcast();
@@ -704,7 +705,7 @@ export class Room {
   podium() {
     this.clearTimer();
     this.phase = 'podium';
-    this.say(line('podium'), true);
+    this.moment('podium', line('podium'), true);
     this.broadcast();
   }
 
@@ -713,6 +714,16 @@ export class Room {
   clearTimer() { clearTimeout(this.timer); this.timer = null; this.deadline = 0; }
   // Pacing timers only run in auto mode; with autoAdvance off the captain, moderator or TV presses Continue.
   autoNext(ms, fn) { if (this.settings.autoAdvance !== false) this.setTimer(ms, fn); }
+
+  // A Chet moment: the TV plays a full-body clip whose own soundtrack is the line. Without one (other host, voice off,
+  // no clip for this kind) the fallback line is narrated as usual. Variants don't repeat until all have played.
+  moment(kind, fallback, wait, tag) {
+    const voiced = this.settings.voice && this.settings.narration !== 'off';
+    const m = voiced && this.tv && this.host?.id === 'chet' && pickMoment(kind, this.seenMoments ||= new Set());
+    if (!m) return this.say(fallback, wait, tag);
+    this.sendTo(this.tv, { t: 'say', text: plain(m.text), tag: tag || null, url: null, moment: { id: m.id, src: m.src, w: m.w, h: m.h, ms: m.ms, side: m.side } });
+    return null;
+  }
 
   // Narration goes to the TV only. `wait` means the TV should report readDone when it finishes speaking.
   say(text, wait, tag, voiceId = voiceFor(this.host)) {

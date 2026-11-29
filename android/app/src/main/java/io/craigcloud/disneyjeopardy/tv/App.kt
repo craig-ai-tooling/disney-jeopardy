@@ -125,7 +125,6 @@ private fun Game(ctl: Controller, s: GameState) {
             Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                 when (scr) {
                     "lobby" -> Lobby(ctl, st, mem)
-                    "hostDraft" -> HostDraft(ctl, st, mem)
                     "coldOpen" -> ColdOpen(ctl, st, mem)
                     "intro" -> Intro(ctl, st, mem)
                     "categories" -> Categories(ctl, st, mem)
@@ -135,15 +134,13 @@ private fun Game(ctl: Controller, s: GameState) {
                     "podium" -> Podium(ctl, st, mem)
                     else -> if (scr.startsWith("final")) FinalScreen(ctl, st, mem)
                 }
-                if (scr == "hostDraft" || scr == "lobby") Countdown(ctl, Modifier.align(Alignment.BottomCenter))
+                if (scr == "lobby") Countdown(ctl, Modifier.align(Alignment.BottomCenter))
             }
             if (ctl.overlay == null || scr != "lobby") RestoreFocus(mem, st, scr)
         }
-        // Small corner host cam during play (big one lives in the cold open).
-        if (s.phase !in setOf("lobby", "hostDraft", "coldOpen", "podium") && s.host != null)
-            HostCam(ctl, s.host.anim, s.host.img, 7.6f.vw, Modifier.align(Alignment.BottomEnd).padding(bottom = 1.2f.vw, end = 1.2f.vw), label = s.host.name)
+        ChetOverlay(ctl)
         val speak = ctl.speaking
-        if (speak != null && s.phase !in setOf("coldOpen", "hostDraft") && speak.url == null) Box(Modifier.align(Alignment.BottomCenter).padding(bottom = 8.vw)) { Pill(speak.text) }
+        if (speak != null && s.phase != "coldOpen" && speak.url == null && speak.moment == null) Box(Modifier.align(Alignment.BottomCenter).padding(bottom = 8.vw)) { Pill(speak.text) }
         when (ctl.overlay) {
             Overlay.boards -> { val m = ctl.mem(screen); Episodes(ctl, s, m) { preview = it }; RestoreFocus(m, s, screen) }
             Overlay.settings -> { val m = ctl.mem(screen); SettingsPanel(ctl, s, m); RestoreFocus(m, s, screen) }

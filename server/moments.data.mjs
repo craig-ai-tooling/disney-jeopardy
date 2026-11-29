@@ -1,0 +1,23 @@
+// Generated with the clips in public/theme/hosts/moments: w x h is one half of the stacked clip, ms its length.
+export const CLIPS = [
+  { id: "cold-1", kind: "cold", w: 384, h: 600, ms: 11298, text: "[excited] Mis amigos! It is I... Chet Churro! [purring] Crispy outside, sweet inside... [laughs] and ALL yours tonight! Let's play!" },
+  { id: "cold-2", kind: "cold", w: 480, h: 600, ms: 11219, text: "[purring] Buenas noches, my beautiful contestants. [laughs] Yes, I was cut from fourteen movies. [excited] But tonight? Tonight I am the STAR!" },
+  { id: "cold-3", kind: "cold", w: 352, h: 600, ms: 8006, text: "[whispers] Psst... are we live? [gasps] We are LIVE! [excited] Hola! Chet Churro, your host, your hero, your favorite snack!" },
+  { id: "cold-4", kind: "cold", w: 464, h: 600, ms: 8816, text: "[excited] Ladies, gentlemen, and phones in your hands! [purring] Chet is here. [laughs] Try not to faint from the cinnamon." },
+  { id: "cold-5", kind: "cold", w: 560, h: 600, ms: 11062, text: "[chuckles] The producers said, Chet, please, no dancing tonight. [excited] I said... NO PROMISES! [laughs] Welcome to Disney Jeopardy!" },
+  { id: "cold-6", kind: "cold", w: 320, h: 600, ms: 9626, text: "[purring] They say I am too crispy for the big screen. [excited] Perfecto! Because tonight, the big screen is YOURS! Let's go!" },
+  { id: "dd-1", kind: "dailyDouble", w: 384, h: 600, ms: 8111, text: "[gasps] Ay, ay, AY! It's a DAILY DOUBLE! [purring] How much will you risk for Chet, mi amigo?" },
+  { id: "dd-2", kind: "dailyDouble", w: 352, h: 600, ms: 5629, text: "[excited] Stop everything! It's a DAILY DOUBLE! [laughs] Bibbidi-bobbidi... BET!" },
+  { id: "dd-3", kind: "dailyDouble", w: 352, h: 600, ms: 6909, text: "[whispers] Oh ho ho... you found it. [excited] The DAILY DOUBLE! [purring] Make it spicy, my friend." },
+  { id: "dd-4", kind: "dailyDouble", w: 416, h: 600, ms: 6413, text: "[excited] Ding ding DING! Daily Double! [chuckles] Chet loves a gambler. Show me the treasure!" },
+  { id: "dd-5", kind: "dailyDouble", w: 368, h: 600, ms: 8189, text: "[gasps] Mamma mia, a Daily Double! [purring] Bet big, and Chet will sing your praises. [laughs] Badly." },
+  { id: "final-1", kind: "finalIntro", w: 432, h: 600, ms: 7536, text: "[excited] It's time for FINAL JEOPARDY! [purring] Everybody look at the wheel... [shouts] and SPIN, baby, SPIN!" },
+  { id: "final-2", kind: "finalIntro", w: 512, h: 600, ms: 8111, text: "[dramatic] The moment of truth has arrived. [excited] FINAL JEOPARDY! [laughs] Chet is sweating cinnamon!" },
+  { id: "final-3", kind: "finalIntro", w: 464, h: 600, ms: 8006, text: "[whispers] Shh... the wheel is about to speak. [excited] FINAL JEOPARDY! [purring] Wager wisely, mis amigos." },
+  { id: "final-4", kind: "finalIntro", w: 448, h: 600, ms: 7144, text: "[excited] Hold on to your mouse ears! It's FINAL JEOPARDY! [laughs] Let's see where the wheel takes us!" },
+  { id: "podium-1", kind: "podium", w: 400, h: 600, ms: 10174, text: "[excited] And THAT is the game! [purring] Our champion, crispy and victorious, just like Chet! [laughs] Adios, amigos!" },
+  { id: "podium-2", kind: "podium", w: 368, h: 600, ms: 7771, text: "[excited] We have a WINNER! [laughs] Take a bow! [purring] Everyone else... take a churro. You earned it." },
+  { id: "podium-3", kind: "podium", w: 400, h: 600, ms: 7458, text: "[gasps] What a game! [excited] Give it up for our champion! [purring] Chet is so proud he could cry sugar." },
+  { id: "podium-4", kind: "podium", w: 480, h: 600, ms: 8738, text: "[excited] Your Disney Jeopardy CHAMPION, everybody! [laughs] Same time next week? Chet will be here. Chet is always here." },
+  { id: "podium-5", kind: "podium", w: 400, h: 600, ms: 10566, text: "[purring] A true champion. [excited] Confetti! Fireworks! [laughs] Okay, no budget for fireworks. But in our hearts... FIREWORKS!" },
+];

@@ -25,42 +25,56 @@ let speaking = null;
 function speakNative(text, done) {
   setTimeout(done, 1200 + String(text || '').split(/\s+/).length * 380);
 }
-// ---------- animated host ----------
-// Every mood loop plays continuously (muted) so switching moods is an instant crossfade, not a reload.
-const MOODS = ['idle', 'talk', 'celebrate', 'wrong'];
-const cam = document.getElementById('hostcam');
-let camHost = null, mood = 'idle', moodUntil = 0, moodTimer = null;
-function hostMood(m, holdMs) {
-  if (holdMs) {
-    moodUntil = Date.now() + holdMs; clearTimeout(moodTimer);
-    moodTimer = setTimeout(() => { moodUntil = 0; hostMood(speaking ? 'talk' : 'idle'); }, holdMs);
-  } else if (Date.now() < moodUntil) return;
-  mood = m;
-  cam.querySelectorAll('video').forEach((v) => v.classList.toggle('on', v.dataset.mood === mood));
+// ---------- Chet moments ----------
+// Full-body clips are H.264 with the colour picture on top and its alpha matte below (plays everywhere, unlike
+// VP9/HEVC alpha); a WebGL pass recombines the halves onto a transparent canvas that slides in over the game.
+const chet = { el: document.getElementById('chet'), gl: null, tex: null, video: null };
+function chetGl() {
+  if (chet.gl) return chet.gl;
+  const gl = chet.el.getContext('webgl', { premultipliedAlpha: true, alpha: true });
+  if (!gl) return null;
+  const sh = (type, src) => { const o = gl.createShader(type); gl.shaderSource(o, src); gl.compileShader(o); return o; };
+  const pr = gl.createProgram();
+  gl.attachShader(pr, sh(gl.VERTEX_SHADER, 'attribute vec2 p; varying vec2 uv; void main() { uv = vec2(p.x + 1.0, 1.0 - p.y) * 0.5; gl_Position = vec4(p, 0.0, 1.0); }'));
+  gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, 'precision mediump float; varying vec2 uv; uniform sampler2D t; void main() { float a = texture2D(t, vec2(uv.x, 0.5 + uv.y * 0.5)).r; gl_FragColor = vec4(texture2D(t, vec2(uv.x, uv.y * 0.5)).rgb * a, a); }'));
+  gl.linkProgram(pr); gl.useProgram(pr);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  chet.tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, chet.tex);
+  for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
+  return (chet.gl = gl);
 }
-function updateCam() {
-  const h = S?.host, slot = $('.camslot', app);
-  const show = Boolean(h?.anim) && !['lobby', 'hostDraft'].includes(S.phase);
-  cam.hidden = !show;
-  document.body.classList.toggle('camside', show && !slot);
-  if (!show) { cam.querySelectorAll('video').forEach((v) => v.pause()); return; }
-  if (camHost !== h.anim) {
-    camHost = h.anim;
-    cam.querySelectorAll('video').forEach((v) => v.remove());
-    for (const m of MOODS) {
-      const v = document.createElement('video');
-      Object.assign(v, { muted: true, loop: true, autoplay: true, playsInline: true, preload: 'auto', poster: h.img, src: `${h.anim}-${m}.mp4` });
-      v.dataset.mood = m; cam.prepend(v);
-    }
-    cam.querySelector('.hcname').textContent = h.name;
-    hostMood(mood);
+function chetFrame(v) {
+  if (chet.video !== v) return;
+  const gl = chet.gl;
+  if (v.readyState >= 2) {
+    gl.viewport(0, 0, chet.el.width, chet.el.height); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, v); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
   }
-  cam.querySelectorAll('video').forEach((v) => { if (v.paused) v.play().catch(() => {}); });
-  cam.classList.toggle('big', Boolean(slot));
-  if (slot) {
-    const r = slot.getBoundingClientRect();
-    Object.assign(cam.style, { left: `${r.left + r.width / 2}px`, top: `${r.top}px`, height: `${r.height}px` });
-  } else cam.removeAttribute('style');
+  if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(() => chetFrame(v)); else requestAnimationFrame(() => chetFrame(v));
+}
+function chetExit() {
+  const v = chet.video; chet.video = null;
+  if (v) { v.pause(); v.removeAttribute('src'); v.load(); }
+  chet.el.classList.remove('in');
+}
+// Plays a moment; `done` fires when its line ends, or after the subtitle fallback if the clip can't play.
+function playMoment(m, done) {
+  const mo = m.moment, gl = chetGl();
+  if (!gl) return speakNative(m.text, done);
+  chetExit();
+  const v = document.createElement('video');
+  Object.assign(v, { src: mo.src, playsInline: true, preload: 'auto' });
+  chet.video = v;
+  Object.assign(chet.el, { width: mo.w, height: mo.h });
+  chet.el.style.aspectRatio = `${mo.w} / ${mo.h}`;
+  chet.el.className = `side-${mo.side || 'right'}`;
+  const fail = () => { if (chet.video !== v) return; chetExit(); speakNative(m.text, done); };
+  v.onended = () => { if (chet.video !== v) return; chetExit(); done(); };
+  v.onerror = fail;
+  v.addEventListener('playing', () => chet.el.classList.add('in'), { once: true });
+  v.play().then(() => chetFrame(v), () => { v.muted = true; v.play().then(() => chetFrame(v), fail); });
 }
 
 function say(m) {
@@ -68,10 +82,12 @@ function say(m) {
   let done = () => { if (fired) return; fired = true; if (m.tag === 'cold' && S?.phase === 'coldOpen') return sock.send({ t: 'next' }); if (m.tag?.startsWith('pitch:')) { pitchIdx = Number(m.tag.slice(6)) + 1; render(); if (S?.phase === 'hostDraft' && pitchIdx < 6) setTimeout(() => sock.send({ t: 'pitch', i: pitchIdx }), 400); return; } if (m.tag) sock.send({ t: 'readDone', seq: m.tag }); };
   speaking = m; duckBed();
   const ownLine = !m.tag?.startsWith('pitch:');
-  if (ownLine) hostMood('talk');
   const end = done;
-  done = () => { if (!fired && ownLine && speaking === m) { speaking = null; hostMood('idle'); duckBed(); } end(); };
-  if (m.url) {
+  done = () => { if (!fired && ownLine && speaking === m) { speaking = null; duckBed(); } end(); };
+  // A new line replaces whatever is playing, like swapping audio.src.
+  if (!m.moment) chetExit();
+  if (m.moment) { audio.pause(); playMoment(m, done); }
+  else if (m.url) {
     audio.src = m.url; audio.onended = done; audio.onerror = () => speakNative(m.text, done);
     audio.play().catch(() => speakNative(m.text, done));
   } else speakNative(m.text, done);
@@ -312,8 +328,7 @@ function hostDraft() {
 }
 
 function coldOpenView() {
-  const pic = S.host.anim ? '<div class="hostwrap camslot"></div>' : `<div class="hostwrap"><img class="hostimg" src="${S.host.img}" alt=""></div>`;
-  return `<div class="center">${pic}
+  return `<div class="center"><img class="logo" src="/theme/logo-cut.webp" alt="" style="height:30vh">
     <h1 class="gold" style="font-size:3.4vw;margin:1vw 0 0">${esc(S.host.name)}</h1><div class="subtitle" style="max-width:70vw">${esc(speaking?.text || '')}</div>
     <button data-nav data-act="next" style="margin-top:1.5vw">Skip ▶</button></div>`;
 }
@@ -509,7 +524,6 @@ function hostReact() {
   const r = settled(S.clue?.results, prev.clue?.id === S.clue?.id ? prev.clue?.results : [])
     || settled(S.final?.results, prev.final?.results);
   if (!r) return;
-  hostMood(r.verdict === 'correct' ? 'celebrate' : 'wrong', 4000);
   const inFinal = !S.clue?.results?.includes(r);
   // Show the real score change: overrides and penalty settings make it differ from the clue value.
   const delta = (P(r.pid)?.score ?? 0) - (prev.players?.find((x) => x.id === r.pid)?.score ?? 0);
@@ -528,7 +542,7 @@ function effects() {
     if (ph === 'ddWager') sting('daily-double.mp3');
     if (ph === 'finalWager') sting('final-reveal.mp3');
     thinkBed(ph === 'finalThink');
-    if (ph === 'podium') { sfx('fanfare'); podiumFx(); hostMood('celebrate', 8000); }
+    if (ph === 'podium') { sfx('fanfare'); podiumFx(); }
     if (ph === 'hostDraft') { pitchIdx = 0; sock.send({ t: 'pitch', i: 0 }); }
     if (ph === 'finalWheel') setTimeout(() => { const w = $('#wheel'); if (w) w.style.transform = `rotate(${w.dataset.target}deg)`; }, 300);
   }
@@ -571,7 +585,6 @@ function render() {
     if (html !== lastHtml) { app.innerHTML = html; lastHtml = html; if (!$('.clue .media video', app)) audio.muted = false; const box = $('.ovscroll', app); if (box && scroll != null && screen === lastScreen) box.scrollTop = scroll; }
     effects();
   }
-  updateCam();
   countdown($('#timer'), S.deadline);
   restoreFocus();
   if (keepZoom) effectsLight();
