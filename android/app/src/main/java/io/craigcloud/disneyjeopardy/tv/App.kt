@@ -140,7 +140,7 @@ private fun Game(ctl: Controller, s: GameState) {
         }
         ChetOverlay(ctl)
         val speak = ctl.speaking
-        if (speak != null && s.phase != "coldOpen" && speak.url == null && speak.moment == null) Box(Modifier.align(Alignment.BottomCenter).padding(bottom = 8.vw)) { Pill(speak.text) }
+        if (speak != null && s.phase != "coldOpen" && (if (speak.moment != null) ctl.chet == null else speak.url == null)) Box(Modifier.align(Alignment.BottomCenter).padding(bottom = 8.vw)) { Pill(speak.text) }
         when (ctl.overlay) {
             Overlay.boards -> { val m = ctl.mem(screen); Episodes(ctl, s, m) { preview = it }; RestoreFocus(m, s, screen) }
             Overlay.settings -> { val m = ctl.mem(screen); SettingsPanel(ctl, s, m); RestoreFocus(m, s, screen) }
