@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Mary Poppins, this super-long word is something to say when you don't know what to say.",
+          "clue": "Mary Poppins says this super-long word is something to say when you don't know what to say.",
           "answer": "Supercalifragilisticexpialidocious",
+          "prefix": "What is",
           "accept": [
             "supercalifragilisticexpialidocious"
           ],
@@ -43,8 +44,9 @@
         },
         {
           "value": 400,
-          "clue": "This actor played Bert, the chimney sweep, and also the old bank chairman in Mary Poppins.",
+          "clue": "This actor danced as Bert the chimney sweep and, under heavy makeup, the ancient bank chairman in Mary Poppins.",
           "answer": "Dick Van Dyke",
+          "prefix": "Who is",
           "accept": [
             "dick van dyke",
             "van dyke"
@@ -60,8 +62,9 @@
         },
         {
           "value": 600,
-          "clue": "Feed the Birds, Walt Disney's favourite song, is about a woman who sells breadcrumbs for this price per bag.",
+          "clue": "In 'Feed the Birds,' Walt Disney's favourite song, the bird woman sells breadcrumbs for this price per bag.",
           "answer": "Tuppence",
+          "prefix": "What is",
           "accept": [
             "tuppence",
             "two pence",
@@ -79,8 +82,9 @@
         },
         {
           "value": 800,
-          "clue": "Mary Poppins' chatty parrot-head umbrella handle was voiced by this actor, who also played her employer, Mr. Banks.",
+          "clue": "This actor voiced Mary Poppins' chatty parrot-head umbrella handle and also played her employer, Mr. Banks.",
           "answer": "David Tomlinson",
+          "prefix": "Who is",
           "accept": [
             "david tomlinson",
             "tomlinson"
@@ -96,8 +100,9 @@
         },
         {
           "value": 1000,
-          "clue": "Julie Andrews won Best Actress for Mary Poppins the same year this star got the film role Andrews had made famous on Broadway, Eliza Doolittle.",
+          "clue": "The year Julie Andrews won Best Actress for Mary Poppins, this star got Andrews' Broadway role of Eliza Doolittle on film.",
           "answer": "Audrey Hepburn",
+          "prefix": "Who is",
           "accept": [
             "audrey hepburn",
             "hepburn"
@@ -126,8 +131,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "You can fly! You can fly! You can fly! plays as you soar over London on this Fantasyland dark ride.",
+          "clue": "'You Can Fly! You Can Fly! You Can Fly!' plays as you soar over London on this Fantasyland dark ride.",
           "answer": "Peter Pan's Flight",
+          "prefix": "What is",
           "accept": [
             "peter pan's flight",
             "peter pans flight",
@@ -144,8 +150,9 @@
         },
         {
           "value": 400,
-          "clue": "On Seven Dwarfs Mine Train, the dwarfs sing this song as they work in the diamond mine.",
+          "clue": "The dwarfs sing this work song as you rattle through the diamond mine on Seven Dwarfs Mine Train.",
           "answer": "Heigh-Ho",
+          "prefix": "What is",
           "accept": [
             "heigh-ho",
             "heigh ho",
@@ -162,8 +169,9 @@
         },
         {
           "value": 600,
-          "clue": "In the Country Bear Jamboree, this huge, lazy-voiced bear strums his guitar and sings Blood on the Saddle.",
+          "clue": "This huge, lazy-voiced Country Bear Jamboree star strums his guitar through 'Blood on the Saddle.'",
           "answer": "Big Al",
+          "prefix": "Who is",
           "accept": [
             "big al"
           ],
@@ -178,8 +186,9 @@
         },
         {
           "value": 800,
-          "clue": "This legendary composer of Star Trek and Alien scores wrote the soaring music for Soarin'.",
+          "clue": "This legendary composer of the Star Trek and Alien scores wrote the soaring music for Soarin'.",
           "answer": "Jerry Goldsmith",
+          "prefix": "Who is",
           "accept": [
             "jerry goldsmith",
             "goldsmith"
@@ -195,8 +204,9 @@
         },
         {
           "value": 1000,
-          "clue": "Miracles from Molecules was the theme song of this Tomorrowland ride, where guests shrank smaller than a snowflake from 1967 to 1985.",
+          "clue": "'Miracles from Molecules' was the theme of this Tomorrowland ride that shrank guests smaller than a snowflake from 1967 to 1985.",
           "answer": "Adventure Thru Inner Space",
+          "prefix": "What is",
           "accept": [
             "adventure thru inner space",
             "adventure through inner space"
@@ -225,8 +235,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this boat ride",
+          "clue": "Name this boat ride.",
           "answer": "it's a small world",
+          "prefix": "What is",
           "accept": [
             "it's a small world",
             "its a small world",
@@ -254,8 +265,9 @@
         },
         {
           "value": 400,
-          "clue": "Which band headlines this coaster?",
+          "clue": "This band headlines the coaster seen here.",
           "answer": "Aerosmith",
+          "prefix": "Who are",
           "accept": [
             "aerosmith"
           ],
@@ -280,8 +292,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Main Street singing group",
+          "clue": "Name this Main Street singing group.",
           "answer": "The Dapper Dans",
+          "prefix": "Who are",
           "accept": [
             "dapper dans",
             "the dapper dans",
@@ -308,8 +321,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this World Showcase pavilion",
+          "clue": "Name this World Showcase pavilion.",
           "answer": "The American Adventure",
+          "prefix": "What is",
           "accept": [
             "the american adventure",
             "american adventure",
@@ -339,8 +353,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this show from its drummers",
+          "clue": "Name this show from its drummers.",
           "answer": "Walt Disney's Enchanted Tiki Room",
+          "prefix": "What is",
           "accept": [
             "enchanted tiki room",
             "tiki room",
@@ -381,8 +396,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At Casey's Corner on Magic Kingdom's Main Street, a ragtime musician plays this instrument.",
+          "clue": "A ragtime musician tickles this instrument at Casey's Corner on Magic Kingdom's Main Street.",
           "answer": "Piano",
+          "prefix": "What is",
           "accept": [
             "piano",
             "the piano"
@@ -398,8 +414,9 @@
         },
         {
           "value": 400,
-          "clue": "Mariachi Cobre is a mariachi band that performs at this World Showcase pavilion at EPCOT.",
+          "clue": "The band Mariachi Cobre serenades guests at this World Showcase pavilion at EPCOT.",
           "answer": "Mexico",
+          "prefix": "Where is",
           "accept": [
             "mexico",
             "mexico pavilion"
@@ -415,8 +432,9 @@
         },
         {
           "value": 600,
-          "clue": "This EPCOT group of custodians turns trash cans and buckets into a percussion show.",
+          "clue": "This EPCOT crew of custodians turns trash cans and buckets into a percussion show.",
           "answer": "The JAMMitors",
+          "prefix": "Who are",
           "accept": [
             "jammitors",
             "the jammitors"
@@ -432,8 +450,9 @@
         },
         {
           "value": 800,
-          "clue": "At EPCOT's Japan pavilion, Matsuriza performers play these traditional giant Japanese drums.",
+          "clue": "At EPCOT's Japan pavilion, Matsuriza performers pound these giant traditional Japanese drums.",
           "answer": "Taiko",
+          "prefix": "What are",
           "accept": [
             "taiko",
             "taiko drums"
@@ -449,8 +468,9 @@
         },
         {
           "value": 1000,
-          "clue": "This Disneyland marching band has played on Main Street, U.S.A. since opening day in 1955.",
+          "clue": "This marching band has played Main Street, U.S.A. since Disneyland's opening day in 1955.",
           "answer": "The Disneyland Band",
+          "prefix": "What is",
           "accept": [
             "disneyland band",
             "the disneyland band"
@@ -479,8 +499,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At Hollywood Studios, peppy toy-box versions of You've Got a Friend in Me play in this land.",
+          "clue": "Peppy toy-box versions of 'You've Got a Friend in Me' play throughout this Hollywood Studios land.",
           "answer": "Toy Story Land",
+          "prefix": "Where is",
           "accept": [
             "toy story land",
             "toy story"
@@ -498,6 +519,7 @@
           "value": 400,
           "clue": "Futuristic, synth-heavy area music hums through this Magic Kingdom land, home of Space Mountain.",
           "answer": "Tomorrowland",
+          "prefix": "Where is",
           "accept": [
             "tomorrowland"
           ],
@@ -514,6 +536,7 @@
           "value": 600,
           "clue": "Banjos, fiddles and cowboy tunes fill this land, home of Big Thunder Mountain Railroad.",
           "answer": "Frontierland",
+          "prefix": "Where is",
           "accept": [
             "frontierland"
           ],
@@ -528,8 +551,9 @@
         },
         {
           "value": 800,
-          "clue": "Fife-and-drum and colonial-era music plays in this Magic Kingdom land, home of the Hall of Presidents.",
+          "clue": "Fife-and-drum and colonial-era music sets the mood in this Magic Kingdom land, home of the Hall of Presidents.",
           "answer": "Liberty Square",
+          "prefix": "Where is",
           "accept": [
             "liberty square"
           ],
@@ -544,8 +568,9 @@
         },
         {
           "value": 1000,
-          "clue": "Grim Grinning Ghosts, which loops through the Haunted Mansion's queue, was composed by this Disney staff composer, with lyrics by X Atencio.",
+          "clue": "This Disney staff composer wrote 'Grim Grinning Ghosts,' the Haunted Mansion's theme, with lyrics by X Atencio.",
           "answer": "Buddy Baker",
+          "prefix": "Who is",
           "accept": [
             "buddy baker"
           ],

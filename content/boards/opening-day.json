@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Magic Kingdom at Walt Disney World opened on October 1st of this year.",
           "answer": "1971",
+          "prefix": "What is",
           "accept": [
             "1971",
             "nineteen seventy one",
@@ -45,8 +46,9 @@
         },
         {
           "value": 400,
-          "clue": "EPCOT Center opened in 1982 on the same date Magic Kingdom opened. What date?",
+          "clue": "EPCOT Center opened in 1982 on this date, the same month and day Magic Kingdom had opened.",
           "answer": "October 1",
+          "prefix": "What is",
           "accept": [
             "october 1",
             "10/1",
@@ -67,6 +69,7 @@
           "value": 600,
           "clue": "Disney's Hollywood Studios opened in 1989 under this original name.",
           "answer": "Disney-MGM Studios",
+          "prefix": "What is",
           "accept": [
             "disney-mgm studios",
             "disney mgm studios",
@@ -86,6 +89,7 @@
           "value": 800,
           "clue": "Disneyland's July 1955 preview day was invitation-only, yet about half of the 28,000 guests got in using these.",
           "answer": "Counterfeit tickets",
+          "prefix": "What are",
           "accept": [
             "counterfeit tickets",
             "fake tickets",
@@ -105,8 +109,9 @@
         },
         {
           "value": 1000,
-          "clue": "Disneyland's chaotic opening day in 1955 earned this gloomy nickname from employees.",
+          "clue": "Employees gave Disneyland's chaotic 1955 opening day this gloomy nickname.",
           "answer": "Black Sunday",
+          "prefix": "What is",
           "accept": [
             "black sunday"
           ],
@@ -134,8 +139,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disney's first full-length animated feature premiered in December 1937.",
+          "clue": "Disney's first full-length animated feature, this film premiered in December 1937.",
           "answer": "Snow White and the Seven Dwarfs",
+          "prefix": "What is",
           "accept": [
             "snow white and the seven dwarfs",
             "snow white",
@@ -154,6 +160,7 @@
           "value": 400,
           "clue": "Mickey Mouse's birthday is November 18th because this cartoon opened that day in 1928.",
           "answer": "Steamboat Willie",
+          "prefix": "What is",
           "accept": [
             "steamboat willie"
           ],
@@ -170,6 +177,7 @@
           "value": 600,
           "clue": "This 1940 film premiered with a special stereo sound system called Fantasound.",
           "answer": "Fantasia",
+          "prefix": "What is",
           "accept": [
             "fantasia"
           ],
@@ -186,6 +194,7 @@
           "value": 800,
           "clue": "In 1994, The Lion King opened first in two theaters: Radio City Music Hall and this Hollywood movie palace.",
           "answer": "El Capitan Theatre",
+          "prefix": "What is",
           "accept": [
             "el capitan theatre",
             "el capitan",
@@ -203,8 +212,9 @@
         },
         {
           "value": 1000,
-          "clue": "Snow White premiered at this Los Angeles theater, which is now recreated as a restaurant at Disney California Adventure.",
+          "clue": "Snow White premiered at this Los Angeles theater, now recreated as a restaurant at Disney California Adventure.",
           "answer": "Carthay Circle Theatre",
+          "prefix": "What is",
           "accept": [
             "carthay circle theatre",
             "carthay circle",
@@ -234,8 +244,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this opening-day park icon",
+          "clue": "Name this opening-day park icon.",
           "answer": "Spaceship Earth",
+          "prefix": "What is",
           "accept": [
             "spaceship earth"
           ],
@@ -260,8 +271,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this opening-day park icon",
+          "clue": "Name this opening-day park icon.",
           "answer": "The Tree of Life",
+          "prefix": "What is",
           "accept": [
             "the tree of life",
             "tree of life"
@@ -287,8 +299,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this castle",
+          "clue": "Name this castle.",
           "answer": "Sleeping Beauty Castle",
+          "prefix": "What is",
           "accept": [
             "sleeping beauty castle",
             "disneyland castle",
@@ -315,8 +328,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the attraction inside this mountain",
+          "clue": "This attraction runs inside the mountain seen here.",
           "answer": "Matterhorn Bobsleds",
+          "prefix": "What is",
           "accept": [
             "matterhorn bobsleds",
             "matterhorn",
@@ -343,8 +357,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this volcano",
+          "clue": "Name this volcano.",
           "answer": "Mount Prometheus",
+          "prefix": "What is",
           "accept": [
             "mount prometheus",
             "mt prometheus",
@@ -387,6 +402,7 @@
           "value": 200,
           "clue": "This boat ride first opened at the 1964 New York World's Fair before moving to Disneyland.",
           "answer": "It's a Small World",
+          "prefix": "What is",
           "accept": [
             "it's a small world",
             "it is a small world",
@@ -406,6 +422,7 @@
           "value": 400,
           "clue": "This roller coaster in the dark opened in Magic Kingdom's Tomorrowland in 1975.",
           "answer": "Space Mountain",
+          "prefix": "What is",
           "accept": [
             "space mountain"
           ],
@@ -420,8 +437,9 @@
         },
         {
           "value": 600,
-          "clue": "This Disneyland boat ride opened in 1967, just months after Walt Disney died. He had worked on it himself.",
+          "clue": "Walt Disney worked on this Disneyland boat ride himself, but it opened in 1967, months after he died.",
           "answer": "Pirates of the Caribbean",
+          "prefix": "What is",
           "accept": [
             "pirates of the caribbean",
             "pirates"
@@ -439,6 +457,7 @@
           "value": 800,
           "clue": "This trackless Star Wars attraction opened at Disney's Hollywood Studios in December 2019.",
           "answer": "Star Wars: Rise of the Resistance",
+          "prefix": "What is",
           "accept": [
             "star wars: rise of the resistance",
             "rise of the resistance",
@@ -457,6 +476,7 @@
           "value": 1000,
           "clue": "Opened in 1963, this Disneyland show was the first attraction to star Audio-Animatronics.",
           "answer": "Walt Disney's Enchanted Tiki Room",
+          "prefix": "What is",
           "accept": [
             "walt disney's enchanted tiki room",
             "enchanted tiki room",
@@ -487,8 +507,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disneyland's live opening-day TV special in 1955 had three hosts, including this actor who later became president.",
+          "clue": "This actor and future president was one of three hosts of Disneyland's live opening-day TV special in 1955.",
           "answer": "Ronald Reagan",
+          "prefix": "Who is",
           "accept": [
             "ronald reagan",
             "reagan"
@@ -504,8 +525,9 @@
         },
         {
           "value": 400,
-          "clue": "Walt's older brother waited to retire until Walt Disney World opened, and he dedicated it in October 1971. Who was he?",
+          "clue": "Walt's older brother, this man put off retiring until he had dedicated Walt Disney World in October 1971.",
           "answer": "Roy O. Disney",
+          "prefix": "Who is",
           "accept": [
             "roy o. disney",
             "roy",
@@ -525,6 +547,7 @@
           "value": 600,
           "clue": "On Disneyland's hot opening day, women's high heels sank into this freshly laid material.",
           "answer": "Asphalt",
+          "prefix": "What is",
           "accept": [
             "asphalt",
             "blacktop",
@@ -544,6 +567,7 @@
           "value": 800,
           "clue": "A plumbers' strike meant Walt had to choose between finishing the restrooms or these before Disneyland opened.",
           "answer": "Drinking fountains",
+          "prefix": "What are",
           "accept": [
             "drinking fountains",
             "drinking fountain",
@@ -564,6 +588,7 @@
           "value": 1000,
           "clue": "This college student is famous for buying the very first ticket to Disneyland.",
           "answer": "Dave MacPherson",
+          "prefix": "Who is",
           "accept": [
             "dave macpherson",
             "david macpherson",

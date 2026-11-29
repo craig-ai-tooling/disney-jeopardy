@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At the start of Monsters, Inc., the monster city is powered by collecting children's... what?",
+          "clue": "At the start of Monsters, Inc., Monstropolis is powered by collecting these from children.",
           "answer": "Screams",
+          "prefix": "What are",
           "accept": [
             "screams",
             "scream",
@@ -46,8 +47,9 @@
         },
         {
           "value": 400,
-          "clue": "Sulley is the nickname of this top scarer, whose full name starts with James P.",
+          "clue": "This top scarer goes by Sulley, short for a full name that starts with James P.",
           "answer": "James P. Sullivan",
+          "prefix": "Who is",
           "accept": [
             "james p. sullivan",
             "james p sullivan",
@@ -65,8 +67,9 @@
         },
         {
           "value": 600,
-          "clue": "George Sanderson triggers a 2319 alert and gets shaved when he comes back with one of these stuck to his fur.",
+          "clue": "George Sanderson triggers a 2319 alert and gets shaved when he comes back with this stuck to his fur.",
           "answer": "A sock",
+          "prefix": "What is",
           "accept": [
             "a sock",
             "sock",
@@ -83,8 +86,9 @@
         },
         {
           "value": 800,
-          "clue": "Pixar story artist Bob Peterson voiced this slug-like dispatcher who is always watching. Always.",
+          "clue": "Pixar story artist Bob Peterson voices this slug-like dispatcher, who is always watching. Always.",
           "answer": "Roz",
+          "prefix": "Who is",
           "accept": [
             "roz",
             "agent roz"
@@ -102,6 +106,7 @@
           "value": 1000,
           "clue": "Exiled to the Himalayas, the Abominable Snowman offers Mike and Sulley yellow snow cones in this flavor.",
           "answer": "Lemon",
+          "prefix": "What is",
           "accept": [
             "lemon"
           ],
@@ -129,8 +134,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Jiminy Cricket sings this dreamy song about wishing on a star at night in Pinocchio.",
+          "clue": "Jiminy Cricket sings this dreamy Pinocchio song about making a wish at night.",
           "answer": "When You Wish Upon a Star",
+          "prefix": "What is",
           "accept": [
             "when you wish upon a star",
             "when you wish"
@@ -146,8 +152,9 @@
         },
         {
           "value": 400,
-          "clue": "Cinderella sings this song about dreams while getting ready for her chores.",
+          "clue": "Cinderella sings this song about dreams as she wakes up to start her chores.",
           "answer": "A Dream Is a Wish Your Heart Makes",
+          "prefix": "What is",
           "accept": [
             "a dream is a wish your heart makes",
             "a dream is a wish"
@@ -165,6 +172,7 @@
           "value": 600,
           "clue": "In Frozen 2, Queen Iduna sings young Elsa and Anna to sleep with this lullaby about a magical river.",
           "answer": "All Is Found",
+          "prefix": "What is",
           "accept": [
             "all is found"
           ],
@@ -179,8 +187,9 @@
         },
         {
           "value": 800,
-          "clue": "Mary Poppins uses reverse psychology to get Jane and Michael to sleep with this lullaby.",
+          "clue": "Mary Poppins uses reverse psychology to send Jane and Michael to sleep with this lullaby.",
           "answer": "Stay Awake",
+          "prefix": "What is",
           "accept": [
             "stay awake"
           ],
@@ -195,8 +204,9 @@
         },
         {
           "value": 1000,
-          "clue": "In 1941, Mrs. Jumbo cradles her son through the bars of her cage during this Oscar-nominated lullaby.",
+          "clue": "Mrs. Jumbo cradles her son through the bars of her cage during this Oscar-nominated 1941 lullaby.",
           "answer": "Baby Mine",
+          "prefix": "What is",
           "accept": [
             "baby mine"
           ],
@@ -224,8 +234,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the movie from this bedroom",
+          "clue": "This movie features the bedroom seen here.",
           "answer": "Toy Story",
+          "prefix": "What is",
           "accept": [
             "toy story"
           ],
@@ -250,8 +261,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the movie from this nursery",
+          "clue": "This movie features the nursery seen here.",
           "answer": "Peter Pan",
+          "prefix": "What is",
           "accept": [
             "peter pan"
           ],
@@ -276,8 +288,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the movie from this glowing door",
+          "clue": "This movie features the glowing door seen here.",
           "answer": "Encanto",
+          "prefix": "What is",
           "accept": [
             "encanto"
           ],
@@ -302,8 +315,9 @@
         },
         {
           "value": 800,
-          "clue": "Seven tiny beds tucked under the rafters. Name the movie.",
+          "clue": "Seven tiny beds tucked under the rafters belong in this movie.",
           "answer": "Snow White and the Seven Dwarfs",
+          "prefix": "What is",
           "accept": [
             "snow white and the seven dwarfs",
             "snow white"
@@ -328,8 +342,9 @@
         },
         {
           "value": 1000,
-          "clue": "Painted walls and a window high above the forest. Name the movie.",
+          "clue": "Painted walls and a window high above the forest belong in this movie.",
           "answer": "Tangled",
+          "prefix": "What is",
           "accept": [
             "tangled"
           ],
@@ -364,6 +379,7 @@
           "value": 200,
           "clue": "The castle at Disneyland Park is named for this sleepy princess.",
           "answer": "Sleeping Beauty",
+          "prefix": "Who is",
           "accept": [
             "sleeping beauty",
             "aurora",
@@ -380,8 +396,9 @@
         },
         {
           "value": 400,
-          "clue": "This nighttime water show lights up Paradise Bay at Disney California Adventure with fountains, mist screens and color.",
+          "clue": "Fountains, mist screens and color light up Paradise Bay at Disney California Adventure in this nighttime water show.",
           "answer": "World of Color",
+          "prefix": "What is",
           "accept": [
             "world of color"
           ],
@@ -396,8 +413,9 @@
         },
         {
           "value": 600,
-          "clue": "This EPCOT nighttime spectacular, subtitled The Symphony of Us, debuted in December 2023.",
+          "clue": "Subtitled The Symphony of Us, this EPCOT nighttime spectacular debuted in December 2023.",
           "answer": "Luminous",
+          "prefix": "What is",
           "accept": [
             "luminous",
             "luminous the symphony of us"
@@ -413,8 +431,9 @@
         },
         {
           "value": 800,
-          "clue": "Magic Kingdom's fireworks show for Walt Disney World's 50th anniversary, from 2021 to 2023, was called this.",
+          "clue": "Magic Kingdom celebrated Walt Disney World's 50th anniversary from 2021 to 2023 with this fireworks show.",
           "answer": "Disney Enchantment",
+          "prefix": "What is",
           "accept": [
             "disney enchantment",
             "enchantment"
@@ -430,8 +449,9 @@
         },
         {
           "value": 1000,
-          "clue": "This Disneyland Paris nighttime show ran from 2012 to 2017 for the park's 20th anniversary, before Disney Illuminations.",
+          "clue": "Before Disney Illuminations, this Disneyland Paris nighttime show ran from 2012 to 2017 for the park's 20th anniversary.",
           "answer": "Disney Dreams!",
+          "prefix": "What is",
           "accept": [
             "disney dreams",
             "disney dreams!",
@@ -463,6 +483,7 @@
           "value": 200,
           "clue": "This yawning dwarf can barely keep his eyes open in Snow White and the Seven Dwarfs.",
           "answer": "Sleepy",
+          "prefix": "Who is",
           "accept": [
             "sleepy"
           ],
@@ -479,6 +500,7 @@
           "value": 400,
           "clue": "Peter Pan's directions to Neverland: second star to the right and straight on till this.",
           "answer": "Morning",
+          "prefix": "What is",
           "accept": [
             "morning",
             "till morning"
@@ -496,6 +518,7 @@
           "value": 600,
           "clue": "In the 1951 film, Alice's whole trip through Wonderland turns out to be this.",
           "answer": "A dream",
+          "prefix": "What is",
           "accept": [
             "a dream",
             "dream",
@@ -514,6 +537,7 @@
           "value": 800,
           "clue": "At the end of Fantasia, the terrifying Night on Bald Mountain gives way at dawn to this hymn.",
           "answer": "Ave Maria",
+          "prefix": "What is",
           "accept": [
             "ave maria"
           ],
@@ -528,8 +552,9 @@
         },
         {
           "value": 1000,
-          "clue": "This 1933 Silly Symphony follows a baby and his toy dog on a journey through a dream world.",
+          "clue": "A baby and his toy dog journey through a dream world in this 1933 Silly Symphony.",
           "answer": "Lullaby Land",
+          "prefix": "What is",
           "accept": [
             "lullaby land"
           ],

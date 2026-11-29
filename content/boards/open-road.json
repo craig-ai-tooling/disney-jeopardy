@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In A Goofy Movie, Goofy drags his teenage son on a cross-country fishing trip. Name the son.",
+          "clue": "In A Goofy Movie, Goofy drags this teenage son on a cross-country fishing trip.",
           "answer": "Max",
+          "prefix": "Who is",
           "accept": [
             "max",
             "max goof"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "Max tells his crush he'll be onstage with this pop star at a big concert.",
           "answer": "Powerline",
+          "prefix": "Who is",
           "accept": [
             "powerline",
             "power line"
@@ -61,8 +63,9 @@
         },
         {
           "value": 600,
-          "clue": "Goofy's plan is to fish at Lake Destiny in this state.",
+          "clue": "Goofy plans to fish at Lake Destiny in this state.",
           "answer": "Idaho",
+          "prefix": "Where is",
           "accept": [
             "idaho"
           ],
@@ -79,6 +82,7 @@
           "value": 800,
           "clue": "Max secretly changes the map route so they end up in this city for the concert.",
           "answer": "Los Angeles",
+          "prefix": "Where is",
           "accept": [
             "los angeles",
             "la",
@@ -97,6 +101,7 @@
           "value": 1000,
           "clue": "This R&B singer provided the singing voice of Powerline in A Goofy Movie.",
           "answer": "Tevin Campbell",
+          "prefix": "Who is",
           "accept": [
             "tevin campbell",
             "tevin"
@@ -125,8 +130,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Moana, Moana sails across the ocean to return the heart of this island goddess.",
+          "clue": "Moana sails across the ocean to return the heart of this island goddess.",
           "answer": "Te Fiti",
+          "prefix": "Who is",
           "accept": [
             "te fiti",
             "tefiti"
@@ -144,6 +150,7 @@
           "value": 400,
           "clue": "In The Rescuers Down Under, Bernard and Bianca fly an albatross airline to this country to rescue a boy.",
           "answer": "Australia",
+          "prefix": "Where is",
           "accept": [
             "australia"
           ],
@@ -158,8 +165,9 @@
         },
         {
           "value": 600,
-          "clue": "In Luca, Luca and Alberto dream of buying one of these Italian scooters and riding around the world.",
+          "clue": "In Luca, Luca and Alberto dream of buying this Italian scooter and riding it around the world.",
           "answer": "A Vespa",
+          "prefix": "What is",
           "accept": [
             "vespa",
             "a vespa"
@@ -177,6 +185,7 @@
           "value": 800,
           "clue": "In Brother Bear, Kenai must journey to the mountain where these touch the earth.",
           "answer": "The lights",
+          "prefix": "What are",
           "accept": [
             "lights",
             "the lights",
@@ -196,8 +205,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Bolt, the superdog is accidentally shipped to this city, then crosses the country back to Hollywood.",
+          "clue": "Bolt the superdog is accidentally shipped to this city, then crosses the country back to Hollywood.",
           "answer": "New York City",
+          "prefix": "Where is",
           "accept": [
             "new york",
             "new york city",
@@ -228,8 +238,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The license plate reads K A C H O W. Who's driving?",
+          "clue": "This character's license plate reads K A C H O W.",
           "answer": "Lightning McQueen",
+          "prefix": "Who is",
           "accept": [
             "lightning mcqueen",
             "lightning",
@@ -246,8 +257,9 @@
         },
         {
           "value": 400,
-          "clue": "The license plate reads 2 N F N T Y. Who's driving?",
+          "clue": "This character's license plate reads 2 N F N T Y.",
           "answer": "Buzz Lightyear",
+          "prefix": "Who is",
           "accept": [
             "buzz",
             "buzz lightyear"
@@ -263,8 +275,9 @@
         },
         {
           "value": 600,
-          "clue": "The license plate reads J S T K P S W M. Who's driving?",
+          "clue": "This character's license plate reads J S T K P S W M.",
           "answer": "Dory",
+          "prefix": "Who is",
           "accept": [
             "dory"
           ],
@@ -279,8 +292,9 @@
         },
         {
           "value": 800,
-          "clue": "The license plate reads B B D B O O. Who's driving?",
+          "clue": "This character's license plate reads B B D B O O.",
           "answer": "Fairy Godmother",
+          "prefix": "Who is",
           "accept": [
             "fairy godmother",
             "the fairy godmother"
@@ -296,8 +310,9 @@
         },
         {
           "value": 1000,
-          "clue": "The license plate reads A N Y 1 C N C K. Whose motto is this?",
+          "clue": "The license plate A N Y 1 C N C K spells out this character's motto.",
           "answer": "Auguste Gusteau",
+          "prefix": "Who is",
           "accept": [
             "gusteau",
             "auguste gusteau",
@@ -329,6 +344,7 @@
           "value": 200,
           "clue": "This Cars Land thrill ride races you side by side through red rock mountains.",
           "answer": "Radiator Springs Racers",
+          "prefix": "What is",
           "accept": [
             "radiator springs racers"
           ],
@@ -352,8 +368,9 @@
         },
         {
           "value": 400,
-          "clue": "Which Cars Land ride is this?",
+          "clue": "Name this Cars Land ride.",
           "answer": "Luigi's Rollickin' Roadsters",
+          "prefix": "What is",
           "accept": [
             "luigi's rollickin' roadsters",
             "luigis rollickin roadsters",
@@ -380,8 +397,9 @@
         },
         {
           "value": 600,
-          "clue": "Which Cars Land ride is this?",
+          "clue": "Name this Cars Land ride.",
           "answer": "Mater's Junkyard Jamboree",
+          "prefix": "What is",
           "accept": [
             "mater's junkyard jamboree",
             "maters junkyard jamboree",
@@ -408,8 +426,9 @@
         },
         {
           "value": 800,
-          "clue": "You can grab churros and soft serve from giant orange traffic cones at this Cars Land stop.",
+          "clue": "Churros and soft serve come from giant orange traffic cones at this Cars Land stop.",
           "answer": "Cozy Cone Motel",
+          "prefix": "What is",
           "accept": [
             "cozy cone",
             "cozy cone motel",
@@ -437,6 +456,7 @@
           "value": 1000,
           "clue": "Radiator Springs Racers' ride system was adapted from this EPCOT attraction's slot-car technology.",
           "answer": "Test Track",
+          "prefix": "What is",
           "accept": [
             "test track"
           ],
@@ -469,8 +489,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Cars, Lightning McQueen's rusty tow truck best friend is named this.",
+          "clue": "In Cars, Lightning McQueen's rusty tow truck best friend goes by this name.",
           "answer": "Mater",
+          "prefix": "Who is",
           "accept": [
             "mater",
             "tow mater"
@@ -488,6 +509,7 @@
           "value": 400,
           "clue": "The real Route 66 starts in this big Illinois city.",
           "answer": "Chicago",
+          "prefix": "Where is",
           "accept": [
             "chicago"
           ],
@@ -504,6 +526,7 @@
           "value": 600,
           "clue": "The Cozy Cone Motel was inspired by real Route 66 motels where you sleep in rooms shaped like these.",
           "answer": "Teepees",
+          "prefix": "What are",
           "accept": [
             "teepees",
             "tipis",
@@ -524,6 +547,7 @@
           "value": 800,
           "clue": "Cars Land's Cadillac Range honors this Texas art installation of half-buried cars near Amarillo.",
           "answer": "Cadillac Ranch",
+          "prefix": "What is",
           "accept": [
             "cadillac ranch"
           ],
@@ -540,6 +564,7 @@
           "value": 1000,
           "clue": "Ramone's House of Body Art was inspired by this Art Deco gas station in Shamrock, Texas.",
           "answer": "U-Drop Inn",
+          "prefix": "What is",
           "accept": [
             "u-drop inn",
             "u drop inn",

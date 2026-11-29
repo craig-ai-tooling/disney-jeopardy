@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "This tentacle-bearded captain of the Flying Dutchman keeps his heart locked in a chest.",
           "answer": "Davy Jones",
+          "prefix": "Who is",
           "accept": [
             "davy jones",
             "davey jones"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "At the start of The Curse of the Black Pearl, Will Turner works at this trade.",
           "answer": "Blacksmith",
+          "prefix": "What is",
           "accept": [
             "blacksmith",
             "a blacksmith",
@@ -65,6 +67,7 @@
           "value": 600,
           "clue": "Barbossa's cursed crew are revealed as skeletons whenever they step into this.",
           "answer": "Moonlight",
+          "prefix": "What is",
           "accept": [
             "moonlight",
             "moon light",
@@ -83,6 +86,7 @@
           "value": 800,
           "clue": "This Rolling Stones guitarist plays Jack Sparrow's father, Captain Teague.",
           "answer": "Keith Richards",
+          "prefix": "Who is",
           "accept": [
             "keith richards"
           ],
@@ -97,8 +101,9 @@
         },
         {
           "value": 1000,
-          "clue": "Before Jack Sparrow's Black Pearl was burned and rebuilt, the East India Trading Company merchant ship carried this name.",
+          "clue": "Before it was burned and rebuilt as the Black Pearl, Jack's East India Trading Company merchant ship carried this name.",
           "answer": "The Wicked Wench",
+          "prefix": "What is",
           "accept": [
             "wicked wench",
             "the wicked wench"
@@ -129,6 +134,7 @@
           "value": 200,
           "clue": "Captain Hook's hand was eaten by this animal, which now follows him around ticking.",
           "answer": "Crocodile",
+          "prefix": "What is",
           "accept": [
             "crocodile",
             "a crocodile",
@@ -150,6 +156,7 @@
           "value": 400,
           "clue": "In Treasure Planet, Jim Hawkins befriends this half-robot cook, the ship's secret pirate.",
           "answer": "John Silver",
+          "prefix": "Who is",
           "accept": [
             "john silver",
             "long john silver",
@@ -168,6 +175,7 @@
           "value": 600,
           "clue": "In this Disney Junior series, a young pirate crew in Never Land keeps outsmarting Captain Hook.",
           "answer": "Jake and the Never Land Pirates",
+          "prefix": "What is",
           "accept": [
             "jake and the never land pirates",
             "jake",
@@ -186,6 +194,7 @@
           "value": 800,
           "clue": "In Moana, these tiny coconut-armored pirates attack Moana and Maui's canoe.",
           "answer": "Kakamora",
+          "prefix": "Who are",
           "accept": [
             "kakamora",
             "kakamoras",
@@ -204,6 +213,7 @@
           "value": 1000,
           "clue": "In Treasure Planet, Jim sails across the galaxy aboard this solar-sail ship.",
           "answer": "RLS Legacy",
+          "prefix": "What is",
           "accept": [
             "rls legacy",
             "legacy",
@@ -234,8 +244,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This object comes from which Disney film?",
+          "clue": "This Disney film is home to the object seen here.",
           "answer": "Peter Pan",
+          "prefix": "What is",
           "accept": [
             "peter pan",
             "return to never land"
@@ -256,8 +267,9 @@
         },
         {
           "value": 400,
-          "clue": "This object comes from which film franchise?",
+          "clue": "This film franchise is home to the object seen here.",
           "answer": "Pirates of the Caribbean",
+          "prefix": "What is",
           "accept": [
             "pirates of the caribbean",
             "pirates",
@@ -283,8 +295,9 @@
         },
         {
           "value": 600,
-          "clue": "This treasure comes from which Disney film?",
+          "clue": "This Disney film is home to the treasure seen here.",
           "answer": "Moana",
+          "prefix": "What is",
           "accept": [
             "moana"
           ],
@@ -304,8 +317,9 @@
         },
         {
           "value": 800,
-          "clue": "This treasure comes from which Disney film?",
+          "clue": "This Disney film is home to the treasure seen here.",
           "answer": "Treasure Planet",
+          "prefix": "What is",
           "accept": [
             "treasure planet"
           ],
@@ -325,8 +339,9 @@
         },
         {
           "value": 1000,
-          "clue": "This treasure comes from which Disney film?",
+          "clue": "This Disney film is home to the treasure seen here.",
           "answer": "The Rescuers",
+          "prefix": "What is",
           "accept": [
             "the rescuers",
             "rescuers"
@@ -360,8 +375,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which attraction is this?",
+          "clue": "Name this attraction.",
           "answer": "Pirates of the Caribbean",
+          "prefix": "What is",
           "accept": [
             "pirates of the caribbean",
             "pirates",
@@ -389,8 +405,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Disneyland river island",
+          "clue": "Name this Disneyland river island.",
           "answer": "Tom Sawyer Island",
+          "prefix": "Where is",
           "accept": [
             "tom sawyer island",
             "pirate's lair on tom sawyer island",
@@ -418,8 +435,9 @@
         },
         {
           "value": 600,
-          "clue": "This pirate-themed land, with a full-size ship in its harbor, opened in 2016 at which Disney park?",
+          "clue": "This pirate-themed land, with a full-size ship in its harbor, opened in 2016 at this park.",
           "answer": "Shanghai Disneyland",
+          "prefix": "Where is",
           "accept": [
             "shanghai disneyland",
             "shanghai",
@@ -448,6 +466,7 @@
           "value": 800,
           "clue": "Disneyland Paris's Pirates of the Caribbean, seen here, sails in this land, home of Skull Rock too.",
           "answer": "Adventureland",
+          "prefix": "Where is",
           "accept": [
             "adventureland",
             "adventure land"
@@ -474,6 +493,7 @@
           "value": 1000,
           "clue": "Magic Kingdom's Pirates fortress, seen here, is inspired by El Morro, a real fort in this Caribbean city.",
           "answer": "San Juan, Puerto Rico",
+          "prefix": "Where is",
           "accept": [
             "san juan, puerto rico",
             "old san juan",
@@ -515,6 +535,7 @@
           "value": 200,
           "clue": "This actor swaggers through the Pirates films as Captain Jack Sparrow.",
           "answer": "Johnny Depp",
+          "prefix": "Who is",
           "accept": [
             "johnny depp",
             "depp"
@@ -530,8 +551,9 @@
         },
         {
           "value": 400,
-          "clue": "This actress plays Elizabeth Swann.",
+          "clue": "This actress plays governor's daughter turned Pirate King Elizabeth Swann.",
           "answer": "Keira Knightley",
+          "prefix": "Who is",
           "accept": [
             "keira knightley",
             "keira knightly",
@@ -551,6 +573,7 @@
           "value": 600,
           "clue": "This actor plays the blacksmith-turned-pirate Will Turner.",
           "answer": "Orlando Bloom",
+          "prefix": "Who is",
           "accept": [
             "orlando bloom",
             "bloom"
@@ -568,6 +591,7 @@
           "value": 800,
           "clue": "This actor plays Commodore James Norrington, who wins Elizabeth's hand but never her heart.",
           "answer": "Jack Davenport",
+          "prefix": "Who is",
           "accept": [
             "jack davenport",
             "davenport"
@@ -583,8 +607,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Dead Men Tell No Tales, this Oscar winner plays the ghostly Captain Salazar.",
+          "clue": "This Oscar winner plays the ghostly Captain Salazar in Dead Men Tell No Tales.",
           "answer": "Javier Bardem",
+          "prefix": "Who is",
           "accept": [
             "javier bardem",
             "bardem"
