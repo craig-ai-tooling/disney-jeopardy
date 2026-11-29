@@ -328,8 +328,9 @@ function hostDraft() {
 }
 
 function coldOpenView() {
-  return `<div class="center"><img class="logo" src="/theme/logo-cut.webp" alt="" style="height:30vh">
-    <h1 class="gold" style="font-size:3.4vw;margin:1vw 0 0">${esc(S.host.name)}</h1><div class="subtitle" style="max-width:70vw">${esc(speaking?.text || '')}</div>
+  // Chet's cold-open clip enters on the right, so the transcript keeps to the left of him.
+  return `<div class="center" style="padding-right:40vw"><img class="logo" src="/theme/logo-cut.webp" alt="" style="height:30vh">
+    <h1 class="gold" style="font-size:3.4vw;margin:1vw 0 0">${esc(S.host.name)}</h1><div class="subtitle" style="max-width:52vw">${esc(speaking?.text || '')}</div>
     <button data-nav data-act="next" style="margin-top:1.5vw">Skip ▶</button></div>`;
 }
 

@@ -209,13 +209,14 @@ fun Subtitle(t: String, size: Float = 1.9f) = Txt(t, size, Modifier.padding(vert
 @Composable
 fun ColdOpen(ctl: Controller, s: GameState, mem: FocusMemory) {
     mem.default = "next"
-    Center {
+    // Chet's cold-open clip enters on the right, so the transcript keeps to the left of him.
+    Box(Modifier.fillMaxWidth().padding(end = 40.vw)) { Center {
         Spacer(Modifier.height(30.vw))
         GoldText(s.host?.name ?: "", 3.4f, Modifier.padding(top = 1.vw))
         Subtitle(ctl.speaking?.text ?: "")
         Spacer(Modifier.height(1.vw))
         TvButton("Skip ▶", "next", mem) { ctl.send("next") }
-    }
+    } }
 }
 
 @Composable
