@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Mary Poppins' umbrella has a handle shaped like the head of this talking bird",
+          "clue": "Mary Poppins' umbrella handle is shaped like the head of this talking bird.",
           "answer": "A parrot",
+          "prefix": "What is",
           "accept": [
             "parrot",
             "a parrot"
@@ -45,8 +46,9 @@
         },
         {
           "value": 400,
-          "clue": "Dick Van Dyke plays this cheerful chimney sweep and friend of Mary Poppins",
+          "clue": "Dick Van Dyke plays this cheerful chimney sweep and friend of Mary Poppins.",
           "answer": "Bert",
+          "prefix": "Who is",
           "accept": [
             "bert"
           ],
@@ -61,8 +63,9 @@
         },
         {
           "value": 600,
-          "clue": "Mary Poppins premiered in this year, the same year it's a small world debuted at the New York World's Fair",
+          "clue": "Mary Poppins premiered in this year, the same year 'it's a small world' debuted at the New York World's Fair.",
           "answer": "1964",
+          "prefix": "What is",
           "accept": [
             "1964",
             "nineteen sixty four",
@@ -79,8 +82,9 @@
         },
         {
           "value": 800,
-          "clue": "The Banks family lives at this house number on Cherry Tree Lane",
+          "clue": "The Banks family lives at this house number on Cherry Tree Lane.",
           "answer": "17",
+          "prefix": "What is",
           "accept": [
             "17",
             "seventeen"
@@ -96,8 +100,9 @@
         },
         {
           "value": 1000,
-          "clue": "Mary Poppins Returns arrived in theaters in 2018, this many years after the original film",
+          "clue": "Mary Poppins Returns arrived in theaters in 2018, this many years after the original film.",
           "answer": "54",
+          "prefix": "What is",
           "accept": [
             "54",
             "fifty four",
@@ -127,8 +132,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the year this film premiered",
+          "clue": "The film seen here premiered in this year.",
           "answer": "2013",
+          "prefix": "What is",
           "accept": [
             "2013",
             "twenty thirteen",
@@ -155,8 +161,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the year this film premiered",
+          "clue": "The film seen here premiered in this year.",
           "answer": "1994",
+          "prefix": "What is",
           "accept": [
             "1994",
             "nineteen ninety four",
@@ -183,8 +190,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the year this film premiered",
+          "clue": "The film seen here premiered in this year.",
           "answer": "1991",
+          "prefix": "What is",
           "accept": [
             "1991",
             "nineteen ninety one",
@@ -211,8 +219,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the year this film premiered",
+          "clue": "The film seen here premiered in this year.",
           "answer": "1953",
+          "prefix": "What is",
           "accept": [
             "1953",
             "nineteen fifty three",
@@ -239,8 +248,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the year this film premiered",
+          "clue": "The film seen here premiered in this year.",
           "answer": "1942",
+          "prefix": "What is",
           "accept": [
             "1942",
             "nineteen forty two",
@@ -280,8 +290,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Snapshot in time! This park opening day scene is from which year? (Hint: Disneyland in California)",
+          "clue": "Disneyland in California held the opening day seen here in this year.",
           "answer": "1955",
+          "prefix": "What is",
           "accept": [
             "1955",
             "nineteen fifty five",
@@ -303,8 +314,9 @@
         },
         {
           "value": 400,
-          "clue": "Snapshot in time! This park opening day scene is from which year? (Hint: Disney-MGM Studios in Florida)",
+          "clue": "Disney-MGM Studios in Florida held the opening day seen here in this year.",
           "answer": "1989",
+          "prefix": "What is",
           "accept": [
             "1989",
             "nineteen eighty nine",
@@ -326,8 +338,9 @@
         },
         {
           "value": 600,
-          "clue": "Snapshot in time! This park opening day scene is from which year? (Hint: Euro Disney in France)",
+          "clue": "Euro Disney in France held the opening day seen here in this year.",
           "answer": "1992",
+          "prefix": "What is",
           "accept": [
             "1992",
             "nineteen ninety two",
@@ -349,8 +362,9 @@
         },
         {
           "value": 800,
-          "clue": "Snapshot in time! This park opening day scene is from which year? (Hint: Hong Kong Disneyland)",
+          "clue": "Hong Kong Disneyland held the opening day seen here in this year.",
           "answer": "2005",
+          "prefix": "What is",
           "accept": [
             "2005",
             "two thousand five",
@@ -372,8 +386,9 @@
         },
         {
           "value": 1000,
-          "clue": "Snapshot in time! This park opening day scene is from which year? (Hint: Shanghai Disneyland)",
+          "clue": "Shanghai Disneyland held the opening day seen here in this year.",
           "answer": "2016",
+          "prefix": "What is",
           "accept": [
             "2016",
             "twenty sixteen",
@@ -408,8 +423,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Mickey Mouse debuted in Steamboat Willie in 1928, so he turns 100 in this year",
+          "clue": "Mickey Mouse debuted in 1928's Steamboat Willie, so he turns 100 in this year.",
           "answer": "2028",
+          "prefix": "What is",
           "accept": [
             "2028",
             "twenty twenty eight",
@@ -426,8 +442,9 @@
         },
         {
           "value": 400,
-          "clue": "Walt Disney World opened in October 1971 and kicked off its 50th anniversary celebration in this year",
+          "clue": "Walt Disney World opened in October 1971 and kicked off its 50th anniversary celebration in this year.",
           "answer": "2021",
+          "prefix": "What is",
           "accept": [
             "2021",
             "twenty twenty one",
@@ -444,8 +461,9 @@
         },
         {
           "value": 600,
-          "clue": "Tokyo Disneyland opened in 1983, so it celebrated its 40th anniversary in this year",
+          "clue": "Tokyo Disneyland opened in 1983, so it celebrated its 40th anniversary in this year.",
           "answer": "2023",
+          "prefix": "What is",
           "accept": [
             "2023",
             "twenty twenty three",
@@ -462,8 +480,9 @@
         },
         {
           "value": 800,
-          "clue": "Disney+ launched in the United States in this year",
+          "clue": "Disney+ first streamed to subscribers in the United States in this year.",
           "answer": "2019",
+          "prefix": "What is",
           "accept": [
             "2019",
             "twenty nineteen",
@@ -480,8 +499,9 @@
         },
         {
           "value": 1000,
-          "clue": "Disney bought Pixar in 2006 and completed its purchase of Marvel in this year",
+          "clue": "Disney bought Pixar in 2006 and completed its purchase of Marvel in this year.",
           "answer": "2009",
+          "prefix": "What is",
           "accept": [
             "2009",
             "two thousand nine",
@@ -511,8 +531,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Meet the Robinsons, Wilbur takes Lewis to the future in this",
+          "clue": "In Meet the Robinsons, Wilbur whisks Lewis off to the future in this.",
           "answer": "A time machine",
+          "prefix": "What is",
           "accept": [
             "time machine",
             "a time machine"
@@ -528,8 +549,9 @@
         },
         {
           "value": 400,
-          "clue": "In The Sword in the Stone, this wizard has already visited the future and talks about things like airplanes",
+          "clue": "This wizard in The Sword in the Stone has already visited the future and chats about things like airplanes.",
           "answer": "Merlin",
+          "prefix": "Who is",
           "accept": [
             "merlin"
           ],
@@ -544,8 +566,9 @@
         },
         {
           "value": 600,
-          "clue": "In Avengers: Endgame, the heroes travel back in time to collect these six powerful gems",
+          "clue": "In Avengers: Endgame, the heroes travel back in time to collect these six powerful gems.",
           "answer": "The Infinity Stones",
+          "prefix": "What are",
           "accept": [
             "infinity stones",
             "the infinity stones",
@@ -562,8 +585,9 @@
         },
         {
           "value": 800,
-          "clue": "In Meet the Robinsons, young orphan Lewis grows up to become this famous inventor",
+          "clue": "Young orphan Lewis in Meet the Robinsons grows up to become this famous inventor.",
           "answer": "Cornelius Robinson",
+          "prefix": "Who is",
           "accept": [
             "cornelius robinson",
             "cornelius"
@@ -579,8 +603,9 @@
         },
         {
           "value": 1000,
-          "clue": "The Bowler Hat Guy in Meet the Robinsons is actually Lewis's grown-up, sleepy roommate with this nickname",
+          "clue": "The Bowler Hat Guy in Meet the Robinsons is really Lewis's grown-up, sleepy roommate, known by this nickname.",
           "answer": "Goob",
+          "prefix": "Who is",
           "accept": [
             "goob",
             "mike yagoobian",

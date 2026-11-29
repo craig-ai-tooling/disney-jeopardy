@@ -27,6 +27,7 @@
           "value": 200,
           "clue": "Hercules' grumpy trainer Phil is a satyr: half man, half this animal.",
           "answer": "A goat",
+          "prefix": "What is",
           "accept": [
             "goat",
             "a goat"
@@ -42,8 +43,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Hercules heroine",
+          "clue": "Name this Hercules heroine.",
           "answer": "Megara",
+          "prefix": "Who is",
           "accept": [
             "megara",
             "meg"
@@ -69,8 +71,9 @@
         },
         {
           "value": 600,
-          "clue": "In Hercules, the three Fates who see the future share just one of these.",
+          "clue": "The three Fates in Hercules can see the future but share just one of these.",
           "answer": "An eye",
+          "prefix": "What is",
           "accept": [
             "eye",
             "an eye",
@@ -88,8 +91,9 @@
         },
         {
           "value": 800,
-          "clue": "This actor voiced fast-talking Hades and reportedly ad-libbed much of the role, turning a slow villain into a used-car salesman.",
+          "clue": "This actor ad-libbed much of fast-talking Hades, turning a slow villain into a used-car salesman.",
           "answer": "James Woods",
+          "prefix": "Who is",
           "accept": [
             "james woods",
             "woods"
@@ -105,8 +109,9 @@
         },
         {
           "value": 1000,
-          "clue": "Hades plans to take over Mount Olympus when the planets align and he frees these giant elemental beings.",
+          "clue": "Hades plans to free these giant elemental beings and seize Mount Olympus when the planets align.",
           "answer": "The Titans",
+          "prefix": "Who are",
           "accept": [
             "titans",
             "the titans"
@@ -135,8 +140,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Maui uses this magic weapon to shape-shift.",
+          "clue": "Maui shape-shifts with this magic weapon.",
           "answer": "A fishhook",
+          "prefix": "What is",
           "accept": [
             "fishhook",
             "fish hook",
@@ -155,8 +161,9 @@
         },
         {
           "value": 400,
-          "clue": "Name these tiny pirates",
+          "clue": "Name this tribe of tiny pirates.",
           "answer": "The Kakamora",
+          "prefix": "Who are",
           "accept": [
             "kakamora",
             "the kakamora",
@@ -183,8 +190,9 @@
         },
         {
           "value": 600,
-          "clue": "Maui's favorite form is this bird of prey.",
+          "clue": "This bird of prey is Maui's favorite form.",
           "answer": "A hawk",
+          "prefix": "What is",
           "accept": [
             "hawk",
             "a hawk"
@@ -200,8 +208,9 @@
         },
         {
           "value": 800,
-          "clue": "Glittery crab Tamatoa lives in Lalotai, also known as the Realm of these.",
+          "clue": "Glittery crab Tamatoa lives in Lalotai, the Realm of these.",
           "answer": "Monsters",
+          "prefix": "What are",
           "accept": [
             "monsters",
             "the realm of monsters",
@@ -218,8 +227,9 @@
         },
         {
           "value": 1000,
-          "clue": "Glam crab Tamatoa sings Shiny in the voice of this Flight of the Conchords star.",
+          "clue": "This Flight of the Conchords star gives glam crab Tamatoa his voice on 'Shiny.'",
           "answer": "Jemaine Clement",
+          "prefix": "Who is",
           "accept": [
             "jemaine clement",
             "jemaine",
@@ -249,8 +259,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Zoom out and name the film this relic comes from.",
+          "clue": "The relic seen here, as we zoom out, comes from this film.",
           "answer": "Moana",
+          "prefix": "What is",
           "accept": [
             "moana"
           ],
@@ -270,8 +281,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoom out and name the film this relic comes from.",
+          "clue": "The relic seen here, as we zoom out, comes from this film.",
           "answer": "Hercules",
+          "prefix": "What is",
           "accept": [
             "hercules"
           ],
@@ -291,8 +303,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoom out and name the film this relic comes from.",
+          "clue": "The relic seen here, as we zoom out, comes from this film.",
           "answer": "Raya and the Last Dragon",
+          "prefix": "What is",
           "accept": [
             "raya",
             "raya and the last dragon"
@@ -317,8 +330,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoom out and name the film this relic comes from.",
+          "clue": "The relic seen here, as we zoom out, comes from this film.",
           "answer": "Brother Bear",
+          "prefix": "What is",
           "accept": [
             "brother bear"
           ],
@@ -338,8 +352,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zoom out and name the 1985 Disney film this relic comes from.",
+          "clue": "The relic seen here, as we zoom out, comes from this 1985 Disney film.",
           "answer": "The Black Cauldron",
+          "prefix": "What is",
           "accept": [
             "black cauldron",
             "the black cauldron"
@@ -373,8 +388,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Magic Kingdom's Adventureland lets you fly in a circle on The Magic Carpets of this film.",
+          "clue": "In Magic Kingdom's Adventureland, you fly in circles on The Magic Carpets of this film.",
           "answer": "Aladdin",
+          "prefix": "What is",
           "accept": [
             "aladdin"
           ],
@@ -389,8 +405,9 @@
         },
         {
           "value": 400,
-          "clue": "Tokyo DisneySea's port themed to Captain Nemo's volcano hideaway is called this.",
+          "clue": "This Tokyo DisneySea port is themed to Captain Nemo's volcano hideaway.",
           "answer": "Mysterious Island",
+          "prefix": "Where is",
           "accept": [
             "mysterious island",
             "the mysterious island"
@@ -408,6 +425,7 @@
           "value": 600,
           "clue": "Tokyo DisneySea's smoking volcano is named for this Greek Titan who stole fire from the gods.",
           "answer": "Prometheus",
+          "prefix": "Who is",
           "accept": [
             "prometheus",
             "mount prometheus"
@@ -425,6 +443,7 @@
           "value": 800,
           "clue": "At Aulani, Disney's Hawaii resort, guests hunt for these legendary little people of Hawaiian folklore.",
           "answer": "The Menehune",
+          "prefix": "Who are",
           "accept": [
             "menehune",
             "the menehune"
@@ -442,6 +461,7 @@
           "value": 1000,
           "clue": "Imagineers and fans call the abominable snowman inside Disneyland's Matterhorn Bobsleds by this human name.",
           "answer": "Harold",
+          "prefix": "Who is",
           "accept": [
             "harold"
           ],
@@ -469,8 +489,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this dragon",
+          "clue": "Name this dragon.",
           "answer": "Sisu",
+          "prefix": "Who is",
           "accept": [
             "sisu",
             "sisudatu"
@@ -496,8 +517,9 @@
         },
         {
           "value": 400,
-          "clue": "Sisu, the last dragon in Raya and the Last Dragon, is voiced by this actress and rapper.",
+          "clue": "This actress and rapper voices Sisu, the last dragon in Raya and the Last Dragon.",
           "answer": "Awkwafina",
+          "prefix": "Who is",
           "accept": [
             "awkwafina"
           ],
@@ -514,6 +536,7 @@
           "value": 600,
           "clue": "In Raya and the Last Dragon, this swirling purple plague turns people to stone.",
           "answer": "The Druun",
+          "prefix": "What is",
           "accept": [
             "druun",
             "the druun",
@@ -532,6 +555,7 @@
           "value": 800,
           "clue": "Milo Thatch needs this ancient book to find Atlantis.",
           "answer": "The Shepherd's Journal",
+          "prefix": "What is",
           "accept": [
             "shepherds journal",
             "the shepherd's journal",
@@ -549,8 +573,9 @@
         },
         {
           "value": 1000,
-          "clue": "Atlantis's made-up language was created by this linguist, who also built the Klingon language.",
+          "clue": "This linguist, who also built the Klingon language, created Atlantis's made-up tongue.",
           "answer": "Marc Okrand",
+          "prefix": "Who is",
           "accept": [
             "marc okrand",
             "okrand"

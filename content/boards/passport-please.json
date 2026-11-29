@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Xolo street dog",
+          "clue": "Name this Xolo street dog.",
           "answer": "Dante",
+          "prefix": "Who is",
           "accept": [
             "dante"
           ],
@@ -55,6 +56,7 @@
           "value": 400,
           "clue": "Coco takes place during this holiday, when families honor loved ones who have passed away.",
           "answer": "Día de los Muertos",
+          "prefix": "What is",
           "accept": [
             "dia de los muertos",
             "día de los muertos",
@@ -74,6 +76,7 @@
           "value": 600,
           "clue": "After Mama Imelda banned music, the Rivera family built its business in this trade.",
           "answer": "Shoemaking",
+          "prefix": "What is",
           "accept": [
             "shoemaking",
             "shoes",
@@ -93,8 +96,9 @@
         },
         {
           "value": 800,
-          "clue": "Ernesto de la Cruz is voiced by this actor, best known as Detective Rey Curtis on Law & Order.",
+          "clue": "This actor, best known as Detective Rey Curtis on Law & Order, voices Ernesto de la Cruz.",
           "answer": "Benjamin Bratt",
+          "prefix": "Who is",
           "accept": [
             "benjamin bratt",
             "bratt"
@@ -112,6 +116,7 @@
           "value": 1000,
           "clue": "Miguel and his family live in this fictional Mexican town, named after the patron saint of music.",
           "answer": "Santa Cecilia",
+          "prefix": "Where is",
           "accept": [
             "santa cecilia",
             "santa cecelia"
@@ -142,6 +147,7 @@
           "value": 200,
           "clue": "Gusteau's restaurant in Ratatouille is located in this European city.",
           "answer": "Paris",
+          "prefix": "Where is",
           "accept": [
             "paris"
           ],
@@ -158,6 +164,7 @@
           "value": 400,
           "clue": "Pixar's Luca takes place on the seaside coast of this country.",
           "answer": "Italy",
+          "prefix": "Where is",
           "accept": [
             "italy"
           ],
@@ -174,6 +181,7 @@
           "value": 600,
           "clue": "In Turning Red, 13-year-old Mei Lee transforms into a giant red panda in this Canadian city.",
           "answer": "Toronto",
+          "prefix": "Where is",
           "accept": [
             "toronto"
           ],
@@ -188,8 +196,9 @@
         },
         {
           "value": 800,
-          "clue": "Lilo and Stitch takes place on this Hawaiian island.",
+          "clue": "Lilo & Stitch takes place on this Hawaiian island.",
           "answer": "Kauai",
+          "prefix": "Where is",
           "accept": [
             "kauai",
             "kaua'i",
@@ -208,6 +217,7 @@
           "value": 1000,
           "clue": "Paradise Falls in Up was inspired by the tabletop mountains, or tepuis, of this South American country.",
           "answer": "Venezuela",
+          "prefix": "Where is",
           "accept": [
             "venezuela"
           ],
@@ -235,8 +245,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which Disney film is set here?",
+          "clue": "This Disney film is set in the place seen here.",
           "answer": "Frozen",
+          "prefix": "What is",
           "accept": [
             "frozen"
           ],
@@ -260,8 +271,9 @@
         },
         {
           "value": 400,
-          "clue": "Which Disney film is set here?",
+          "clue": "This Disney film is set in the place seen here.",
           "answer": "Aladdin",
+          "prefix": "What is",
           "accept": [
             "aladdin"
           ],
@@ -285,8 +297,9 @@
         },
         {
           "value": 600,
-          "clue": "Which Disney film is set here?",
+          "clue": "This Disney film is set in the place seen here.",
           "answer": "The Lion King",
+          "prefix": "What is",
           "accept": [
             "the lion king",
             "lion king"
@@ -307,8 +320,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Disney film is set here?",
+          "clue": "This Disney film is set in the place seen here.",
           "answer": "Luca",
+          "prefix": "What is",
           "accept": [
             "luca"
           ],
@@ -328,8 +342,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which Disney film is set here?",
+          "clue": "This Disney film is set in the place seen here.",
           "answer": "The Hunchback of Notre Dame",
+          "prefix": "What is",
           "accept": [
             "the hunchback of notre dame",
             "hunchback of notre dame",
@@ -366,6 +381,7 @@
           "value": 200,
           "clue": "EPCOT's France pavilion features a scaled-down replica of this famous Paris landmark.",
           "answer": "The Eiffel Tower",
+          "prefix": "What is",
           "accept": [
             "eiffel tower",
             "the eiffel tower"
@@ -383,6 +399,7 @@
           "value": 400,
           "clue": "The attraction Frozen Ever After is found in this World Showcase pavilion.",
           "answer": "Norway",
+          "prefix": "Where is",
           "accept": [
             "norway"
           ],
@@ -399,6 +416,7 @@
           "value": 600,
           "clue": "Remy's Ratatouille Adventure, the trackless ride where you shrink to the size of a rat, is in this pavilion.",
           "answer": "France",
+          "prefix": "Where is",
           "accept": [
             "france"
           ],
@@ -413,8 +431,9 @@
         },
         {
           "value": 800,
-          "clue": "Which World Showcase pavilion is this?",
+          "clue": "Name this World Showcase pavilion.",
           "answer": "Mexico",
+          "prefix": "Where is",
           "accept": [
             "mexico"
           ],
@@ -439,8 +458,9 @@
         },
         {
           "value": 1000,
-          "clue": "Opened in 1984, this country's pavilion was the first added to World Showcase, built with tiles from its own artisans.",
+          "clue": "Built with tiles from its own artisans, this country's pavilion opened in 1984 as the first added to World Showcase.",
           "answer": "Morocco",
+          "prefix": "Where is",
           "accept": [
             "morocco"
           ],
@@ -470,6 +490,7 @@
           "value": 200,
           "clue": "Aladdin takes Jasmine on a whole new world tour aboard this.",
           "answer": "A magic carpet",
+          "prefix": "What is",
           "accept": [
             "magic carpet",
             "a magic carpet",
@@ -489,6 +510,7 @@
           "value": 400,
           "clue": "In Up, Carl Fredricksen's house flies to South America lifted by thousands of these.",
           "answer": "Balloons",
+          "prefix": "What are",
           "accept": [
             "balloons",
             "balloon",
@@ -507,6 +529,7 @@
           "value": 600,
           "clue": "In Peter Pan, Wendy and her brothers need happy thoughts plus a sprinkle of this to fly to Neverland.",
           "answer": "Pixie dust",
+          "prefix": "What is",
           "accept": [
             "pixie dust",
             "fairy dust",
@@ -525,6 +548,7 @@
           "value": 800,
           "clue": "In The Rescuers, Bernard and Bianca catch a ride with this albatross, who runs Albatross Air Charter Service.",
           "answer": "Orville",
+          "prefix": "Who is",
           "accept": [
             "orville"
           ],
@@ -541,6 +565,7 @@
           "value": 1000,
           "clue": "In Disney's 2013 film Planes, crop duster Dusty Crophopper competes in this race around the world.",
           "answer": "Wings Around the Globe",
+          "prefix": "What is",
           "accept": [
             "wings around the globe",
             "wings around the globe rally"

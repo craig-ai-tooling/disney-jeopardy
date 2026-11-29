@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Kermit sings this song on a log in a swamp at the start of The Muppet Movie.",
+          "clue": "Kermit strums this dreamy ballad on a log in the swamp as The Muppet Movie begins.",
           "answer": "Rainbow Connection",
+          "prefix": "What is",
           "accept": [
             "rainbow connection",
             "the rainbow connection"
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "This British actor plays Ebenezer Scrooge in The Muppet Christmas Carol.",
+          "clue": "This British actor puts on Ebenezer Scrooge's nightcap in The Muppet Christmas Carol.",
           "answer": "Michael Caine",
+          "prefix": "Who is",
           "accept": [
             "michael caine",
             "caine"
@@ -61,8 +63,9 @@
         },
         {
           "value": 600,
-          "clue": "In 2011's The Muppets, this actor plays Gary, the human brother of Muppet superfan Walter.",
+          "clue": "Muppet superfan Walter's human brother Gary is played by this actor in 2011's The Muppets.",
           "answer": "Jason Segel",
+          "prefix": "Who is",
           "accept": [
             "jason segel",
             "segel"
@@ -78,8 +81,9 @@
         },
         {
           "value": 800,
-          "clue": "In The Muppet Christmas Carol, Statler and Waldorf play these chained-up former business partners of Scrooge.",
+          "clue": "Statler and Waldorf rattle their chains as these ghostly ex-partners of Scrooge in The Muppet Christmas Carol.",
           "answer": "The Marley Brothers",
+          "prefix": "Who are",
           "accept": [
             "marley brothers",
             "the marley brothers",
@@ -97,8 +101,9 @@
         },
         {
           "value": 1000,
-          "clue": "'Man or Muppet' from The Muppets won the Oscar for Best Original Song for this songwriter from Flight of the Conchords.",
+          "clue": "This Flight of the Conchords songwriter took home the Best Original Song Oscar for The Muppets' 'Man or Muppet.'",
           "answer": "Bret McKenzie",
+          "prefix": "Who is",
           "accept": [
             "bret mckenzie",
             "brett mckenzie",
@@ -128,8 +133,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Kermit is this kind of animal.",
+          "clue": "Kermit, the Muppets' famously frazzled host, is this kind of animal.",
           "answer": "Frog",
+          "prefix": "What is",
           "accept": [
             "frog",
             "a frog"
@@ -145,8 +151,9 @@
         },
         {
           "value": 400,
-          "clue": "This small green frog is Kermit's nephew.",
+          "clue": "This pint-sized green frog is Uncle Kermit's nephew.",
           "answer": "Robin",
+          "prefix": "Who is",
           "accept": [
             "robin",
             "robin the frog"
@@ -162,8 +169,9 @@
         },
         {
           "value": 600,
-          "clue": "Fozzie Bear's famous catchphrase.",
+          "clue": "Fozzie Bear follows his jokes with this two-word catchphrase.",
           "answer": "Wocka Wocka",
+          "prefix": "What is",
           "accept": [
             "wocka wocka",
             "wakka wakka",
@@ -181,8 +189,9 @@
         },
         {
           "value": 800,
-          "clue": "This nervous lab assistant to Dr. Bunsen Honeydew only says 'meep.'",
+          "clue": "Meep! This nervous lab assistant to Dr. Bunsen Honeydew barely says anything else.",
           "answer": "Beaker",
+          "prefix": "Who is",
           "accept": [
             "beaker"
           ],
@@ -197,8 +206,9 @@
         },
         {
           "value": 1000,
-          "clue": "Electric Mayhem's bald, sunglasses-wearing sax player Zoot was performed from the start by this puppeteer, also Dr. Bunsen Honeydew.",
+          "clue": "This puppeteer has performed bald, shades-wearing Electric Mayhem sax man Zoot, and Dr. Bunsen Honeydew, from the start.",
           "answer": "Dave Goelz",
+          "prefix": "Who is",
           "accept": [
             "dave goelz",
             "goelz"
@@ -227,8 +237,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Muppet",
+          "clue": "Name this Muppet.",
           "answer": "Miss Piggy",
+          "prefix": "Who is",
           "accept": [
             "miss piggy",
             "piggy"
@@ -254,8 +265,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Muppet",
+          "clue": "Name this Muppet.",
           "answer": "Fozzie Bear",
+          "prefix": "Who is",
           "accept": [
             "fozzie bear",
             "fozzie"
@@ -281,8 +293,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Muppet",
+          "clue": "Name this Muppet.",
           "answer": "Animal",
+          "prefix": "Who is",
           "accept": [
             "animal"
           ],
@@ -307,8 +320,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Muppet from a close-up",
+          "clue": "Name this Muppet from a close-up.",
           "answer": "Gonzo",
+          "prefix": "Who is",
           "accept": [
             "gonzo",
             "the great gonzo"
@@ -334,8 +348,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this Muppet from a close-up",
+          "clue": "Name this Muppet from a close-up.",
           "answer": "The Swedish Chef",
+          "prefix": "Who is",
           "accept": [
             "the swedish chef",
             "swedish chef",
@@ -377,6 +392,7 @@
           "value": 200,
           "clue": "Muppet*Vision 3D, seen here, opened in 1991 at this Walt Disney World park.",
           "answer": "Disney's Hollywood Studios",
+          "prefix": "Where is",
           "accept": [
             "disney's hollywood studios",
             "dhs",
@@ -405,8 +421,9 @@
         },
         {
           "value": 400,
-          "clue": "This Muppets Courtyard pizza spot, seen here, is named after which Muppet?",
+          "clue": "The Muppets Courtyard pizza spot seen here is named after this Muppet.",
           "answer": "Rizzo the Rat",
+          "prefix": "Who is",
           "accept": [
             "rizzo the rat",
             "rizzo"
@@ -431,8 +448,9 @@
         },
         {
           "value": 600,
-          "clue": "Muppets Courtyard, seen here, is being transformed into a land themed to this Pixar film.",
+          "clue": "Muppets Courtyard, seen here, is being rebuilt as a land themed to this Pixar film.",
           "answer": "Monsters, Inc.",
+          "prefix": "What is",
           "accept": [
             "monsters, inc.",
             "monsters inc",
@@ -458,8 +476,9 @@
         },
         {
           "value": 800,
-          "clue": "This Muppets street show, seen here, played outside the Hall of Presidents in which Magic Kingdom land?",
+          "clue": "This Muppets street show, seen here, played outside the Hall of Presidents in this Magic Kingdom land.",
           "answer": "Liberty Square",
+          "prefix": "Where is",
           "accept": [
             "liberty square"
           ],
@@ -485,6 +504,7 @@
           "value": 1000,
           "clue": "Florida's Muppet*Vision 3D theater, seen here, had a twin from 2001 to 2014 at this California park.",
           "answer": "Disney California Adventure",
+          "prefix": "Where is",
           "accept": [
             "disney california adventure",
             "california adventure",
@@ -524,8 +544,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This puppeteer created the Muppets and was the original voice of Kermit.",
+          "clue": "The Muppets' creator, this puppeteer was also the original voice of Kermit.",
           "answer": "Jim Henson",
+          "prefix": "Who is",
           "accept": [
             "jim henson",
             "henson"
@@ -541,8 +562,9 @@
         },
         {
           "value": 400,
-          "clue": "Disney Junior revived this cartoon where baby Kermit, Piggy and friends imagine adventures in their playroom.",
+          "clue": "Disney Junior revived this cartoon in which baby Kermit, Piggy and pals imagine adventures in their playroom.",
           "answer": "Muppet Babies",
+          "prefix": "What is",
           "accept": [
             "muppet babies"
           ],
@@ -557,8 +579,9 @@
         },
         {
           "value": 600,
-          "clue": "In a 2021 Disney Plus Halloween special, Gonzo spends a night inside this famous Disney attraction.",
+          "clue": "In a 2021 Disney+ Halloween special, Gonzo dares to spend a night inside this famous Disney attraction.",
           "answer": "The Haunted Mansion",
+          "prefix": "What is",
           "accept": [
             "the haunted mansion",
             "haunted mansion",
@@ -575,8 +598,9 @@
         },
         {
           "value": 800,
-          "clue": "In 1996's Muppet Treasure Island, this actor plays Long John Silver.",
+          "clue": "This actor swashbuckles as Long John Silver in 1996's Muppet Treasure Island.",
           "answer": "Tim Curry",
+          "prefix": "Who is",
           "accept": [
             "tim curry",
             "curry"
@@ -592,8 +616,9 @@
         },
         {
           "value": 1000,
-          "clue": "Since 2017, this longtime Muppet performer, once Big Bird's understudy, has been the voice of Kermit.",
+          "clue": "Once Big Bird's understudy, this longtime Muppet performer took over as the voice of Kermit in 2017.",
           "answer": "Matt Vogel",
+          "prefix": "Who is",
           "accept": [
             "matt vogel",
             "vogel"

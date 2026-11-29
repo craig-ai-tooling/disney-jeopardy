@@ -29,8 +29,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Toy Story, released in 1995, was the first feature film made entirely with this technology.",
+          "clue": "1995's Toy Story was the first feature film made entirely with this technology.",
           "answer": "Computer animation",
+          "prefix": "What is",
           "accept": [
             "computer animation",
             "cgi",
@@ -50,8 +51,9 @@
         },
         {
           "value": 400,
-          "clue": "Mickey Mouse spoke his very first words in 1929's The Karnival Kid. What were they?",
+          "clue": "Mickey Mouse's very first spoken words, in 1929's The Karnival Kid, were these two.",
           "answer": "Hot dogs",
+          "prefix": "What are",
           "accept": [
             "hot dogs",
             "hot dog",
@@ -68,8 +70,9 @@
         },
         {
           "value": 600,
-          "clue": "This 2013 film was the first from Walt Disney Animation Studios to win the Oscar for Best Animated Feature.",
+          "clue": "This 2013 film was the first from Walt Disney Animation Studios to win the Best Animated Feature Oscar.",
           "answer": "Frozen",
+          "prefix": "What is",
           "accept": [
             "frozen"
           ],
@@ -86,6 +89,7 @@
           "value": 800,
           "clue": "Premiering in 1997, this Halloween movie about a mummy is considered the first Disney Channel Original Movie.",
           "answer": "Under Wraps",
+          "prefix": "What is",
           "accept": [
             "under wraps"
           ],
@@ -102,6 +106,7 @@
           "value": 1000,
           "clue": "Released in 1985, this was the first Disney animated feature to get a PG rating.",
           "answer": "The Black Cauldron",
+          "prefix": "What is",
           "accept": [
             "the black cauldron",
             "black cauldron"
@@ -132,6 +137,7 @@
           "value": 200,
           "clue": "This Magic Kingdom fireworks show, which debuted in 2017, has a fairy-tale-ending title.",
           "answer": "Happily Ever After",
+          "prefix": "What is",
           "accept": [
             "happily ever after"
           ],
@@ -146,8 +152,9 @@
         },
         {
           "value": 400,
-          "clue": "In this Disneyland nighttime show, Mickey battles villains including Maleficent as a giant dragon.",
+          "clue": "Mickey battles villains including Maleficent as a giant dragon in this Disneyland nighttime show.",
           "answer": "Fantasmic!",
+          "prefix": "What is",
           "accept": [
             "fantasmic",
             "fantasmic!"
@@ -163,8 +170,9 @@
         },
         {
           "value": 600,
-          "clue": "This EPCOT finale, which ran from 1999 to 2019, featured a giant globe that opened like a flower.",
+          "clue": "A giant globe opened like a flower in this EPCOT finale, which ran from 1999 to 2019.",
           "answer": "IllumiNations: Reflections of Earth",
+          "prefix": "What is",
           "accept": [
             "illuminations",
             "illuminations: reflections of earth",
@@ -182,8 +190,9 @@
         },
         {
           "value": 800,
-          "clue": "Magic Kingdom's Wishes fireworks, which ran from 2003 to 2017, was narrated by this character.",
+          "clue": "This character narrated Magic Kingdom's Wishes fireworks, which ran from 2003 to 2017.",
           "answer": "Jiminy Cricket",
+          "prefix": "Who is",
           "accept": [
             "jiminy cricket",
             "jiminy"
@@ -199,8 +208,9 @@
         },
         {
           "value": 1000,
-          "clue": "World of Color, which debuted in 2010, rises from the water of this Disney California Adventure lagoon.",
+          "clue": "Since 2010, World of Color has risen from the water of this Disney California Adventure lagoon.",
           "answer": "Paradise Bay",
+          "prefix": "Where is",
           "accept": [
             "paradise bay",
             "paradise pier",
@@ -230,8 +240,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Ellen's Energy Adventure, which closed at EPCOT in 2017, starred this talk show host.",
+          "clue": "This talk show host crammed for Jeopardy! with Bill Nye in EPCOT's Universe of Energy show, which closed in 2017.",
           "answer": "Ellen DeGeneres",
+          "prefix": "Who is",
           "accept": [
             "ellen degeneres",
             "ellen"
@@ -249,6 +260,7 @@
           "value": 400,
           "clue": "Michael Jackson starred in this 3D space musical film shown at the parks.",
           "answer": "Captain EO",
+          "prefix": "What is",
           "accept": [
             "captain eo",
             "captain e.o."
@@ -264,8 +276,9 @@
         },
         {
           "value": 600,
-          "clue": "Frozen Ever After replaced this Viking boat ride in EPCOT's Norway pavilion in 2016.",
+          "clue": "In 2016, Frozen Ever After replaced this Viking boat ride in EPCOT's Norway pavilion.",
           "answer": "Maelstrom",
+          "prefix": "What is",
           "accept": [
             "maelstrom"
           ],
@@ -280,8 +293,9 @@
         },
         {
           "value": 800,
-          "clue": "Disney's Hollywood Studios closed this ride in 2017; Mickey & Minnie's Runaway Railway took over its building.",
+          "clue": "Mickey & Minnie's Runaway Railway took over the building of this Hollywood Studios ride, closed in 2017.",
           "answer": "The Great Movie Ride",
+          "prefix": "What is",
           "accept": [
             "the great movie ride",
             "great movie ride"
@@ -297,8 +311,9 @@
         },
         {
           "value": 1000,
-          "clue": "This futuristic EPCOT ride, which let guests choose their own ending, closed in 1999.",
+          "clue": "Guests chose their own ending on this futuristic EPCOT ride, which closed in 1999.",
           "answer": "Horizons",
+          "prefix": "What is",
           "accept": [
             "horizons"
           ],
@@ -326,8 +341,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The final scene of which film? Hint: a new cub is presented to the whole kingdom.",
+          "clue": "This film's final scene, seen here, presents a new cub to the whole kingdom.",
           "answer": "The Lion King",
+          "prefix": "What is",
           "accept": [
             "the lion king",
             "lion king"
@@ -348,8 +364,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this film from one frame",
+          "clue": "Name this film from one frame.",
           "answer": "Up",
+          "prefix": "What is",
           "accept": [
             "up"
           ],
@@ -374,8 +391,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this film from its final scene",
+          "clue": "Name this film from its final scene.",
           "answer": "Frozen",
+          "prefix": "What is",
           "accept": [
             "frozen"
           ],
@@ -400,8 +418,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this film from its final scene",
+          "clue": "Name this film from its final scene.",
           "answer": "Monsters, Inc.",
+          "prefix": "What is",
           "accept": [
             "monsters inc",
             "monsters, inc.",
@@ -428,8 +447,9 @@
         },
         {
           "value": 1000,
-          "clue": "The final scene of which film? Hint: a nanny floats away by umbrella as the family flies kites.",
+          "clue": "This film ends as a nanny floats away by umbrella and the family flies kites.",
           "answer": "Mary Poppins",
+          "prefix": "What is",
           "accept": [
             "mary poppins"
           ],
@@ -464,6 +484,7 @@
           "value": 200,
           "clue": "Cinderella's magic spell ends at the stroke of this hour.",
           "answer": "Midnight",
+          "prefix": "What is",
           "accept": [
             "midnight",
             "12 midnight",
@@ -483,6 +504,7 @@
           "value": 400,
           "clue": "In Peter Pan, Captain Hook is chased by a crocodile that swallowed one of these.",
           "answer": "A clock",
+          "prefix": "What is",
           "accept": [
             "clock",
             "a clock",
@@ -502,6 +524,7 @@
           "value": 600,
           "clue": "In Beauty and the Beast, the castle's head of household was turned into this mantel clock.",
           "answer": "Cogsworth",
+          "prefix": "Who is",
           "accept": [
             "cogsworth"
           ],
@@ -518,6 +541,7 @@
           "value": 800,
           "clue": "At Disneyland, the clock tower on the it's a small world facade launches a parade of toys this often.",
           "answer": "Every 15 minutes",
+          "prefix": "What is",
           "accept": [
             "15 minutes",
             "every 15 minutes",
@@ -537,8 +561,9 @@
         },
         {
           "value": 1000,
-          "clue": "The Big Ben gears Basil and Ratigan battle in during The Great Mouse Detective's climax were an early Disney use of this.",
+          "clue": "The Big Ben gears Basil and Ratigan battle among in The Great Mouse Detective's climax were an early Disney use of this.",
           "answer": "Computer animation",
+          "prefix": "What is",
           "accept": [
             "computer animation",
             "cgi",

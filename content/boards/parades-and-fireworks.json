@@ -29,8 +29,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "What kind of animal is Rapunzel's little sidekick Pascal?",
+          "clue": "Rapunzel's little sidekick Pascal is this kind of animal.",
           "answer": "A chameleon",
+          "prefix": "What is",
           "accept": [
             "a chameleon",
             "a lizard",
@@ -48,8 +49,9 @@
         },
         {
           "value": 400,
-          "clue": "What household item does Rapunzel use as her weapon of choice?",
+          "clue": "Rapunzel's weapon of choice is this household item.",
           "answer": "A frying pan",
+          "prefix": "What is",
           "accept": [
             "a frying pan",
             "a pan",
@@ -68,8 +70,9 @@
         },
         {
           "value": 600,
-          "clue": "What is the real name of the thief who calls himself Flynn Rider?",
+          "clue": "The thief who calls himself Flynn Rider was really born with this name.",
           "answer": "Eugene Fitzherbert",
+          "prefix": "Who is",
           "accept": [
             "eugene fitzherbert",
             "eugene",
@@ -86,8 +89,9 @@
         },
         {
           "value": 800,
-          "clue": "What is the name of the pub where Rapunzel learns that even ruffians have dreams?",
+          "clue": "At this pub, Rapunzel learns that even ruffians have dreams.",
           "answer": "The Snuggly Duckling",
+          "prefix": "What is",
           "accept": [
             "the snuggly duckling",
             "snuggly duckling",
@@ -104,8 +108,9 @@
         },
         {
           "value": 1000,
-          "clue": "Alan Menken wrote Tangled's Oscar-nominated I See the Light with this lyricist, his partner on Sister Act the musical.",
+          "clue": "Alan Menken wrote Tangled's Oscar-nominated 'I See the Light' with this lyricist, his partner on Sister Act the musical.",
           "answer": "Glenn Slater",
+          "prefix": "Who is",
           "accept": [
             "glenn slater",
             "slater"
@@ -134,8 +139,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this pixie",
+          "clue": "Name this pixie.",
           "answer": "Tinker Bell",
+          "prefix": "Who is",
           "accept": [
             "tinker bell",
             "tink",
@@ -163,8 +169,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this nighttime show",
+          "clue": "Name this nighttime show.",
           "answer": "Fantasmic!",
+          "prefix": "What is",
           "accept": [
             "fantasmic!",
             "fantasmic",
@@ -191,8 +198,9 @@
         },
         {
           "value": 600,
-          "clue": "World of Color lights up Paradise Bay with water fountains at which park?",
+          "clue": "World of Color lights up Paradise Bay with water fountains at this park.",
           "answer": "Disney California Adventure",
+          "prefix": "Where is",
           "accept": [
             "disney california adventure",
             "california adventure",
@@ -219,8 +227,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Magic Kingdom fireworks show debuted in 2017, was replaced by Disney Enchantment in 2021, and made a triumphant return in 2023?",
+          "clue": "This 2017 Magic Kingdom fireworks show gave way to Disney Enchantment, then returned in 2023.",
           "answer": "Happily Ever After",
+          "prefix": "What is",
           "accept": [
             "happily ever after",
             "happily ever after fireworks"
@@ -245,8 +254,9 @@
         },
         {
           "value": 1000,
-          "clue": "The soaring score of EPCOT's IllumiNations: Reflections of Earth, which ran nightly from 1999 to 2019, was composed by this man.",
+          "clue": "This man composed the soaring score of EPCOT's IllumiNations: Reflections of Earth.",
           "answer": "Gavin Greenaway",
+          "prefix": "Who is",
           "accept": [
             "gavin greenaway",
             "greenaway"
@@ -280,8 +290,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "These are the colors of which character's classic parade look?",
+          "clue": "These are the colors of this character's classic parade look.",
           "answer": "Ariel",
+          "prefix": "Who is",
           "accept": [
             "ariel",
             "princess ariel",
@@ -304,8 +315,9 @@
         },
         {
           "value": 400,
-          "clue": "These are the colors of which character's classic parade look?",
+          "clue": "These are the colors of this character's classic parade look.",
           "answer": "Donald Duck",
+          "prefix": "Who is",
           "accept": [
             "donald duck",
             "donald"
@@ -327,8 +339,9 @@
         },
         {
           "value": 600,
-          "clue": "These are the colors of which character's classic parade look?",
+          "clue": "These are the colors of this character's classic parade look.",
           "answer": "Belle",
+          "prefix": "Who is",
           "accept": [
             "belle",
             "belle from beauty and the beast",
@@ -351,8 +364,9 @@
         },
         {
           "value": 800,
-          "clue": "These are the colors of which character's classic parade look?",
+          "clue": "These are the colors of this character's classic parade look.",
           "answer": "Snow White",
+          "prefix": "Who is",
           "accept": [
             "snow white",
             "snow white princess"
@@ -375,8 +389,9 @@
         },
         {
           "value": 1000,
-          "clue": "These are the colors of which character's classic parade look?",
+          "clue": "These are the colors of this character's classic parade look.",
           "answer": "Goofy",
+          "prefix": "Who is",
           "accept": [
             "goofy",
             "goofy goof"
@@ -412,8 +427,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which famous nighttime parade, covered in thousands of twinkling lights, debuted at Disneyland in 1972?",
+          "clue": "Covered in thousands of twinkling lights, this famous nighttime parade debuted at Disneyland in 1972.",
           "answer": "Main Street Electrical Parade",
+          "prefix": "What is",
           "accept": [
             "main street electrical parade",
             "electrical parade",
@@ -431,8 +447,9 @@
         },
         {
           "value": 400,
-          "clue": "Magic Kingdom's Festival of Fantasy Parade features a fire-breathing dragon from which film?",
+          "clue": "Magic Kingdom's Festival of Fantasy Parade features a fire-breathing dragon from this film.",
           "answer": "Sleeping Beauty",
+          "prefix": "What is",
           "accept": [
             "sleeping beauty",
             "sleeping beauty 1959"
@@ -448,8 +465,9 @@
         },
         {
           "value": 600,
-          "clue": "The Paint the Night parade, with its glowing floats, first debuted at which park in 2014?",
+          "clue": "The Paint the Night parade, with its glowing floats, first debuted at this park in 2014.",
           "answer": "Hong Kong Disneyland",
+          "prefix": "Where is",
           "accept": [
             "hong kong disneyland",
             "hk disneyland",
@@ -467,8 +485,9 @@
         },
         {
           "value": 800,
-          "clue": "What is the name of the bouncy electronic theme song of the Main Street Electrical Parade?",
+          "clue": "This bouncy electronic tune is the theme song of the Main Street Electrical Parade.",
           "answer": "Baroque Hoedown",
+          "prefix": "What is",
           "accept": [
             "baroque hoedown",
             "the baroque hoedown"
@@ -484,8 +503,9 @@
         },
         {
           "value": 1000,
-          "clue": "The Main Street Electrical Parade's bouncy theme was created by electronic pioneers Perrey and Kingsley on this instrument.",
+          "clue": "Electronic pioneers Perrey and Kingsley created the Main Street Electrical Parade's bouncy theme on this instrument.",
           "answer": "Moog synthesizer",
+          "prefix": "What is",
           "accept": [
             "moog synthesizer",
             "moog",
@@ -516,8 +536,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Animal Kingdom's big in-the-round musical show is called Festival of the Lion King. Which movie is it based on?",
+          "clue": "Simba's story gets a big in-the-round musical festival at Animal Kingdom, based on this movie.",
           "answer": "The Lion King",
+          "prefix": "What is",
           "accept": [
             "the lion king",
             "lion king"
@@ -533,8 +554,9 @@
         },
         {
           "value": 400,
-          "clue": "At Hollywood Studios, which film's live stage show features the songs Be Our Guest and Gaston?",
+          "clue": "At Hollywood Studios, a live stage show featuring the songs 'Be Our Guest' and 'Gaston' is based on this film.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast",
             "beauty & the beast",
@@ -551,8 +573,9 @@
         },
         {
           "value": 600,
-          "clue": "The Indiana Jones Epic Stunt Spectacular recreates scenes from which Indiana Jones film?",
+          "clue": "The Indiana Jones Epic Stunt Spectacular recreates scenes from this Indiana Jones film.",
           "answer": "Raiders of the Lost Ark",
+          "prefix": "What is",
           "accept": [
             "raiders of the lost ark",
             "indiana jones and the raiders of the lost ark",
@@ -569,8 +592,9 @@
         },
         {
           "value": 800,
-          "clue": "In Mickey's PhilharMagic, Donald gets into trouble after taking what from Mickey?",
+          "clue": "In Mickey's PhilharMagic, Donald gets into trouble after taking this from Mickey.",
           "answer": "His sorcerer hat",
+          "prefix": "What is",
           "accept": [
             "his sorcerer hat",
             "hat",
@@ -592,8 +616,9 @@
         },
         {
           "value": 1000,
-          "clue": "Epcot's The American Adventure is hosted by Audio-Animatronic Benjamin Franklin and which famous author?",
+          "clue": "This famous author co-hosts EPCOT's The American Adventure alongside an Audio-Animatronic Benjamin Franklin.",
           "answer": "Mark Twain",
+          "prefix": "Who is",
           "accept": [
             "mark twain",
             "samuel clemens",

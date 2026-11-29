@@ -26,8 +26,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this character",
+          "clue": "Name this character.",
           "answer": "Mufasa",
+          "prefix": "Who is",
           "accept": [
             "mufasa"
           ],
@@ -52,8 +53,9 @@
         },
         {
           "value": 400,
-          "clue": "Timon and Pumbaa teach Simba this problem-free philosophy in song.",
+          "clue": "This problem-free philosophy is what Timon and Pumbaa teach Simba in song.",
           "answer": "Hakuna Matata",
+          "prefix": "What is",
           "accept": [
             "hakuna matata"
           ],
@@ -68,8 +70,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the song from this scene",
+          "clue": "This song plays in the scene seen here.",
           "answer": "Be Prepared",
+          "prefix": "What is",
           "accept": [
             "be prepared"
           ],
@@ -94,8 +97,9 @@
         },
         {
           "value": 800,
-          "clue": "This South African composer and singer performs the Zulu chant that opens Circle of Life.",
+          "clue": "The Zulu chant that opens 'Circle of Life' is performed by this South African composer and singer.",
           "answer": "Lebo M",
+          "prefix": "Who is",
           "accept": [
             "lebo m",
             "lebo m.",
@@ -112,8 +116,9 @@
         },
         {
           "value": 1000,
-          "clue": "The Lion King had three Best Original Song Oscar nominees. This one won.",
+          "clue": "Of The Lion King's three Best Original Song nominees, this one took home the Oscar.",
           "answer": "Can You Feel the Love Tonight",
+          "prefix": "What is",
           "accept": [
             "can you feel the love tonight"
           ],
@@ -141,8 +146,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Let It Go",
+          "clue": "This character sings 'Let It Go.'",
           "answer": "Elsa",
+          "prefix": "Who is",
           "accept": [
             "elsa",
             "queen elsa"
@@ -158,8 +164,9 @@
         },
         {
           "value": 400,
-          "clue": "How Far I'll Go",
+          "clue": "This character sings 'How Far I'll Go.'",
           "answer": "Moana",
+          "prefix": "Who is",
           "accept": [
             "moana"
           ],
@@ -174,8 +181,9 @@
         },
         {
           "value": 600,
-          "clue": "You're Welcome",
+          "clue": "This character sings 'You're Welcome.'",
           "answer": "Maui",
+          "prefix": "Who is",
           "accept": [
             "maui"
           ],
@@ -190,8 +198,9 @@
         },
         {
           "value": 800,
-          "clue": "Mother Knows Best",
+          "clue": "This character sings 'Mother Knows Best.'",
           "answer": "Mother Gothel",
+          "prefix": "Who is",
           "accept": [
             "mother gothel",
             "gothel"
@@ -207,8 +216,9 @@
         },
         {
           "value": 1000,
-          "clue": "This chef sings Bella Notte. Name him.",
+          "clue": "This chef, seen here, sings 'Bella Notte.'",
           "answer": "Tony",
+          "prefix": "Who is",
           "accept": [
             "tony"
           ],
@@ -246,8 +256,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Circle of Life Is a Highway",
+          "clue": "Mash these two songs together and you get 'Circle of Life Is a Highway.'",
           "answer": "Circle of Life and Life Is a Highway",
+          "prefix": "What are",
           "accept": [
             "circle of life and life is a highway",
             "life is a highway and circle of life"
@@ -263,8 +274,9 @@
         },
         {
           "value": 400,
-          "clue": "Let It Go the Distance",
+          "clue": "These two songs combine into 'Let It Go the Distance.'",
           "answer": "Let It Go and Go the Distance",
+          "prefix": "What are",
           "accept": [
             "let it go and go the distance",
             "go the distance and let it go"
@@ -280,8 +292,9 @@
         },
         {
           "value": 600,
-          "clue": "Kiss the Girl Worth Fighting For",
+          "clue": "Mash these two songs together and you get 'Kiss the Girl Worth Fighting For.'",
           "answer": "Kiss the Girl and A Girl Worth Fighting For",
+          "prefix": "What are",
           "accept": [
             "kiss the girl and a girl worth fighting for",
             "kiss the girl and girl worth fighting for"
@@ -297,8 +310,9 @@
         },
         {
           "value": 800,
-          "clue": "I Won't Say I'm in Love Is an Open Door",
+          "clue": "These two songs combine into 'I Won't Say I'm in Love Is an Open Door.'",
           "answer": "I Won't Say I'm in Love and Love Is an Open Door",
+          "prefix": "What are",
           "accept": [
             "i won't say i'm in love and love is an open door",
             "i wont say im in love and love is an open door"
@@ -314,8 +328,9 @@
         },
         {
           "value": 1000,
-          "clue": "Once Upon a Dream Is a Wish Your Heart Makes",
+          "clue": "Mash these two songs together and you get 'Once Upon a Dream Is a Wish Your Heart Makes.'",
           "answer": "Once Upon a Dream and A Dream Is a Wish Your Heart Makes",
+          "prefix": "What are",
           "accept": [
             "once upon a dream and a dream is a wish your heart makes",
             "once upon a dream and dream is a wish your heart makes"
@@ -344,8 +359,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This boat ride's famous song says it's a world of laughter and a world of tears.",
+          "clue": "This boat ride's famous song calls it a world of laughter and a world of tears.",
           "answer": "it's a small world",
+          "prefix": "What is",
           "accept": [
             "it's a small world",
             "its a small world",
@@ -362,8 +378,9 @@
         },
         {
           "value": 400,
-          "clue": "Yo Ho, A Pirate's Life for Me plays on this boat ride.",
+          "clue": "'Yo Ho (A Pirate's Life for Me)' plays as you sail through this boat ride.",
           "answer": "Pirates of the Caribbean",
+          "prefix": "What is",
           "accept": [
             "pirates of the caribbean",
             "pirates"
@@ -379,8 +396,9 @@
         },
         {
           "value": 600,
-          "clue": "Grim Grinning Ghosts is the theme song of this spooky attraction.",
+          "clue": "'Grim Grinning Ghosts' is the theme song of this spooky attraction.",
           "answer": "Haunted Mansion",
+          "prefix": "What is",
           "accept": [
             "haunted mansion",
             "the haunted mansion"
@@ -396,8 +414,9 @@
         },
         {
           "value": 800,
-          "clue": "There's a Great Big Beautiful Tomorrow is the theme song of this rotating Tomorrowland show.",
+          "clue": "'There's a Great Big Beautiful Tomorrow' is the theme song of this rotating Tomorrowland show.",
           "answer": "Carousel of Progress",
+          "prefix": "What is",
           "accept": [
             "carousel of progress",
             "walt disney's carousel of progress"
@@ -413,8 +432,9 @@
         },
         {
           "value": 1000,
-          "clue": "The anthem Golden Dream plays in this EPCOT show hosted by Benjamin Franklin and Mark Twain.",
+          "clue": "The anthem 'Golden Dream' plays in this EPCOT show hosted by Benjamin Franklin and Mark Twain.",
           "answer": "The American Adventure",
+          "prefix": "What is",
           "accept": [
             "the american adventure",
             "american adventure"
@@ -443,8 +463,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "When you wish upon a...",
+          "clue": "This word completes the lyric 'When you wish upon a...'",
           "answer": "Star",
+          "prefix": "What is",
           "accept": [
             "star",
             "a star"
@@ -460,8 +481,9 @@
         },
         {
           "value": 400,
-          "clue": "Just whistle while you...",
+          "clue": "This word completes the lyric 'Just whistle while you...'",
           "answer": "Work",
+          "prefix": "What is",
           "accept": [
             "work"
           ],
@@ -476,8 +498,9 @@
         },
         {
           "value": 600,
-          "clue": "Just a spoonful of sugar helps the medicine go...",
+          "clue": "This word completes the lyric 'Just a spoonful of sugar helps the medicine go...'",
           "answer": "Down",
+          "prefix": "What is",
           "accept": [
             "down",
             "go down"
@@ -493,8 +516,9 @@
         },
         {
           "value": 800,
-          "clue": "Look at this stuff, isn't it...",
+          "clue": "This word completes the lyric 'Look at this stuff, isn't it...'",
           "answer": "Neat",
+          "prefix": "What is",
           "accept": [
             "neat"
           ],
@@ -509,8 +533,9 @@
         },
         {
           "value": 1000,
-          "clue": "Look for the bare necessities, the simple bare necessities, forget about your worries and your...",
+          "clue": "This word completes the lyric 'Look for the bare necessities, the simple bare necessities, forget about your worries and your...'",
           "answer": "Strife",
+          "prefix": "What is",
           "accept": [
             "strife"
           ],
