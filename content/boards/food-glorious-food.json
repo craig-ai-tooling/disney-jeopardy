@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Remy, the little chef with a big nose for flavor, is this kind of animal.",
           "answer": "Rat",
+          "prefix": "What is",
           "accept": [
             "rat",
             "a rat"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "This famous chef, whose cookbook Remy treasures, has the motto Anyone Can Cook.",
           "answer": "Gusteau",
+          "prefix": "Who is",
           "accept": [
             "gusteau",
             "auguste gusteau",
@@ -64,6 +66,7 @@
           "value": 600,
           "clue": "This gloomy food critic's bad review cost Gusteau's restaurant a star.",
           "answer": "Anton Ego",
+          "prefix": "Who is",
           "accept": [
             "anton ego",
             "ego"
@@ -81,6 +84,7 @@
           "value": 800,
           "clue": "Remy's hungry big brother, who will eat just about anything, is named this.",
           "answer": "Emile",
+          "prefix": "Who is",
           "accept": [
             "emile"
           ],
@@ -97,6 +101,7 @@
           "value": 1000,
           "clue": "The fancy ratatouille Remy serves Ego was designed with help from this famous chef of The French Laundry.",
           "answer": "Thomas Keller",
+          "prefix": "Who is",
           "accept": [
             "thomas keller",
             "keller"
@@ -127,6 +132,7 @@
           "value": 200,
           "clue": "Snow White takes one bite of this poisoned fruit and falls into a deep sleep.",
           "answer": "Apple",
+          "prefix": "What is",
           "accept": [
             "apple",
             "an apple",
@@ -145,6 +151,7 @@
           "value": 400,
           "clue": "In The Lion King, Timon and Pumbaa teach Simba to eat these slimy yet satisfying snacks.",
           "answer": "Bugs",
+          "prefix": "What are",
           "accept": [
             "bugs",
             "grubs",
@@ -163,8 +170,9 @@
         },
         {
           "value": 600,
-          "clue": "Tiana's famous powdered-sugar-topped fried treats, which Charlotte orders by the dozen.",
+          "clue": "Charlotte orders these powdered-sugar-topped fried treats of Tiana's by the dozen.",
           "answer": "Beignets",
+          "prefix": "What are",
           "accept": [
             "beignets",
             "beignet"
@@ -182,6 +190,7 @@
           "value": 800,
           "clue": "Now that he's grown, Gaston brags that he eats this many eggs every morning.",
           "answer": "Five dozen",
+          "prefix": "What is",
           "accept": [
             "five dozen",
             "5 dozen",
@@ -201,6 +210,7 @@
           "value": 1000,
           "clue": "In Lady and the Tramp, this restaurant owner serves the famous spaghetti dinner while his cook Joe plays accordion.",
           "answer": "Tony",
+          "prefix": "Who is",
           "accept": [
             "tony"
           ],
@@ -228,8 +238,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🍯🐻🎈 Hint: a silly old bear with a rumbly tummy.",
+          "clue": "🍯🐻🎈 This silly old bear has a rumbly tummy.",
           "answer": "Winnie the Pooh",
+          "prefix": "Who is",
           "accept": [
             "winnie the pooh",
             "pooh",
@@ -246,8 +257,9 @@
         },
         {
           "value": 400,
-          "clue": "🍝🐕🐕🌙 Hint: a very famous noodle kiss.",
+          "clue": "🍝🐕🐕🌙 This film has a very famous noodle kiss.",
           "answer": "Lady and the Tramp",
+          "prefix": "What is",
           "accept": [
             "lady and the tramp"
           ],
@@ -262,8 +274,9 @@
         },
         {
           "value": 600,
-          "clue": "☕🎩🐰⏰🎂 Hint: a very merry unbirthday to you.",
+          "clue": "☕🎩🐰⏰🎂 In this film, a very merry unbirthday is wished to you.",
           "answer": "Alice in Wonderland",
+          "prefix": "What is",
           "accept": [
             "alice in wonderland",
             "alice"
@@ -279,8 +292,9 @@
         },
         {
           "value": 800,
-          "clue": "🍭🍩🏎️👧 Hint: a glitchy racer in a candy kart game.",
+          "clue": "🍭🍩🏎️👧 In this film, a glitchy racer zips around a candy kart game.",
           "answer": "Wreck-It Ralph",
+          "prefix": "What is",
           "accept": [
             "wreck-it ralph",
             "wreck it ralph",
@@ -297,8 +311,9 @@
         },
         {
           "value": 1000,
-          "clue": "🥟👩‍👦❤️ Hint: an Oscar-winning Pixar short about a mom and a dumpling.",
+          "clue": "🥟👩‍👦❤️ This Oscar-winning Pixar short is about a mom and a dumpling.",
           "answer": "Bao",
+          "prefix": "What is",
           "accept": [
             "bao"
           ],
@@ -326,8 +341,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "These bars are shaped like whose head?",
+          "clue": "These bars are shaped like this famous character's head.",
           "answer": "Mickey Mouse",
+          "prefix": "Who is",
           "accept": [
             "mickey mouse",
             "mickey"
@@ -355,6 +371,7 @@
           "value": 400,
           "clue": "Name this park treat.",
           "answer": "Dole Whip",
+          "prefix": "What is",
           "accept": [
             "dole whip",
             "dole whips",
@@ -383,6 +400,7 @@
           "value": 600,
           "clue": "This giant smoked drumstick is one of the biggest snacks you can carry around the parks.",
           "answer": "Turkey leg",
+          "prefix": "What is",
           "accept": [
             "turkey leg",
             "turkey legs",
@@ -406,6 +424,7 @@
           "value": 800,
           "clue": "Name this Magic Kingdom restaurant.",
           "answer": "Be Our Guest Restaurant",
+          "prefix": "What is",
           "accept": [
             "be our guest restaurant",
             "be our guest"
@@ -433,6 +452,7 @@
           "value": 1000,
           "clue": "This Disneyland spot in New Orleans Square serves Mickey-shaped beignets and non-alcoholic mint juleps.",
           "answer": "Mint Julep Bar",
+          "prefix": "What is",
           "accept": [
             "mint julep bar",
             "the mint julep bar"
@@ -468,6 +488,7 @@
           "value": 200,
           "clue": "The Snow Queen of Arendelle plus a spicy tomato dip.",
           "answer": "Elsa Salsa",
+          "prefix": "What is",
           "accept": [
             "elsa salsa"
           ],
@@ -484,6 +505,7 @@
           "value": 400,
           "clue": "Aladdin's villain plus a chocolate treat in a wrapper.",
           "answer": "Jafar Candy Bar",
+          "prefix": "What is",
           "accept": [
             "jafar candy bar",
             "candy bar jafar"
@@ -501,6 +523,7 @@
           "value": 600,
           "clue": "The Jungle Book's happy-go-lucky bear plus a pot of melted cheese.",
           "answer": "Baloo Fondue",
+          "prefix": "What is",
           "accept": [
             "baloo fondue"
           ],
@@ -517,6 +540,7 @@
           "value": 800,
           "clue": "Beast's candelabra friend plus a cream-filled French pastry.",
           "answer": "Lumiere Eclair",
+          "prefix": "What is",
           "accept": [
             "lumiere eclair",
             "lumière éclair",
@@ -535,6 +559,7 @@
           "value": 1000,
           "clue": "Cinderella's chubby mouse friend plus a tiny North African grain.",
           "answer": "Gus Gus Couscous",
+          "prefix": "What is",
           "accept": [
             "gus gus couscous",
             "gus couscous"

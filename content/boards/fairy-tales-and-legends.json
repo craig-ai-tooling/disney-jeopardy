@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "The Beast must learn to love before the last petal falls from this enchanted flower.",
           "answer": "A rose",
+          "prefix": "What is",
           "accept": [
             "rose",
             "a rose",
@@ -49,6 +50,7 @@
           "value": 400,
           "clue": "This charming candelabra with a French accent leads the Be Our Guest number.",
           "answer": "Lumiere",
+          "prefix": "Who is",
           "accept": [
             "lumiere",
             "lumière"
@@ -64,8 +66,9 @@
         },
         {
           "value": 600,
-          "clue": "Belle's father, an eccentric inventor, gets lost in the woods and ends up the Beast's prisoner.",
+          "clue": "This eccentric inventor, Belle's father, gets lost in the woods and ends up the Beast's prisoner.",
           "answer": "Maurice",
+          "prefix": "Who is",
           "accept": [
             "maurice"
           ],
@@ -82,6 +85,7 @@
           "value": 800,
           "clue": "Belle rides this loyal horse to rescue her father from the Beast's castle.",
           "answer": "Philippe",
+          "prefix": "Who is",
           "accept": [
             "philippe",
             "phillipe",
@@ -100,6 +104,7 @@
           "value": 1000,
           "clue": "Beauty and the Beast made history in 1992 as the first animated feature nominated for this Academy Award.",
           "answer": "Best Picture",
+          "prefix": "What is",
           "accept": [
             "best picture",
             "picture"
@@ -130,6 +135,7 @@
           "value": 200,
           "clue": "This fairy tale heroine has to leave the royal ball at midnight, losing a glass slipper on the stairs.",
           "answer": "Cinderella",
+          "prefix": "Who is",
           "accept": [
             "cinderella"
           ],
@@ -146,6 +152,7 @@
           "value": 400,
           "clue": "In Disney's 1973 retelling of the English legend, Robin Hood is this clever animal.",
           "answer": "A fox",
+          "prefix": "What is",
           "accept": [
             "fox",
             "a fox"
@@ -163,6 +170,7 @@
           "value": 600,
           "clue": "The Little Mermaid is based on a fairy tale by this Danish author.",
           "answer": "Hans Christian Andersen",
+          "prefix": "Who is",
           "accept": [
             "hans christian andersen",
             "andersen",
@@ -182,6 +190,7 @@
           "value": 800,
           "clue": "Frozen was inspired by this Hans Christian Andersen story about a cold-hearted queen and a magic mirror.",
           "answer": "The Snow Queen",
+          "prefix": "What is",
           "accept": [
             "the snow queen",
             "snow queen"
@@ -199,6 +208,7 @@
           "value": 1000,
           "clue": "Sleeping Beauty's 1959 score adapts this composer's ballet, which also gave the princess the name Aurora.",
           "answer": "Pyotr Ilyich Tchaikovsky",
+          "prefix": "Who is",
           "accept": [
             "tchaikovsky",
             "pyotr ilyich tchaikovsky",
@@ -229,8 +239,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "👸🍎😴⛏️💎 Hint: seven little helpers",
+          "clue": "👸🍎😴⛏️💎 This film has seven little helpers.",
           "answer": "Snow White and the Seven Dwarfs",
+          "prefix": "What is",
           "accept": [
             "snow white and the seven dwarfs",
             "snow white",
@@ -247,8 +258,9 @@
         },
         {
           "value": 400,
-          "clue": "🐸💋👑🎺🌙 Hint: New Orleans",
+          "clue": "🐸💋👑🎺🌙 This film is set in New Orleans.",
           "answer": "The Princess and the Frog",
+          "prefix": "What is",
           "accept": [
             "the princess and the frog",
             "princess and the frog"
@@ -264,8 +276,9 @@
         },
         {
           "value": 600,
-          "clue": "👧🏹🐻🎂🏰 Hint: a magic cake goes very wrong",
+          "clue": "👧🏹🐻🎂🏰 In this film, a magic cake goes very wrong.",
           "answer": "Brave",
+          "prefix": "What is",
           "accept": [
             "brave"
           ],
@@ -280,8 +293,9 @@
         },
         {
           "value": 800,
-          "clue": "🐉🌧️💎🗡️🤝 Hint: the last of the dragons, Kumandra",
+          "clue": "🐉🌧️💎🗡️🤝 This film features the last of the dragons and the land of Kumandra.",
           "answer": "Raya and the Last Dragon",
+          "prefix": "What is",
           "accept": [
             "raya and the last dragon",
             "raya"
@@ -297,8 +311,9 @@
         },
         {
           "value": 1000,
-          "clue": "🪓🐂🌲🏔️ Hint: a giant lumberjack and his big blue ox, 1958",
+          "clue": "🪓🐂🌲🏔️ This 1958 film stars a giant lumberjack and his big blue ox.",
           "answer": "Paul Bunyan",
+          "prefix": "What is",
           "accept": [
             "paul bunyan"
           ],
@@ -328,6 +343,7 @@
           "value": 200,
           "clue": "Name this castle.",
           "answer": "Sleeping Beauty Castle",
+          "prefix": "What is",
           "accept": [
             "sleeping beauty castle",
             "sleeping beauty",
@@ -357,6 +373,7 @@
           "value": 400,
           "clue": "At Magic Kingdom, you can sit down for a meal inside Cinderella Castle at this restaurant.",
           "answer": "Cinderella's Royal Table",
+          "prefix": "What is",
           "accept": [
             "cinderella's royal table",
             "cinderellas royal table",
@@ -373,8 +390,9 @@
         },
         {
           "value": 600,
-          "clue": "Beneath the castle at Disneyland Paris lurks a giant animatronic beast, one of the biggest Disney had ever built when it debuted. It's this creature.",
+          "clue": "One of the biggest animatronics Disney had ever built when it debuted, this creature lurks beneath the castle at Disneyland Paris.",
           "answer": "A dragon",
+          "prefix": "What is",
           "accept": [
             "dragon",
             "a dragon",
@@ -393,6 +411,7 @@
           "value": 800,
           "clue": "Name this castle.",
           "answer": "Enchanted Storybook Castle",
+          "prefix": "What is",
           "accept": [
             "enchanted storybook castle",
             "storybook castle"
@@ -420,6 +439,7 @@
           "value": 1000,
           "clue": "Cinderella Castle at Magic Kingdom is said to stand this tall, just short enough to avoid needing a red aircraft warning light.",
           "answer": "189 feet",
+          "prefix": "What is",
           "accept": [
             "189",
             "189 feet",
@@ -452,6 +472,7 @@
           "value": 200,
           "clue": "This sea witch trades Ariel a pair of legs in exchange for her voice.",
           "answer": "Ursula",
+          "prefix": "Who is",
           "accept": [
             "ursula"
           ],
@@ -468,6 +489,7 @@
           "value": 400,
           "clue": "Mirror, mirror on the wall: this villain asks her magic mirror who's the fairest one of all.",
           "answer": "The Evil Queen",
+          "prefix": "Who is",
           "accept": [
             "the evil queen",
             "evil queen",
@@ -488,8 +510,9 @@
         },
         {
           "value": 600,
-          "clue": "Cinderella's cold and calculating stepmother has this name.",
+          "clue": "Cinderella's cold and calculating stepmother goes by this name.",
           "answer": "Lady Tremaine",
+          "prefix": "Who is",
           "accept": [
             "lady tremaine",
             "tremaine"
@@ -507,6 +530,7 @@
           "value": 800,
           "clue": "Maleficent sends out this loyal pet raven to search for Aurora.",
           "answer": "Diablo",
+          "prefix": "Who is",
           "accept": [
             "diablo"
           ],
@@ -523,6 +547,7 @@
           "value": 1000,
           "clue": "This actress voiced both Maleficent in Sleeping Beauty and Lady Tremaine in Cinderella.",
           "answer": "Eleanor Audley",
+          "prefix": "Who is",
           "accept": [
             "eleanor audley",
             "audley"

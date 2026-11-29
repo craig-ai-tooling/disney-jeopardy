@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "In WALL-E, the lonely trash robot falls head over treads for this sleek white probe droid",
           "answer": "EVE",
+          "prefix": "Who is",
           "accept": [
             "eve",
             "e.v.e."
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "WALL-E's only friend on Earth is a tough little pet that's one of these indestructible insects",
           "answer": "A cockroach",
+          "prefix": "What is",
           "accept": [
             "cockroach",
             "a cockroach",
@@ -64,6 +66,7 @@
           "value": 600,
           "clue": "The humans in WALL-E have spent 700 years aboard this giant luxury starliner",
           "answer": "The Axiom",
+          "prefix": "What is",
           "accept": [
             "the axiom",
             "axiom"
@@ -81,6 +84,7 @@
           "value": 800,
           "clue": "WALL-E learns about love by watching a worn VHS tape of this 1969 movie musical",
           "answer": "Hello, Dolly!",
+          "prefix": "What is",
           "accept": [
             "hello, dolly!",
             "hello dolly",
@@ -99,6 +103,7 @@
           "value": 1000,
           "clue": "This comedic actor played Buy n Large CEO Shelby Forthright, making him the first live-action star in a Pixar feature",
           "answer": "Fred Willard",
+          "prefix": "Who is",
           "accept": [
             "fred willard",
             "willard"
@@ -129,6 +134,7 @@
           "value": 200,
           "clue": "Luke Skywalker's famous father is this black-masked Sith Lord",
           "answer": "Darth Vader",
+          "prefix": "Who is",
           "accept": [
             "darth vader",
             "vader",
@@ -148,6 +154,7 @@
           "value": 400,
           "clue": "The adorable green foundling fans first called 'Baby Yoda' is actually named this",
           "answer": "Grogu",
+          "prefix": "Who is",
           "accept": [
             "grogu",
             "din grogu"
@@ -165,6 +172,7 @@
           "value": 600,
           "clue": "Chewbacca, Han Solo's furry co-pilot, belongs to this tall species from the planet Kashyyyk",
           "answer": "Wookiee",
+          "prefix": "What is",
           "accept": [
             "wookiee",
             "wookie",
@@ -181,8 +189,9 @@
         },
         {
           "value": 800,
-          "clue": "In A New Hope, Princess Leia's peaceful home planet is destroyed by the Death Star",
+          "clue": "In A New Hope, the Death Star destroys this peaceful home planet of Princess Leia",
           "answer": "Alderaan",
+          "prefix": "Where is",
           "accept": [
             "alderaan",
             "alderan"
@@ -198,8 +207,9 @@
         },
         {
           "value": 1000,
-          "clue": "When George Lucas sold Lucasfilm to Disney in 2012, the price was roughly this many billion dollars.",
+          "clue": "George Lucas sold Lucasfilm to Disney in 2012 for roughly this many billion dollars.",
           "answer": "Four",
+          "prefix": "What is",
           "accept": [
             "four",
             "4",
@@ -232,8 +242,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which comes FIRST alphabetically: Yoda, Leia, Chewbacca, Rey?",
+          "clue": "Of Yoda, Leia, Chewbacca and Rey, this one comes FIRST alphabetically",
           "answer": "Chewbacca",
+          "prefix": "Who is",
           "accept": [
             "chewbacca",
             "chewie"
@@ -249,8 +260,9 @@
         },
         {
           "value": 400,
-          "clue": "Which comes LAST alphabetically: Hoth, Endor, Naboo, Tatooine?",
+          "clue": "Of Hoth, Endor, Naboo and Tatooine, this one comes LAST alphabetically",
           "answer": "Tatooine",
+          "prefix": "Where is",
           "accept": [
             "tatooine"
           ],
@@ -265,8 +277,9 @@
         },
         {
           "value": 600,
-          "clue": "Which comes FIRST alphabetically: Stitch, WALL-E, EVE, Buzz Lightyear?",
+          "clue": "Of Stitch, WALL-E, EVE and Buzz Lightyear, this one comes FIRST alphabetically",
           "answer": "Buzz Lightyear",
+          "prefix": "Who is",
           "accept": [
             "buzz lightyear",
             "buzz"
@@ -282,8 +295,9 @@
         },
         {
           "value": 800,
-          "clue": "Which comes LAST alphabetically: Mandalorian, Millennium Falcon, Mace Windu, Maz Kanata?",
+          "clue": "Of Mandalorian, Millennium Falcon, Mace Windu and Maz Kanata, this one comes LAST alphabetically",
           "answer": "Millennium Falcon",
+          "prefix": "What is",
           "accept": [
             "millennium falcon",
             "millenium falcon",
@@ -300,8 +314,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which comes FIRST alphabetically: Kylo Ren, Kessel, Kashyyyk, Kenobi?",
+          "clue": "Of Kylo Ren, Kessel, Kashyyyk and Kenobi, this one comes FIRST alphabetically",
           "answer": "Kashyyyk",
+          "prefix": "Where is",
           "accept": [
             "kashyyyk",
             "kashyyk",
@@ -333,6 +348,7 @@
           "value": 200,
           "clue": "Name this Magic Kingdom attraction.",
           "answer": "Space Mountain",
+          "prefix": "What is",
           "accept": [
             "space mountain"
           ],
@@ -359,6 +375,7 @@
           "value": 400,
           "clue": "At Savi's Workshop in Galaxy's Edge, guests build their very own one of these glowing weapons",
           "answer": "A lightsaber",
+          "prefix": "What is",
           "accept": [
             "lightsaber",
             "a lightsaber",
@@ -377,6 +394,7 @@
           "value": 600,
           "clue": "Name this ship.",
           "answer": "The Millennium Falcon",
+          "prefix": "What is",
           "accept": [
             "the millennium falcon",
             "millennium falcon",
@@ -403,8 +421,9 @@
         },
         {
           "value": 800,
-          "clue": "This outpost is on what planet?",
+          "clue": "Name this outpost's planet.",
           "answer": "Batuu",
+          "prefix": "Where is",
           "accept": [
             "batuu"
           ],
@@ -431,6 +450,7 @@
           "value": 1000,
           "clue": "DJ R-3X, spinning tunes at Oga's Cantina, used to be the pilot droid on this original Disney attraction",
           "answer": "Star Tours",
+          "prefix": "What is",
           "accept": [
             "star tours"
           ],
@@ -458,8 +478,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Finish Buzz Lightyear's famous catchphrase: 'To infinity and...'",
+          "clue": "Buzz Lightyear's famous catchphrase, 'To infinity and...', ends with this word",
           "answer": "Beyond",
+          "prefix": "What is",
           "accept": [
             "beyond",
             "and beyond"
@@ -477,6 +498,7 @@
           "value": 400,
           "clue": "This tree-like member of the Guardians of the Galaxy only ever says three words, his own name included",
           "answer": "Groot",
+          "prefix": "Who is",
           "accept": [
             "groot",
             "baby groot"
@@ -494,6 +516,7 @@
           "value": 600,
           "clue": "Disney's 2002 film Treasure Planet reimagines this Robert Louis Stevenson adventure novel in outer space",
           "answer": "Treasure Island",
+          "prefix": "What is",
           "accept": [
             "treasure island"
           ],
@@ -510,6 +533,7 @@
           "value": 800,
           "clue": "In Lightyear, Buzz's robotic companion is a cat named this",
           "answer": "Sox",
+          "prefix": "Who is",
           "accept": [
             "sox",
             "socks"
@@ -527,6 +551,7 @@
           "value": 1000,
           "clue": "Disney's first PG-rated film, this 1979 sci-fi tale follows the crew of the USS Cygnus near a cosmic void",
           "answer": "The Black Hole",
+          "prefix": "What is",
           "accept": [
             "the black hole",
             "black hole"

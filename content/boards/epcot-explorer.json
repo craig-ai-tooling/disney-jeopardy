@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "In Guardians of the Galaxy, this walking tree only ever says three words: 'I am' ... his own name.",
           "answer": "Groot",
+          "prefix": "Who is",
           "accept": [
             "groot",
             "baby groot"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "Peter Quill really wants everyone to call him by this legendary outlaw name.",
           "answer": "Star-Lord",
+          "prefix": "Who is",
           "accept": [
             "star-lord",
             "star lord",
@@ -64,6 +66,7 @@
           "value": 600,
           "clue": "Gamora, the deadliest woman in the galaxy, is the adopted daughter of this purple Mad Titan.",
           "answer": "Thanos",
+          "prefix": "Who is",
           "accept": [
             "thanos"
           ],
@@ -80,6 +83,7 @@
           "value": 800,
           "clue": "Peter Quill's beloved cassette tape of 1970s hits is labeled with this two-word name, Vol. 1.",
           "answer": "Awesome Mix",
+          "prefix": "What is",
           "accept": [
             "awesome mix",
             "awesome mix vol 1",
@@ -99,6 +103,7 @@
           "value": 1000,
           "clue": "Peter Quill dances across a ruined alien planet in the film's opening credits to 'Come and Get Your Love' by this band.",
           "answer": "Redbone",
+          "prefix": "Who are",
           "accept": [
             "redbone"
           ],
@@ -128,6 +133,7 @@
           "value": 200,
           "clue": "On this EPCOT ride in The Land pavilion, you hang beneath a giant dome screen as if gliding over famous places around the world.",
           "answer": "Soarin'",
+          "prefix": "What is",
           "accept": [
             "soarin'",
             "soarin",
@@ -148,6 +154,7 @@
           "value": 400,
           "clue": "This EPCOT ride, reopened in 2025, sends guests in a futuristic test car speeding around an outdoor loop.",
           "answer": "Test Track",
+          "prefix": "What is",
           "accept": [
             "test track"
           ],
@@ -162,8 +169,9 @@
         },
         {
           "value": 600,
-          "clue": "Opened at EPCOT in May 2022, this was Disney's first roller coaster to launch riders backwards.",
+          "clue": "Opened at EPCOT in May 2022, this ride was Disney's first roller coaster to launch riders backwards.",
           "answer": "Guardians of the Galaxy: Cosmic Rewind",
+          "prefix": "What is",
           "accept": [
             "guardians of the galaxy: cosmic rewind",
             "cosmic rewind",
@@ -183,6 +191,7 @@
           "value": 800,
           "clue": "At this EPCOT show inside The Seas, a surfer-dude sea turtle chats live with kids in the audience.",
           "answer": "Turtle Talk with Crush",
+          "prefix": "What is",
           "accept": [
             "turtle talk with crush",
             "turtle talk"
@@ -200,6 +209,7 @@
           "value": 1000,
           "clue": "This EPCOT boat ride passes greenhouses where a single 'tomato tree' set a Guinness record by growing over 32,000 tomatoes.",
           "answer": "Living with the Land",
+          "prefix": "What is",
           "accept": [
             "living with the land",
             "listen to the land"
@@ -230,6 +240,7 @@
           "value": 200,
           "clue": "Name this EPCOT icon.",
           "answer": "Spaceship Earth",
+          "prefix": "What is",
           "accept": [
             "spaceship earth",
             "golf ball",
@@ -258,6 +269,7 @@
           "value": 400,
           "clue": "Name this EPCOT pavilion.",
           "answer": "Imagination!",
+          "prefix": "What is",
           "accept": [
             "imagination!",
             "imagination",
@@ -287,6 +299,7 @@
           "value": 600,
           "clue": "Name this EPCOT pavilion, home to Soarin' and a famous greenhouse boat ride.",
           "answer": "The Land",
+          "prefix": "What is",
           "accept": [
             "the land",
             "land pavilion",
@@ -314,6 +327,7 @@
           "value": 800,
           "clue": "Name this EPCOT attraction.",
           "answer": "Mission: SPACE",
+          "prefix": "What is",
           "accept": [
             "mission: space",
             "mission space"
@@ -339,8 +353,9 @@
         },
         {
           "value": 1000,
-          "clue": "This golden-domed EPCOT pavilion closed as a regular attraction in 2007 and later hosted festival events. What was it called?",
+          "clue": "This golden-domed EPCOT pavilion closed as a regular attraction in 2007 and later hosted festival events.",
           "answer": "Wonders of Life",
+          "prefix": "What was",
           "accept": [
             "wonders of life",
             "wonders of life pavilion"
@@ -380,6 +395,7 @@
           "value": 200,
           "clue": "Each spring, EPCOT fills with giant topiaries of Disney characters during this festival.",
           "answer": "Flower & Garden Festival",
+          "prefix": "What is",
           "accept": [
             "flower & garden festival",
             "epcot international flower and garden festival",
@@ -400,6 +416,7 @@
           "value": 400,
           "clue": "Booths called Global Marketplaces serve small plates from around the world during this fall EPCOT festival.",
           "answer": "Food & Wine Festival",
+          "prefix": "What is",
           "accept": [
             "food & wine festival",
             "epcot international food and wine festival",
@@ -420,6 +437,7 @@
           "value": 600,
           "clue": "At this winter festival, which debuted in 2017, EPCOT's Food Studios serve dishes as pretty as paintings.",
           "answer": "Festival of the Arts",
+          "prefix": "What is",
           "accept": [
             "festival of the arts",
             "arts festival",
@@ -438,6 +456,7 @@
           "value": 800,
           "clue": "At the Festival of the Holidays, the Candlelight Processional pairs a celebrity narrator and choir with an orchestra of this many pieces.",
           "answer": "Fifty",
+          "prefix": "What is",
           "accept": [
             "fifty",
             "50",
@@ -457,6 +476,7 @@
           "value": 1000,
           "clue": "During EPCOT's Festival of the Holidays, Italy's storyteller is this kind old witch who brings gifts on Epiphany.",
           "answer": "La Befana",
+          "prefix": "Who is",
           "accept": [
             "la befana",
             "befana"
@@ -487,6 +507,7 @@
           "value": 200,
           "clue": "At The Seas, you ride a clamshell vehicle to find this little lost clownfish.",
           "answer": "Nemo",
+          "prefix": "Who is",
           "accept": [
             "nemo"
           ],
@@ -503,6 +524,7 @@
           "value": 400,
           "clue": "World Showcase circles the lagoon with exactly this many country pavilions.",
           "answer": "11",
+          "prefix": "What is",
           "accept": [
             "11",
             "eleven"
@@ -520,6 +542,7 @@
           "value": 600,
           "clue": "Since 2021, EPCOT's four neighborhoods are World Celebration, World Discovery, World Nature and this one.",
           "answer": "World Showcase",
+          "prefix": "Where is",
           "accept": [
             "world showcase"
           ],
@@ -536,6 +559,7 @@
           "value": 800,
           "clue": "At Club Cool, guests sample free sodas from around the world, including this famously bitter one from Italy.",
           "answer": "Beverly",
+          "prefix": "What is",
           "accept": [
             "beverly"
           ],
@@ -552,6 +576,7 @@
           "value": 1000,
           "clue": "Spaceship Earth's shiny skin is made up of exactly this many silver facets.",
           "answer": "11,324",
+          "prefix": "What is",
           "accept": [
             "11,324",
             "11324"

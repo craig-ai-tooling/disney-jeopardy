@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This is Winnie the Pooh's favorite food in the whole wide world",
+          "clue": "Winnie the Pooh's favorite food in the whole wide world is this",
           "answer": "Honey",
+          "prefix": "What is",
           "accept": [
             "honey",
             "hunny"
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "Pooh's bounciest friend is a tiger who says he's the only one",
+          "clue": "This bouncy tiger friend of Pooh says he's the only one",
           "answer": "Tigger",
+          "prefix": "Who is",
           "accept": [
             "tigger"
           ],
@@ -62,6 +64,7 @@
           "value": 600,
           "clue": "This gloomy old donkey keeps losing his pinned-on tail",
           "answer": "Eeyore",
+          "prefix": "Who is",
           "accept": [
             "eeyore"
           ],
@@ -78,6 +81,7 @@
           "value": 800,
           "clue": "In a wild dream song, Pooh is warned that Heffalumps and these will steal his honey",
           "answer": "Woozles",
+          "prefix": "What are",
           "accept": [
             "woozles",
             "woozle"
@@ -95,6 +99,7 @@
           "value": 1000,
           "clue": "Pooh lives in a tree house with this name written above the door",
           "answer": "Mr. Sanders",
+          "prefix": "What is",
           "accept": [
             "mr sanders",
             "mister sanders",
@@ -127,6 +132,7 @@
           "value": 200,
           "clue": "In Frozen, Anna's best friend is this big sister with icy powers",
           "answer": "Elsa",
+          "prefix": "Who is",
           "accept": [
             "elsa",
             "queen elsa"
@@ -144,6 +150,7 @@
           "value": 400,
           "clue": "In Lady and the Tramp, Lady's next-door pals are Scottish terrier Jock and this old bloodhound",
           "answer": "Trusty",
+          "prefix": "Who is",
           "accept": [
             "trusty"
           ],
@@ -160,6 +167,7 @@
           "value": 600,
           "clue": "In Luca, Luca's fearless sea monster best friend is this boy",
           "answer": "Alberto",
+          "prefix": "Who is",
           "accept": [
             "alberto",
             "alberto scorfano"
@@ -177,6 +185,7 @@
           "value": 800,
           "clue": "In The Emperor's New Groove, llama Kuzco learns about friendship from this kind village leader",
           "answer": "Pacha",
+          "prefix": "Who is",
           "accept": [
             "pacha"
           ],
@@ -193,6 +202,7 @@
           "value": 1000,
           "clue": "In Brother Bear, after Kenai is turned into a bear he's guided to the salmon run by this chatty cub",
           "answer": "Koda",
+          "prefix": "Who is",
           "accept": [
             "koda"
           ],
@@ -220,8 +230,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the film this duo comes from.",
+          "clue": "Name this film from the duo seen here.",
           "answer": "The Lion King",
+          "prefix": "What is",
           "accept": [
             "lion king",
             "the lion king"
@@ -247,8 +258,9 @@
         },
         {
           "value": 400,
-          "clue": "Two of a kind! These buddy-duo objects belong to which film?",
+          "clue": "Two of a kind! These buddy-duo objects belong to this film.",
           "answer": "Aladdin",
+          "prefix": "What is",
           "accept": [
             "aladdin"
           ],
@@ -268,8 +280,9 @@
         },
         {
           "value": 600,
-          "clue": "Two of a kind! These buddy-duo objects belong to which film?",
+          "clue": "Two of a kind! These buddy-duo objects belong to this film.",
           "answer": "Wreck-It Ralph",
+          "prefix": "What is",
           "accept": [
             "wreck it ralph",
             "wreck-it ralph"
@@ -290,8 +303,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the film this duo comes from.",
+          "clue": "Name this film from the duo seen here.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast"
           ],
@@ -316,8 +330,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the film this duo comes from.",
+          "clue": "Name this film from the duo seen here.",
           "answer": "Robin Hood",
+          "prefix": "What is",
           "accept": [
             "robin hood"
           ],
@@ -357,6 +372,7 @@
           "value": 200,
           "clue": "Guests ride in giant honey pots and bounce along with Tigger on this Magic Kingdom dark ride",
           "answer": "The Many Adventures of Winnie the Pooh",
+          "prefix": "What is",
           "accept": [
             "many adventures of winnie the pooh",
             "the many adventures of winnie the pooh",
@@ -375,6 +391,7 @@
           "value": 400,
           "clue": "At Disney California Adventure's Cars Land, Lightning McQueen's rusty best friend hosts this square-dancing tractor ride",
           "answer": "Mater's Junkyard Jamboree",
+          "prefix": "What is",
           "accept": [
             "maters junkyard jamboree",
             "mater's junkyard jamboree",
@@ -393,6 +410,7 @@
           "value": 600,
           "clue": "Pooh, Tigger, Eeyore and Piglet greet hungry guests at this Magic Kingdom buffet named for a glass Victorian building",
           "answer": "The Crystal Palace",
+          "prefix": "What is",
           "accept": [
             "crystal palace",
             "the crystal palace"
@@ -410,6 +428,7 @@
           "value": 800,
           "clue": "In this Magic Kingdom 3D show, Donald Duck borrows Mickey's sorcerer hat and gets swept through classic Disney songs",
           "answer": "Mickey's PhilharMagic",
+          "prefix": "What is",
           "accept": [
             "mickeys philharmagic",
             "mickey's philharmagic",
@@ -428,6 +447,7 @@
           "value": 1000,
           "clue": "Since 2018, the giant Ferris wheel on Disney California Adventure's Pixar Pier has had this name",
           "answer": "Pixar Pal-A-Round",
+          "prefix": "What is",
           "accept": [
             "pixar pal-a-round",
             "pixar pal a round",
@@ -458,8 +478,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which friend says this line?",
+          "clue": "This friend says these words.",
           "answer": "Woody",
+          "prefix": "Who is",
           "accept": [
             "woody",
             "sheriff woody"
@@ -476,8 +497,9 @@
         },
         {
           "value": 400,
-          "clue": "Which friend says this line?",
+          "clue": "This friend says these words.",
           "answer": "Dory",
+          "prefix": "Who is",
           "accept": [
             "dory"
           ],
@@ -493,8 +515,9 @@
         },
         {
           "value": 600,
-          "clue": "Which sly friend first says this line to his future partner?",
+          "clue": "This sly friend first says these words to his future partner.",
           "answer": "Nick Wilde",
+          "prefix": "Who is",
           "accept": [
             "nick wilde",
             "nick"
@@ -511,8 +534,9 @@
         },
         {
           "value": 800,
-          "clue": "Which friend says this line?",
+          "clue": "This friend says these words.",
           "answer": "Russell",
+          "prefix": "Who is",
           "accept": [
             "russell"
           ],
@@ -528,8 +552,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which friend says this line?",
+          "clue": "This friend says these words.",
           "answer": "Stitch",
+          "prefix": "Who is",
           "accept": [
             "stitch",
             "experiment 626"

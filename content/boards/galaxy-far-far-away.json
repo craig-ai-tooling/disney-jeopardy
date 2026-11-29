@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "This tiny green Jedi Master trains Luke Skywalker on the swamp planet Dagobah.",
           "answer": "Yoda",
+          "prefix": "Who is",
           "accept": [
             "yoda",
             "master yoda"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "In The Empire Strikes Back, Han Solo is frozen solid in this substance on Cloud City.",
           "answer": "Carbonite",
+          "prefix": "What is",
           "accept": [
             "carbonite",
             "carbon freeze",
@@ -64,6 +66,7 @@
           "value": 600,
           "clue": "Princess Leia hides the stolen Death Star plans inside this little blue-and-white droid.",
           "answer": "R2-D2",
+          "prefix": "Who is",
           "accept": [
             "r2-d2",
             "artoo",
@@ -85,6 +88,7 @@
           "value": 800,
           "clue": "During the attack on the first Death Star, Luke Skywalker flies his X-wing under this call sign.",
           "answer": "Red Five",
+          "prefix": "What is",
           "accept": [
             "red five",
             "red 5"
@@ -102,6 +106,7 @@
           "value": 1000,
           "clue": "In The Phantom Menace, young Anakin wins his freedom by winning this podrace on Tatooine.",
           "answer": "Boonta Eve Classic",
+          "prefix": "What is",
           "accept": [
             "boonta eve classic",
             "boonta",
@@ -135,6 +140,7 @@
           "value": 200,
           "clue": "This golden protocol droid is R2-D2's fussy best friend.",
           "answer": "C-3PO",
+          "prefix": "Who is",
           "accept": [
             "c-3po",
             "c 3po",
@@ -155,6 +161,7 @@
           "value": 400,
           "clue": "This orange-and-white droid rolls around like a ball in The Force Awakens.",
           "answer": "BB-8",
+          "prefix": "Who is",
           "accept": [
             "bb-8",
             "bb 8",
@@ -174,6 +181,7 @@
           "value": 600,
           "clue": "These big-eyed little sea birds live on Ahch-To, the island where Rey finds Luke in The Last Jedi.",
           "answer": "Porgs",
+          "prefix": "What are",
           "accept": [
             "porgs",
             "porg"
@@ -191,6 +199,7 @@
           "value": 800,
           "clue": "Luke battles this giant beast in the pit beneath Jabba's palace.",
           "answer": "Rancor",
+          "prefix": "What is",
           "accept": [
             "rancor",
             "a rancor",
@@ -207,8 +216,9 @@
         },
         {
           "value": 1000,
-          "clue": "After Luke defeats the rancor beneath Jabba's palace, its heartbroken keeper weeps. Name him.",
+          "clue": "After Luke defeats the rancor beneath Jabba's palace, this heartbroken keeper weeps over it.",
           "answer": "Malakili",
+          "prefix": "Who is",
           "accept": [
             "malakili"
           ],
@@ -236,8 +246,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "We're zoomed in on a famous weapon. What is it?",
+          "clue": "We're zoomed in on this famous weapon.",
           "answer": "Lightsaber",
+          "prefix": "What is",
           "accept": [
             "lightsaber",
             "a lightsaber",
@@ -266,6 +277,7 @@
           "value": 400,
           "clue": "Name this planet.",
           "answer": "Tatooine",
+          "prefix": "Where is",
           "accept": [
             "tatooine",
             "tattooine"
@@ -293,6 +305,7 @@
           "value": 600,
           "clue": "Name this planet.",
           "answer": "Hoth",
+          "prefix": "Where is",
           "accept": [
             "hoth",
             "planet hoth"
@@ -320,6 +333,7 @@
           "value": 800,
           "clue": "Name this forest moon.",
           "answer": "Endor",
+          "prefix": "Where is",
           "accept": [
             "endor",
             "forest moon of endor",
@@ -346,8 +360,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zooming in on the heart of every lightsaber. What are these?",
+          "clue": "We're zooming in on these, the heart of every lightsaber.",
           "answer": "Kyber crystals",
+          "prefix": "What are",
           "accept": [
             "kyber crystals",
             "kyber",
@@ -388,6 +403,7 @@
           "value": 200,
           "clue": "Name this Galaxy's Edge attraction.",
           "answer": "Star Wars: Rise of the Resistance",
+          "prefix": "What is",
           "accept": [
             "star wars: rise of the resistance",
             "rise of resistance",
@@ -415,8 +431,9 @@
         },
         {
           "value": 400,
-          "clue": "This motion simulator, seen here, was Disneyland's first Star Wars attraction, opening in 1987. Name it.",
+          "clue": "This motion simulator, seen here, was Disneyland's first Star Wars attraction, opening in 1987.",
           "answer": "Star Tours",
+          "prefix": "What is",
           "accept": [
             "star tours",
             "star tours the adventures continue",
@@ -442,8 +459,9 @@
         },
         {
           "value": 600,
-          "clue": "This Black Spire Outpost watering hole, with a droid DJ inside, is where Galaxy's Edge guests sip colorful drinks. Name it.",
+          "clue": "This Black Spire Outpost watering hole, with a droid DJ inside, is where Galaxy's Edge guests sip colorful drinks.",
           "answer": "Oga's Cantina",
+          "prefix": "What is",
           "accept": [
             "oga's cantina",
             "oga's",
@@ -472,6 +490,7 @@
           "value": 800,
           "clue": "Galaxy's Edge opened at Disneyland in May 2019, then three months later at this Walt Disney World park, seen here.",
           "answer": "Disney's Hollywood Studios",
+          "prefix": "Where is",
           "accept": [
             "disney's hollywood studios",
             "dhs",
@@ -498,8 +517,9 @@
         },
         {
           "value": 1000,
-          "clue": "The two-night Star Wars: Galactic Starcruiser 'hotel' at Walt Disney World sailed from 2022 to 2023 aboard this starcruiser. Name it.",
+          "clue": "The two-night Star Wars: Galactic Starcruiser 'hotel' at Walt Disney World sailed from 2022 to 2023 aboard this starcruiser.",
           "answer": "The Halcyon",
+          "prefix": "What was",
           "accept": [
             "the halcyon",
             "halcyon"
@@ -537,8 +557,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Mandalorians, and fans everywhere, finish this creed: 'This is the...'",
+          "clue": "Mandalorians, and fans everywhere, finish the creed 'This is the...' with this word.",
           "answer": "Way",
+          "prefix": "What is",
           "accept": [
             "way",
             "the way",
@@ -557,6 +578,7 @@
           "value": 400,
           "clue": "Diego Luna plays this rebel spy in Rogue One and in his own Disney Plus series.",
           "answer": "Cassian Andor",
+          "prefix": "Who is",
           "accept": [
             "cassian andor",
             "andor",
@@ -575,6 +597,7 @@
           "value": 600,
           "clue": "In Rogue One, the rebels steal the plans to this superweapon.",
           "answer": "The Death Star",
+          "prefix": "What is",
           "accept": [
             "the death star",
             "death star",
@@ -593,6 +616,7 @@
           "value": 800,
           "clue": "Ahsoka Tano called her Jedi Master Skyguy. Anakin's nickname for her was this.",
           "answer": "Snips",
+          "prefix": "What is",
           "accept": [
             "snips"
           ],
@@ -609,6 +633,7 @@
           "value": 1000,
           "clue": "Din Djarin's shiny armor is forged from this nearly indestructible Mandalorian metal.",
           "answer": "Beskar",
+          "prefix": "What is",
           "accept": [
             "beskar",
             "beskar steel",

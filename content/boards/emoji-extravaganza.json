@@ -31,6 +31,7 @@
           "value": 200,
           "clue": "Name this attraction.",
           "answer": "Matterhorn Bobsleds",
+          "prefix": "What is",
           "accept": [
             "matterhorn",
             "matterhorn bobsleds",
@@ -59,6 +60,7 @@
           "value": 400,
           "clue": "Name this World Showcase country.",
           "answer": "France",
+          "prefix": "Where is",
           "accept": [
             "france",
             "france pavilion"
@@ -86,6 +88,7 @@
           "value": 600,
           "clue": "Name this World Showcase country.",
           "answer": "Japan",
+          "prefix": "Where is",
           "accept": [
             "japan",
             "japan pavilion"
@@ -113,6 +116,7 @@
           "value": 800,
           "clue": "Name this Disney California Adventure land.",
           "answer": "Pixar Pier",
+          "prefix": "Where is",
           "accept": [
             "pixar pier"
           ],
@@ -139,6 +143,7 @@
           "value": 1000,
           "clue": "Name this Disneyland attraction.",
           "answer": "Davy Crockett's Explorer Canoes",
+          "prefix": "What are",
           "accept": [
             "canoes",
             "davy crockett's explorer canoes",
@@ -180,8 +185,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🏎️⚡🏆 A rookie race car learns there's more to life than winning.",
+          "clue": "🏎️⚡🏆 In this film, a rookie race car learns there's more to life than winning.",
           "answer": "Cars",
+          "prefix": "What is",
           "accept": [
             "cars"
           ],
@@ -196,8 +202,9 @@
         },
         {
           "value": 400,
-          "clue": "🐰👮🦊 A bunny cop and a sly fox crack a case in a city of animals.",
+          "clue": "🐰👮🦊 In this film, a bunny cop and a sly fox crack a case in a city of animals.",
           "answer": "Zootopia",
+          "prefix": "What is",
           "accept": [
             "zootopia",
             "zootropolis"
@@ -213,8 +220,9 @@
         },
         {
           "value": 600,
-          "clue": "🏠🦋🕯️ A magical house in Colombia and the one family member without a gift.",
+          "clue": "🏠🦋🕯️ This film has a magical house in Colombia and the one family member without a gift.",
           "answer": "Encanto",
+          "prefix": "What is",
           "accept": [
             "encanto"
           ],
@@ -229,8 +237,9 @@
         },
         {
           "value": 800,
-          "clue": "🤖🎈🩹 An inflatable health-care robot and a teen genius team up in San Fransokyo.",
+          "clue": "🤖🎈🩹 In this film, an inflatable health-care robot and a teen genius team up in San Fransokyo.",
           "answer": "Big Hero 6",
+          "prefix": "What is",
           "accept": [
             "big hero 6",
             "big hero six"
@@ -246,8 +255,9 @@
         },
         {
           "value": 1000,
-          "clue": "🌊🏙️💎📖 A linguist uses a journal to find a lost sunken civilization.",
+          "clue": "🌊🏙️💎📖 In this film, a linguist uses a journal to find a lost sunken civilization.",
           "answer": "Atlantis: The Lost Empire",
+          "prefix": "What is",
           "accept": [
             "atlantis",
             "atlantis the lost empire",
@@ -277,8 +287,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🙅🗣️👨‍🦱 Everyone in the Madrigal family has a reason not to talk about him.",
+          "clue": "🙅🗣️👨‍🦱 In this song, everyone in the Madrigal family has a reason not to talk about him.",
           "answer": "We Don't Talk About Bruno",
+          "prefix": "What is",
           "accept": [
             "bruno",
             "we don't talk about bruno",
@@ -295,8 +306,9 @@
         },
         {
           "value": 400,
-          "clue": "🌊🦀🎶 A crab promises life is better down where it's wetter.",
+          "clue": "🌊🦀🎶 In this song, a crab promises life is better down where it's wetter.",
           "answer": "Under the Sea",
+          "prefix": "What is",
           "accept": [
             "under the sea"
           ],
@@ -311,8 +323,9 @@
         },
         {
           "value": 600,
-          "clue": "🐗🚫😟 A warthog and a meerkat's problem-free philosophy.",
+          "clue": "🐗🚫😟 This song is a warthog and a meerkat's problem-free philosophy.",
           "answer": "Hakuna Matata",
+          "prefix": "What is",
           "accept": [
             "hakuna matata"
           ],
@@ -327,8 +340,9 @@
         },
         {
           "value": 800,
-          "clue": "👉🤝😊 Randy Newman's opening song from the first Toy Story.",
+          "clue": "👉🤝😊 Randy Newman wrote this opening song from the first Toy Story.",
           "answer": "You've Got a Friend in Me",
+          "prefix": "What is",
           "accept": [
             "you got a friend in me",
             "you've got a friend in me",
@@ -345,8 +359,9 @@
         },
         {
           "value": 1000,
-          "clue": "🐒👑🔥 A swinging jungle king wants to learn the secret of man's red fire.",
+          "clue": "🐒👑🔥 In this song, a swinging jungle king wants to learn the secret of man's red fire.",
           "answer": "I Wan'na Be Like You",
+          "prefix": "What is",
           "accept": [
             "i wan'na be like you",
             "i wan'na be like you (the monkey song)",
@@ -380,6 +395,7 @@
           "value": 200,
           "clue": "🐘🚤🌴 Skippers tell terrible puns on this river boat tour.",
           "answer": "Jungle Cruise",
+          "prefix": "What is",
           "accept": [
             "jungle cruise",
             "the jungle cruise"
@@ -395,8 +411,9 @@
         },
         {
           "value": 400,
-          "clue": "🪂🌍🍊 Hang-glide over famous landmarks while smelling oranges and the sea at EPCOT.",
+          "clue": "🪂🌍🍊 On this EPCOT ride, you hang-glide over famous landmarks while smelling oranges and the sea.",
           "answer": "Soarin'",
+          "prefix": "What is",
           "accept": [
             "soarin",
             "soarin over california",
@@ -415,8 +432,9 @@
         },
         {
           "value": 600,
-          "clue": "🚗🔧💨 Design your own car and test it at up to 65 miles per hour at EPCOT.",
+          "clue": "🚗🔧💨 On this EPCOT ride, you design your own car and test it at up to 65 miles per hour.",
           "answer": "Test Track",
+          "prefix": "What is",
           "accept": [
             "test track"
           ],
@@ -431,8 +449,9 @@
         },
         {
           "value": 800,
-          "clue": "🦒🚙🌍 A bumpy open-vehicle ride through African savanna at Animal Kingdom.",
+          "clue": "🦒🚙🌍 This Animal Kingdom ride is a bumpy open-vehicle trip through the African savanna.",
           "answer": "Kilimanjaro Safaris",
+          "prefix": "What is",
           "accept": [
             "kilimanjaro safaris",
             "safari",
@@ -449,8 +468,9 @@
         },
         {
           "value": 1000,
-          "clue": "🦜🇲🇽🚤 A boat ride in EPCOT's Mexico pavilion starring Donald and his two caballero pals.",
+          "clue": "🦜🇲🇽🚤 This boat ride in EPCOT's Mexico pavilion stars Donald and his two caballero pals.",
           "answer": "Gran Fiesta Tour",
+          "prefix": "What is",
           "accept": [
             "gran fiesta tour",
             "gran fiesta tour starring the three caballeros",
@@ -480,8 +500,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Three overlapping circles hidden in a ride or building are called a Hidden this.",
+          "clue": "Three overlapping circles tucked into a ride or building are known as a Hidden this.",
           "answer": "Mickey",
+          "prefix": "What is",
           "accept": [
             "hidden mickey",
             "mickey",
@@ -500,6 +521,7 @@
           "value": 400,
           "clue": "The Partners statue near the castle shows Walt Disney holding hands with this character.",
           "answer": "Mickey Mouse",
+          "prefix": "Who is",
           "accept": [
             "mickey",
             "mickey mouse"
@@ -517,6 +539,7 @@
           "value": 600,
           "clue": "Walt said, 'I only hope that we never lose sight of one thing, that it was all started by' this.",
           "answer": "A mouse",
+          "prefix": "What is",
           "accept": [
             "a little mouse",
             "a mouse",
@@ -535,6 +558,7 @@
           "value": 800,
           "clue": "From 2001 to 2015, a giant version of this famous blue starry hat stood at the center of Disney's Hollywood Studios.",
           "answer": "The Sorcerer's Hat",
+          "prefix": "What is",
           "accept": [
             "sorcerer mickey hat",
             "sorcerer's apprentice hat",
@@ -555,6 +579,7 @@
           "value": 1000,
           "clue": "This Imagineer sculpted the Partners statue of Walt and Mickey, unveiled at Disneyland in 1993.",
           "answer": "Blaine Gibson",
+          "prefix": "Who is",
           "accept": [
             "blaine gibson",
             "gibson"

@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Frozen, Anna's big sister has magical ice powers. What is her name?",
+          "clue": "In Frozen, this big sister of Anna has magical ice powers.",
           "answer": "Elsa",
+          "prefix": "Who is",
           "accept": [
             "elsa",
             "queen elsa"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "This silly snowman in Frozen likes warm hugs and dreams about summer.",
           "answer": "Olaf",
+          "prefix": "Who is",
           "accept": [
             "olaf"
           ],
@@ -60,8 +62,9 @@
         },
         {
           "value": 600,
-          "clue": "Kristoff's best friend in Frozen is a reindeer with this name.",
+          "clue": "In Frozen, Kristoff's best friend is this reindeer.",
           "answer": "Sven",
+          "prefix": "Who is",
           "accept": [
             "sven"
           ],
@@ -78,6 +81,7 @@
           "value": 800,
           "clue": "Anna and Elsa live in this snowy kingdom.",
           "answer": "Arendelle",
+          "prefix": "Where is",
           "accept": [
             "arendelle",
             "arendel",
@@ -94,8 +98,9 @@
         },
         {
           "value": 1000,
-          "clue": "Finish Elsa's famous line from Let It Go: The cold never bothered me...",
+          "clue": "Elsa's famous Let It Go line, \"The cold never bothered me...\", ends with this word.",
           "answer": "Anyway",
+          "prefix": "What is",
           "accept": [
             "anyway",
             "anyways"
@@ -126,6 +131,7 @@
           "value": 200,
           "clue": "Mickey Mouse usually wears shorts of this bright color, with two white buttons.",
           "answer": "Red",
+          "prefix": "What is",
           "accept": [
             "red"
           ],
@@ -142,6 +148,7 @@
           "value": 400,
           "clue": "Lilo's alien buddy Stitch has fur that is mostly this color.",
           "answer": "Blue",
+          "prefix": "What is",
           "accept": [
             "blue"
           ],
@@ -158,6 +165,7 @@
           "value": 600,
           "clue": "In Toy Story, Rex the nervous dinosaur is this color.",
           "answer": "Green",
+          "prefix": "What is",
           "accept": [
             "green"
           ],
@@ -174,6 +182,7 @@
           "value": 800,
           "clue": "Belle dances with the Beast in a sparkly ball gown of this color.",
           "answer": "Yellow",
+          "prefix": "What is",
           "accept": [
             "yellow",
             "gold",
@@ -193,6 +202,7 @@
           "value": 1000,
           "clue": "In Inside Out, the emotion named Sadness is this color, glasses, sweater and all.",
           "answer": "Blue",
+          "prefix": "What is",
           "accept": [
             "blue"
           ],
@@ -220,8 +230,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Who lives here? Name the movie.",
+          "clue": "Name this movie from the home seen here.",
           "answer": "Up",
+          "prefix": "What is",
           "accept": [
             "up"
           ],
@@ -246,8 +257,9 @@
         },
         {
           "value": 400,
-          "clue": "Who lives here? Name the movie.",
+          "clue": "Name this movie from the home seen here.",
           "answer": "Tangled",
+          "prefix": "What is",
           "accept": [
             "tangled"
           ],
@@ -272,8 +284,9 @@
         },
         {
           "value": 600,
-          "clue": "Who lives here? Name the movie.",
+          "clue": "Name this movie from the home seen here.",
           "answer": "Winnie the Pooh",
+          "prefix": "What is",
           "accept": [
             "winnie the pooh",
             "pooh",
@@ -301,8 +314,9 @@
         },
         {
           "value": 800,
-          "clue": "Who lives here? Name the movie.",
+          "clue": "Name this movie from the home seen here.",
           "answer": "Encanto",
+          "prefix": "What is",
           "accept": [
             "encanto"
           ],
@@ -327,8 +341,9 @@
         },
         {
           "value": 1000,
-          "clue": "Who lives here? Name the movie.",
+          "clue": "Name this movie from the home seen here.",
           "answer": "Snow White and the Seven Dwarfs",
+          "prefix": "What is",
           "accept": [
             "snow white and the seven dwarfs",
             "snow white",
@@ -370,6 +385,7 @@
           "value": 200,
           "clue": "The big castle in the middle of Magic Kingdom is named after this princess.",
           "answer": "Cinderella",
+          "prefix": "Who is",
           "accept": [
             "cinderella",
             "cinderella castle",
@@ -388,6 +404,7 @@
           "value": 400,
           "clue": "On this ride, you fly in circles on the back of an elephant with giant ears.",
           "answer": "Dumbo the Flying Elephant",
+          "prefix": "What is",
           "accept": [
             "dumbo the flying elephant",
             "dumbo"
@@ -405,6 +422,7 @@
           "value": 600,
           "clue": "On this spinning ride, you sit inside giant teacups.",
           "answer": "Mad Tea Party",
+          "prefix": "What is",
           "accept": [
             "mad tea party",
             "teacups",
@@ -422,8 +440,9 @@
         },
         {
           "value": 800,
-          "clue": "EPCOT's giant shiny ball that looks like a huge golf ball is called this.",
+          "clue": "EPCOT's giant shiny ball, which looks like a huge golf ball, goes by this name.",
           "answer": "Spaceship Earth",
+          "prefix": "What is",
           "accept": [
             "spaceship earth"
           ],
@@ -440,6 +459,7 @@
           "value": 1000,
           "clue": "At Disney's Animal Kingdom, this giant tree is covered in carvings of animals.",
           "answer": "The Tree of Life",
+          "prefix": "What is",
           "accept": [
             "the tree of life",
             "tree of life"
@@ -468,8 +488,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🦁👑🌅 Hint: a cub who just can't wait to be king",
+          "clue": "🦁👑🌅 In this movie, a cub just can't wait to be king.",
           "answer": "The Lion King",
+          "prefix": "What is",
           "accept": [
             "the lion king",
             "lion king"
@@ -485,8 +506,9 @@
         },
         {
           "value": 400,
-          "clue": "🐠🔍🌊 Hint: a dad searching the whole ocean",
+          "clue": "🐠🔍🌊 In this movie, a dad searches the whole ocean.",
           "answer": "Finding Nemo",
+          "prefix": "What is",
           "accept": [
             "finding nemo",
             "nemo"
@@ -502,8 +524,9 @@
         },
         {
           "value": 600,
-          "clue": "🤠🚀🧸 Hint: a cowboy and a space ranger",
+          "clue": "🤠🚀🧸 This movie stars a cowboy and a space ranger.",
           "answer": "Toy Story",
+          "prefix": "What is",
           "accept": [
             "toy story"
           ],
@@ -518,8 +541,9 @@
         },
         {
           "value": 800,
-          "clue": "🧞🪔🐒 Hint: three wishes",
+          "clue": "🧞🪔🐒 This movie is all about three wishes.",
           "answer": "Aladdin",
+          "prefix": "What is",
           "accept": [
             "aladdin"
           ],
@@ -534,8 +558,9 @@
         },
         {
           "value": 1000,
-          "clue": "🐀👨‍🍳🇫🇷 Hint: anyone can cook",
+          "clue": "🐀👨‍🍳🇫🇷 This movie says anyone can cook.",
           "answer": "Ratatouille",
+          "prefix": "What is",
           "accept": [
             "ratatouille",
             "ratatouie",

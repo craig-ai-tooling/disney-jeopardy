@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Johnny Depp's swaggering pirate in The Curse of the Black Pearl insists you add the title Captain to his name. Who is he?",
+          "clue": "Johnny Depp's swaggering pirate in The Curse of the Black Pearl insists you add the title Captain to this name.",
           "answer": "Jack Sparrow",
+          "prefix": "Who is",
           "accept": [
             "jack sparrow",
             "captain jack sparrow",
@@ -46,8 +47,9 @@
         },
         {
           "value": 400,
-          "clue": "What is the name of the fast ship with black sails that Jack Sparrow wants back?",
+          "clue": "Jack Sparrow wants back this fast ship with black sails.",
           "answer": "The Black Pearl",
+          "prefix": "What is",
           "accept": [
             "the black pearl",
             "black pearl",
@@ -64,8 +66,9 @@
         },
         {
           "value": 600,
-          "clue": "Barbossa's cursed crew are revealed as walking skeletons whenever they step into what?",
+          "clue": "Barbossa's cursed crew are revealed as walking skeletons whenever they step into this.",
           "answer": "Moonlight",
+          "prefix": "What is",
           "accept": [
             "moonlight",
             "moon light",
@@ -83,8 +86,9 @@
         },
         {
           "value": 800,
-          "clue": "Barbossa's cursed pet monkey shares his name with which other pirate?",
+          "clue": "Barbossa's cursed pet monkey shares this name with another famous pirate.",
           "answer": "Jack",
+          "prefix": "Who is",
           "accept": [
             "jack",
             "jack sparrow",
@@ -101,8 +105,9 @@
         },
         {
           "value": 1000,
-          "clue": "The cursed Aztec gold is stashed on which island that can only be found by those who already know where it is?",
+          "clue": "The cursed Aztec gold is stashed on this island, which can only be found by those who already know where it is.",
           "answer": "Isla de Muerta",
+          "prefix": "Where is",
           "accept": [
             "isla de muerta",
             "isla de la muerta",
@@ -133,8 +138,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Disneyland is located in which California city?",
+          "clue": "Disneyland is located in this California city.",
           "answer": "Anaheim",
+          "prefix": "Where is",
           "accept": [
             "anaheim"
           ],
@@ -149,8 +155,9 @@
         },
         {
           "value": 400,
-          "clue": "When Disneyland opened in 1955, it had Main Street, Adventureland, Frontierland, Fantasyland, and this land.",
+          "clue": "Disneyland opened in 1955 with Main Street, Adventureland, Frontierland, Fantasyland, and this land.",
           "answer": "Tomorrowland",
+          "prefix": "Where is",
           "accept": [
             "tomorrowland"
           ],
@@ -165,8 +172,9 @@
         },
         {
           "value": 600,
-          "clue": "Walt Disney had a private apartment hidden above which Main Street building?",
+          "clue": "Walt Disney had a private apartment hidden above this Main Street building.",
           "answer": "The Fire Station",
+          "prefix": "What is",
           "accept": [
             "the fire station",
             "fire department",
@@ -187,8 +195,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Disneyland attraction, opened in 1959, was the world's first tubular steel roller coaster?",
+          "clue": "Opened in 1959, this Disneyland attraction was the world's first tubular steel roller coaster.",
           "answer": "Matterhorn Bobsleds",
+          "prefix": "What is",
           "accept": [
             "matterhorn bobsleds",
             "matterhorn",
@@ -206,8 +215,9 @@
         },
         {
           "value": 1000,
-          "clue": "Opening day in 1955 was so chaotic, with melted asphalt and broken water fountains, that employees nicknamed it what?",
+          "clue": "Opening day in 1955 was so chaotic, with melted asphalt and broken water fountains, that employees gave it this grim nickname.",
           "answer": "Black Sunday",
+          "prefix": "What is",
           "accept": [
             "black sunday",
             "black sunday 1955"
@@ -238,6 +248,7 @@
           "value": 200,
           "clue": "Name this land.",
           "answer": "Cars Land",
+          "prefix": "Where is",
           "accept": [
             "cars land",
             "cars",
@@ -266,6 +277,7 @@
           "value": 400,
           "clue": "Name this attraction.",
           "answer": "Radiator Springs Racers",
+          "prefix": "What is",
           "accept": [
             "radiator springs racers",
             "racers",
@@ -294,6 +306,7 @@
           "value": 600,
           "clue": "Name this rapids ride.",
           "answer": "Grizzly River Run",
+          "prefix": "What is",
           "accept": [
             "grizzly river run",
             "grizzly river"
@@ -319,8 +332,9 @@
         },
         {
           "value": 800,
-          "clue": "What was this coaster called before 2018?",
+          "clue": "This coaster went by another name before 2018. Name it.",
           "answer": "California Screamin'",
+          "prefix": "What was",
           "accept": [
             "california screamin'",
             "california screamin",
@@ -350,6 +364,7 @@
           "value": 1000,
           "clue": "Name this Cars Land rock formation.",
           "answer": "Cadillac Range",
+          "prefix": "What is",
           "accept": [
             "cadillac range",
             "the cadillac range",
@@ -389,8 +404,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🐘👂✈️  Name this Fantasyland attraction. Hint: an elephant who learned to fly.",
+          "clue": "🐘👂✈️  This Fantasyland attraction stars an elephant who learned to fly.",
           "answer": "Dumbo the Flying Elephant",
+          "prefix": "What is",
           "accept": [
             "dumbo the flying elephant",
             "dumbo",
@@ -407,8 +423,9 @@
         },
         {
           "value": 400,
-          "clue": "🌍👧🎶⛵  Name this boat ride. Hint: the happiest cruise that ever sailed.",
+          "clue": "🌍👧🎶⛵  This boat ride is the happiest cruise that ever sailed.",
           "answer": "It's a Small World",
+          "prefix": "What is",
           "accept": [
             "it's a small world",
             "it's a small world after all",
@@ -426,8 +443,9 @@
         },
         {
           "value": 600,
-          "clue": "👻🏚️🕰️  Name this New Orleans Square attraction. Hint: 999 happy haunts.",
+          "clue": "👻🏚️🕰️  This New Orleans Square attraction is home to 999 happy haunts.",
           "answer": "Haunted Mansion",
+          "prefix": "What is",
           "accept": [
             "haunted mansion",
             "the haunted mansion"
@@ -443,8 +461,9 @@
         },
         {
           "value": 800,
-          "clue": "🦜🌺🗿🎶  Name this Adventureland show from 1963. Hint: the birds sing words and the flowers croon.",
+          "clue": "🦜🌺🗿🎶  In this 1963 Adventureland show, the birds sing words and the flowers croon.",
           "answer": "Walt Disney's Enchanted Tiki Room",
+          "prefix": "What is",
           "accept": [
             "walt disney's enchanted tiki room",
             "enchanted tiki room",
@@ -462,8 +481,9 @@
         },
         {
           "value": 1000,
-          "clue": "🐸🚗💨🔥  Name this opening-day Fantasyland dark ride. Hint: a reckless amphibian behind the wheel.",
+          "clue": "🐸🚗💨🔥  This opening-day Fantasyland dark ride puts a reckless amphibian behind the wheel.",
           "answer": "Mr. Toad's Wild Ride",
+          "prefix": "What is",
           "accept": [
             "mr. toad's wild ride",
             "mr toad",
@@ -495,8 +515,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which castle stands at the heart of Disneyland park?",
+          "clue": "This castle stands at the heart of Disneyland park.",
           "answer": "Sleeping Beauty Castle",
+          "prefix": "What is",
           "accept": [
             "sleeping beauty castle",
             "sleeping beauty",
@@ -513,8 +534,9 @@
         },
         {
           "value": 400,
-          "clue": "A colony of cats roams Disneyland at night, helping keep the park free of which pests?",
+          "clue": "A colony of cats roams Disneyland at night, helping keep the park free of these pests.",
           "answer": "Mice",
+          "prefix": "What are",
           "accept": [
             "mice",
             "mouse",
@@ -533,8 +555,9 @@
         },
         {
           "value": 600,
-          "clue": "Disneyland's ultra-exclusive private dining club, Club 33, is tucked away in which land?",
+          "clue": "Disneyland's ultra-exclusive private dining club, Club 33, is tucked away in this land.",
           "answer": "New Orleans Square",
+          "prefix": "Where is",
           "accept": [
             "new orleans square",
             "new orleans",
@@ -551,8 +574,9 @@
         },
         {
           "value": 800,
-          "clue": "Sleeping Beauty Castle's design was inspired by which real castle in Bavaria, Germany?",
+          "clue": "Sleeping Beauty Castle's design was inspired by this real castle in Bavaria, Germany.",
           "answer": "Neuschwanstein Castle",
+          "prefix": "What is",
           "accept": [
             "neuschwanstein castle",
             "neuschwanstein",
@@ -572,6 +596,7 @@
           "value": 1000,
           "clue": "The castle drawbridge was lowered in 1983 for New Fantasyland, which added this dark ride based on a 1940 film.",
           "answer": "Pinocchio's Daring Journey",
+          "prefix": "What is",
           "accept": [
             "pinocchio's daring journey",
             "pinocchios daring journey"

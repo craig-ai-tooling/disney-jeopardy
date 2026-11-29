@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Luca and Alberto look like regular boys on land, but they're secretly these.",
           "answer": "Sea monsters",
+          "prefix": "What are",
           "accept": [
             "sea monsters",
             "sea monster",
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "Luca and Alberto dream of owning one of these Italian scooters.",
           "answer": "A Vespa",
+          "prefix": "What is",
           "accept": [
             "vespa",
             "a vespa"
@@ -64,6 +66,7 @@
           "value": 600,
           "clue": "Besides swimming and biking, Portorosso Cup racers must eat a big plate of this.",
           "answer": "Pasta",
+          "prefix": "What is",
           "accept": [
             "pasta",
             "a plate of pasta",
@@ -82,6 +85,7 @@
           "value": 800,
           "clue": "Portorosso bully Ercole Visconti never goes anywhere without his two henchmen, Ciccio and this boy.",
           "answer": "Guido",
+          "prefix": "Who is",
           "accept": [
             "guido"
           ],
@@ -98,6 +102,7 @@
           "value": 1000,
           "clue": "Giulia's dad Massimo serves the boys this specific pasta dish, which Luca loves.",
           "answer": "Trenette al pesto",
+          "prefix": "What is",
           "accept": [
             "trenette al pesto",
             "trenette",
@@ -131,6 +136,7 @@
           "value": 200,
           "clue": "Winnie the Pooh can never get enough of this sticky treat, which he keeps in pots.",
           "answer": "Honey",
+          "prefix": "What is",
           "accept": [
             "honey",
             "hunny"
@@ -148,6 +154,7 @@
           "value": 400,
           "clue": "Lilo leaves this kind of sandwich for Pudge the fish, because she's sure he controls the weather.",
           "answer": "Peanut butter",
+          "prefix": "What is",
           "accept": [
             "peanut butter",
             "a peanut butter sandwich",
@@ -166,6 +173,7 @@
           "value": 600,
           "clue": "In Inside Out, Riley's Disgust goes wild when a San Francisco pizza place only serves pizza with this topping.",
           "answer": "Broccoli",
+          "prefix": "What is",
           "accept": [
             "broccoli"
           ],
@@ -182,6 +190,7 @@
           "value": 800,
           "clue": "In Tangled, Mother Gothel promises to make this soup, Rapunzel's favourite, for dinner.",
           "answer": "Hazelnut soup",
+          "prefix": "What is",
           "accept": [
             "hazelnut soup",
             "hazelnut"
@@ -199,6 +208,7 @@
           "value": 1000,
           "clue": "Snow White bakes this kind of pie for Grumpy, just before the Evil Queen comes calling.",
           "answer": "Gooseberry",
+          "prefix": "What is",
           "accept": [
             "gooseberry",
             "gooseberry pie"
@@ -229,6 +239,7 @@
           "value": 200,
           "clue": "Name this film from one frame.",
           "answer": "Ratatouille",
+          "prefix": "What is",
           "accept": [
             "ratatouille"
           ],
@@ -255,6 +266,7 @@
           "value": 400,
           "clue": "This princess is serving her famous treats. Name her film.",
           "answer": "The Princess and the Frog",
+          "prefix": "What is",
           "accept": [
             "the princess and the frog",
             "princess and the frog"
@@ -280,8 +292,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the movie where this food can heal any cut or bruise.",
+          "clue": "Name this movie, where the food seen here can heal any cut or bruise.",
           "answer": "Encanto",
+          "prefix": "What is",
           "accept": [
             "encanto"
           ],
@@ -301,8 +314,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the movie where a tiny guardian cooks this cheerful breakfast.",
+          "clue": "Name this movie, where a tiny guardian cooks the cheerful breakfast seen here.",
           "answer": "Mulan",
+          "prefix": "What is",
           "accept": [
             "mulan"
           ],
@@ -324,6 +338,7 @@
           "value": 1000,
           "clue": "This pair bonds over a grape soda badge. Name the film.",
           "answer": "Up",
+          "prefix": "What is",
           "accept": [
             "up"
           ],
@@ -363,6 +378,7 @@
           "value": 200,
           "clue": "This New Orleans Square restaurant at Disneyland, opened in 2023, is named after Tiana's dream restaurant.",
           "answer": "Tiana's Palace",
+          "prefix": "What is",
           "accept": [
             "tiana's palace",
             "tianas palace"
@@ -380,6 +396,7 @@
           "value": 400,
           "clue": "Satu'li Canteen at Animal Kingdom serves food inspired by the moon Pandora from this James Cameron film.",
           "answer": "Avatar",
+          "prefix": "What is",
           "accept": [
             "avatar"
           ],
@@ -394,8 +411,9 @@
         },
         {
           "value": 600,
-          "clue": "At Galaxy's Edge, guests can drink this colour of milk, which Luke Skywalker sips at home on Tatooine.",
+          "clue": "At Galaxy's Edge, guests can drink milk of this colour, which Luke Skywalker sips at home on Tatooine.",
           "answer": "Blue",
+          "prefix": "What is",
           "accept": [
             "blue",
             "blue milk"
@@ -413,6 +431,7 @@
           "value": 800,
           "clue": "Avengers Campus has Pym Test Kitchen and Pym Tasting Lab, named for this scientist who first wore the Ant-Man suit.",
           "answer": "Hank Pym",
+          "prefix": "Who is",
           "accept": [
             "hank pym",
             "henry pym",
@@ -431,6 +450,7 @@
           "value": 1000,
           "clue": "At Disneyland Paris, this Ratatouille-themed restaurant makes guests feel rat-sized, surrounded by giant plates, utensils and bottles.",
           "answer": "Bistrot Chez Rémy",
+          "prefix": "What is",
           "accept": [
             "bistrot chez remy",
             "bistrot chez rémy",
@@ -463,6 +483,7 @@
           "value": 200,
           "clue": "In Wreck-It Ralph, Vanellope races in Sugar Rush, a game world made almost entirely out of this.",
           "answer": "Candy",
+          "prefix": "What is",
           "accept": [
             "candy",
             "sweets",
@@ -481,6 +502,7 @@
           "value": 400,
           "clue": "In Alice in Wonderland, a cookie labelled with these two words makes Alice grow giant.",
           "answer": "Eat Me",
+          "prefix": "What is",
           "accept": [
             "eat me"
           ],
@@ -497,6 +519,7 @@
           "value": 600,
           "clue": "In The Aristocats, the butler Edgar puts sleeping pills in this milky dish named after himself.",
           "answer": "Crème de la crème à la Edgar",
+          "prefix": "What is",
           "accept": [
             "creme de la creme a la edgar",
             "crème de la crème à la edgar",
@@ -516,6 +539,7 @@
           "value": 800,
           "clue": "In Pinocchio, naughty boys gorge on cake, pie and candy at this island, until they turn into donkeys.",
           "answer": "Pleasure Island",
+          "prefix": "Where is",
           "accept": [
             "pleasure island"
           ],
@@ -532,6 +556,7 @@
           "value": 1000,
           "clue": "In Wreck-It Ralph, Sugar Rush's volcano is a fizzy mountain built from these two ingredients.",
           "answer": "Diet Cola and Mentos",
+          "prefix": "What are",
           "accept": [
             "diet cola and mentos",
             "mentos and diet cola",
