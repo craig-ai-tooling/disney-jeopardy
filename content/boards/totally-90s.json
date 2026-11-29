@@ -31,6 +31,7 @@
           "value": 200,
           "clue": "Three witch sisters come back to Salem on Halloween night in this 1993 movie.",
           "answer": "Hocus Pocus",
+          "prefix": "What is",
           "accept": [
             "hocus pocus"
           ],
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "This 1993 comedy is inspired by Jamaica's real bobsled team at the 1988 Winter Olympics.",
           "answer": "Cool Runnings",
+          "prefix": "What is",
           "accept": [
             "cool runnings"
           ],
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "Emilio Estevez coaches a pee-wee hockey team in this 1992 film.",
           "answer": "The Mighty Ducks",
+          "prefix": "What is",
           "accept": [
             "the mighty ducks",
             "mighty ducks"
@@ -80,6 +83,7 @@
           "value": 800,
           "clue": "In 1998's The Parent Trap, the twins first meet at this summer camp.",
           "answer": "Camp Walden",
+          "prefix": "What is",
           "accept": [
             "camp walden",
             "walden"
@@ -97,6 +101,7 @@
           "value": 1000,
           "clue": "In 1993's Homeward Bound, this Oscar-winning veteran actor voices Shadow, the wise old golden retriever.",
           "answer": "Don Ameche",
+          "prefix": "Who is",
           "accept": [
             "don ameche",
             "ameche"
@@ -127,6 +132,7 @@
           "value": 200,
           "clue": "Huey, Dewey and Louie go treasure hunting with Uncle Scrooge in this cartoon. Woo-oo!",
           "answer": "DuckTales",
+          "prefix": "What is",
           "accept": [
             "ducktales",
             "duck tales"
@@ -144,6 +150,7 @@
           "value": 400,
           "clue": "In this series, Baloo the bear flies a cargo seaplane called the Sea Duck.",
           "answer": "TaleSpin",
+          "prefix": "What is",
           "accept": [
             "talespin",
             "tale spin"
@@ -161,6 +168,7 @@
           "value": 600,
           "clue": "Gadget, Monterey Jack and Zipper team up with two chipmunks in this series.",
           "answer": "Chip 'n Dale: Rescue Rangers",
+          "prefix": "What is",
           "accept": [
             "chip 'n dale: rescue rangers",
             "chip 'n dale rescue rangers",
@@ -181,6 +189,7 @@
           "value": 800,
           "clue": "Darkwing Duck protects this city. Let's get dangerous!",
           "answer": "St. Canard",
+          "prefix": "Where is",
           "accept": [
             "st. canard",
             "saint canard",
@@ -199,6 +208,7 @@
           "value": 1000,
           "clue": "In this 1993 series, a cartoon bobcat becomes a police officer in Hollywood.",
           "answer": "Bonkers",
+          "prefix": "What is",
           "accept": [
             "bonkers"
           ],
@@ -228,6 +238,7 @@
           "value": 200,
           "clue": "Name this 1990s Disney film from one frame.",
           "answer": "Aladdin",
+          "prefix": "What is",
           "accept": [
             "aladdin"
           ],
@@ -254,6 +265,7 @@
           "value": 400,
           "clue": "Name this 1990s Disney film from one frame.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast"
           ],
@@ -280,6 +292,7 @@
           "value": 600,
           "clue": "Name this 1990s Disney film from one frame.",
           "answer": "The Hunchback of Notre Dame",
+          "prefix": "What is",
           "accept": [
             "the hunchback of notre dame",
             "hunchback",
@@ -308,6 +321,7 @@
           "value": 800,
           "clue": "Name this 1990s Disney film from one frame.",
           "answer": "Mulan",
+          "prefix": "What is",
           "accept": [
             "mulan"
           ],
@@ -334,6 +348,7 @@
           "value": 1000,
           "clue": "Name this 1990s Disney film from one frame.",
           "answer": "Tarzan",
+          "prefix": "What is",
           "accept": [
             "tarzan"
           ],
@@ -373,6 +388,7 @@
           "value": 200,
           "clue": "The Disney park that opened outside Paris in 1992 is in this country.",
           "answer": "France",
+          "prefix": "Where is",
           "accept": [
             "france"
           ],
@@ -389,6 +405,7 @@
           "value": 400,
           "clue": "Disney's Animal Kingdom opened in April 1998 on this environmental holiday.",
           "answer": "Earth Day",
+          "prefix": "What is",
           "accept": [
             "earth day"
           ],
@@ -405,6 +422,7 @@
           "value": 600,
           "clue": "Opened at Disney-MGM Studios in 1994, the Twilight Zone Tower of Terror drops guests down this haunted hotel's elevator shaft.",
           "answer": "Hollywood Tower Hotel",
+          "prefix": "What is",
           "accept": [
             "hollywood tower hotel",
             "the hollywood tower hotel",
@@ -423,6 +441,7 @@
           "value": 800,
           "clue": "This log flume opened at Magic Kingdom in 1992 and closed in 2023 to become Tiana's Bayou Adventure.",
           "answer": "Splash Mountain",
+          "prefix": "What is",
           "accept": [
             "splash mountain"
           ],
@@ -439,6 +458,7 @@
           "value": 1000,
           "clue": "Magic Kingdom's scary Tomorrowland show from 1995 had an alien loose in the dark. It was called ExtraTERRORestrial this.",
           "answer": "Alien Encounter",
+          "prefix": "What is",
           "accept": [
             "alien encounter",
             "extraterrorestrial alien encounter"
@@ -469,6 +489,7 @@
           "value": 200,
           "clue": "Debbie Reynolds plays a witch grandma who brings her grandkids to a magical town in this 1998 movie.",
           "answer": "Halloweentown",
+          "prefix": "What is",
           "accept": [
             "halloweentown",
             "halloween town"
@@ -486,6 +507,7 @@
           "value": 400,
           "clue": "In this 1999 movie, a family's computer-run house, PAT, gets way too protective.",
           "answer": "Smart House",
+          "prefix": "What is",
           "accept": [
             "smart house",
             "smarthouse"
@@ -501,8 +523,9 @@
         },
         {
           "value": 600,
-          "clue": "This 1999 teen heroine lives on a space station in the year 2049. Zetus lapetus!",
+          "clue": "This 1999 movie's teen heroine lives on a space station in the year 2049. Zetus lapetus!",
           "answer": "Zenon: Girl of the 21st Century",
+          "prefix": "What is",
           "accept": [
             "zenon: girl of the 21st century",
             "zenon",
@@ -521,6 +544,7 @@
           "value": 800,
           "clue": "This 1998 movie is about a crew of inline skaters called the Soul Skaters.",
           "answer": "Brink!",
+          "prefix": "What is",
           "accept": [
             "brink!",
             "brink"
@@ -538,6 +562,7 @@
           "value": 1000,
           "clue": "In 1998's Halloweentown, this sinister mayor schemes to rule the mortal world.",
           "answer": "Kalabar",
+          "prefix": "Who is",
           "accept": [
             "kalabar",
             "mayor kalabar"

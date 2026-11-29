@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Peter Parker gained his powers after a bite from this creature.",
           "answer": "A spider",
+          "prefix": "What is",
           "accept": [
             "spider",
             "a spider",
@@ -48,6 +49,7 @@
           "value": 400,
           "clue": "This kindhearted aunt raised Peter Parker in New York.",
           "answer": "Aunt May",
+          "prefix": "Who is",
           "accept": [
             "aunt may",
             "may parker",
@@ -66,6 +68,7 @@
           "value": 600,
           "clue": "In the Marvel Cinematic Universe, Peter Parker grows up in this New York borough.",
           "answer": "Queens",
+          "prefix": "Where is",
           "accept": [
             "queens"
           ],
@@ -82,6 +85,7 @@
           "value": 800,
           "clue": "In Spider-Man: Homecoming, Peter battles this winged villain who steals alien tech.",
           "answer": "The Vulture",
+          "prefix": "Who is",
           "accept": [
             "vulture",
             "the vulture",
@@ -100,6 +104,7 @@
           "value": 1000,
           "clue": "In Spider-Man: No Way Home, Peter asks this sorcerer to make the world forget his secret identity.",
           "answer": "Doctor Strange",
+          "prefix": "Who is",
           "accept": [
             "doctor strange",
             "dr strange",
@@ -132,6 +137,7 @@
           "value": 200,
           "clue": "In Into the Spider-Verse, this Brooklyn teen becomes a brand-new Spider-Man.",
           "answer": "Miles Morales",
+          "prefix": "Who is",
           "accept": [
             "miles morales",
             "miles"
@@ -149,6 +155,7 @@
           "value": 400,
           "clue": "This spider-hero from a cartoon dimension is a pig named Peter Porker.",
           "answer": "Spider-Ham",
+          "prefix": "Who is",
           "accept": [
             "spider-ham",
             "spider ham",
@@ -167,6 +174,7 @@
           "value": 600,
           "clue": "Miles' cool Uncle Aaron is secretly this masked villain.",
           "answer": "The Prowler",
+          "prefix": "Who is",
           "accept": [
             "prowler",
             "the prowler",
@@ -185,6 +193,7 @@
           "value": 800,
           "clue": "Into the Spider-Verse won the Academy Award in this category.",
           "answer": "Best Animated Feature",
+          "prefix": "What is",
           "accept": [
             "best animated feature",
             "animated feature",
@@ -204,6 +213,7 @@
           "value": 1000,
           "clue": "In Across the Spider-Verse, Miguel O'Hara, the Spider-Man of 2099, is voiced by this actor.",
           "answer": "Oscar Isaac",
+          "prefix": "Who is",
           "accept": [
             "oscar isaac",
             "isaac"
@@ -232,8 +242,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this villain",
+          "clue": "Name this villain.",
           "answer": "Venom",
+          "prefix": "Who is",
           "accept": [
             "venom",
             "eddie brock"
@@ -258,8 +269,9 @@
         },
         {
           "value": 400,
-          "clue": "Which villain zooms around on this?",
+          "clue": "This villain zooms around on the ride seen here.",
           "answer": "Green Goblin",
+          "prefix": "Who is",
           "accept": [
             "green goblin",
             "the green goblin",
@@ -286,8 +298,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this master of illusion",
+          "clue": "Name this master of illusion.",
           "answer": "Mysterio",
+          "prefix": "Who is",
           "accept": [
             "mysterio",
             "quentin beck"
@@ -312,8 +325,9 @@
         },
         {
           "value": 800,
-          "clue": "Which villain uses these?",
+          "clue": "This villain uses the gear seen here.",
           "answer": "Doctor Octopus",
+          "prefix": "Who is",
           "accept": [
             "doctor octopus",
             "doc ock",
@@ -341,8 +355,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the villain made of this",
+          "clue": "This villain is made of the stuff shown here.",
           "answer": "Sandman",
+          "prefix": "Who is",
           "accept": [
             "sandman",
             "the sandman",
@@ -383,6 +398,7 @@
           "value": 200,
           "clue": "Spider-Man flips high over the crowd in this land at Disney California Adventure.",
           "answer": "Avengers Campus",
+          "prefix": "What is",
           "accept": [
             "avengers campus",
             "marvel avengers campus"
@@ -400,6 +416,7 @@
           "value": 400,
           "clue": "Spider-Man's web-slinging ride opened in 2022 at this European Disney resort.",
           "answer": "Disneyland Paris",
+          "prefix": "What is",
           "accept": [
             "disneyland paris",
             "walt disney studios park",
@@ -419,6 +436,7 @@
           "value": 600,
           "clue": "In WEB SLINGERS, runaway Spider-Bots were accidentally copied by this young genius's invention.",
           "answer": "Peter Parker",
+          "prefix": "Who is",
           "accept": [
             "peter parker",
             "spider-man",
@@ -435,8 +453,9 @@
         },
         {
           "value": 800,
-          "clue": "Disney Imagineers built a robotic stunt double that flips through the air for Spider-Man. They call this tech this.",
+          "clue": "Disney Imagineers call the robotic stunt double that flips through the air for Spider-Man this tech.",
           "answer": "Stuntronics",
+          "prefix": "What is",
           "accept": [
             "stuntronics",
             "stuntronic",
@@ -455,6 +474,7 @@
           "value": 1000,
           "clue": "WEB, as in WEB SLINGERS, stands for this team of young inventors.",
           "answer": "Worldwide Engineering Brigade",
+          "prefix": "What is",
           "accept": [
             "worldwide engineering brigade"
           ],
@@ -484,6 +504,7 @@
           "value": 200,
           "clue": "Complete the famous lesson: with great power comes great this.",
           "answer": "Responsibility",
+          "prefix": "What is",
           "accept": [
             "responsibility",
             "great responsibility"
@@ -501,6 +522,7 @@
           "value": 400,
           "clue": "This loud newspaper boss always calls Spider-Man a menace.",
           "answer": "J. Jonah Jameson",
+          "prefix": "Who is",
           "accept": [
             "j jonah jameson",
             "jonah jameson",
@@ -520,6 +542,7 @@
           "value": 600,
           "clue": "Spidey's tingling warning of danger has this hyphenated nickname.",
           "answer": "Spider-sense",
+          "prefix": "What is",
           "accept": [
             "spider-sense",
             "spider sense",
@@ -540,6 +563,7 @@
           "value": 800,
           "clue": "In the MCU, this LEGO-loving best friend discovers Peter's secret first.",
           "answer": "Ned Leeds",
+          "prefix": "Who is",
           "accept": [
             "ned leeds",
             "ned"
@@ -557,6 +581,7 @@
           "value": 1000,
           "clue": "Spider-Man first swung onto the page in 1962 in issue 15 of this comic.",
           "answer": "Amazing Fantasy",
+          "prefix": "What is",
           "accept": [
             "amazing fantasy",
             "amazing fantasy 15",

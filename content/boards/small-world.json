@@ -24,8 +24,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Coco, Miguel dreams of playing this instrument like his idol.",
+          "clue": "Coco's Miguel dreams of playing this instrument like his idol.",
           "answer": "Guitar",
+          "prefix": "What is",
           "accept": [
             "guitar",
             "a guitar",
@@ -44,6 +45,7 @@
           "value": 400,
           "clue": "Miguel's family has banned music and makes these for a living instead.",
           "answer": "Shoes",
+          "prefix": "What are",
           "accept": [
             "shoes",
             "shoe",
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "This charming skeleton trickster helps Miguel in the Land of the Dead and turns out to be family.",
           "answer": "Héctor",
+          "prefix": "Who is",
           "accept": [
             "hector",
             "héctor",
@@ -79,8 +82,9 @@
         },
         {
           "value": 800,
-          "clue": "Miguel, Coco's music-loving hero, is voiced by this young actor.",
+          "clue": "This young actor voices Miguel, Coco's music-loving hero.",
           "answer": "Anthony Gonzalez",
+          "prefix": "Who is",
           "accept": [
             "anthony gonzalez",
             "gonzalez"
@@ -96,8 +100,9 @@
         },
         {
           "value": 1000,
-          "clue": "Coco's Oscar-winning director had earlier directed Toy Story 3. Name him.",
+          "clue": "Before winning an Oscar for Coco, this director had helmed Toy Story 3.",
           "answer": "Lee Unkrich",
+          "prefix": "Who is",
           "accept": [
             "lee unkrich",
             "unkrich"
@@ -126,8 +131,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Disneyland boat ride",
+          "clue": "Name this Disneyland boat ride.",
           "answer": "it's a small world",
+          "prefix": "What is",
           "accept": [
             "its a small world",
             "it's a small world",
@@ -157,6 +163,7 @@
           "value": 400,
           "clue": "The ride debuted at the 1964 New York World's Fair as a salute to this children's charity.",
           "answer": "UNICEF",
+          "prefix": "What is",
           "accept": [
             "unicef"
           ],
@@ -173,6 +180,7 @@
           "value": 600,
           "clue": "This Disney Legend artist created the ride's bright, flat, colorful style.",
           "answer": "Mary Blair",
+          "prefix": "Who is",
           "accept": [
             "mary blair",
             "blair"
@@ -190,6 +198,7 @@
           "value": 800,
           "clue": "This Disney Legend, wife of animator Marc Davis, designed the costumes for the ride's hundreds of dolls.",
           "answer": "Alice Davis",
+          "prefix": "Who is",
           "accept": [
             "alice davis"
           ],
@@ -206,6 +215,7 @@
           "value": 1000,
           "clue": "At the 1964 World's Fair, it's a small world was presented by this soft drink company.",
           "answer": "Pepsi-Cola",
+          "prefix": "What is",
           "accept": [
             "pepsi-cola",
             "pepsi cola",
@@ -235,8 +245,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In what country is this heroine's film set?",
+          "clue": "This heroine's film is set in this country.",
           "answer": "China",
+          "prefix": "Where is",
           "accept": [
             "china"
           ],
@@ -261,8 +272,9 @@
         },
         {
           "value": 400,
-          "clue": "Zoom out! In what country is the Pixar film this scene evokes set?",
+          "clue": "Zoom out! The Pixar film this scene evokes is set in this country.",
           "answer": "Italy",
+          "prefix": "Where is",
           "accept": [
             "italy"
           ],
@@ -286,8 +298,9 @@
         },
         {
           "value": 600,
-          "clue": "Zoom out! In what country is the Pixar film this scene evokes set?",
+          "clue": "Zoom out! The Pixar film this scene evokes is set in this country.",
           "answer": "Scotland",
+          "prefix": "Where is",
           "accept": [
             "scotland"
           ],
@@ -307,8 +320,9 @@
         },
         {
           "value": 800,
-          "clue": "Zoom out! In what country is the film this scene evokes set?",
+          "clue": "Zoom out! The film this scene evokes is set in this country.",
           "answer": "Colombia",
+          "prefix": "Where is",
           "accept": [
             "colombia",
             "columbia"
@@ -329,8 +343,9 @@
         },
         {
           "value": 1000,
-          "clue": "Zoom out! In what country is the 1990 Disney sequel this scene evokes set?",
+          "clue": "Zoom out! The 1990 Disney sequel this scene evokes is set in this country.",
           "answer": "Australia",
+          "prefix": "Where is",
           "accept": [
             "australia"
           ],
@@ -365,6 +380,7 @@
           "value": 200,
           "clue": "EPCOT's World Showcase pavilions circle around this body of water.",
           "answer": "World Showcase Lagoon",
+          "prefix": "What is",
           "accept": [
             "world showcase lagoon",
             "the lagoon",
@@ -381,8 +397,9 @@
         },
         {
           "value": 400,
-          "clue": "Which EPCOT pavilion is this?",
+          "clue": "You'll find this EPCOT pavilion in World Showcase.",
           "answer": "Japan",
+          "prefix": "Where is",
           "accept": [
             "japan"
           ],
@@ -409,6 +426,7 @@
           "value": 600,
           "clue": "EPCOT's China pavilion features a half-scale replica of this famous temple in Beijing.",
           "answer": "The Temple of Heaven",
+          "prefix": "What is",
           "accept": [
             "temple of heaven",
             "the temple of heaven",
@@ -427,6 +445,7 @@
           "value": 800,
           "clue": "The Italy pavilion's bell tower is modeled on the one in St. Mark's Square in this city.",
           "answer": "Venice",
+          "prefix": "Where is",
           "accept": [
             "venice",
             "venezia"
@@ -444,6 +463,7 @@
           "value": 1000,
           "clue": "EPCOT's Morocco pavilion has a replica of the minaret of this famous mosque in Marrakesh.",
           "answer": "The Koutoubia Mosque",
+          "prefix": "What is",
           "accept": [
             "koutoubia",
             "koutoubia mosque",
@@ -476,6 +496,7 @@
           "value": 200,
           "clue": "Belle's village and Remy's Paris kitchen are both in this country.",
           "answer": "France",
+          "prefix": "Where is",
           "accept": [
             "france"
           ],
@@ -490,8 +511,9 @@
         },
         {
           "value": 400,
-          "clue": "In The Lion King, Simba's name means this in Swahili.",
+          "clue": "In Swahili, Simba's name means this.",
           "answer": "Lion",
+          "prefix": "What is",
           "accept": [
             "lion",
             "a lion"
@@ -507,8 +529,9 @@
         },
         {
           "value": 600,
-          "clue": "In Luca, Luca and Alberto dream of owning one of these Italian scooters.",
+          "clue": "Luca and Alberto dream of owning one of these Italian scooters.",
           "answer": "A Vespa",
+          "prefix": "What is",
           "accept": [
             "vespa",
             "a vespa"
@@ -524,8 +547,9 @@
         },
         {
           "value": 800,
-          "clue": "In Luca, Alberto teaches Luca to silence his fears by shouting Silenzio this name.",
+          "clue": "Alberto teaches Luca to silence his fears by shouting 'Silenzio,' followed by this name.",
           "answer": "Bruno",
+          "prefix": "Who is",
           "accept": [
             "bruno",
             "silenzio bruno"
@@ -543,6 +567,7 @@
           "value": 1000,
           "clue": "Encanto's song Colombia, Mi Encanto is performed by this Colombian superstar.",
           "answer": "Carlos Vives",
+          "prefix": "Who is",
           "accept": [
             "carlos vives",
             "vives"

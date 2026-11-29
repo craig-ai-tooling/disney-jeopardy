@@ -25,8 +25,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Tangled, Rapunzel spends 18 years locked away in one of these.",
+          "clue": "Rapunzel spends 18 years of Tangled locked away at the top of one of these.",
           "answer": "A tower",
+          "prefix": "What is",
           "accept": [
             "tower",
             "a tower",
@@ -43,8 +44,9 @@
         },
         {
           "value": 400,
-          "clue": "This palace horse hunts Flynn Rider like a bloodhound.",
+          "clue": "This palace horse tracks Flynn Rider like a bloodhound.",
           "answer": "Maximus",
+          "prefix": "Who is",
           "accept": [
             "maximus",
             "max"
@@ -62,6 +64,7 @@
           "value": 600,
           "clue": "Mother Gothel warns Rapunzel about the scary outside world in this song.",
           "answer": "Mother Knows Best",
+          "prefix": "What is",
           "accept": [
             "mother knows best"
           ],
@@ -78,6 +81,7 @@
           "value": 800,
           "clue": "Flynn Rider's speaking and singing voice belongs to this star of TV's Chuck.",
           "answer": "Zachary Levi",
+          "prefix": "Who is",
           "accept": [
             "zachary levi",
             "levi"
@@ -95,6 +99,7 @@
           "value": 1000,
           "clue": "Tangled was celebrated as this milestone number in Walt Disney Animation Studios' feature list.",
           "answer": "50th",
+          "prefix": "What is",
           "accept": [
             "50th",
             "50",
@@ -127,6 +132,7 @@
           "value": 200,
           "clue": "Peter Pan flies Wendy and her brothers to this magical island.",
           "answer": "Neverland",
+          "prefix": "Where is",
           "accept": [
             "neverland",
             "never land",
@@ -145,6 +151,7 @@
           "value": 400,
           "clue": "Mary Poppins floats down from the clouds holding this.",
           "answer": "An umbrella",
+          "prefix": "What is",
           "accept": [
             "umbrella",
             "an umbrella",
@@ -161,8 +168,9 @@
         },
         {
           "value": 600,
-          "clue": "Dumbo's mouse friend Timothy gives him this 'magic' object so he'll believe he can fly.",
+          "clue": "Timothy Q. Mouse hands Dumbo this 'magic' object so he'll believe he can fly.",
           "answer": "A magic feather",
+          "prefix": "What is",
           "accept": [
             "feather",
             "a feather",
@@ -180,8 +188,9 @@
         },
         {
           "value": 800,
-          "clue": "Charles Muntz, the dog-loving explorer villain of Up, is voiced by this Sound of Music star.",
+          "clue": "This Sound of Music star voices Charles Muntz, the dog-loving explorer villain of Up.",
           "answer": "Christopher Plummer",
+          "prefix": "Who is",
           "accept": [
             "christopher plummer",
             "plummer"
@@ -197,8 +206,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Up, explorer Charles Muntz flies a giant airship named this.",
+          "clue": "Up's explorer Charles Muntz flies this giant airship.",
           "answer": "The Spirit of Adventure",
+          "prefix": "What is",
           "accept": [
             "spirit of adventure",
             "the spirit of adventure"
@@ -227,8 +237,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This Fantasyland tower honors which film?",
+          "clue": "The Fantasyland tower seen here honors this film.",
           "answer": "Tangled",
+          "prefix": "What is",
           "accept": [
             "tangled",
             "rapunzel"
@@ -254,8 +265,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Hollywood Studios attraction",
+          "clue": "Name this Hollywood Studios attraction.",
           "answer": "The Twilight Zone Tower of Terror",
+          "prefix": "What is",
           "accept": [
             "tower of terror",
             "twilight zone tower of terror",
@@ -283,8 +295,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this coaster",
+          "clue": "Name this coaster.",
           "answer": "Expedition Everest",
+          "prefix": "What is",
           "accept": [
             "expedition everest",
             "everest"
@@ -310,8 +323,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Disneyland attraction from its peak",
+          "clue": "This Disneyland attraction is seen here from its peak.",
           "answer": "Matterhorn Bobsleds",
+          "prefix": "What is",
           "accept": [
             "matterhorn bobsleds",
             "matterhorn",
@@ -339,8 +353,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which attraction is this close-up of?",
+          "clue": "This attraction is seen here in close-up.",
           "answer": "Spaceship Earth",
+          "prefix": "What is",
           "accept": [
             "spaceship earth"
           ],
@@ -380,6 +395,7 @@
           "value": 200,
           "clue": "Cinderella Castle and Sleeping Beauty Castle are each surrounded by this water-filled ditch.",
           "answer": "A moat",
+          "prefix": "What is",
           "accept": [
             "moat",
             "a moat"
@@ -397,6 +413,7 @@
           "value": 400,
           "clue": "Disneyland Paris's castle, like the one in California, is named for this princess.",
           "answer": "Sleeping Beauty",
+          "prefix": "Who is",
           "accept": [
             "sleeping beauty",
             "aurora",
@@ -416,6 +433,7 @@
           "value": 600,
           "clue": "A hidden suite inside Cinderella Castle was first planned as an apartment for this man's family.",
           "answer": "Walt Disney",
+          "prefix": "Who is",
           "accept": [
             "walt",
             "walt disney"
@@ -433,6 +451,7 @@
           "value": 800,
           "clue": "Sleeping Beauty Castle at Disneyland uses this design trick, with smaller details higher up, to look taller.",
           "answer": "Forced perspective",
+          "prefix": "What is",
           "accept": [
             "forced perspective"
           ],
@@ -449,6 +468,7 @@
           "value": 1000,
           "clue": "Before Walt picked Sleeping Beauty, Disneyland's castle was first planned to be named for this princess.",
           "answer": "Snow White",
+          "prefix": "Who is",
           "accept": [
             "snow white"
           ],
@@ -476,8 +496,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Dumbo learns to fly by flapping his enormous these.",
+          "clue": "Dumbo learns to fly by flapping these enormous body parts.",
           "answer": "Ears",
+          "prefix": "What are",
           "accept": [
             "ears",
             "his ears",
@@ -496,6 +517,7 @@
           "value": 400,
           "clue": "Peter Pan's directions to Neverland: second star to the right and straight on till this.",
           "answer": "Morning",
+          "prefix": "What is",
           "accept": [
             "morning",
             "till morning",
@@ -512,8 +534,9 @@
         },
         {
           "value": 600,
-          "clue": "In Mary Poppins, Uncle Albert floats to the ceiling because he can't stop doing this.",
+          "clue": "Uncle Albert floats to the ceiling in Mary Poppins because he can't stop doing this.",
           "answer": "Laughing",
+          "prefix": "What is",
           "accept": [
             "laughing",
             "laugh",
@@ -530,8 +553,9 @@
         },
         {
           "value": 800,
-          "clue": "In Frozen, Elsa builds her ice palace on this mountain.",
+          "clue": "Elsa builds her ice palace on this Frozen mountain.",
           "answer": "The North Mountain",
+          "prefix": "Where is",
           "accept": [
             "north mountain",
             "the north mountain"
@@ -549,6 +573,7 @@
           "value": 1000,
           "clue": "This veteran actress, who died during production, voiced Laverne the gargoyle in The Hunchback of Notre Dame.",
           "answer": "Mary Wickes",
+          "prefix": "Who is",
           "accept": [
             "mary wickes",
             "wickes"

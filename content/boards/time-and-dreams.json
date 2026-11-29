@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "In Wish, Asha's wish to the night sky brings down this glowing, cuddly cosmic friend.",
           "answer": "Star",
+          "prefix": "Who is",
           "accept": [
             "star",
             "a star",
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "Wish was released in 2023 to celebrate the 100th anniversary of this.",
           "answer": "The Walt Disney Company",
+          "prefix": "What is",
           "accept": [
             "the walt disney company",
             "disney",
@@ -67,6 +69,7 @@
           "value": 600,
           "clue": "Chris Pine voices this sorcerer king who keeps the people's wishes locked away.",
           "answer": "King Magnifico",
+          "prefix": "Who is",
           "accept": [
             "king magnifico",
             "magnifico"
@@ -84,6 +87,7 @@
           "value": 800,
           "clue": "Wish is set in this Mediterranean island kingdom.",
           "answer": "Rosas",
+          "prefix": "Where is",
           "accept": [
             "rosas",
             "the kingdom of rosas"
@@ -101,6 +105,7 @@
           "value": 1000,
           "clue": "This frequent Disney voice actor plays Valentino, Asha's goat who gains the power of speech in Wish.",
           "answer": "Alan Tudyk",
+          "prefix": "Who is",
           "accept": [
             "alan tudyk",
             "tudyk"
@@ -131,6 +136,7 @@
           "value": 200,
           "clue": "The Fairy Godmother warns Cinderella that the magic will end at this time.",
           "answer": "Midnight",
+          "prefix": "What is",
           "accept": [
             "midnight",
             "12 o'clock",
@@ -150,6 +156,7 @@
           "value": 400,
           "clue": "In Alice in Wonderland, this anxious character keeps checking his pocket watch, crying I'm late!",
           "answer": "The White Rabbit",
+          "prefix": "Who is",
           "accept": [
             "the white rabbit",
             "white rabbit",
@@ -168,6 +175,7 @@
           "value": 600,
           "clue": "In Avengers: Endgame, the heroes' plan to travel back in time and collect the Infinity Stones is nicknamed this.",
           "answer": "The Time Heist",
+          "prefix": "What is",
           "accept": [
             "the time heist",
             "time heist"
@@ -185,6 +193,7 @@
           "value": 800,
           "clue": "In Loki, this chirpy cartoon clock is the TVA's mascot, and she knows a lot more than she lets on.",
           "answer": "Miss Minutes",
+          "prefix": "Who is",
           "accept": [
             "miss minutes"
           ],
@@ -201,6 +210,7 @@
           "value": 1000,
           "clue": "In Disney's 1986 film Flight of the Navigator, David returns home 8 years later without aging. The ship's chatty computer is named this.",
           "answer": "Max",
+          "prefix": "Who is",
           "accept": [
             "max"
           ],
@@ -230,6 +240,7 @@
           "value": 200,
           "clue": "Name this Disney movie from one frame.",
           "answer": "Cinderella",
+          "prefix": "What is",
           "accept": [
             "cinderella"
           ],
@@ -254,8 +265,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the Disney movie.",
+          "clue": "This dreamlike scene evokes this Disney movie.",
           "answer": "Sleeping Beauty",
+          "prefix": "What is",
           "accept": [
             "sleeping beauty"
           ],
@@ -275,8 +287,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the Disney movie.",
+          "clue": "This dreamlike scene evokes this Disney movie.",
           "answer": "Inside Out",
+          "prefix": "What is",
           "accept": [
             "inside out"
           ],
@@ -298,6 +311,7 @@
           "value": 800,
           "clue": "Name this Disney movie from one frame.",
           "answer": "Pinocchio",
+          "prefix": "What is",
           "accept": [
             "pinocchio"
           ],
@@ -324,6 +338,7 @@
           "value": 1000,
           "clue": "Name this Dalí collaboration from one frame.",
           "answer": "Destino",
+          "prefix": "What is",
           "accept": [
             "destino"
           ],
@@ -363,6 +378,7 @@
           "value": 200,
           "clue": "This Magic Kingdom fireworks show ran from 2003 to 2017 before Happily Ever After replaced it.",
           "answer": "Wishes",
+          "prefix": "What is",
           "accept": [
             "wishes",
             "wishes: a magical gathering of disney dreams",
@@ -381,6 +397,7 @@
           "value": 400,
           "clue": "Happily Ever After returned to Magic Kingdom's skies in 2023, replacing this short-lived fireworks show.",
           "answer": "Disney Enchantment",
+          "prefix": "What is",
           "accept": [
             "disney enchantment",
             "enchantment"
@@ -398,6 +415,7 @@
           "value": 600,
           "clue": "Spaceship Earth's time machine ride at EPCOT traces how humans have done this, from cave paintings to computers.",
           "answer": "Communicated",
+          "prefix": "What is",
           "accept": [
             "communicated",
             "communication",
@@ -417,6 +435,7 @@
           "value": 800,
           "clue": "During the Year of a Million Dreams celebration from 2006 to 2008, lucky guests won a night in this secret Magic Kingdom spot.",
           "answer": "The Cinderella Castle Suite",
+          "prefix": "What is",
           "accept": [
             "cinderella castle suite",
             "the cinderella castle suite",
@@ -436,6 +455,7 @@
           "value": 1000,
           "clue": "This time-traveling Circle-Vision 360 show in Magic Kingdom's Tomorrowland starred a robot voiced by Robin Williams.",
           "answer": "The Timekeeper",
+          "prefix": "What is",
           "accept": [
             "the timekeeper",
             "timekeeper",
@@ -467,6 +487,7 @@
           "value": 200,
           "clue": "Aurora falls into an enchanted sleep, and only this can wake her.",
           "answer": "True love's kiss",
+          "prefix": "What is",
           "accept": [
             "true love's kiss",
             "true loves kiss",
@@ -487,6 +508,7 @@
           "value": 400,
           "clue": "In Monsters, Inc., monsters scare sleeping kids at night. Sulley's tiny human friend is nicknamed this.",
           "answer": "Boo",
+          "prefix": "Who is",
           "accept": [
             "boo"
           ],
@@ -503,6 +525,7 @@
           "value": 600,
           "clue": "After the Evil Queen's poisoned apple, the dwarfs place Snow White in a coffin made of gold and this.",
           "answer": "Glass",
+          "prefix": "What is",
           "accept": [
             "glass",
             "crystal"
@@ -520,6 +543,7 @@
           "value": 800,
           "clue": "In Inside Out, guards Frank and Dave keep watch over this dark place where Riley's deepest fears are locked away.",
           "answer": "The Subconscious",
+          "prefix": "What is",
           "accept": [
             "the subconscious",
             "subconscious"
@@ -537,6 +561,7 @@
           "value": 1000,
           "clue": "In Inside Out, Joy and Sadness wake Riley up by having this scary birthday clown chase through Dream Productions.",
           "answer": "Jangles",
+          "prefix": "Who is",
           "accept": [
             "jangles",
             "jangles the clown"

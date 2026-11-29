@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Tiana's famous fried pastries, covered in powdered sugar.",
+          "clue": "These famous fried pastries of Tiana's come covered in powdered sugar.",
           "answer": "Beignets",
+          "prefix": "What are",
           "accept": [
             "beignets",
             "beignet"
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "The Princess and the Frog is set in this Louisiana city.",
           "answer": "New Orleans",
+          "prefix": "Where is",
           "accept": [
             "new orleans",
             "nola"
@@ -64,6 +66,7 @@
           "value": 600,
           "clue": "Big Daddy La Bouff gets crowned king of the parade during this festival.",
           "answer": "Mardi Gras",
+          "prefix": "What is",
           "accept": [
             "mardi gras"
           ],
@@ -80,6 +83,7 @@
           "value": 800,
           "clue": "Louis, the trumpet-playing gator, is voiced by this Broadway actor from Dreamgirls.",
           "answer": "Michael-Leon Wooley",
+          "prefix": "Who is",
           "accept": [
             "michael-leon wooley",
             "michael leon wooley",
@@ -98,6 +102,7 @@
           "value": 1000,
           "clue": "Charlotte's rich and jolly dad, Big Daddy La Bouff, has this first name.",
           "answer": "Eli",
+          "prefix": "What is",
           "accept": [
             "eli"
           ],
@@ -127,6 +132,7 @@
           "value": 200,
           "clue": "Mary Poppins sings that a spoonful of sugar helps this go down.",
           "answer": "The medicine",
+          "prefix": "What is",
           "accept": [
             "the medicine",
             "medicine"
@@ -144,6 +150,7 @@
           "value": 400,
           "clue": "In Up, Russell lures the giant bird Kevin with this sweet snack.",
           "answer": "Chocolate",
+          "prefix": "What is",
           "accept": [
             "chocolate",
             "a chocolate bar",
@@ -162,6 +169,7 @@
           "value": 600,
           "clue": "This lisping ruler of Sugar Rush turns out to be the racing villain Turbo.",
           "answer": "King Candy",
+          "prefix": "Who is",
           "accept": [
             "king candy"
           ],
@@ -178,6 +186,7 @@
           "value": 800,
           "clue": "In Wreck-It Ralph, Ralph and Vanellope build her race car at this candy-themed mini game.",
           "answer": "The Kart Bakery",
+          "prefix": "What is",
           "accept": [
             "the kart bakery",
             "kart bakery"
@@ -195,6 +204,7 @@
           "value": 1000,
           "clue": "In Zootopia, Nick Wilde melts a giant Jumbo-pop to make and sell these.",
           "answer": "Pawpsicles",
+          "prefix": "What are",
           "accept": [
             "pawpsicles",
             "pawpsicle"
@@ -223,8 +233,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The Lion King's villain plus chocolate candy treats.",
+          "clue": "The Lion King's villain plus chocolate candy treats make this rhyme.",
           "answer": "Scar Bars",
+          "prefix": "What are",
           "accept": [
             "scar bars",
             "scar bar"
@@ -240,8 +251,9 @@
         },
         {
           "value": 400,
-          "clue": "Mickey's pet dog plus Italian ice cream.",
+          "clue": "Mickey's pet dog plus Italian ice cream make this rhyme.",
           "answer": "Pluto Gelato",
+          "prefix": "What is",
           "accept": [
             "pluto gelato"
           ],
@@ -256,8 +268,9 @@
         },
         {
           "value": 600,
-          "clue": "A heroine who saved China plus a wobbly caramel custard.",
+          "clue": "A heroine who saved China plus a wobbly caramel custard make this rhyme.",
           "answer": "Mulan Flan",
+          "prefix": "What is",
           "accept": [
             "mulan flan"
           ],
@@ -272,8 +285,9 @@
         },
         {
           "value": 800,
-          "clue": "A princess with long golden hair plus a fried fair dessert, minus the word cake.",
+          "clue": "A princess with long golden hair plus a fried fair dessert, minus the word cake, make this rhyme.",
           "answer": "Rapunzel Funnel",
+          "prefix": "What is",
           "accept": [
             "rapunzel funnel",
             "rapunzel funnel cake"
@@ -289,8 +303,9 @@
         },
         {
           "value": 1000,
-          "clue": "The Jungle Book's bear plus a pot of melted chocolate for dipping.",
+          "clue": "The Jungle Book's bear plus a pot of melted chocolate for dipping make this rhyme.",
           "answer": "Baloo Fondue",
+          "prefix": "What is",
           "accept": [
             "baloo fondue"
           ],
@@ -318,8 +333,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this classic park snack",
+          "clue": "Name this classic park snack.",
           "answer": "Churros",
+          "prefix": "What are",
           "accept": [
             "churros",
             "churro"
@@ -345,8 +361,9 @@
         },
         {
           "value": 400,
-          "clue": "What ice cream flavor hides under this chocolate shell?",
+          "clue": "This ice cream flavor hides under the chocolate shell seen here.",
           "answer": "Vanilla",
+          "prefix": "What is",
           "accept": [
             "vanilla",
             "vanilla ice cream"
@@ -372,8 +389,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the Magic Kingdom stand that serves this float",
+          "clue": "This Magic Kingdom stand serves the float seen here.",
           "answer": "Aloha Isle",
+          "prefix": "What is",
           "accept": [
             "aloha isle"
           ],
@@ -400,6 +418,7 @@
           "value": 800,
           "clue": "This eight-scoop sundae served in a mini sink is the star dessert at Beaches and Cream Soda Shop.",
           "answer": "The Kitchen Sink",
+          "prefix": "What is",
           "accept": [
             "the kitchen sink",
             "kitchen sink"
@@ -422,6 +441,7 @@
           "value": 1000,
           "clue": "Served at Gaston's Tavern, this frozen apple drink with toasted marshmallow and passion fruit-mango foam is named for Gaston's sidekick.",
           "answer": "LeFou's Brew",
+          "prefix": "What is",
           "accept": [
             "lefou's brew",
             "lefous brew",
@@ -458,6 +478,7 @@
           "value": 200,
           "clue": "Disney breakfast waffles are famously shaped like this character's head.",
           "answer": "Mickey Mouse",
+          "prefix": "Who is",
           "accept": [
             "mickey mouse",
             "mickey"
@@ -475,6 +496,7 @@
           "value": 400,
           "clue": "Named for a Mary Poppins song, this bakery cafe sits on Disneyland's Main Street, U.S.A.",
           "answer": "Jolly Holiday Bakery Cafe",
+          "prefix": "What is",
           "accept": [
             "jolly holiday bakery cafe",
             "jolly holiday",
@@ -493,6 +515,7 @@
           "value": 600,
           "clue": "At Woody's Lunch Box in Toy Story Land, these homemade toaster-style pastries are a fan favorite.",
           "answer": "Lunch Box Tarts",
+          "prefix": "What are",
           "accept": [
             "lunch box tarts",
             "lunchbox tarts",
@@ -511,6 +534,7 @@
           "value": 800,
           "clue": "This Disney Springs bakery is known for giant half-pound cookies and very long lines.",
           "answer": "Gideon's Bakehouse",
+          "prefix": "What is",
           "accept": [
             "gideon's bakehouse",
             "gideons bakehouse",
@@ -529,6 +553,7 @@
           "value": 1000,
           "clue": "Presented by Werther's Original, this sweet shop in EPCOT's Germany pavilion is all about caramel.",
           "answer": "Karamell-Küche",
+          "prefix": "What is",
           "accept": [
             "karamell-küche",
             "karamell kuche",

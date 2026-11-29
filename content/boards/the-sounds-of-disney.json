@@ -27,6 +27,7 @@
           "value": 200,
           "clue": "WALL-E's job is to squash this into neat little cubes.",
           "answer": "Trash",
+          "prefix": "What is",
           "accept": [
             "trash",
             "garbage",
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "WALL-E finds a tiny green plant and keeps it safe inside one of these.",
           "answer": "An old boot",
+          "prefix": "What is",
           "accept": [
             "boot",
             "a boot",
@@ -66,6 +68,7 @@
           "value": 600,
           "clue": "The Axiom's villainous ship's-wheel autopilot robot is called this.",
           "answer": "AUTO",
+          "prefix": "Who is",
           "accept": [
             "auto",
             "otto"
@@ -83,6 +86,7 @@
           "value": 800,
           "clue": "This sound designer gave WALL-E his voice. He also created the beeps of R2-D2.",
           "answer": "Ben Burtt",
+          "prefix": "Who is",
           "accept": [
             "ben burtt",
             "burtt"
@@ -98,8 +102,9 @@
         },
         {
           "value": 1000,
-          "clue": "When WALL-E reboots after a full solar charge, he plays the startup chime of this classic Apple computer.",
+          "clue": "After a full solar charge, WALL-E reboots with the startup chime of this classic Apple computer.",
           "answer": "Macintosh",
+          "prefix": "What is",
           "accept": [
             "macintosh",
             "the macintosh",
@@ -136,6 +141,7 @@
           "value": 200,
           "clue": "Ellen DeGeneres voices this forgetful blue tang.",
           "answer": "Dory",
+          "prefix": "Who is",
           "accept": [
             "dory"
           ],
@@ -152,6 +158,7 @@
           "value": 400,
           "clue": "Dwayne Johnson voices this shape-shifting demigod.",
           "answer": "Maui",
+          "prefix": "Who is",
           "accept": [
             "maui"
           ],
@@ -168,6 +175,7 @@
           "value": 600,
           "clue": "This comedian improvised his way through the role of the Genie in 1992's Aladdin.",
           "answer": "Robin Williams",
+          "prefix": "Who is",
           "accept": [
             "robin williams",
             "williams"
@@ -185,6 +193,7 @@
           "value": 800,
           "clue": "In 1953's Peter Pan, this actor voiced both the dastardly Captain Hook and stuffy George Darling.",
           "answer": "Hans Conried",
+          "prefix": "Who is",
           "accept": [
             "hans conried",
             "conried"
@@ -202,6 +211,7 @@
           "value": 1000,
           "clue": "In 1985 this voice actor took over Donald Duck from Clarence Nash, and he's still quacking today.",
           "answer": "Tony Anselmo",
+          "prefix": "Who is",
           "accept": [
             "tony anselmo",
             "anselmo"
@@ -230,8 +240,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which attraction's eerie queue is this?",
+          "clue": "This attraction's eerie queue is seen here.",
           "answer": "Haunted Mansion",
+          "prefix": "What is",
           "accept": [
             "haunted mansion",
             "the haunted mansion"
@@ -259,6 +270,7 @@
           "value": 400,
           "clue": "Name this pun-filled river ride.",
           "answer": "Jungle Cruise",
+          "prefix": "What is",
           "accept": [
             "jungle cruise",
             "the jungle cruise"
@@ -286,6 +298,7 @@
           "value": 600,
           "clue": "In this 3D concert show, Donald chases a stolen sorcerer's hat through famous Disney songs.",
           "answer": "Mickey's PhilharMagic",
+          "prefix": "What is",
           "accept": [
             "philharmagic",
             "mickeys philharmagic",
@@ -307,8 +320,9 @@
         },
         {
           "value": 800,
-          "clue": "Michael Giacchino scored this coaster's onboard soundtrack. Name it.",
+          "clue": "Michael Giacchino scored this coaster's onboard soundtrack.",
           "answer": "Space Mountain",
+          "prefix": "What is",
           "accept": [
             "space mountain"
           ],
@@ -333,8 +347,9 @@
         },
         {
           "value": 1000,
-          "clue": "Jerry Goldsmith scored this attraction. Which one is it?",
+          "clue": "Jerry Goldsmith scored this attraction.",
           "answer": "Soarin'",
+          "prefix": "What is",
           "accept": [
             "soarin",
             "soarin'",
@@ -378,6 +393,7 @@
           "value": 200,
           "clue": "Each night the sky over the castle fills with booms, music and these.",
           "answer": "Fireworks",
+          "prefix": "What are",
           "accept": [
             "fireworks",
             "firework",
@@ -396,6 +412,7 @@
           "value": 400,
           "clue": "The singing hosts of Walt Disney's Enchanted Tiki Room are four of these birds.",
           "answer": "Parrots",
+          "prefix": "What are",
           "accept": [
             "parrots",
             "parrot",
@@ -415,6 +432,7 @@
           "value": 600,
           "clue": "The Dapper Dans harmonize on Main Street, U.S.A. as this kind of singing group.",
           "answer": "A barbershop quartet",
+          "prefix": "What is",
           "accept": [
             "barbershop quartet",
             "a barbershop quartet",
@@ -433,6 +451,7 @@
           "value": 800,
           "clue": "José, Michael and Pierre host the Enchanted Tiki Room alongside this German-accented parrot.",
           "answer": "Fritz",
+          "prefix": "Who is",
           "accept": [
             "fritz"
           ],
@@ -449,6 +468,7 @@
           "value": 1000,
           "clue": "The Haunted Mansion's Ghost Host, who welcomes foolish mortals, is voiced by this actor.",
           "answer": "Paul Frees",
+          "prefix": "Who is",
           "accept": [
             "paul frees",
             "frees"
@@ -477,8 +497,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Pull Woody's string and he might say: There's a ___ in my boot!",
+          "clue": "Pull Woody's string and he might say there's one of these in his boot.",
           "answer": "Snake",
+          "prefix": "What is",
           "accept": [
             "snake",
             "a snake"
@@ -496,6 +517,7 @@
           "value": 400,
           "clue": "In Dumbo, the crows sing that they've seen a lot of things, but never seen an elephant do this.",
           "answer": "Fly",
+          "prefix": "What is",
           "accept": [
             "fly",
             "flying"
@@ -513,6 +535,7 @@
           "value": 600,
           "clue": "Louis, the jazz-loving alligator in The Princess and the Frog, plays this instrument.",
           "answer": "Trumpet",
+          "prefix": "What is",
           "accept": [
             "trumpet",
             "a trumpet",
@@ -531,6 +554,7 @@
           "value": 800,
           "clue": "Disney's longtime sound-effects man, he took over as Mickey's voice from Walt in 1947.",
           "answer": "Jimmy MacDonald",
+          "prefix": "Who is",
           "accept": [
             "jimmy macdonald",
             "jim macdonald",
@@ -550,6 +574,7 @@
           "value": 1000,
           "clue": "This South African singer belts the famous opening chant of Circle of Life.",
           "answer": "Lebo M",
+          "prefix": "Who is",
           "accept": [
             "lebo m",
             "lebo",

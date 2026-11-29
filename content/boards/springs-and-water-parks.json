@@ -29,8 +29,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Finding Nemo, this laid-back sea turtle surfs the East Australian Current. Typhoon Lagoon's water coaster is named for him.",
+          "clue": "This laid-back Finding Nemo sea turtle surfs the East Australian Current. Typhoon Lagoon's water coaster is named for him.",
           "answer": "Crush",
+          "prefix": "Who is",
           "accept": [
             "crush"
           ],
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "Frozen's snowman dreams of sunshine in this song. Good thing he never visited Blizzard Beach!",
           "answer": "In Summer",
+          "prefix": "What is",
           "accept": [
             "in summer",
             "summer"
@@ -62,8 +64,9 @@
         },
         {
           "value": 600,
-          "clue": "In Moana, these tiny pirates armor themselves in coconuts and attack on a fleet of boats.",
+          "clue": "These tiny Moana pirates armor themselves in coconuts and attack on a fleet of boats.",
           "answer": "The Kakamora",
+          "prefix": "Who are",
           "accept": [
             "kakamora",
             "the kakamora",
@@ -80,8 +83,9 @@
         },
         {
           "value": 800,
-          "clue": "In Luca, sea monsters turn into humans whenever they get dry, then visit this Italian seaside town.",
+          "clue": "Luca's sea monsters turn into humans whenever they get dry, then visit this Italian seaside town.",
           "answer": "Portorosso",
+          "prefix": "Where is",
           "accept": [
             "portorosso",
             "porto rosso"
@@ -99,6 +103,7 @@
           "value": 1000,
           "clue": "Crush the sea turtle is voiced by this man, who also wrote and directed Finding Nemo.",
           "answer": "Andrew Stanton",
+          "prefix": "Who is",
           "accept": [
             "andrew stanton",
             "stanton"
@@ -129,6 +134,7 @@
           "value": 200,
           "clue": "Typhoon Lagoon's giant wave pool is so big that guests have taken lessons there in this board sport.",
           "answer": "Surfing",
+          "prefix": "What is",
           "accept": [
             "surf",
             "surfing",
@@ -148,6 +154,7 @@
           "value": 400,
           "clue": "A shrimp boat named Miss Tilly is stuck on top of this mountain in the middle of Typhoon Lagoon.",
           "answer": "Mount Mayday",
+          "prefix": "Where is",
           "accept": [
             "mount mayday",
             "mt mayday",
@@ -165,8 +172,9 @@
         },
         {
           "value": 600,
-          "clue": "Typhoon Lagoon's water coaster uses jets of water to push rafts uphill. Name it.",
+          "clue": "This Typhoon Lagoon water coaster uses jets of water to push rafts uphill.",
           "answer": "Crush 'n' Gusher",
+          "prefix": "What is",
           "accept": [
             "crush 'n' gusher",
             "crush n gusher",
@@ -186,6 +194,7 @@
           "value": 800,
           "clue": "These three side-by-side Typhoon Lagoon speed slides plunge down Mount Mayday at up to 30 mph.",
           "answer": "Humunga Kowabunga",
+          "prefix": "What is",
           "accept": [
             "humunga kowabunga",
             "humunga"
@@ -203,6 +212,7 @@
           "value": 1000,
           "clue": "For years, this Typhoon Lagoon attraction let guests snorkel in a saltwater pool with tropical fish and small sharks.",
           "answer": "Shark Reef",
+          "prefix": "What is",
           "accept": [
             "shark reef"
           ],
@@ -232,6 +242,7 @@
           "value": 200,
           "clue": "Blizzard Beach's theme is a melting version of this kind of winter vacation spot.",
           "answer": "A ski resort",
+          "prefix": "What is",
           "accept": [
             "ski resort",
             "a ski resort",
@@ -251,6 +262,7 @@
           "value": 400,
           "clue": "Water slides run down this mountain at the center of Blizzard Beach.",
           "answer": "Mount Gushmore",
+          "prefix": "Where is",
           "accept": [
             "mount gushmore",
             "mt gushmore",
@@ -270,6 +282,7 @@
           "value": 600,
           "clue": "Guests can ride this up Mount Gushmore, just like at a real ski resort.",
           "answer": "A chairlift",
+          "prefix": "What is",
           "accept": [
             "chairlift",
             "a chairlift",
@@ -290,6 +303,7 @@
           "value": 800,
           "clue": "This Blizzard Beach speed slide drops riders 120 feet from a ski jump at the top of the mountain.",
           "answer": "Summit Plummet",
+          "prefix": "What is",
           "accept": [
             "summit plummet"
           ],
@@ -306,6 +320,7 @@
           "value": 1000,
           "clue": "Blizzard Beach, which opened in 1995, has this cool mascot: a reptile wearing a scarf and ski cap.",
           "answer": "Ice Gator",
+          "prefix": "Who is",
           "accept": [
             "ice gator",
             "the ice gator",
@@ -335,8 +350,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This soda brand's giant store at Disney Springs has a rooftop bar with drinks from around the world. Name the brand.",
+          "clue": "This soda brand's giant store at Disney Springs has a rooftop bar with drinks from around the world.",
           "answer": "Coca-Cola",
+          "prefix": "What is",
           "accept": [
             "coca-cola",
             "coca cola",
@@ -364,6 +380,7 @@
           "value": 400,
           "clue": "This gas fills the giant tethered balloon that lifts guests up to 400 feet above Disney Springs.",
           "answer": "Helium",
+          "prefix": "What is",
           "accept": [
             "helium",
             "helium gas"
@@ -388,8 +405,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the Disney Springs restaurant with this launch",
+          "clue": "This Disney Springs restaurant runs the launch seen here.",
           "answer": "The Boathouse",
+          "prefix": "What is",
           "accept": [
             "the boathouse",
             "boathouse"
@@ -415,8 +433,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Disney water park is this?",
+          "clue": "Name this Disney water park.",
           "answer": "Blizzard Beach",
+          "prefix": "What is",
           "accept": [
             "blizzard beach"
           ],
@@ -443,6 +462,7 @@
           "value": 1000,
           "clue": "The springs that gave Disney Springs its name bubble up in this central area of the district, between Marketplace and West Side.",
           "answer": "Town Center",
+          "prefix": "What is",
           "accept": [
             "town center",
             "the town center",
@@ -483,6 +503,7 @@
           "value": 200,
           "clue": "This Downtown Disney nightclub island famously celebrated New Year's Eve every single night.",
           "answer": "Pleasure Island",
+          "prefix": "What is",
           "accept": [
             "pleasure island"
           ],
@@ -499,6 +520,7 @@
           "value": 400,
           "clue": "From 1998 to 2017, this five-story indoor arcade at Downtown Disney let guests play video games and virtual-reality rides.",
           "answer": "DisneyQuest",
+          "prefix": "What is",
           "accept": [
             "disneyquest",
             "disney quest"
@@ -514,8 +536,9 @@
         },
         {
           "value": 600,
-          "clue": "When Downtown Disney became Disney Springs in 2015, the old Pleasure Island area was rebuilt as this waterfront district.",
+          "clue": "After Downtown Disney became Disney Springs in 2015, the old Pleasure Island area was rebuilt as this waterfront district.",
           "answer": "The Landing",
+          "prefix": "What is",
           "accept": [
             "the landing",
             "landing"
@@ -531,8 +554,9 @@
         },
         {
           "value": 800,
-          "clue": "When it opened in 1975, the shopping area we now call Disney Springs was known by this name.",
+          "clue": "At its 1975 opening, the shopping area we now call Disney Springs was known by this name.",
           "answer": "Lake Buena Vista Shopping Village",
+          "prefix": "What is",
           "accept": [
             "lake buena vista shopping village",
             "shopping village",
@@ -551,6 +575,7 @@
           "value": 1000,
           "clue": "Before Typhoon Lagoon and Blizzard Beach, this was Walt Disney World's first water park. It opened in 1976 and closed in 2001.",
           "answer": "River Country",
+          "prefix": "What is",
           "accept": [
             "river country",
             "disney's river country"
