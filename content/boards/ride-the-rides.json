@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "What is the name of the boy who owns Woody and Buzz in the first Toy Story?",
+          "clue": "This boy owns Woody and Buzz in the first Toy Story.",
           "answer": "Andy",
+          "prefix": "Who is",
           "accept": [
             "andy",
             "andy davis"
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "The three-eyed aliens in the Pizza Planet crane game worship what?",
+          "clue": "The three-eyed aliens in the Pizza Planet crane game worship this.",
           "answer": "The Claw",
+          "prefix": "What is",
           "accept": [
             "the claw",
             "claw",
@@ -62,8 +64,9 @@
         },
         {
           "value": 600,
-          "clue": "In Toy Story 2, Woody learns he was the star of which 1950s TV show?",
+          "clue": "In Toy Story 2, Woody learns he was the star of this 1950s TV show.",
           "answer": "Woody's Roundup",
+          "prefix": "What is",
           "accept": [
             "woody's roundup",
             "woody's round up",
@@ -81,8 +84,9 @@
         },
         {
           "value": 800,
-          "clue": "What is the name of the toy store owned by Al, the toy collector in Toy Story 2?",
+          "clue": "Al the toy collector in Toy Story 2 owns this toy store.",
           "answer": "Al's Toy Barn",
+          "prefix": "What is",
           "accept": [
             "al's toy barn",
             "al's toybarn",
@@ -100,8 +104,9 @@
         },
         {
           "value": 1000,
-          "clue": "What is the name of Sid's scary dog in the first Toy Story?",
+          "clue": "Sid's scary dog in the first Toy Story goes by this name.",
           "answer": "Scud",
+          "prefix": "Who is",
           "accept": [
             "scud",
             "scudd"
@@ -130,8 +135,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Seven Dwarfs Mine Train in Magic Kingdom is themed to which classic film?",
+          "clue": "Seven Dwarfs Mine Train in Magic Kingdom is themed to this classic film.",
           "answer": "Snow White and the Seven Dwarfs",
+          "prefix": "What is",
           "accept": [
             "snow white and the seven dwarfs",
             "snow white",
@@ -148,8 +154,9 @@
         },
         {
           "value": 400,
-          "clue": "Expedition Everest at Animal Kingdom is guarded by which legendary snowy creature?",
+          "clue": "Expedition Everest at Animal Kingdom is guarded by this legendary snowy creature.",
           "answer": "The Yeti",
+          "prefix": "Who is",
           "accept": [
             "the yeti",
             "abominable snowman",
@@ -167,8 +174,9 @@
         },
         {
           "value": 600,
-          "clue": "Slinky Dog Dash zooms around which land at Disney's Hollywood Studios?",
+          "clue": "Slinky Dog Dash zooms around this land at Disney's Hollywood Studios.",
           "answer": "Toy Story Land",
+          "prefix": "Where is",
           "accept": [
             "toy story land",
             "toy story"
@@ -186,6 +194,7 @@
           "value": 800,
           "clue": "Expedition Everest's giant animatronic Yeti earned this fan nickname after it stopped moving and was lit by strobe lights.",
           "answer": "Disco Yeti",
+          "prefix": "Who is",
           "accept": [
             "disco yeti"
           ],
@@ -200,8 +209,9 @@
         },
         {
           "value": 1000,
-          "clue": "Space Mountain first launched riders in 1975 at which Disney park?",
+          "clue": "Space Mountain first launched riders in 1975 at this Disney park.",
           "answer": "Magic Kingdom",
+          "prefix": "Where is",
           "accept": [
             "magic kingdom",
             "magic kingdom park",
@@ -232,8 +242,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Pirates of the Caribbean: Yo ho, yo ho, a pirate's life for ___.",
+          "clue": "This word finishes the Pirates of the Caribbean lyric: Yo ho, yo ho, a pirate's life for ___.",
           "answer": "Me",
+          "prefix": "What is",
           "accept": [
             "me",
             "a pirate's life for me",
@@ -250,8 +261,9 @@
         },
         {
           "value": 400,
-          "clue": "Walt Disney's Enchanted Tiki Room: In the Tiki Tiki Tiki Tiki Tiki ___.",
+          "clue": "This word finishes the Enchanted Tiki Room lyric: In the Tiki Tiki Tiki Tiki Tiki ___.",
           "answer": "Room",
+          "prefix": "What is",
           "accept": [
             "room",
             "the tiki room",
@@ -268,8 +280,9 @@
         },
         {
           "value": 600,
-          "clue": "It's a Small World: It's a world of laughter, a world of ___.",
+          "clue": "This word finishes the It's a Small World lyric: It's a world of laughter, a world of ___.",
           "answer": "Tears",
+          "prefix": "What is",
           "accept": [
             "tears",
             "a world of tears"
@@ -285,8 +298,9 @@
         },
         {
           "value": 800,
-          "clue": "It's a Small World: There's so much that we share, that it's time we're ___.",
+          "clue": "This word finishes the It's a Small World lyric: There's so much that we share, that it's time we're ___.",
           "answer": "Aware",
+          "prefix": "What is",
           "accept": [
             "aware",
             "time we're aware"
@@ -302,8 +316,9 @@
         },
         {
           "value": 1000,
-          "clue": "Haunted Mansion: When the crypt doors creak and the tombstones quake, grim grinning ghosts come out to ___.",
+          "clue": "This word finishes the Haunted Mansion lyric: When the crypt doors creak and the tombstones quake, grim grinning ghosts come out to ___.",
           "answer": "Socialize",
+          "prefix": "What is",
           "accept": [
             "socialize",
             "come out to socialize",
@@ -333,8 +348,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which Walt Disney World park is this in?",
+          "clue": "This spot is in this Walt Disney World park.",
           "answer": "Epcot",
+          "prefix": "Where is",
           "accept": [
             "epcot",
             "epcot center"
@@ -360,8 +376,9 @@
         },
         {
           "value": 400,
-          "clue": "Which Walt Disney World park is this in?",
+          "clue": "This spot is in this Walt Disney World park.",
           "answer": "Disney's Animal Kingdom",
+          "prefix": "Where is",
           "accept": [
             "disney's animal kingdom",
             "animal kingdom",
@@ -388,8 +405,9 @@
         },
         {
           "value": 600,
-          "clue": "Which Walt Disney World park is this in?",
+          "clue": "This spot is in this Walt Disney World park.",
           "answer": "Disney's Hollywood Studios",
+          "prefix": "Where is",
           "accept": [
             "disney's hollywood studios",
             "hollywood studios",
@@ -417,8 +435,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Walt Disney World park is this in?",
+          "clue": "This spot is in this Walt Disney World park.",
           "answer": "Epcot",
+          "prefix": "Where is",
           "accept": [
             "epcot",
             "epcot france",
@@ -445,8 +464,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which Walt Disney World park is this in?",
+          "clue": "This spot is in this Walt Disney World park.",
           "answer": "Magic Kingdom",
+          "prefix": "Where is",
           "accept": [
             "magic kingdom",
             "the magic kingdom"
@@ -485,8 +505,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "On the Mad Tea Party, guests spin around in giant what?",
+          "clue": "On the Mad Tea Party, guests spin around in giant versions of these.",
           "answer": "Teacups",
+          "prefix": "What are",
           "accept": [
             "teacups",
             "cups",
@@ -505,8 +526,9 @@
         },
         {
           "value": 400,
-          "clue": "On Peter Pan's Flight, guests soar over London in a flying what?",
+          "clue": "On Peter Pan's Flight, guests soar over London in a flying one of these.",
           "answer": "Pirate ship",
+          "prefix": "What is",
           "accept": [
             "pirate ship",
             "a flying pirate ship",
@@ -525,8 +547,9 @@
         },
         {
           "value": 600,
-          "clue": "At Magic Kingdom's The Many Adventures of Winnie the Pooh, riders bounce along in giant what?",
+          "clue": "Riders bounce along in giant versions of these on Magic Kingdom's The Many Adventures of Winnie the Pooh.",
           "answer": "Hunny pots",
+          "prefix": "What are",
           "accept": [
             "hunny pots",
             "a honey pot",
@@ -545,8 +568,9 @@
         },
         {
           "value": 800,
-          "clue": "The ride vehicles in the Haunted Mansion are known as what?",
+          "clue": "The Haunted Mansion's ride vehicles are known as these.",
           "answer": "Doom Buggies",
+          "prefix": "What are",
           "accept": [
             "doom buggies",
             "doom buggy",
@@ -564,8 +588,9 @@
         },
         {
           "value": 1000,
-          "clue": "Mickey and Minnie's Runaway Railway is a wild train ride. Which character is the train's engineer?",
+          "clue": "This character is the engineer of the wild train on Mickey and Minnie's Runaway Railway.",
           "answer": "Goofy",
+          "prefix": "Who is",
           "accept": [
             "goofy",
             "goofy the engineer"

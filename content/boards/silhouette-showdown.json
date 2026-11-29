@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This shadow of a single shoe left on a palace staircase at midnight belongs to which film?",
+          "clue": "This shadow of a single shoe left on a palace staircase at midnight comes from this film.",
           "answer": "Cinderella",
+          "prefix": "What is",
           "accept": [
             "cinderella"
           ],
@@ -49,8 +50,9 @@
         },
         {
           "value": 400,
-          "clue": "A single flower slowly losing its petals under a glass dome. Name the movie this shadow comes from.",
+          "clue": "This shadow of a single flower slowly losing its petals under a glass dome comes from this film.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast"
           ],
@@ -70,8 +72,9 @@
         },
         {
           "value": 600,
-          "clue": "A frying pan and a very, very long braid of hair hanging from a tower window. Which film?",
+          "clue": "This shadow of a frying pan and a very, very long braid hanging from a tower window comes from this film.",
           "answer": "Tangled",
+          "prefix": "What is",
           "accept": [
             "rapunzel",
             "tangled"
@@ -92,8 +95,9 @@
         },
         {
           "value": 800,
-          "clue": "The shadow of a spinning wheel's sharp spindle, glowing eerily in a tower room. Which film?",
+          "clue": "This shadow of a spinning wheel's sharp spindle, glowing eerily in a tower room, comes from this film.",
           "answer": "Sleeping Beauty",
+          "prefix": "What is",
           "accept": [
             "sleeping beauty"
           ],
@@ -113,8 +117,9 @@
         },
         {
           "value": 1000,
-          "clue": "A magnifying glass silhouetted against the giant gears of a London clock tower. Name this 1986 mystery.",
+          "clue": "A magnifying glass is silhouetted against the giant gears of a London clock tower in this 1986 mystery.",
           "answer": "The Great Mouse Detective",
+          "prefix": "What is",
           "accept": [
             "basil of baker street",
             "great mouse detective",
@@ -151,6 +156,7 @@
           "value": 200,
           "clue": "In Peter Pan, Wendy sews this back onto Peter after it gets loose.",
           "answer": "His shadow",
+          "prefix": "What is",
           "accept": [
             "his shadow",
             "peter pan's shadow",
@@ -170,6 +176,7 @@
           "value": 400,
           "clue": "In The Princess and the Frog, Dr. Facilier goes by this spooky two-word nickname.",
           "answer": "The Shadow Man",
+          "prefix": "Who is",
           "accept": [
             "shadow man",
             "the shadow man"
@@ -187,6 +194,7 @@
           "value": 600,
           "clue": "Dr. Facilier's big villain song promises he has these on 'the other side.'",
           "answer": "Friends",
+          "prefix": "What are",
           "accept": [
             "friends",
             "friends on the other side"
@@ -204,6 +212,7 @@
           "value": 800,
           "clue": "Dr. Facilier is voiced by this actor, who also played the Cat in Coraline.",
           "answer": "Keith David",
+          "prefix": "Who is",
           "accept": [
             "keith david",
             "david"
@@ -221,6 +230,7 @@
           "value": 1000,
           "clue": "In Fantasia's Night on Bald Mountain, this enormous winged demon spreads his shadow over a sleeping village.",
           "answer": "Chernabog",
+          "prefix": "Who is",
           "accept": [
             "chernabog",
             "czernobog"
@@ -251,6 +261,7 @@
           "value": 200,
           "clue": "Name this park icon",
           "answer": "Spaceship Earth",
+          "prefix": "What is",
           "accept": [
             "epcot ball",
             "golf ball",
@@ -280,6 +291,7 @@
           "value": 400,
           "clue": "Name this park icon",
           "answer": "Tree of Life",
+          "prefix": "What is",
           "accept": [
             "the tree of life",
             "tree of life"
@@ -307,6 +319,7 @@
           "value": 600,
           "clue": "Name this attraction",
           "answer": "The Twilight Zone Tower of Terror",
+          "prefix": "What is",
           "accept": [
             "hollywood tower hotel",
             "the twilight zone tower of terror",
@@ -336,6 +349,7 @@
           "value": 800,
           "clue": "Name this coaster",
           "answer": "Expedition Everest",
+          "prefix": "What is",
           "accept": [
             "everest",
             "expedition everest",
@@ -364,6 +378,7 @@
           "value": 1000,
           "clue": "Name this volcano",
           "answer": "Mount Prometheus",
+          "prefix": "What is",
           "accept": [
             "mount prometheus",
             "mt prometheus",
@@ -404,8 +419,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "A meerkat and a warthog strolling at sunset with no worries at all. Name the duo.",
+          "clue": "A meerkat and a warthog strolling at sunset with no worries at all make up this duo.",
           "answer": "Timon and Pumbaa",
+          "prefix": "Who are",
           "accept": [
             "pumbaa and timon",
             "timon & pumbaa",
@@ -427,8 +443,9 @@
         },
         {
           "value": 400,
-          "clue": "A crab and a round little fish silhouetted in a sunbeam under the sea. Name the duo.",
+          "clue": "A crab and a round little fish silhouetted in a sunbeam under the sea make up this duo.",
           "answer": "Sebastian and Flounder",
+          "prefix": "Who are",
           "accept": [
             "flounder and sebastian",
             "sebastian & flounder",
@@ -450,8 +467,9 @@
         },
         {
           "value": 600,
-          "clue": "A tiny chameleon silhouetted on a tower windowsill. Name this loyal sidekick.",
+          "clue": "This loyal sidekick is the tiny chameleon silhouetted on a tower windowsill.",
           "answer": "Pascal",
+          "prefix": "Who is",
           "accept": [
             "pascal"
           ],
@@ -471,8 +489,9 @@
         },
         {
           "value": 800,
-          "clue": "A rooster and a little potbellied pig silhouetted on an outrigger canoe. Name the duo.",
+          "clue": "A rooster and a little potbellied pig silhouetted on an outrigger canoe make up this duo.",
           "answer": "Heihei and Pua",
+          "prefix": "Who are",
           "accept": [
             "hei hei and pua",
             "heihei and pua",
@@ -494,8 +513,9 @@
         },
         {
           "value": 1000,
-          "clue": "A raven silhouetted atop a villain's glowing staff. Name this evil fairy's feathered spy.",
+          "clue": "This evil fairy's feathered spy is the raven silhouetted atop her glowing staff.",
           "answer": "Diablo",
+          "prefix": "Who is",
           "accept": [
             "diablo"
           ],
@@ -530,6 +550,7 @@
           "value": 200,
           "clue": "Tom Hanks voices this pull-string cowboy in Toy Story.",
           "answer": "Woody",
+          "prefix": "Who is",
           "accept": [
             "sheriff woody",
             "woody"
@@ -547,6 +568,7 @@
           "value": 400,
           "clue": "Robin Williams was the fast-talking Genie in this 1992 film.",
           "answer": "Aladdin",
+          "prefix": "What is",
           "accept": [
             "aladdin"
           ],
@@ -563,6 +585,7 @@
           "value": 600,
           "clue": "James Earl Jones, the voice of Mufasa, also voiced this Star Wars villain.",
           "answer": "Darth Vader",
+          "prefix": "Who is",
           "accept": [
             "anakin skywalker",
             "darth vader",
@@ -581,6 +604,7 @@
           "value": 800,
           "clue": "Alan Tudyk voices King Candy in Wreck-It Ralph and this weaselly dignitary in Frozen.",
           "answer": "The Duke of Weselton",
+          "prefix": "Who is",
           "accept": [
             "duke of weselton",
             "the duke of weselton",
@@ -599,6 +623,7 @@
           "value": 1000,
           "clue": "Sterling Holloway voiced Winnie the Pooh, Kaa, and this grinning, disappearing feline from 1951.",
           "answer": "The Cheshire Cat",
+          "prefix": "Who is",
           "accept": [
             "cheshire cat",
             "the cheshire cat"

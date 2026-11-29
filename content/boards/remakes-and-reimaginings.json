@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the actor in this 2019 role",
+          "clue": "This actor plays this 2019 role.",
           "answer": "Will Smith",
+          "prefix": "Who is",
           "accept": [
             "will smith",
             "smith"
@@ -54,8 +55,9 @@
         },
         {
           "value": 400,
-          "clue": "In 2023's The Little Mermaid, Ariel is played by this singer and actress.",
+          "clue": "This singer and actress plays Ariel in 2023's The Little Mermaid.",
           "answer": "Halle Bailey",
+          "prefix": "Who is",
           "accept": [
             "halle bailey",
             "hallie bailey",
@@ -72,8 +74,9 @@
         },
         {
           "value": 600,
-          "clue": "The 2017 Beauty and the Beast stars this former Harry Potter actress as Belle.",
+          "clue": "This former Harry Potter actress stars as Belle in the 2017 Beauty and the Beast.",
           "answer": "Emma Watson",
+          "prefix": "Who is",
           "accept": [
             "emma watson",
             "watson"
@@ -91,6 +94,7 @@
           "value": 800,
           "clue": "In 2019's The Lion King, this 12 Years a Slave star voices Scar.",
           "answer": "Chiwetel Ejiofor",
+          "prefix": "Who is",
           "accept": [
             "chiwetel ejiofor",
             "ejiofor",
@@ -109,6 +113,7 @@
           "value": 1000,
           "clue": "This actor is the only main voice from the 1994 Lion King to return for the 2019 remake, reprising Mufasa.",
           "answer": "James Earl Jones",
+          "prefix": "Who is",
           "accept": [
             "james earl jones",
             "james jones"
@@ -137,8 +142,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The 2021 movie Cruella, starring Emma Stone, tells the origin story of the villain who wants a coat made of these spotted puppies.",
+          "clue": "Emma Stone's 2021 film Cruella tells the origin story of the villain who wants a coat made of these spotted puppies.",
           "answer": "Dalmatians",
+          "prefix": "What are",
           "accept": [
             "dalmatians",
             "dalmations",
@@ -156,8 +162,9 @@
         },
         {
           "value": 400,
-          "clue": "The 2014 film Maleficent retells Sleeping Beauty from the villain's side, starring this actress in the horns.",
+          "clue": "The 2014 film Maleficent retells Sleeping Beauty from the villain's side, with this actress in the horns.",
           "answer": "Angelina Jolie",
+          "prefix": "Who is",
           "accept": [
             "angelina jolie",
             "jolie"
@@ -175,6 +182,7 @@
           "value": 600,
           "clue": "The 2020 live-action Mulan left out this wisecracking little dragon.",
           "answer": "Mushu",
+          "prefix": "Who is",
           "accept": [
             "mushu"
           ],
@@ -191,6 +199,7 @@
           "value": 800,
           "clue": "In 2016's The Jungle Book, this young actor played Mowgli, the only human actor in most of the film.",
           "answer": "Neel Sethi",
+          "prefix": "Who is",
           "accept": [
             "neel sethi",
             "sethi"
@@ -206,8 +215,9 @@
         },
         {
           "value": 1000,
-          "clue": "In 2023's Peter Pan and Wendy on Disney Plus, this actor plays Captain Hook.",
+          "clue": "This actor plays Captain Hook in 2023's Peter Pan and Wendy on Disney Plus.",
           "answer": "Jude Law",
+          "prefix": "Who is",
           "accept": [
             "jude law",
             "law"
@@ -236,8 +246,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this film from one frame",
+          "clue": "Name this film from one frame.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast"
           ],
@@ -262,8 +273,9 @@
         },
         {
           "value": 400,
-          "clue": "Both an animated classic and its live-action remake feature this scene. Name the film.",
+          "clue": "Both the animated classic and the live-action remake of this film feature this scene.",
           "answer": "Aladdin",
+          "prefix": "What is",
           "accept": [
             "aladdin"
           ],
@@ -283,8 +295,9 @@
         },
         {
           "value": 600,
-          "clue": "Both an animated classic and its live-action remake feature this scene. Name the film.",
+          "clue": "Both the animated classic and the live-action remake of this film feature this scene.",
           "answer": "Cinderella",
+          "prefix": "What is",
           "accept": [
             "cinderella"
           ],
@@ -304,8 +317,9 @@
         },
         {
           "value": 800,
-          "clue": "Both an animated classic and its live-action remake feature this scene. Name the film.",
+          "clue": "Both the animated classic and the live-action remake of this film feature this scene.",
           "answer": "Pinocchio",
+          "prefix": "What is",
           "accept": [
             "pinocchio"
           ],
@@ -325,8 +339,9 @@
         },
         {
           "value": 1000,
-          "clue": "Both an animated classic and its live-action remake feature this scene. Name the film.",
+          "clue": "Both the animated classic and the live-action remake of this film feature this scene.",
           "answer": "Dumbo",
+          "prefix": "What is",
           "accept": [
             "dumbo"
           ],
@@ -361,6 +376,7 @@
           "value": 200,
           "clue": "Splash Mountain was reimagined into this Princess and the Frog log flume.",
           "answer": "Tiana's Bayou Adventure",
+          "prefix": "What is",
           "accept": [
             "tiana's bayou adventure",
             "tianas bayou adventure",
@@ -378,8 +394,9 @@
         },
         {
           "value": 400,
-          "clue": "In EPCOT's Norway pavilion, the Maelstrom boat ride was reimagined in 2016 as this attraction.",
+          "clue": "EPCOT's Maelstrom boat ride in the Norway pavilion was reimagined in 2016 as this attraction.",
           "answer": "Frozen Ever After",
+          "prefix": "What is",
           "accept": [
             "frozen ever after",
             "frozen"
@@ -397,6 +414,7 @@
           "value": 600,
           "clue": "Disneyland's Submarine Voyage was reimagined in 2007 around this Pixar film.",
           "answer": "Finding Nemo",
+          "prefix": "What is",
           "accept": [
             "finding nemo",
             "nemo"
@@ -412,8 +430,9 @@
         },
         {
           "value": 800,
-          "clue": "In 2017, Disney California Adventure's Guardians of the Galaxy - Mission: BREAKOUT! took over the building of this drop ride.",
+          "clue": "In 2017, Guardians of the Galaxy - Mission: BREAKOUT! took over the Disney California Adventure building of this drop ride.",
           "answer": "The Twilight Zone Tower of Terror",
+          "prefix": "What is",
           "accept": [
             "tower of terror",
             "the twilight zone tower of terror",
@@ -430,8 +449,9 @@
         },
         {
           "value": 1000,
-          "clue": "Splash Mountain, before it became Tiana's ride, was based on characters from this 1946 film.",
+          "clue": "Before it became Tiana's ride, Splash Mountain was based on characters from this 1946 film.",
           "answer": "Song of the South",
+          "prefix": "What is",
           "accept": [
             "song of the south"
           ],
@@ -461,6 +481,7 @@
           "value": 200,
           "clue": "In 2019's The Lion King, Timon and Pumbaa teach young Simba this carefree song, which means no worries.",
           "answer": "Hakuna Matata",
+          "prefix": "What is",
           "accept": [
             "hakuna matata",
             "hakuna mattata"
@@ -478,6 +499,7 @@
           "value": 400,
           "clue": "Naomi Scott's Jasmine gets this powerful new solo in 2019's Aladdin.",
           "answer": "Speechless",
+          "prefix": "What is",
           "accept": [
             "speechless"
           ],
@@ -492,8 +514,9 @@
         },
         {
           "value": 600,
-          "clue": "The new song Wild Uncharted Waters in 2023's The Little Mermaid is sung by this character.",
+          "clue": "This character sings the new song Wild Uncharted Waters in 2023's The Little Mermaid.",
           "answer": "Prince Eric",
+          "prefix": "Who is",
           "accept": [
             "prince eric",
             "eric"
@@ -511,6 +534,7 @@
           "value": 800,
           "clue": "Beyonce co-wrote and sang this new song for 2019's The Lion King.",
           "answer": "Spirit",
+          "prefix": "What is",
           "accept": [
             "spirit"
           ],
@@ -525,8 +549,9 @@
         },
         {
           "value": 1000,
-          "clue": "In the 2017 Beauty and the Beast, the Beast gets this brand-new solo ballad by Alan Menken and Tim Rice.",
+          "clue": "Alan Menken and Tim Rice wrote this brand-new solo ballad for the Beast in the 2017 Beauty and the Beast.",
           "answer": "Evermore",
+          "prefix": "What is",
           "accept": [
             "evermore"
           ],

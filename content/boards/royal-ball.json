@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "The Beast must learn to love before the last petal falls from this enchanted flower.",
           "answer": "A rose",
+          "prefix": "What is",
           "accept": [
             "rose",
             "a rose",
@@ -48,6 +49,7 @@
           "value": 400,
           "clue": "This motherly teapot sings the film's title song as Belle and the Beast dance in the ballroom.",
           "answer": "Mrs. Potts",
+          "prefix": "Who is",
           "accept": [
             "mrs potts",
             "mrs. potts",
@@ -64,8 +66,9 @@
         },
         {
           "value": 600,
-          "clue": "Belle's father, a quirky inventor, gets locked in the castle dungeon.",
+          "clue": "This quirky inventor, Belle's father, gets locked in the castle dungeon.",
           "answer": "Maurice",
+          "prefix": "Who is",
           "accept": [
             "maurice"
           ],
@@ -82,6 +85,7 @@
           "value": 800,
           "clue": "Paige O'Hara voiced Belle in 1991; this actor gave the Beast his roar and his speaking voice.",
           "answer": "Robby Benson",
+          "prefix": "Who is",
           "accept": [
             "robby benson",
             "benson"
@@ -99,6 +103,7 @@
           "value": 1000,
           "clue": "Beauty and the Beast was the first animated feature nominated for this top Academy Award.",
           "answer": "Best Picture",
+          "prefix": "What is",
           "accept": [
             "best picture",
             "picture"
@@ -129,6 +134,7 @@
           "value": 200,
           "clue": "Elsa is crowned queen of this snowy kingdom in Frozen.",
           "answer": "Arendelle",
+          "prefix": "Where is",
           "accept": [
             "arendelle",
             "arendell"
@@ -146,6 +152,7 @@
           "value": 400,
           "clue": "Princess Jasmine's father rules Agrabah with this royal title.",
           "answer": "Sultan",
+          "prefix": "What is",
           "accept": [
             "sultan",
             "the sultan"
@@ -163,6 +170,7 @@
           "value": 600,
           "clue": "Moana is the daughter of the chief of this Polynesian island.",
           "answer": "Motunui",
+          "prefix": "Where is",
           "accept": [
             "motunui",
             "motu nui"
@@ -180,6 +188,7 @@
           "value": 800,
           "clue": "Princess Merida is heir to this Scottish clan in Brave.",
           "answer": "DunBroch",
+          "prefix": "What is",
           "accept": [
             "dunbroch",
             "dun broch",
@@ -198,6 +207,7 @@
           "value": 1000,
           "clue": "Prince Naveen of The Princess and the Frog comes from this fictional kingdom.",
           "answer": "Maldonia",
+          "prefix": "Where is",
           "accept": [
             "maldonia"
           ],
@@ -225,8 +235,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "❄️👑🏰⛄  Hint: she just could not hold it back anymore.",
+          "clue": "This film in emoji: ❄️👑🏰⛄ Hint: She just could not hold it back anymore.",
           "answer": "Frozen",
+          "prefix": "What is",
           "accept": [
             "frozen"
           ],
@@ -241,8 +252,9 @@
         },
         {
           "value": 400,
-          "clue": "👸🍎😴⛏️  Hint: never take fruit from strangers.",
+          "clue": "This film in emoji: 👸🍎😴⛏️ Hint: Never take fruit from strangers.",
           "answer": "Snow White and the Seven Dwarfs",
+          "prefix": "What is",
           "accept": [
             "snow white",
             "snow white and the seven dwarfs"
@@ -258,8 +270,9 @@
         },
         {
           "value": 600,
-          "clue": "🐸👑💋🎺  Hint: a kiss in New Orleans goes very wrong.",
+          "clue": "This film in emoji: 🐸👑💋🎺 Hint: A kiss in New Orleans goes very wrong.",
           "answer": "The Princess and the Frog",
+          "prefix": "What is",
           "accept": [
             "princess and the frog",
             "the princess and the frog"
@@ -275,8 +288,9 @@
         },
         {
           "value": 800,
-          "clue": "🗡️🪨👑🦉  Hint: a scrawny boy named Wart.",
+          "clue": "This film in emoji: 🗡️🪨👑🦉 Hint: A scrawny boy named Wart.",
           "answer": "The Sword in the Stone",
+          "prefix": "What is",
           "accept": [
             "sword in the stone",
             "the sword in the stone"
@@ -292,8 +306,9 @@
         },
         {
           "value": 1000,
-          "clue": "🐷🔮⚔️👑 Hint: an assistant pig keeper named Taran races to stop the Horned King.",
+          "clue": "This film in emoji: 🐷🔮⚔️👑 Hint: An assistant pig keeper named Taran races to stop the Horned King.",
           "answer": "The Black Cauldron",
+          "prefix": "What is",
           "accept": [
             "the black cauldron",
             "black cauldron"
@@ -322,8 +337,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this castle",
+          "clue": "Name this castle.",
           "answer": "Cinderella Castle",
+          "prefix": "What is",
           "accept": [
             "cinderella castle",
             "cinderella's castle"
@@ -348,8 +364,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this castle",
+          "clue": "Name this castle.",
           "answer": "Sleeping Beauty Castle",
+          "prefix": "What is",
           "accept": [
             "sleeping beauty castle",
             "sleeping beauty's castle"
@@ -374,8 +391,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this castle",
+          "clue": "Name this castle.",
           "answer": "Enchanted Storybook Castle",
+          "prefix": "What is",
           "accept": [
             "enchanted storybook castle",
             "storybook castle"
@@ -400,8 +418,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the restaurant inside this castle",
+          "clue": "This restaurant is tucked inside this castle.",
           "answer": "Be Our Guest Restaurant",
+          "prefix": "What is",
           "accept": [
             "be our guest restaurant",
             "be our guest"
@@ -426,8 +445,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this castle",
+          "clue": "Name this castle.",
           "answer": "Castle of Magical Dreams",
+          "prefix": "What is",
           "accept": [
             "castle of magical dreams"
           ],
@@ -464,8 +484,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Let It Go the Distance",
+          "clue": "This pair of songs mashes up into 'Let It Go the Distance.'",
           "answer": "Let It Go and Go the Distance",
+          "prefix": "What are",
           "accept": [
             "let it go and go the distance",
             "let it go go the distance",
@@ -482,8 +503,9 @@
         },
         {
           "value": 400,
-          "clue": "Part of Your Whole New World",
+          "clue": "This pair of songs mashes up into 'Part of Your Whole New World.'",
           "answer": "Part of Your World and A Whole New World",
+          "prefix": "What are",
           "accept": [
             "part of your world and a whole new world",
             "part of your world a whole new world",
@@ -500,8 +522,9 @@
         },
         {
           "value": 600,
-          "clue": "Once Upon a Dream Is a Wish Your Heart Makes",
+          "clue": "This pair of songs mashes up into 'Once Upon a Dream Is a Wish Your Heart Makes.'",
           "answer": "Once Upon a Dream and A Dream Is a Wish Your Heart Makes",
+          "prefix": "What are",
           "accept": [
             "once upon a dream and a dream is a wish your heart makes",
             "a dream is a wish your heart makes and once upon a dream"
@@ -517,8 +540,9 @@
         },
         {
           "value": 800,
-          "clue": "Almost Something There",
+          "clue": "This pair of songs mashes up into 'Almost Something There.'",
           "answer": "Almost There and Something There",
+          "prefix": "What are",
           "accept": [
             "almost there and something there",
             "something there and almost there"
@@ -534,8 +558,9 @@
         },
         {
           "value": 1000,
-          "clue": "Someday My Prince Ali Will Come",
+          "clue": "This pair of songs mashes up into 'Someday My Prince Ali Will Come.'",
           "answer": "Someday My Prince Will Come and Prince Ali",
+          "prefix": "What are",
           "accept": [
             "someday my prince will come and prince ali",
             "prince ali and someday my prince will come"

@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Luca, sea monsters magically look human as long as they stay this way.",
+          "clue": "In Luca, sea monsters magically look human only as long as they stay this way.",
           "answer": "Dry",
+          "prefix": "What is",
           "accept": [
             "dry",
             "staying dry",
@@ -46,8 +47,9 @@
         },
         {
           "value": 400,
-          "clue": "In Turning Red, Mei Lee poofs into a giant version of this fluffy animal whenever her emotions run wild.",
+          "clue": "Mei Lee of Turning Red poofs into a giant one of these fluffy animals whenever her emotions run wild.",
           "answer": "Red panda",
+          "prefix": "What is",
           "accept": [
             "red panda",
             "a red panda"
@@ -63,8 +65,9 @@
         },
         {
           "value": 600,
-          "clue": "In Onward, elf brothers Ian and Barley use a visitation spell to bring their late dad back for this long.",
+          "clue": "Ian and Barley's visitation spell in Onward is meant to bring their late dad back for exactly this long.",
           "answer": "One day",
+          "prefix": "What is",
           "accept": [
             "one day",
             "a day",
@@ -83,8 +86,9 @@
         },
         {
           "value": 800,
-          "clue": "Name Barley's beloved van",
+          "clue": "Barley's beloved van goes by this name.",
           "answer": "Guinevere",
+          "prefix": "What is",
           "accept": [
             "guinevere",
             "guinevere the van"
@@ -110,8 +114,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this jazz saxophonist",
+          "clue": "Name this jazz saxophonist.",
           "answer": "Dorothea Williams",
+          "prefix": "Who is",
           "accept": [
             "dorothea williams",
             "dorothea"
@@ -150,8 +155,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Pixar's very first feature film, released in 1995, was this story about toys that come to life.",
+          "clue": "This 1995 story about toys that come to life was Pixar's very first feature film.",
           "answer": "Toy Story",
+          "prefix": "What is",
           "accept": [
             "toy story"
           ],
@@ -166,8 +172,9 @@
         },
         {
           "value": 400,
-          "clue": "This 2009 Pixar film opens with the tear-jerking Married Life montage.",
+          "clue": "The tear-jerking Married Life montage opens this 2009 Pixar film.",
           "answer": "Up",
+          "prefix": "What is",
           "accept": [
             "up"
           ],
@@ -182,8 +189,9 @@
         },
         {
           "value": 600,
-          "clue": "When Disney bought Pixar in 2006, this Pixar founding animator became chief creative officer of both studios.",
+          "clue": "This Pixar founding animator became chief creative officer of both studios after Disney bought Pixar in 2006.",
           "answer": "John Lasseter",
+          "prefix": "Who is",
           "accept": [
             "john lasseter",
             "lasseter"
@@ -201,6 +209,7 @@
           "value": 800,
           "clue": "Pixar's headquarters sits in this small city on San Francisco Bay, right next to Oakland.",
           "answer": "Emeryville",
+          "prefix": "Where is",
           "accept": [
             "emeryville",
             "emeryville california"
@@ -218,6 +227,7 @@
           "value": 1000,
           "clue": "Before Steve Jobs bought it in 1986, Pixar was the computer graphics group of this famous filmmaker's company.",
           "answer": "George Lucas",
+          "prefix": "Who is",
           "accept": [
             "george lucas",
             "lucas",
@@ -247,8 +257,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the Pixar film this zoomed-in scene comes from.",
+          "clue": "This zoomed-in scene comes from this Pixar film.",
           "answer": "Coco",
+          "prefix": "What is",
           "accept": [
             "coco"
           ],
@@ -268,8 +279,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the Pixar film this zoomed-in scene comes from.",
+          "clue": "This zoomed-in scene comes from this Pixar film.",
           "answer": "Brave",
+          "prefix": "What is",
           "accept": [
             "brave"
           ],
@@ -289,8 +301,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the Pixar film this zoomed-in scene comes from.",
+          "clue": "This zoomed-in scene comes from this Pixar film.",
           "answer": "Luca",
+          "prefix": "What is",
           "accept": [
             "luca"
           ],
@@ -310,8 +323,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the Pixar film this zoomed-in scene comes from.",
+          "clue": "This zoomed-in scene comes from this Pixar film.",
           "answer": "Onward",
+          "prefix": "What is",
           "accept": [
             "onward"
           ],
@@ -331,8 +345,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the Pixar film this zoomed-in scene comes from.",
+          "clue": "This zoomed-in scene comes from this Pixar film.",
           "answer": "A Bug's Life",
+          "prefix": "What is",
           "accept": [
             "a bug's life",
             "a bugs life",
@@ -372,8 +387,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At Magic Kingdom's Monsters, Inc. Laugh Floor, the monsters collect this from the audience instead of screams.",
+          "clue": "At Magic Kingdom's Monsters, Inc. Laugh Floor, the monsters collect these from the audience instead of screams.",
           "answer": "Laughs",
+          "prefix": "What are",
           "accept": [
             "laughs",
             "laughter",
@@ -391,8 +407,9 @@
         },
         {
           "value": 400,
-          "clue": "At Disney California Adventure, this land recreates Radiator Springs, Route 66 town of Lightning McQueen.",
+          "clue": "This Disney California Adventure land recreates Radiator Springs, the Route 66 town of Lightning McQueen.",
           "answer": "Cars Land",
+          "prefix": "Where is",
           "accept": [
             "cars land",
             "carsland"
@@ -410,6 +427,7 @@
           "value": 600,
           "clue": "On EPCOT's The Seas with Nemo and Friends, guests ride through the reef in vehicles shaped like these.",
           "answer": "Clamshells",
+          "prefix": "What are",
           "accept": [
             "clamshells",
             "clam shells",
@@ -430,6 +448,7 @@
           "value": 800,
           "clue": "Pixar Pier's giant Ferris wheel, with gondolas that swing as well as stay still, goes by this punny name.",
           "answer": "Pixar Pal-A-Round",
+          "prefix": "What is",
           "accept": [
             "pixar pal-a-round",
             "pixar pal a round",
@@ -448,8 +467,9 @@
         },
         {
           "value": 1000,
-          "clue": "At Disneyland Paris, this spinning roller coaster sends riders down the East Australian Current with a laid-back sea turtle.",
+          "clue": "This Disneyland Paris spinning coaster sends riders down the East Australian Current with a laid-back sea turtle.",
           "answer": "Crush's Coaster",
+          "prefix": "What is",
           "accept": [
             "crush's coaster",
             "crushs coaster",
@@ -480,8 +500,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the Pixar character who said this.",
+          "clue": "This Pixar character delivered this line.",
           "answer": "Lightning McQueen",
+          "prefix": "Who is",
           "accept": [
             "lightning mcqueen",
             "lightning",
@@ -499,8 +520,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the Pixar character who said this.",
+          "clue": "This Pixar character delivered this line.",
           "answer": "Frozone",
+          "prefix": "Who is",
           "accept": [
             "frozone",
             "lucius",
@@ -518,8 +540,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the Pixar character who said this.",
+          "clue": "This Pixar character delivered this line.",
           "answer": "Bing Bong",
+          "prefix": "Who is",
           "accept": [
             "bing bong",
             "bingbong"
@@ -536,8 +559,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the Pixar character who said this.",
+          "clue": "This Pixar character delivered this line.",
           "answer": "Anton Ego",
+          "prefix": "Who is",
           "accept": [
             "anton ego",
             "ego"
@@ -554,8 +578,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the Pixar character who said this.",
+          "clue": "This Pixar character delivered this line.",
           "answer": "The Captain",
+          "prefix": "Who is",
           "accept": [
             "the captain",
             "captain",

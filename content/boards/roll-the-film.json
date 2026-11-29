@@ -21,8 +21,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Toot toot! Name this 1928 cartoon that made Mickey a star.",
+          "clue": "Toot toot! This 1928 cartoon made Mickey a star.",
           "answer": "Steamboat Willie",
+          "prefix": "What is",
           "accept": [
             "steamboat willie",
             "steamboat willy"
@@ -50,6 +51,7 @@
           "value": 400,
           "clue": "Mickey builds his own flying machine in this short inspired by Charles Lindbergh.",
           "answer": "Plane Crazy",
+          "prefix": "What is",
           "accept": [
             "plane crazy"
           ],
@@ -76,6 +78,7 @@
           "value": 600,
           "clue": "Mickey tangos with Minnie in an Argentine cantina in this 1928 short.",
           "answer": "The Gallopin' Gaucho",
+          "prefix": "What is",
           "accept": [
             "gallopin gaucho",
             "galloping gaucho",
@@ -104,6 +107,7 @@
           "value": 800,
           "clue": "Mickey speaks his very first words, 'Hot dogs! Hot dogs!', in this 1929 short.",
           "answer": "The Karnival Kid",
+          "prefix": "What is",
           "accept": [
             "karnival kid",
             "carnival kid"
@@ -131,6 +135,7 @@
           "value": 1000,
           "clue": "Mickey sings his first theme song, 'Minnie's Yoo Hoo,' in this 1929 barnyard revue.",
           "answer": "Mickey's Follies",
+          "prefix": "What is",
           "accept": [
             "mickey's follies",
             "mickeys follies"
@@ -165,8 +170,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the 1929 cartoon that kicked off the Silly Symphonies series.",
+          "clue": "This 1929 cartoon kicked off the Silly Symphonies series.",
           "answer": "The Skeleton Dance",
+          "prefix": "What is",
           "accept": [
             "skeleton dance"
           ],
@@ -191,8 +197,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this 1930 seasonal Silly Symphony.",
+          "clue": "This 1930 seasonal Silly Symphony is playing here.",
           "answer": "Winter",
+          "prefix": "What is",
           "accept": [
             "winter"
           ],
@@ -217,8 +224,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this 1929 Silly Symphony set in a fiery underworld.",
+          "clue": "This 1929 Silly Symphony is set in a fiery underworld.",
           "answer": "Hell's Bells",
+          "prefix": "What is",
           "accept": [
             "hell's bells",
             "hells bells"
@@ -244,8 +252,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this 1930 Silly Symphony.",
+          "clue": "This 1930 Silly Symphony is playing here.",
           "answer": "Night",
+          "prefix": "What is",
           "accept": [
             "night"
           ],
@@ -270,8 +279,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this 1930 Silly Symphony starring a chorus line of dancing bugs.",
+          "clue": "A chorus line of dancing bugs stars in this 1930 Silly Symphony.",
           "answer": "Summer",
+          "prefix": "What is",
           "accept": [
             "summer"
           ],
@@ -305,8 +315,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this lucky character, Walt's cartoon star before Mickey.",
+          "clue": "This lucky character was Walt's cartoon star before Mickey.",
           "answer": "Oswald the Lucky Rabbit",
+          "prefix": "Who is",
           "accept": [
             "oswald",
             "oswald the lucky rabbit",
@@ -333,8 +344,9 @@
         },
         {
           "value": 400,
-          "clue": "This live-action girl starred alongside cartoons in which 1920s Disney series?",
+          "clue": "A live-action girl starred alongside cartoons in this 1920s Disney series.",
           "answer": "Alice Comedies",
+          "prefix": "What are",
           "accept": [
             "alice comedies",
             "alice comedy",
@@ -361,8 +373,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this 1927 Oswald short.",
+          "clue": "This 1927 Oswald short is playing here.",
           "answer": "The Mechanical Cow",
+          "prefix": "What is",
           "accept": [
             "mechanical cow"
           ],
@@ -387,8 +400,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this 1927 Oswald holiday short, lost for decades until a copy turned up in Norway in 2014.",
+          "clue": "Lost for decades until a copy turned up in Norway in 2014, this 1927 Oswald holiday short is playing here.",
           "answer": "Empty Socks",
+          "prefix": "What is",
           "accept": [
             "empty socks"
           ],
@@ -413,8 +427,9 @@
         },
         {
           "value": 1000,
-          "clue": "That's 21-year-old Walt himself at the easel. Name this 1923 Kansas City pilot film.",
+          "clue": "That's 21-year-old Walt himself at the easel in this 1923 Kansas City pilot film.",
           "answer": "Alice's Wonderland",
+          "prefix": "What is",
           "accept": [
             "alice's wonderland",
             "alices wonderland"
@@ -449,8 +464,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which attraction is this?",
+          "clue": "Name this attraction.",
           "answer": "Big Thunder Mountain Railroad",
+          "prefix": "What is",
           "accept": [
             "big thunder mountain railroad",
             "big thunder mountain",
@@ -477,8 +493,9 @@
         },
         {
           "value": 400,
-          "clue": "Which attraction is this?",
+          "clue": "Name this attraction.",
           "answer": "Mad Tea Party",
+          "prefix": "What is",
           "accept": [
             "mad tea party",
             "teacups",
@@ -506,8 +523,9 @@
         },
         {
           "value": 600,
-          "clue": "Which Disneyland attraction is this?",
+          "clue": "Name this Disneyland attraction.",
           "answer": "Casey Jr. Circus Train",
+          "prefix": "What is",
           "accept": [
             "casey jr",
             "casey junior",
@@ -535,8 +553,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the attraction that uses this ride vehicle.",
+          "clue": "This ride vehicle carries guests through this attraction.",
           "answer": "Haunted Mansion",
+          "prefix": "What is",
           "accept": [
             "haunted mansion",
             "the haunted mansion"
@@ -562,8 +581,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which attraction's exterior is this, up close?",
+          "clue": "This attraction's exterior is seen here, up close.",
           "answer": "Spaceship Earth",
+          "prefix": "What is",
           "accept": [
             "spaceship earth"
           ],
@@ -599,6 +619,7 @@
           "value": 200,
           "clue": "Before settling on Mickey, Walt wanted to name his new mouse this.",
           "answer": "Mortimer",
+          "prefix": "What is",
           "accept": [
             "mortimer",
             "mortimer mouse"
@@ -616,6 +637,7 @@
           "value": 400,
           "clue": "This 1932 Silly Symphony was the first full-color three-strip Technicolor cartoon, and it won the first Oscar for animated shorts.",
           "answer": "Flowers and Trees",
+          "prefix": "What is",
           "accept": [
             "flowers and trees"
           ],
@@ -632,6 +654,7 @@
           "value": 600,
           "clue": "This composer scored The Skeleton Dance and pushed Walt to launch the Silly Symphonies.",
           "answer": "Carl Stalling",
+          "prefix": "Who is",
           "accept": [
             "carl stalling",
             "stalling"
@@ -649,6 +672,7 @@
           "value": 800,
           "clue": "In 2006 Disney got Oswald back from NBCUniversal by letting this Monday Night Football announcer leave ESPN for NBC.",
           "answer": "Al Michaels",
+          "prefix": "Who is",
           "accept": [
             "al michaels",
             "michaels"
@@ -664,8 +688,9 @@
         },
         {
           "value": 1000,
-          "clue": "Walt's Kansas City studio that went bankrupt in 1923, just before he moved to Hollywood.",
+          "clue": "This Kansas City studio of Walt's went bankrupt in 1923, just before he moved to Hollywood.",
           "answer": "Laugh-O-Gram Studio",
+          "prefix": "What is",
           "accept": [
             "laugh-o-gram",
             "laugh o gram",

@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "In Toy Story, this pull-string cowboy is Andy's favorite toy until a certain space ranger shows up.",
           "answer": "Woody",
+          "prefix": "Who is",
           "accept": [
             "woody",
             "sheriff woody"
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this strawberry-scented bear",
+          "clue": "Name this strawberry-scented bear.",
           "answer": "Lotso",
+          "prefix": "Who is",
           "accept": [
             "lotso",
             "lots-o'-huggin' bear",
@@ -73,8 +75,9 @@
         },
         {
           "value": 600,
-          "clue": "In Toy Story 2, Woody gets swiped from a yard sale by Al McWhiggin, owner of this toy store chain.",
+          "clue": "Al McWhiggin, who swipes Woody from a yard sale in Toy Story 2, owns this toy store chain.",
           "answer": "Al's Toy Barn",
+          "prefix": "What is",
           "accept": [
             "al's toy barn",
             "als toy barn",
@@ -91,8 +94,9 @@
         },
         {
           "value": 800,
-          "clue": "Canada's greatest stuntman toy, Duke Caboom, is voiced by this actor in Toy Story 4.",
+          "clue": "This actor voices Duke Caboom, Canada's greatest stuntman toy, in Toy Story 4.",
           "answer": "Keanu Reeves",
+          "prefix": "Who is",
           "accept": [
             "keanu reeves",
             "keanu"
@@ -108,8 +112,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name Sid's dog",
+          "clue": "Sid's dog goes by this name.",
           "answer": "Scud",
+          "prefix": "Who is",
           "accept": [
             "scud"
           ],
@@ -149,6 +154,7 @@
           "value": 200,
           "clue": "This Toy Story spud comes with removable eyes, ears and mouth, and a very grumpy attitude.",
           "answer": "Mr. Potato Head",
+          "prefix": "Who is",
           "accept": [
             "mr. potato head",
             "mr potato head",
@@ -167,6 +173,7 @@
           "value": 400,
           "clue": "In Toy Story, Woody tries to rescue Buzz outside Andy's window by dangling a chain of these red plastic toys.",
           "answer": "Barrel of Monkeys",
+          "prefix": "What is",
           "accept": [
             "barrel of monkeys",
             "monkeys"
@@ -184,6 +191,7 @@
           "value": 600,
           "clue": "Woody's sketchy buddy Etch is this classic red drawing toy with two white knobs.",
           "answer": "Etch A Sketch",
+          "prefix": "What is",
           "accept": [
             "etch a sketch",
             "etch-a-sketch",
@@ -200,8 +208,9 @@
         },
         {
           "value": 800,
-          "clue": "Gabby Gabby's creepy helpers in the Toy Story 4 antique shop, called the Bensons, are this type of toy.",
+          "clue": "Gabby Gabby's creepy helpers in the Toy Story 4 antique shop, the Bensons, are this type of toy.",
           "answer": "Ventriloquist dummies",
+          "prefix": "What are",
           "accept": [
             "ventriloquist dummies",
             "ventriloquist dummy",
@@ -219,8 +228,9 @@
         },
         {
           "value": 1000,
-          "clue": "Pixar's 1988 short starring a one-man-band wind-up toy and a drooling baby became the first computer-animated film to win an Oscar.",
+          "clue": "This 1988 Pixar short, starring a one-man-band wind-up toy and a drooling baby, became the first computer-animated film to win an Oscar.",
           "answer": "Tin Toy",
+          "prefix": "What is",
           "accept": [
             "tin toy"
           ],
@@ -248,8 +258,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the Pixar toy who wears these colours.",
+          "clue": "This Pixar toy wears these colours.",
           "answer": "Buzz Lightyear",
+          "prefix": "Who is",
           "accept": [
             "buzz lightyear",
             "buzz"
@@ -272,8 +283,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the Pixar monster from these colours.",
+          "clue": "These colours belong to this Pixar monster.",
           "answer": "Mike Wazowski",
+          "prefix": "Who is",
           "accept": [
             "mike wazowski",
             "mike"
@@ -295,8 +307,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the Pixar character from these colours.",
+          "clue": "These colours belong to this Pixar character.",
           "answer": "Joy",
+          "prefix": "Who is",
           "accept": [
             "joy"
           ],
@@ -317,8 +330,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the Pixar character from these colours.",
+          "clue": "These colours belong to this Pixar character.",
           "answer": "Jessie",
+          "prefix": "Who is",
           "accept": [
             "jessie",
             "jessie the yodeling cowgirl"
@@ -341,8 +355,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the Pixar character from these colours.",
+          "clue": "These colours belong to this Pixar character.",
           "answer": "Russell",
+          "prefix": "Who is",
           "accept": [
             "russell"
           ],
@@ -379,6 +394,7 @@
           "value": 200,
           "clue": "At Disney's Hollywood Studios, guests shrink to the size of a toy in Andy's backyard in this land.",
           "answer": "Toy Story Land",
+          "prefix": "Where is",
           "accept": [
             "toy story land"
           ],
@@ -398,8 +414,9 @@
         },
         {
           "value": 400,
-          "clue": "On Toy Story Mania!, guests play carnival-style shooting games while wearing these.",
+          "clue": "Guests on Toy Story Mania! play carnival-style shooting games while wearing these.",
           "answer": "3D glasses",
+          "prefix": "What are",
           "accept": [
             "3d glasses",
             "3-d glasses",
@@ -421,8 +438,9 @@
         },
         {
           "value": 600,
-          "clue": "At Disney California Adventure, this Incredibles-themed coaster launches riders around Pixar Pier.",
+          "clue": "This Incredibles-themed coaster launches riders around Pixar Pier at Disney California Adventure.",
           "answer": "Incredicoaster",
+          "prefix": "What is",
           "accept": [
             "incredicoaster",
             "the incredicoaster"
@@ -443,8 +461,9 @@
         },
         {
           "value": 800,
-          "clue": "In EPCOT's France pavilion, guests shrink to rat size on this trackless dark ride.",
+          "clue": "Guests shrink to rat size on this trackless dark ride in EPCOT's France pavilion.",
           "answer": "Remy's Ratatouille Adventure",
+          "prefix": "What is",
           "accept": [
             "remy's ratatouille adventure",
             "remys ratatouille adventure",
@@ -471,8 +490,9 @@
         },
         {
           "value": 1000,
-          "clue": "Monsters, Inc. Mike and Sulley to the Rescue! opened at Disney California Adventure in 2006, replacing this attraction.",
+          "clue": "Monsters, Inc. Mike and Sulley to the Rescue! replaced this attraction at Disney California Adventure in 2006.",
           "answer": "Superstar Limo",
+          "prefix": "What is",
           "accept": [
             "superstar limo"
           ],
@@ -507,6 +527,7 @@
           "value": 200,
           "clue": "In Pixar's opening logo, a hopping desk lamp squishes this letter in the word Pixar.",
           "answer": "I",
+          "prefix": "What is",
           "accept": [
             "i",
             "the letter i",
@@ -525,6 +546,7 @@
           "value": 400,
           "clue": "This yellow ball with a red star and a blue stripe bounces through many Pixar films.",
           "answer": "Luxo Ball",
+          "prefix": "What is",
           "accept": [
             "luxo ball",
             "pixar ball",
@@ -543,6 +565,7 @@
           "value": 600,
           "clue": "This yellow delivery truck from Toy Story sneaks into nearly every Pixar movie.",
           "answer": "Pizza Planet truck",
+          "prefix": "What is",
           "accept": [
             "pizza planet truck",
             "pizza planet"
@@ -560,6 +583,7 @@
           "value": 800,
           "clue": "The Easter egg A113 is a classroom number at this art school, where many Pixar animators studied.",
           "answer": "CalArts",
+          "prefix": "What is",
           "accept": [
             "calarts",
             "california institute of the arts",
@@ -576,8 +600,9 @@
         },
         {
           "value": 1000,
-          "clue": "Hamm the piggy bank is voiced by this actor, nicknamed Pixar's good-luck charm for turning up in its films since 1995.",
+          "clue": "This actor, nicknamed Pixar's good-luck charm, voices Hamm the piggy bank and has turned up in its films since 1995.",
           "answer": "John Ratzenberger",
+          "prefix": "Who is",
           "accept": [
             "john ratzenberger",
             "ratzenberger"

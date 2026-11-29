@@ -29,8 +29,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The Genie grants how many wishes?",
+          "clue": "The Genie grants Aladdin this many wishes.",
           "answer": "Three",
+          "prefix": "What is",
           "accept": [
             "three",
             "3",
@@ -48,8 +49,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this character",
+          "clue": "Name this character.",
           "answer": "Abu",
+          "prefix": "Who is",
           "accept": [
             "abu"
           ],
@@ -74,8 +76,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this character",
+          "clue": "Name this character.",
           "answer": "Iago",
+          "prefix": "Who is",
           "accept": [
             "iago"
           ],
@@ -102,6 +105,7 @@
           "value": 800,
           "clue": "This Tony-winning Broadway star provided Jasmine's singing voice in 1992's Aladdin.",
           "answer": "Lea Salonga",
+          "prefix": "Who is",
           "accept": [
             "lea salonga",
             "salonga"
@@ -119,6 +123,7 @@
           "value": 1000,
           "clue": "This 1994 direct-to-video sequel brought back Aladdin's old enemy as a genie.",
           "answer": "The Return of Jafar",
+          "prefix": "What is",
           "accept": [
             "the return of jafar",
             "return of jafar"
@@ -147,8 +152,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The winged horse who helps Hercules.",
+          "clue": "This winged horse is Hercules' loyal helper.",
           "answer": "Pegasus",
+          "prefix": "Who is",
           "accept": [
             "pegasus"
           ],
@@ -163,8 +169,9 @@
         },
         {
           "value": 400,
-          "clue": "Mulan's tiny, fast-talking dragon guardian.",
+          "clue": "This tiny, fast-talking dragon is Mulan's guardian.",
           "answer": "Mushu",
+          "prefix": "Who is",
           "accept": [
             "mushu"
           ],
@@ -181,6 +188,7 @@
           "value": 600,
           "clue": "This rock star wrote and sang the songs for Tarzan, winning an Oscar for You'll Be in My Heart.",
           "answer": "Phil Collins",
+          "prefix": "Who is",
           "accept": [
             "phil collins",
             "collins"
@@ -198,6 +206,7 @@
           "value": 800,
           "clue": "In 1991, Beauty and the Beast became the first animated feature nominated for this Academy Award.",
           "answer": "Best Picture",
+          "prefix": "What is",
           "accept": [
             "best picture",
             "best picture oscar",
@@ -214,8 +223,9 @@
         },
         {
           "value": 1000,
-          "clue": "In The Hunchback of Notre Dame, Quasimodo's gargoyle friends are Victor, Hugo and this one.",
+          "clue": "Quasimodo's gargoyle friends in The Hunchback of Notre Dame are Victor, Hugo and this one.",
           "answer": "Laverne",
+          "prefix": "Who is",
           "accept": [
             "laverne"
           ],
@@ -243,8 +253,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🦁👑🌅 Hint: Hakuna matata!",
+          "clue": "This film in emoji: 🦁👑🌅 Hint: Hakuna matata!",
           "answer": "The Lion King",
+          "prefix": "What is",
           "accept": [
             "the lion king",
             "lion king"
@@ -260,8 +271,9 @@
         },
         {
           "value": 400,
-          "clue": "🏹🍂🌬️ Hint: Colors of the Wind.",
+          "clue": "This film in emoji: 🏹🍂🌬️ Hint: Colors of the Wind.",
           "answer": "Pocahontas",
+          "prefix": "What is",
           "accept": [
             "pocahontas"
           ],
@@ -276,8 +288,9 @@
         },
         {
           "value": 600,
-          "clue": "💪⚡🏛️ Hint: Zero to hero.",
+          "clue": "This film in emoji: 💪⚡🏛️ Hint: Zero to hero.",
           "answer": "Hercules",
+          "prefix": "What is",
           "accept": [
             "hercules"
           ],
@@ -292,8 +305,9 @@
         },
         {
           "value": 800,
-          "clue": "🔔⛪🧱 Hint: Sanctuary!",
+          "clue": "This film in emoji: 🔔⛪🧱 Hint: Sanctuary!",
           "answer": "The Hunchback of Notre Dame",
+          "prefix": "What is",
           "accept": [
             "the hunchback of notre dame",
             "hunchback of notre dame",
@@ -310,8 +324,9 @@
         },
         {
           "value": 1000,
-          "clue": "🦩🪀🎻 Hint: A 1999 concert film sequel.",
+          "clue": "This film in emoji: 🦩🪀🎻 Hint: A 1999 concert film sequel.",
           "answer": "Fantasia 2000",
+          "prefix": "What is",
           "accept": [
             "fantasia 2000",
             "fantasia two thousand"
@@ -340,8 +355,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the film.",
+          "clue": "This close-up comes from this film.",
           "answer": "Beauty and the Beast",
+          "prefix": "What is",
           "accept": [
             "beauty and the beast"
           ],
@@ -361,8 +377,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the film.",
+          "clue": "This close-up comes from this film.",
           "answer": "The Little Mermaid",
+          "prefix": "What is",
           "accept": [
             "the little mermaid",
             "little mermaid"
@@ -383,8 +400,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the film.",
+          "clue": "This close-up comes from this film.",
           "answer": "Mulan",
+          "prefix": "What is",
           "accept": [
             "mulan"
           ],
@@ -404,8 +422,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the film.",
+          "clue": "This close-up comes from this film.",
           "answer": "Tarzan",
+          "prefix": "What is",
           "accept": [
             "tarzan"
           ],
@@ -425,8 +444,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the film.",
+          "clue": "This close-up comes from this film.",
           "answer": "The Rescuers Down Under",
+          "prefix": "What is",
           "accept": [
             "the rescuers down under",
             "rescuers down under"
@@ -462,6 +482,7 @@
           "value": 200,
           "clue": "At Magic Kingdom's Adventureland, you can spin through the air on The Magic Carpets of this hero.",
           "answer": "Aladdin",
+          "prefix": "Who is",
           "accept": [
             "aladdin"
           ],
@@ -478,6 +499,7 @@
           "value": 400,
           "clue": "Festival of the Lion King is a big stage show in this Walt Disney World park.",
           "answer": "Animal Kingdom",
+          "prefix": "Where is",
           "accept": [
             "animal kingdom",
             "disney's animal kingdom",
@@ -496,6 +518,7 @@
           "value": 600,
           "clue": "At Magic Kingdom, you can dine inside the Beast's castle at this restaurant named after a famous song.",
           "answer": "Be Our Guest Restaurant",
+          "prefix": "What is",
           "accept": [
             "be our guest restaurant",
             "be our guest",
@@ -514,6 +537,7 @@
           "value": 800,
           "clue": "Beauty and the Beast Live on Stage plays at this outdoor theater on Sunset Boulevard at Disney's Hollywood Studios.",
           "answer": "Theater of the Stars",
+          "prefix": "What is",
           "accept": [
             "theater of the stars",
             "theatre of the stars"
@@ -531,6 +555,7 @@
           "value": 1000,
           "clue": "From 1998 to 2011, Magic Kingdom's Enchanted Tiki Room was 'Under New Management,' run by Iago and this hornbill from The Lion King.",
           "answer": "Zazu",
+          "prefix": "Who is",
           "accept": [
             "zazu"
           ],

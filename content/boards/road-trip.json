@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Lightning McQueen proudly races with this number on his side.",
           "answer": "95",
+          "prefix": "What is",
           "accept": [
             "95",
             "ninety five",
@@ -47,6 +48,7 @@
           "value": 400,
           "clue": "Lightning gets stuck in this sleepy Route 66 town after tearing up its main road.",
           "answer": "Radiator Springs",
+          "prefix": "Where is",
           "accept": [
             "radiator springs"
           ],
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "Before he was Radiator Springs' town judge, Doc Hudson won three Piston Cups under this racing name.",
           "answer": "The Fabulous Hudson Hornet",
+          "prefix": "Who is",
           "accept": [
             "the fabulous hudson hornet",
             "fabulous hudson hornet",
@@ -80,8 +83,9 @@
         },
         {
           "value": 800,
-          "clue": "Mater the tow truck is voiced by this Blue Collar Comedy Tour star.",
+          "clue": "This Blue Collar Comedy Tour star voices Mater the tow truck.",
           "answer": "Larry the Cable Guy",
+          "prefix": "Who is",
           "accept": [
             "larry the cable guy",
             "cable guy",
@@ -100,6 +104,7 @@
           "value": 1000,
           "clue": "This real-life NASCAR legend with 200 career wins voiced Strip Weathers, better known as The King.",
           "answer": "Richard Petty",
+          "prefix": "Who is",
           "accept": [
             "richard petty",
             "petty"
@@ -130,6 +135,7 @@
           "value": 200,
           "clue": "The Fairy Godmother turned this vegetable into Cinderella's coach.",
           "answer": "A pumpkin",
+          "prefix": "What is",
           "accept": [
             "pumpkin",
             "a pumpkin"
@@ -147,6 +153,7 @@
           "value": 400,
           "clue": "Herbie the Love Bug is this kind of car.",
           "answer": "A Volkswagen Beetle",
+          "prefix": "What is",
           "accept": [
             "volkswagen beetle",
             "a volkswagen beetle",
@@ -168,6 +175,7 @@
           "value": 600,
           "clue": "This delivery truck from Toy Story is hidden in almost every Pixar film.",
           "answer": "The Pizza Planet truck",
+          "prefix": "What is",
           "accept": [
             "pizza planet truck",
             "the pizza planet truck",
@@ -186,6 +194,7 @@
           "value": 800,
           "clue": "In 1977's The Rescuers, Orville the albatross flies Bernard and Bianca for this one-bird airline.",
           "answer": "Albatross Air Charter Service",
+          "prefix": "What is",
           "accept": [
             "albatross air charter service",
             "albatross air charter",
@@ -204,6 +213,7 @@
           "value": 1000,
           "clue": "In Atlantis: The Lost Empire, Milo's expedition sets off aboard this massive submarine.",
           "answer": "The Ulysses",
+          "prefix": "What is",
           "accept": [
             "ulysses",
             "the ulysses"
@@ -232,8 +242,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "From Cars: Life is a highway, I wanna ride it all night ___.",
+          "clue": "This word finishes the Cars lyric: Life is a highway, I wanna ride it all night ___.",
           "answer": "long",
+          "prefix": "What is",
           "accept": [
             "long"
           ],
@@ -248,8 +259,9 @@
         },
         {
           "value": 400,
-          "clue": "From Aladdin's magic carpet ride: A whole new world, a new fantastic point of ___.",
+          "clue": "This word finishes the magic carpet ride lyric: A whole new world, a new fantastic point of ___.",
           "answer": "view",
+          "prefix": "What is",
           "accept": [
             "view"
           ],
@@ -264,8 +276,9 @@
         },
         {
           "value": 600,
-          "clue": "From the famous boat ride: It's a world of laughter, a world of ___.",
+          "clue": "This word finishes the famous boat ride lyric: It's a world of laughter, a world of ___.",
           "answer": "tears",
+          "prefix": "What is",
           "accept": [
             "tears"
           ],
@@ -280,8 +293,9 @@
         },
         {
           "value": 800,
-          "clue": "Yo ho, yo ho! We pillage, we plunder, we rifle and ___.",
+          "clue": "This word finishes the lyric: Yo ho, yo ho! We pillage, we plunder, we rifle and ___.",
           "answer": "loot",
+          "prefix": "What is",
           "accept": [
             "loot"
           ],
@@ -296,8 +310,9 @@
         },
         {
           "value": 1000,
-          "clue": "From your Doom Buggy: When the crypt doors creak and the tombstones quake, spooks come out for a swinging ___.",
+          "clue": "This word finishes the Doom Buggy lyric: When the crypt doors creak and the tombstones quake, spooks come out for a swinging ___.",
           "answer": "wake",
+          "prefix": "What is",
           "accept": [
             "wake"
           ],
@@ -325,8 +340,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which attraction is this?",
+          "clue": "Name this attraction.",
           "answer": "Mad Tea Party",
+          "prefix": "What is",
           "accept": [
             "mad tea party",
             "the mad tea party",
@@ -355,8 +371,9 @@
         },
         {
           "value": 400,
-          "clue": "Which attraction is this?",
+          "clue": "Name this attraction.",
           "answer": "Dumbo the Flying Elephant",
+          "prefix": "What is",
           "accept": [
             "dumbo the flying elephant",
             "dumbo",
@@ -385,6 +402,7 @@
           "value": 600,
           "clue": "At Disneyland, you bounce through a cursed temple in a rugged troop transport on this adventure.",
           "answer": "Indiana Jones Adventure",
+          "prefix": "What is",
           "accept": [
             "indiana jones adventure",
             "indiana jones",
@@ -403,6 +421,7 @@
           "value": 800,
           "clue": "Before Pooh moved in during 1999, Magic Kingdom's Winnie the Pooh ride building housed this wild car ride.",
           "answer": "Mr. Toad's Wild Ride",
+          "prefix": "What is",
           "accept": [
             "mr. toad's wild ride",
             "mr toads wild ride",
@@ -420,8 +439,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which Magic Kingdom attraction is this?",
+          "clue": "Name this Magic Kingdom attraction.",
           "answer": "Tomorrowland Transit Authority PeopleMover",
+          "prefix": "What is",
           "accept": [
             "tomorrowland transit authority peoplemover",
             "tomorrowland transit authority",
@@ -465,6 +485,7 @@
           "value": 200,
           "clue": "Carl Fredricksen tied thousands of these to his house to fly it in Up.",
           "answer": "Balloons",
+          "prefix": "What are",
           "accept": [
             "balloons",
             "balloon"
@@ -482,6 +503,7 @@
           "value": 400,
           "clue": "Up's Paradise Falls is on this continent.",
           "answer": "South America",
+          "prefix": "Where is",
           "accept": [
             "south america"
           ],
@@ -498,6 +520,7 @@
           "value": 600,
           "clue": "Besides Magic Kingdom, this is the only Walt Disney World theme park you can reach by monorail.",
           "answer": "EPCOT",
+          "prefix": "Where is",
           "accept": [
             "epcot",
             "epcot center"
@@ -513,8 +536,9 @@
         },
         {
           "value": 800,
-          "clue": "Disney Cruise Line's very first ship, which set sail in 1998.",
+          "clue": "This was Disney Cruise Line's very first ship, setting sail in 1998.",
           "answer": "Disney Magic",
+          "prefix": "What is",
           "accept": [
             "disney magic",
             "the disney magic",
@@ -533,6 +557,7 @@
           "value": 1000,
           "clue": "Walt Disney's backyard miniature railroad at his Los Angeles home was called this.",
           "answer": "Carolwood Pacific Railroad",
+          "prefix": "What is",
           "accept": [
             "carolwood pacific railroad",
             "carolwood pacific",
