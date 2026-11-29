@@ -279,7 +279,8 @@ fun Categories(ctl: Controller, s: GameState, mem: FocusMemory) {
     }
 }
 
-private fun hofDate(at: Long): String = java.text.DateFormat.getDateInstance(java.text.DateFormat.MEDIUM).format(java.util.Date(at))
+private fun hofDate(at: Long, short: Boolean = false): String =
+    java.text.DateFormat.getDateInstance(if (short) java.text.DateFormat.SHORT else java.text.DateFormat.MEDIUM).format(java.util.Date(at))
 
 /** Top-5 final scores on this TV. `row` lays them out side by side for the podium. */
 @Composable
@@ -287,7 +288,7 @@ fun HallOfFame(list: List<HighScore>?, modifier: Modifier = Modifier, row: Boole
     if (list.isNullOrEmpty()) return
     val entry: @Composable (Int, HighScore) -> Unit = { i, e ->
         val shape = RoundedCornerShape(.4f.vw)
-        Row(Modifier.then(if (row) Modifier.width(12.vw) else Modifier.fillMaxWidth())
+        Row(Modifier.then(if (row) Modifier.width(13.vw) else Modifier.fillMaxWidth())
             .then(if (e.isNew) Modifier.shadow(1.vw, shape).background(Brush.horizontalGradient(listOf(Color(0x66FFD65A), Color(0xCC050F3C))), shape).border(.15f.vw, Color(0xFFFFE27A), shape)
                   else if (row) Modifier.background(Color(0xBF050F3C), shape).border(.12f.vw, Color(0xFFC49A34), shape) else Modifier)
             .padding(horizontal = .4f.vw, vertical = .2f.vw), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(.4f.vw)) {
@@ -295,7 +296,7 @@ fun HallOfFame(list: List<HighScore>?, modifier: Modifier = Modifier, row: Boole
             Avatar(e.avatar, 1.8f.vw, parseColor(e.color))
             Column(Modifier.weight(1f)) {
                 Txt(e.name, .95f, maxLines = 1)
-                Txt(if (e.isNew) "NEW! · ${hofDate(e.at)}" else hofDate(e.at), .75f, color = if (e.isNew) Gold else Color(0xB3FFFFFF), weight = FontWeight.Bold, maxLines = 1)
+                Txt(if (e.isNew) "NEW! · ${hofDate(e.at, short = row)}" else hofDate(e.at, short = row), .75f, color = if (e.isNew) Gold else Color(0xB3FFFFFF), weight = FontWeight.Bold, maxLines = 1)
             }
             Txt(money(e.score), 1.05f, color = Gold, family = Anton, weight = FontWeight.Normal)
         }
