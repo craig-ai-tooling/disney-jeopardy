@@ -19,6 +19,9 @@ test('response() phrases the answer as a Jeopardy question', () => {
   assert.equal(response(sm), 'What is Space Mountain?');
   assert.equal(response({ answer: 'A rabbit' }), 'What is a rabbit?');
   assert.equal(response({ answer: "A Bug's Life" }), "What is A Bug's Life?");
+  assert.equal(response({ answer: 'The monorail' }), 'What is the monorail?');
+  assert.equal(response({ answer: 'His shadow' }), 'What is his shadow?');
+  assert.equal(response({ answer: 'Her heart' }), 'What is her heart?');
   assert.equal(response({ answer: 'The Seven Dwarfs', prefix: 'Who are' }), 'Who are The Seven Dwarfs?');
   assert.equal(response({ answer: 'Bibbidi-Bobbidi-Boo!' }), 'What is Bibbidi-Bobbidi-Boo!');
 });
