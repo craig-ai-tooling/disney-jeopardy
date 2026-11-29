@@ -31,8 +31,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The only Madrigal kid in Encanto who did not receive a magical gift.",
+          "clue": "This Madrigal kid is the only one in Encanto who didn't receive a magical gift.",
           "answer": "Mirabel",
+          "prefix": "Who is",
           "accept": [
             "mirabel"
           ],
@@ -47,8 +48,9 @@
         },
         {
           "value": 400,
-          "clue": "Tio Bruno's magical gift.",
+          "clue": "This magical gift belongs to Tío Bruno.",
           "answer": "Seeing the future",
+          "prefix": "What is",
           "accept": [
             "seeing the future",
             "see the future",
@@ -70,6 +72,7 @@
           "value": 600,
           "clue": "Luisa, the eldest sister who sings Surface Pressure, has this gift.",
           "answer": "Super strength",
+          "prefix": "What is",
           "accept": [
             "super strength",
             "strength",
@@ -88,6 +91,7 @@
           "value": 800,
           "clue": "This Madrigal cousin can shapeshift into anyone he wants, and he usually picks whoever's about to get in trouble.",
           "answer": "Camilo",
+          "prefix": "Who is",
           "accept": [
             "camilo",
             "camilo madrigal",
@@ -106,6 +110,7 @@
           "value": 1000,
           "clue": "Mirabel speaks and sings in the voice of this actress, also Detective Rosa Diaz on Brooklyn Nine-Nine.",
           "answer": "Stephanie Beatriz",
+          "prefix": "Who is",
           "accept": [
             "stephanie beatriz",
             "beatriz"
@@ -134,8 +139,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Moana, this silly rooster stows away on the canoe.",
+          "clue": "This silly rooster stows away on the canoe in Moana.",
           "answer": "Heihei",
+          "prefix": "Who is",
           "accept": [
             "heihei",
             "hei hei",
@@ -152,8 +158,9 @@
         },
         {
           "value": 400,
-          "clue": "In Zootopia, police officer Judy Hopps is this kind of animal.",
+          "clue": "Police officer Judy Hopps is this kind of animal in Zootopia.",
           "answer": "A rabbit",
+          "prefix": "What is",
           "accept": [
             "rabbit",
             "a rabbit",
@@ -171,8 +178,9 @@
         },
         {
           "value": 600,
-          "clue": "The super-slow sloth who works at the Zootopia DMV.",
+          "clue": "This super-slow sloth works at the Zootopia DMV.",
           "answer": "Flash",
+          "prefix": "Who is",
           "accept": [
             "flash"
           ],
@@ -189,6 +197,7 @@
           "value": 800,
           "clue": "In 2023's Wish, Disney regular Alan Tudyk voices this pajama-wearing sidekick, who gets a booming voice from Star.",
           "answer": "Valentino",
+          "prefix": "Who is",
           "accept": [
             "valentino"
           ],
@@ -203,8 +212,9 @@
         },
         {
           "value": 1000,
-          "clue": "The sorcerer king who keeps everyone's wishes locked away in the kingdom of Rosas.",
+          "clue": "This sorcerer king keeps everyone's wishes locked away in the kingdom of Rosas.",
           "answer": "King Magnifico",
+          "prefix": "Who is",
           "accept": [
             "king magnifico",
             "magnifico"
@@ -233,8 +243,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this film from one frame",
+          "clue": "Name this film from one frame.",
           "answer": "Frozen",
+          "prefix": "What is",
           "accept": [
             "frozen"
           ],
@@ -259,8 +270,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this film from one frame",
+          "clue": "Name this film from one frame.",
           "answer": "Zootopia",
+          "prefix": "What is",
           "accept": [
             "zootopia",
             "zootropolis"
@@ -286,8 +298,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this film from one frame",
+          "clue": "Name this film from one frame.",
           "answer": "Moana",
+          "prefix": "What is",
           "accept": [
             "moana"
           ],
@@ -312,8 +325,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this film from one frame",
+          "clue": "Name this film from one frame.",
           "answer": "Big Hero 6",
+          "prefix": "What is",
           "accept": [
             "big hero 6",
             "big hero six"
@@ -339,8 +353,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this film from one frame",
+          "clue": "Name this film from one frame.",
           "answer": "Raya and the Last Dragon",
+          "prefix": "What is",
           "accept": [
             "raya and the last dragon",
             "raya"
@@ -379,8 +394,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The Epcot boat ride where you sail through Arendelle with Anna and Elsa.",
+          "clue": "You sail through Arendelle with Anna and Elsa on this Epcot boat ride.",
           "answer": "Frozen Ever After",
+          "prefix": "What is",
           "accept": [
             "frozen ever after"
           ],
@@ -397,6 +413,7 @@
           "value": 400,
           "clue": "Frozen Ever After sits in this World Showcase pavilion at Epcot.",
           "answer": "Norway",
+          "prefix": "Where is",
           "accept": [
             "norway",
             "norway pavilion"
@@ -414,6 +431,7 @@
           "value": 600,
           "clue": "This walk-through Epcot attraction, which opened in 2023, lets you play with living water.",
           "answer": "Journey of Water, Inspired by Moana",
+          "prefix": "What is",
           "accept": [
             "journey of water",
             "journey of water inspired by moana",
@@ -432,6 +450,7 @@
           "value": 800,
           "clue": "The very first World of Frozen land opened in 2023 at this Disney park.",
           "answer": "Hong Kong Disneyland",
+          "prefix": "Where is",
           "accept": [
             "hong kong disneyland",
             "hong kong",
@@ -450,6 +469,7 @@
           "value": 1000,
           "clue": "Tokyo DisneySea's Fantasy Springs, which opened in 2024, has areas themed to Frozen, Peter Pan and this 2010 film.",
           "answer": "Tangled",
+          "prefix": "What is",
           "accept": [
             "tangled"
           ],
@@ -477,8 +497,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which character said this?",
+          "clue": "This character says the line heard here.",
           "answer": "Olaf",
+          "prefix": "Who is",
           "accept": [
             "olaf"
           ],
@@ -494,8 +515,9 @@
         },
         {
           "value": 400,
-          "clue": "Which character said this?",
+          "clue": "This character says the line heard here.",
           "answer": "Maui",
+          "prefix": "Who is",
           "accept": [
             "maui"
           ],
@@ -511,8 +533,9 @@
         },
         {
           "value": 600,
-          "clue": "Which character said this?",
+          "clue": "This character says the line heard here.",
           "answer": "Baymax",
+          "prefix": "Who is",
           "accept": [
             "baymax"
           ],
@@ -528,8 +551,9 @@
         },
         {
           "value": 800,
-          "clue": "Which character said this?",
+          "clue": "This character says the line heard here.",
           "answer": "Ralph",
+          "prefix": "Who is",
           "accept": [
             "ralph",
             "wreck-it ralph",
@@ -547,8 +571,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which character said this?",
+          "clue": "This character says the line heard here.",
           "answer": "Chief Bogo",
+          "prefix": "Who is",
           "accept": [
             "chief bogo",
             "bogo"

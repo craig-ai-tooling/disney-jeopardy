@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Edward Norton played Bruce Banner in this 2008 film.",
+          "clue": "Edward Norton took on Bruce Banner in this 2008 film.",
           "answer": "The Incredible Hulk",
+          "prefix": "What is",
           "accept": [
             "the incredible hulk",
             "incredible hulk"
@@ -44,8 +45,9 @@
         },
         {
           "value": 400,
-          "clue": "The director of Iron Man also plays Tony's driver, Happy Hogan.",
+          "clue": "This director of Iron Man also plays Tony's driver, Happy Hogan.",
           "answer": "Jon Favreau",
+          "prefix": "Who is",
           "accept": [
             "jon favreau",
             "favreau"
@@ -63,6 +65,7 @@
           "value": 600,
           "clue": "This actor voiced J.A.R.V.I.S. before playing Vision.",
           "answer": "Paul Bettany",
+          "prefix": "Who is",
           "accept": [
             "paul bettany",
             "bettany"
@@ -80,6 +83,7 @@
           "value": 800,
           "clue": "Before Don Cheadle, this actor played James Rhodes in the first Iron Man.",
           "answer": "Terrence Howard",
+          "prefix": "Who is",
           "accept": [
             "terrence howard"
           ],
@@ -94,8 +98,9 @@
         },
         {
           "value": 1000,
-          "clue": "Carol Danvers' Kree mentor Yon-Rogg is played by this actor.",
+          "clue": "This actor plays Yon-Rogg, Carol Danvers' Kree mentor.",
           "answer": "Jude Law",
+          "prefix": "Who is",
           "accept": [
             "jude law"
           ],
@@ -125,6 +130,7 @@
           "value": 200,
           "clue": "This producer has led Marvel Studios as its president since 2007.",
           "answer": "Kevin Feige",
+          "prefix": "Who is",
           "accept": [
             "kevin feige",
             "feige"
@@ -142,6 +148,7 @@
           "value": 400,
           "clue": "These sibling directors made Winter Soldier, Civil War, Infinity War and Endgame.",
           "answer": "The Russo brothers",
+          "prefix": "Who are",
           "accept": [
             "the russo brothers",
             "russo brothers",
@@ -163,6 +170,7 @@
           "value": 600,
           "clue": "This director of Thor: Ragnarok also voices Korg.",
           "answer": "Taika Waititi",
+          "prefix": "Who is",
           "accept": [
             "taika waititi",
             "waititi"
@@ -180,6 +188,7 @@
           "value": 800,
           "clue": "Eternals was directed by this filmmaker, an Oscar winner for Nomadland.",
           "answer": "Chloe Zhao",
+          "prefix": "Who is",
           "accept": [
             "chloe zhao",
             "chloé zhao",
@@ -198,6 +207,7 @@
           "value": 1000,
           "clue": "This filmmaker directed The Marvels.",
           "answer": "Nia DaCosta",
+          "prefix": "Who is",
           "accept": [
             "nia dacosta",
             "dacosta"
@@ -228,6 +238,7 @@
           "value": 200,
           "clue": "Black Panther became the first superhero film nominated for this top Oscar.",
           "answer": "Best Picture",
+          "prefix": "What is",
           "accept": [
             "best picture"
           ],
@@ -244,6 +255,7 @@
           "value": 400,
           "clue": "Black Panther took home this many Academy Awards.",
           "answer": "Three",
+          "prefix": "What is",
           "accept": [
             "3",
             "three"
@@ -261,6 +273,7 @@
           "value": 600,
           "clue": "This composer won the Oscar for Black Panther's score.",
           "answer": "Ludwig Goransson",
+          "prefix": "Who is",
           "accept": [
             "ludwig goransson",
             "ludwig göransson",
@@ -280,6 +293,7 @@
           "value": 800,
           "clue": "This designer won Oscars for both Black Panther films' costumes, the first Black woman to win two Oscars.",
           "answer": "Ruth E. Carter",
+          "prefix": "Who is",
           "accept": [
             "ruth e. carter",
             "ruth e carter",
@@ -298,6 +312,7 @@
           "value": 1000,
           "clue": "This Rihanna song from Black Panther: Wakanda Forever earned an Oscar nomination for Best Original Song.",
           "answer": "Lift Me Up",
+          "prefix": "What is",
           "accept": [
             "lift me up"
           ],
@@ -325,8 +340,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this device in Tony Stark's chest.",
+          "clue": "This device sits in Tony Stark's chest.",
           "answer": "Arc reactor",
+          "prefix": "What is",
           "accept": [
             "arc reactor",
             "the arc reactor"
@@ -347,8 +363,9 @@
         },
         {
           "value": 400,
-          "clue": "Name these vials.",
+          "clue": "The vials shown here hold these.",
           "answer": "Pym Particles",
+          "prefix": "What are",
           "accept": [
             "pym particles",
             "pym particle"
@@ -376,6 +393,7 @@
           "value": 600,
           "clue": "Name this glowing plant.",
           "answer": "Heart-Shaped Herb",
+          "prefix": "What is",
           "accept": [
             "heart-shaped herb",
             "heart shaped herb",
@@ -402,8 +420,9 @@
         },
         {
           "value": 800,
-          "clue": "Whose photo did Steve Rogers keep in this compass?",
+          "clue": "Steve Rogers kept this woman's photo in the compass shown here.",
           "answer": "Peggy Carter",
+          "prefix": "Who is",
           "accept": [
             "peggy carter",
             "peggy",
@@ -427,6 +446,7 @@
           "value": 1000,
           "clue": "Name this sorcerer's tool.",
           "answer": "Sling ring",
+          "prefix": "What is",
           "accept": [
             "sling ring",
             "a sling ring",
@@ -468,6 +488,7 @@
           "value": 200,
           "clue": "Thor: Ragnarok and Thor: Love and Thunder were both filmed in this country.",
           "answer": "Australia",
+          "prefix": "Where is",
           "accept": [
             "australia"
           ],
@@ -484,6 +505,7 @@
           "value": 400,
           "clue": "Civil War's German airport battle was largely filmed at the airport of this U.S. city.",
           "answer": "Atlanta",
+          "prefix": "Where is",
           "accept": [
             "atlanta"
           ],
@@ -498,8 +520,9 @@
         },
         {
           "value": 600,
-          "clue": "Many MCU films have been shot at this Atlanta-area studio, formerly called Pinewood Atlanta.",
+          "clue": "This Atlanta-area studio, formerly Pinewood Atlanta, has hosted many MCU shoots.",
           "answer": "Trilith Studios",
+          "prefix": "Where is",
           "accept": [
             "trilith",
             "trilith studios",
@@ -518,6 +541,7 @@
           "value": 800,
           "clue": "Doctor Strange's Kamar-Taj street scenes were filmed in this Nepalese city.",
           "answer": "Kathmandu",
+          "prefix": "Where is",
           "accept": [
             "kathmandu"
           ],
@@ -534,6 +558,7 @@
           "value": 1000,
           "clue": "Age of Ultron's Sokovia scenes were filmed partly in this Italian alpine region.",
           "answer": "Aosta Valley",
+          "prefix": "Where is",
           "accept": [
             "aosta valley",
             "aosta",

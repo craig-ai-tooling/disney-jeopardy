@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "At the start of Monsters, Inc., the city of Monstropolis is powered by collecting these from human kids.",
           "answer": "Screams",
+          "prefix": "What are",
           "accept": [
             "screams",
             "scream",
@@ -48,6 +49,7 @@
           "value": 400,
           "clue": "This purple, chameleon-like Scarer can blend into his surroundings and is Sulley's biggest rival.",
           "answer": "Randall Boggs",
+          "prefix": "Who is",
           "accept": [
             "randall",
             "randall boggs"
@@ -65,6 +67,7 @@
           "value": 600,
           "clue": "Mike Wazowski is head over heels for this snake-haired receptionist.",
           "answer": "Celia",
+          "prefix": "Who is",
           "accept": [
             "celia",
             "celia mae"
@@ -80,8 +83,9 @@
         },
         {
           "value": 800,
-          "clue": "Boo's real name is hinted at on her drawings: this name, shared with her young voice actress, Gibbs.",
+          "clue": "Boo's drawings hint at her real name, this, shared with her young voice actress, Gibbs.",
           "answer": "Mary",
+          "prefix": "What is",
           "accept": [
             "mary",
             "mary gibbs"
@@ -99,6 +103,7 @@
           "value": 1000,
           "clue": "Monster George Sanderson sets off a 2319 alert when he returns from the human world with this stuck to his fur.",
           "answer": "A sock",
+          "prefix": "What is",
           "accept": [
             "sock",
             "a sock",
@@ -129,8 +134,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Stitch is officially known by this experiment number.",
+          "clue": "Stitch's official experiment number is this.",
           "answer": "626",
+          "prefix": "What is",
           "accept": [
             "626",
             "experiment 626",
@@ -149,8 +155,9 @@
         },
         {
           "value": 400,
-          "clue": "In Luca, sea monsters magically turn human whenever they get this way.",
+          "clue": "Luca's sea monsters magically turn human whenever they get this way.",
           "answer": "Dry",
+          "prefix": "What is",
           "accept": [
             "dry",
             "out of the water",
@@ -167,8 +174,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Disney creature",
+          "clue": "Name this Disney creature.",
           "answer": "Te Kā",
+          "prefix": "Who is",
           "accept": [
             "te ka",
             "te kā",
@@ -195,8 +203,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Disney creature",
+          "clue": "Name this Disney creature.",
           "answer": "Marshmallow",
+          "prefix": "Who is",
           "accept": [
             "marshmallow"
           ],
@@ -221,8 +230,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this Disney creature from his silhouette",
+          "clue": "Name this Disney creature from his silhouette.",
           "answer": "Chernabog",
+          "prefix": "Who is",
           "accept": [
             "chernabog",
             "czernobog",
@@ -262,8 +272,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "An annoying rash on Experiment 626",
+          "clue": "This rhyming annoyance is a rash on Experiment 626.",
           "answer": "Stitch Itch",
+          "prefix": "What is",
           "accept": [
             "stitch itch",
             "stitch's itch"
@@ -279,8 +290,9 @@
         },
         {
           "value": 400,
-          "clue": "A huge dinner party thrown at the castle of Belle's furry prince",
+          "clue": "This rhyming dinner party is thrown at the castle of Belle's furry prince.",
           "answer": "Beast Feast",
+          "prefix": "What is",
           "accept": [
             "beast feast",
             "beast's feast"
@@ -296,8 +308,9 @@
         },
         {
           "value": 600,
-          "clue": "The thing Captain Hook's ticking crocodile swallowed",
+          "clue": "Captain Hook's ticking crocodile swallowed this rhyming object.",
           "answer": "Croc Clock",
+          "prefix": "What is",
           "accept": [
             "croc clock",
             "crock clock"
@@ -313,8 +326,9 @@
         },
         {
           "value": 800,
-          "clue": "Pasta night for the snow-cone-making snowman banished to the Himalayas in Monsters, Inc.",
+          "clue": "The snow-cone-making snowman banished to the Himalayas in Monsters, Inc. enjoys this rhyming pasta night.",
           "answer": "Yeti Spaghetti",
+          "prefix": "What is",
           "accept": [
             "yeti spaghetti"
           ],
@@ -329,8 +343,9 @@
         },
         {
           "value": 1000,
-          "clue": "A deli sandwich for the burlap sack boogeyman of The Nightmare Before Christmas",
+          "clue": "The burlap sack boogeyman of The Nightmare Before Christmas orders this rhyming deli sandwich.",
           "answer": "Oogie Boogie Hoagie",
+          "prefix": "What is",
           "accept": [
             "oogie boogie hoagie",
             "oogie hoagie"
@@ -359,8 +374,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "At Disney's Hollywood Studios, this ride drops you down an elevator shaft in a haunted 1930s hotel.",
+          "clue": "This Hollywood Studios ride drops you down an elevator shaft in a haunted 1930s hotel.",
           "answer": "Tower of Terror",
+          "prefix": "What is",
           "accept": [
             "tower of terror",
             "the twilight zone tower of terror",
@@ -379,6 +395,7 @@
           "value": 400,
           "clue": "Magic Kingdom's Haunted Mansion is said to be home to 999 of these.",
           "answer": "Happy haunts",
+          "prefix": "What are",
           "accept": [
             "happy haunts",
             "ghosts",
@@ -397,8 +414,9 @@
         },
         {
           "value": 600,
-          "clue": "Expedition Everest at Animal Kingdom sends you racing away from this legendary creature.",
+          "clue": "Expedition Everest sends you racing away from this legendary creature at Animal Kingdom.",
           "answer": "The Yeti",
+          "prefix": "What is",
           "accept": [
             "yeti",
             "the yeti",
@@ -417,6 +435,7 @@
           "value": 800,
           "clue": "Madame Leota's face in the Haunted Mansion's crystal ball belongs to this Imagineer, though Eleanor Audley gave the voice.",
           "answer": "Leota Toombs",
+          "prefix": "Who is",
           "accept": [
             "leota toombs",
             "toombs"
@@ -434,6 +453,7 @@
           "value": 1000,
           "clue": "The Haunted Mansion's three hitchhiking ghosts are Ezra, Phineas, and this short, bearded prisoner.",
           "answer": "Gus",
+          "prefix": "Who is",
           "accept": [
             "gus"
           ],
@@ -463,6 +483,7 @@
           "value": 200,
           "clue": "The Nightmare Before Christmas opens with Halloween Town performing this song.",
           "answer": "This Is Halloween",
+          "prefix": "What is",
           "accept": [
             "this is halloween"
           ],
@@ -479,6 +500,7 @@
           "value": 400,
           "clue": "Moana's glam crab Tamatoa shows off his treasure-covered shell in this song.",
           "answer": "Shiny",
+          "prefix": "What is",
           "accept": [
             "shiny"
           ],
@@ -495,6 +517,7 @@
           "value": 600,
           "clue": "The singing busts in the Haunted Mansion's graveyard perform this spooky tune.",
           "answer": "Grim Grinning Ghosts",
+          "prefix": "What is",
           "accept": [
             "grim grinning ghosts"
           ],
@@ -511,6 +534,7 @@
           "value": 800,
           "clue": "In Beauty and the Beast, Gaston leads the villagers to storm the castle singing this song.",
           "answer": "The Mob Song",
+          "prefix": "What is",
           "accept": [
             "the mob song",
             "mob song",
@@ -527,8 +551,9 @@
         },
         {
           "value": 1000,
-          "clue": "In this 1929 cartoon, the very first Silly Symphony, skeletons dance and play each other's bones in a graveyard.",
+          "clue": "Skeletons dance and play each other's bones in a graveyard in this 1929 cartoon, the very first Silly Symphony.",
           "answer": "The Skeleton Dance",
+          "prefix": "What is",
           "accept": [
             "the skeleton dance",
             "skeleton dance"

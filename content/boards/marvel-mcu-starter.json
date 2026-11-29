@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Tony Stark builds high-tech armor and fights crime as this hero.",
+          "clue": "Tony Stark builds high-tech armor and fights bad guys as this hero.",
           "answer": "Iron Man",
+          "prefix": "Who is",
           "accept": [
             "iron man",
             "ironman"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "This huge green Avenger gets bigger and stronger when he gets angry.",
           "answer": "Hulk",
+          "prefix": "Who is",
           "accept": [
             "hulk",
             "the hulk",
@@ -63,8 +65,9 @@
         },
         {
           "value": 600,
-          "clue": "In the movie Black Panther, T'Challa is king of this hidden African nation.",
+          "clue": "T'Challa is king of this hidden African nation in Black Panther.",
           "answer": "Wakanda",
+          "prefix": "Where is",
           "accept": [
             "wakanda"
           ],
@@ -81,6 +84,7 @@
           "value": 800,
           "clue": "Captain America's famous round shield is made mostly of this rare metal.",
           "answer": "Vibranium",
+          "prefix": "What is",
           "accept": [
             "vibranium"
           ],
@@ -95,8 +99,9 @@
         },
         {
           "value": 1000,
-          "clue": "Star-Lord loves his Awesome Mix tapes, which he plays on this kind of portable cassette player.",
+          "clue": "Star-Lord plays his Awesome Mix tapes on this kind of portable cassette player.",
           "answer": "Walkman",
+          "prefix": "What is",
           "accept": [
             "walkman",
             "sony walkman"
@@ -125,8 +130,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In the Disney+ series Hawkeye, Kate Bishop adopts this one-eyed golden retriever who loves pizza.",
+          "clue": "Kate Bishop adopts this one-eyed, pizza-loving golden retriever in the Disney+ series Hawkeye.",
           "answer": "Lucky",
+          "prefix": "Who is",
           "accept": [
             "lucky",
             "lucky the pizza dog",
@@ -145,6 +151,7 @@
           "value": 400,
           "clue": "Carol Danvers' cat Goose looks like an ordinary orange tabby but is really this tentacled alien creature.",
           "answer": "Flerken",
+          "prefix": "What is",
           "accept": [
             "flerken",
             "a flerken"
@@ -162,6 +169,7 @@
           "value": 600,
           "clue": "Lockjaw, a giant teleporting bulldog with an antenna on his forehead, is the beloved pet of this royal family of heroes.",
           "answer": "The Inhumans",
+          "prefix": "Who are",
           "accept": [
             "inhumans",
             "the inhumans"
@@ -177,8 +185,9 @@
         },
         {
           "value": 800,
-          "clue": "Cosmo, the talking space dog in Guardians of the Galaxy Vol. 3, was once a test dog in this country's space program.",
+          "clue": "Cosmo, Guardians Vol. 3's talking space dog, was once a test dog in this country's space program.",
           "answer": "Soviet Union",
+          "prefix": "What is",
           "accept": [
             "soviet union",
             "ussr",
@@ -197,8 +206,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Thor: Ragnarok, Hela rides into battle with this giant wolf at her side.",
+          "clue": "Hela rides into battle in Thor: Ragnarok with this giant wolf at her side.",
           "answer": "Fenris",
+          "prefix": "Who is",
           "accept": [
             "fenris",
             "fenris wolf",
@@ -228,8 +238,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Whose hammer is this?",
+          "clue": "This hero's hammer is shown here.",
           "answer": "Thor",
+          "prefix": "Who is",
           "accept": [
             "thor",
             "thor odinson"
@@ -250,8 +261,9 @@
         },
         {
           "value": 400,
-          "clue": "Whose gear is this?",
+          "clue": "This character's gear is shown here.",
           "answer": "Hawkeye",
+          "prefix": "Who is",
           "accept": [
             "hawkeye",
             "clint barton",
@@ -278,8 +290,9 @@
         },
         {
           "value": 600,
-          "clue": "Whose gear is this?",
+          "clue": "This character's gear is shown here.",
           "answer": "Falcon",
+          "prefix": "Who is",
           "accept": [
             "falcon",
             "the falcon",
@@ -306,8 +319,9 @@
         },
         {
           "value": 800,
-          "clue": "Whose gear is this?",
+          "clue": "This character's gear is shown here.",
           "answer": "Thanos",
+          "prefix": "Who is",
           "accept": [
             "thanos"
           ],
@@ -332,8 +346,9 @@
         },
         {
           "value": 1000,
-          "clue": "This floating red garment is the Cloak of what?",
+          "clue": "This floating red garment is the Cloak of this.",
           "answer": "Levitation",
+          "prefix": "What is",
           "accept": [
             "levitation",
             "cloak of levitation"
@@ -373,6 +388,7 @@
           "value": 200,
           "clue": "Avengers Campus opened in 2021 inside this California theme park.",
           "answer": "Disney California Adventure",
+          "prefix": "Where is",
           "accept": [
             "disney california adventure",
             "california adventure",
@@ -391,6 +407,7 @@
           "value": 400,
           "clue": "Guardians of the Galaxy: Cosmic Rewind, a spinning coaster set to classic hits, is found at this Walt Disney World park.",
           "answer": "EPCOT",
+          "prefix": "Where is",
           "accept": [
             "epcot"
           ],
@@ -407,6 +424,7 @@
           "value": 600,
           "clue": "At Avengers Campus, this family ride lets you sling webs with your own hand motions to catch runaway Spider-Bots.",
           "answer": "WEB SLINGERS: A Spider-Man Adventure",
+          "prefix": "What is",
           "accept": [
             "web slingers",
             "web slingers a spider-man adventure",
@@ -425,6 +443,7 @@
           "value": 800,
           "clue": "Guardians of the Galaxy - Mission: BREAKOUT! took over the building of this spooky drop ride.",
           "answer": "The Twilight Zone Tower of Terror",
+          "prefix": "What is",
           "accept": [
             "tower of terror",
             "twilight zone tower of terror",
@@ -441,8 +460,9 @@
         },
         {
           "value": 1000,
-          "clue": "At Disneyland Paris, the coaster Avengers Assemble: Flight Force teams riders with Iron Man and this cosmic hero.",
+          "clue": "Riders team up with Iron Man and this cosmic hero on Disneyland Paris's Avengers Assemble: Flight Force.",
           "answer": "Captain Marvel",
+          "prefix": "Who is",
           "accept": [
             "captain marvel",
             "carol danvers"
@@ -473,6 +493,7 @@
           "value": 200,
           "clue": "This 2014 Disney animated film about Hiro and his huggable robot Baymax was inspired by a Marvel comic team.",
           "answer": "Big Hero 6",
+          "prefix": "What is",
           "accept": [
             "big hero 6",
             "big hero six"
@@ -490,6 +511,7 @@
           "value": 400,
           "clue": "Baymax asks every patient to rate this on a scale of one to ten.",
           "answer": "Pain",
+          "prefix": "What is",
           "accept": [
             "pain",
             "their pain",
@@ -507,8 +529,9 @@
         },
         {
           "value": 600,
-          "clue": "On Disney Junior's Spidey and His Amazing Friends, Miles Morales goes by this hero name.",
+          "clue": "Miles Morales goes by this hero name on Disney Junior's Spidey and His Amazing Friends.",
           "answer": "Spin",
+          "prefix": "Who is",
           "accept": [
             "spin"
           ],
@@ -525,6 +548,7 @@
           "value": 800,
           "clue": "Big Hero 6 takes place in this city, a mashup of two famous Pacific cities.",
           "answer": "San Fransokyo",
+          "prefix": "Where is",
           "accept": [
             "san fransokyo",
             "sanfransokyo"
@@ -540,8 +564,9 @@
         },
         {
           "value": 1000,
-          "clue": "On Moon Girl and Devil Dinosaur, Lunella Lafayette protects this Manhattan neighborhood.",
+          "clue": "Lunella Lafayette protects this Manhattan neighborhood on Moon Girl and Devil Dinosaur.",
           "answer": "Lower East Side",
+          "prefix": "Where is",
           "accept": [
             "lower east side",
             "the lower east side"

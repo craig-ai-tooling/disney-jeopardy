@@ -27,8 +27,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "The Marvel Cinematic Universe began in 2008 with this film starring Robert Downey Jr.",
+          "clue": "This 2008 Robert Downey Jr. film launched the Marvel Cinematic Universe.",
           "answer": "Iron Man",
+          "prefix": "What is",
           "accept": [
             "iron man",
             "iron man 1",
@@ -45,8 +46,9 @@
         },
         {
           "value": 400,
-          "clue": "Thor's mighty hammer goes by this name.",
+          "clue": "Thor's mighty hammer is called this.",
           "answer": "Mjolnir",
+          "prefix": "What is",
           "accept": [
             "mjolnir",
             "mjolner",
@@ -65,6 +67,7 @@
           "value": 600,
           "clue": "Thanos hunts down all six of these to complete his gauntlet.",
           "answer": "The Infinity Stones",
+          "prefix": "What are",
           "accept": [
             "the infinity stones",
             "infinity gems",
@@ -82,8 +85,9 @@
         },
         {
           "value": 800,
-          "clue": "In Avengers: Endgame, the heroes pull off their time heist by traveling through this tiny dimension.",
+          "clue": "The heroes pull off their Endgame time heist by traveling through this tiny dimension.",
           "answer": "The Quantum Realm",
+          "prefix": "Where is",
           "accept": [
             "the quantum realm",
             "quantum",
@@ -102,6 +106,7 @@
           "value": 1000,
           "clue": "Thanos learns the Soul Stone is hidden on this desolate planet, guarded by the Red Skull.",
           "answer": "Vormir",
+          "prefix": "Where is",
           "accept": [
             "vormir",
             "planet vormir"
@@ -130,8 +135,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Peter Parker swings around Queens as this hero.",
+          "clue": "Queens' own Peter Parker swings into action as this hero.",
           "answer": "Spider-Man",
+          "prefix": "Who is",
           "accept": [
             "spider-man",
             "spider man",
@@ -149,8 +155,9 @@
         },
         {
           "value": 400,
-          "clue": "Scientist Bruce Banner turns into this big green guy when he gets angry.",
+          "clue": "Bruce Banner turns into this big green guy when he gets angry.",
           "answer": "The Hulk",
+          "prefix": "Who is",
           "accept": [
             "the hulk",
             "hulk",
@@ -167,8 +174,9 @@
         },
         {
           "value": 600,
-          "clue": "T'Challa, king of Wakanda, is better known as this hero.",
+          "clue": "T'Challa, king of Wakanda, suits up as this hero.",
           "answer": "Black Panther",
+          "prefix": "Who is",
           "accept": [
             "black panther",
             "the black panther"
@@ -184,8 +192,9 @@
         },
         {
           "value": 800,
-          "clue": "Hope van Dyne, daughter of Hank Pym, fights alongside Ant-Man as this winged hero.",
+          "clue": "Hank Pym's daughter Hope van Dyne fights alongside Ant-Man as this winged hero.",
           "answer": "The Wasp",
+          "prefix": "Who is",
           "accept": [
             "the wasp",
             "wasp"
@@ -201,8 +210,9 @@
         },
         {
           "value": 1000,
-          "clue": "Pietro Maximoff, Wanda's twin brother, is this speedy hero in Avengers: Age of Ultron.",
+          "clue": "Wanda's twin brother Pietro Maximoff races through Avengers: Age of Ultron as this speedy hero.",
           "answer": "Quicksilver",
+          "prefix": "Who is",
           "accept": [
             "quicksilver",
             "quick silver"
@@ -231,8 +241,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Whose gear is this?",
+          "clue": "This character's gear is shown here.",
           "answer": "Captain America",
+          "prefix": "Who is",
           "accept": [
             "captain america",
             "cap",
@@ -259,8 +270,9 @@
         },
         {
           "value": 400,
-          "clue": "Whose gear is this?",
+          "clue": "This character's gear is shown here.",
           "answer": "Iron Man",
+          "prefix": "Who is",
           "accept": [
             "iron man",
             "ironman",
@@ -287,8 +299,9 @@
         },
         {
           "value": 600,
-          "clue": "Whose gear is this?",
+          "clue": "This character's gear is shown here.",
           "answer": "Thanos",
+          "prefix": "Who is",
           "accept": [
             "thanos",
             "the mad titan"
@@ -314,8 +327,9 @@
         },
         {
           "value": 800,
-          "clue": "Whose gear is this?",
+          "clue": "This character's gear is shown here.",
           "answer": "Doctor Strange",
+          "prefix": "Who is",
           "accept": [
             "doctor strange",
             "dr strange",
@@ -343,8 +357,9 @@
         },
         {
           "value": 1000,
-          "clue": "Whose gear is this?",
+          "clue": "This character's gear is shown here.",
           "answer": "Loki",
+          "prefix": "Who is",
           "accept": [
             "loki",
             "loki laufeyson"
@@ -383,8 +398,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Food here is resized by which tiny hero's particles?",
+          "clue": "Food here is resized by this tiny hero's particles.",
           "answer": "Ant-Man",
+          "prefix": "Who is",
           "accept": [
             "ant-man",
             "ant man",
@@ -413,8 +429,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Avengers jet type.",
+          "clue": "This Avengers jet type is shown here.",
           "answer": "Quinjet",
+          "prefix": "What is",
           "accept": [
             "quinjet",
             "quin jet",
@@ -440,8 +457,9 @@
         },
         {
           "value": 600,
-          "clue": "The Iron Man Experience opened at which resort?",
+          "clue": "The Iron Man Experience opened at this resort.",
           "answer": "Hong Kong Disneyland",
+          "prefix": "Where is",
           "accept": [
             "hong kong disneyland",
             "hkdl",
@@ -468,8 +486,9 @@
         },
         {
           "value": 800,
-          "clue": "Flight Force pairs Iron Man with which hero?",
+          "clue": "Flight Force pairs Iron Man with this hero.",
           "answer": "Captain Marvel",
+          "prefix": "Who is",
           "accept": [
             "captain marvel",
             "carol danvers"
@@ -494,8 +513,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which Pixar land stood here before 2021?",
+          "clue": "This Pixar land stood here before 2021.",
           "answer": "A Bug's Land",
+          "prefix": "What is",
           "accept": [
             "a bug's land",
             "a bugs land",
@@ -535,8 +555,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "This Marvel legend made cameos in many MCU films before he passed away in 2018.",
+          "clue": "This Marvel legend made cameos in many MCU films before his death in 2018.",
           "answer": "Stan Lee",
+          "prefix": "Who is",
           "accept": [
             "stan lee",
             "stanley lieber"
@@ -554,6 +575,7 @@
           "value": 400,
           "clue": "This 2014 Oscar winner was the first Walt Disney Animation film based on a Marvel comic.",
           "answer": "Big Hero 6",
+          "prefix": "What is",
           "accept": [
             "big hero 6",
             "big hero six"
@@ -571,6 +593,7 @@
           "value": 600,
           "clue": "Loki gets arrested by this time-policing agency, known as the TVA, in his Disney Plus series.",
           "answer": "Time Variance Authority",
+          "prefix": "What is",
           "accept": [
             "time variance authority",
             "the time variance authority",
@@ -588,8 +611,9 @@
         },
         {
           "value": 800,
-          "clue": "Marvel's longtime Nick Fury made his first MCU appearance in the post-credits scene of 2008's Iron Man.",
+          "clue": "This actor, Marvel's longtime Nick Fury, first appeared in the MCU in the post-credits scene of 2008's Iron Man.",
           "answer": "Samuel L. Jackson",
+          "prefix": "Who is",
           "accept": [
             "samuel l jackson",
             "samuel jackson",
@@ -606,8 +630,9 @@
         },
         {
           "value": 1000,
-          "clue": "In 2008's Iron Man, Tony Stark is kidnapped by a terrorist group with this name.",
+          "clue": "Tony Stark is kidnapped by this terrorist group in 2008's Iron Man.",
           "answer": "The Ten Rings",
+          "prefix": "What is",
           "accept": [
             "the ten rings",
             "10 rings",

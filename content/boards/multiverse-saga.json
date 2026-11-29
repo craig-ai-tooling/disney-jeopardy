@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Shang-Chi's father leads this ancient criminal organization.",
           "answer": "The Ten Rings",
+          "prefix": "What is",
           "accept": [
             "ten rings",
             "the ten rings"
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "America Chavez punches open portals between universes in this shape.",
           "answer": "Star",
+          "prefix": "What is",
           "accept": [
             "star",
             "stars",
@@ -66,6 +68,7 @@
           "value": 600,
           "clue": "Shang-Chi's mother came from this hidden magical village.",
           "answer": "Ta Lo",
+          "prefix": "Where is",
           "accept": [
             "ta lo",
             "talo"
@@ -81,8 +84,9 @@
         },
         {
           "value": 800,
-          "clue": "In Eternals, a Celestial is growing inside the Earth. Its name is this.",
+          "clue": "A Celestial named this is growing inside the Earth in Eternals.",
           "answer": "Tiamut",
+          "prefix": "Who is",
           "accept": [
             "tiamut"
           ],
@@ -97,8 +101,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Black Widow, this general runs the Red Room.",
+          "clue": "This general runs the Red Room in Black Widow.",
           "answer": "Dreykov",
+          "prefix": "Who is",
           "accept": [
             "dreykov",
             "general dreykov"
@@ -129,6 +134,7 @@
           "value": 200,
           "clue": "Ant-Man and the Wasp: Quantumania's main villain is this exiled conqueror.",
           "answer": "Kang the Conqueror",
+          "prefix": "Who is",
           "accept": [
             "kang the conqueror",
             "kang"
@@ -144,8 +150,9 @@
         },
         {
           "value": 400,
-          "clue": "In Quantumania, Darren Cross returns as this floating, big-headed villain.",
+          "clue": "Darren Cross returns in Quantumania as this floating, big-headed villain.",
           "answer": "M.O.D.O.K.",
+          "prefix": "Who is",
           "accept": [
             "modok",
             "m.o.d.o.k.",
@@ -162,8 +169,9 @@
         },
         {
           "value": 600,
-          "clue": "In Quantumania, the original Wasp, who spent 30 years trapped in the Quantum Realm, is this woman.",
+          "clue": "This original Wasp spent 30 years trapped in the Quantum Realm before Quantumania.",
           "answer": "Janet van Dyne",
+          "prefix": "Who is",
           "accept": [
             "janet van dyne",
             "janet",
@@ -180,8 +188,9 @@
         },
         {
           "value": 800,
-          "clue": "In Season 1 of Loki, this TVA judge oversees Loki's case.",
+          "clue": "This TVA judge oversees Loki's case in Season 1 of Loki.",
           "answer": "Ravonna Renslayer",
+          "prefix": "Who is",
           "accept": [
             "ravonna renslayer",
             "renslayer",
@@ -200,6 +209,7 @@
           "value": 1000,
           "clue": "Season 2 of Loki introduced this TVA repair technician who writes the manuals.",
           "answer": "Ouroboros",
+          "prefix": "Who is",
           "accept": [
             "ouroboros",
             "o.b."
@@ -228,8 +238,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this corner of the multiverse",
+          "clue": "Name this corner of the multiverse.",
           "answer": "Mirror Dimension",
+          "prefix": "Where is",
           "accept": [
             "mirror dimension",
             "the mirror dimension"
@@ -255,8 +266,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this corner of the multiverse",
+          "clue": "Name this corner of the multiverse.",
           "answer": "The Void",
+          "prefix": "Where is",
           "accept": [
             "the void",
             "void",
@@ -283,8 +295,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this corner of the multiverse",
+          "clue": "Name this corner of the multiverse.",
           "answer": "Dark Dimension",
+          "prefix": "Where is",
           "accept": [
             "dark dimension",
             "the dark dimension"
@@ -310,8 +323,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this corner of the multiverse",
+          "clue": "Name this corner of the multiverse.",
           "answer": "Quantum Realm",
+          "prefix": "Where is",
           "accept": [
             "quantum realm",
             "the quantum realm"
@@ -337,8 +351,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this multiverse catastrophe",
+          "clue": "Name this multiverse catastrophe.",
           "answer": "An incursion",
+          "prefix": "What is",
           "accept": [
             "incursion",
             "an incursion",
@@ -380,6 +395,7 @@
           "value": 200,
           "clue": "A full-size version of this Avengers aircraft perches atop Avengers Headquarters at the campus.",
           "answer": "Quinjet",
+          "prefix": "What is",
           "accept": [
             "quinjet",
             "the quinjet"
@@ -397,6 +413,7 @@
           "value": 400,
           "clue": "Avengers Campus at Disney California Adventure was built mostly on the site of this former kid-sized land.",
           "answer": "A bug's land",
+          "prefix": "Where is",
           "accept": [
             "a bug's land",
             "a bugs land",
@@ -416,6 +433,7 @@
           "value": 600,
           "clue": "At Disneyland Paris, this hero coaster took over the former Rock 'n' Roller Coaster building.",
           "answer": "Avengers Assemble: Flight Force",
+          "prefix": "What is",
           "accept": [
             "avengers assemble flight force",
             "flight force",
@@ -434,6 +452,7 @@
           "value": 800,
           "clue": "On Avengers Campus's WEB SLINGERS ride, guests sling webs to round up these runaway robots built by Peter Parker.",
           "answer": "Spider-Bots",
+          "prefix": "What are",
           "accept": [
             "spider-bots",
             "spider bots",
@@ -450,8 +469,9 @@
         },
         {
           "value": 1000,
-          "clue": "Next door to Pym Test Kitchen, grown-ups sip craft beer at this lab.",
+          "clue": "Grown-ups sip craft beer at this lab next door to Pym Test Kitchen.",
           "answer": "Pym Tasting Lab",
+          "prefix": "What is",
           "accept": [
             "pym tasting lab",
             "pym tasting"
@@ -482,6 +502,7 @@
           "value": 200,
           "clue": "Spider-Man: No Way Home united this many live-action Spider-Men.",
           "answer": "Three",
+          "prefix": "What is",
           "accept": [
             "3",
             "three"
@@ -499,6 +520,7 @@
           "value": 400,
           "clue": "In What If...?, Peggy Carter takes the super-soldier serum and becomes this hero.",
           "answer": "Captain Carter",
+          "prefix": "Who is",
           "accept": [
             "captain carter"
           ],
@@ -515,6 +537,7 @@
           "value": 600,
           "clue": "In Multiverse of Madness, Earth-838 is protected by this secret council of heroes.",
           "answer": "The Illuminati",
+          "prefix": "Who are",
           "accept": [
             "the illuminati",
             "illuminati"
@@ -530,8 +553,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Loki variant",
+          "clue": "Name this Loki variant.",
           "answer": "Classic Loki",
+          "prefix": "Who is",
           "accept": [
             "classic loki"
           ],
@@ -556,8 +580,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Multiverse of Madness, this actor plays Earth-838's Reed Richards.",
+          "clue": "This actor plays Earth-838's Reed Richards in Multiverse of Madness.",
           "answer": "John Krasinski",
+          "prefix": "Who is",
           "accept": [
             "john krasinski",
             "krasinski"

@@ -24,8 +24,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Mirabel's big sister Luisa has this magical gift, and she can carry a church on her shoulders.",
+          "clue": "Luisa, Mirabel's big sister, can carry a church on her shoulders thanks to this magical gift.",
           "answer": "Super strength",
+          "prefix": "What is",
           "accept": [
             "super strength",
             "strength"
@@ -43,6 +44,7 @@
           "value": 400,
           "clue": "The Madrigals' magical, living house is affectionately called this.",
           "answer": "Casita",
+          "prefix": "What is",
           "accept": [
             "casita",
             "la casita"
@@ -58,8 +60,9 @@
         },
         {
           "value": 600,
-          "clue": "Mirabel's Tío Bruno has this gift, which makes the rest of the family very nervous.",
+          "clue": "This gift of Tío Bruno's makes the rest of the family very nervous.",
           "answer": "Seeing the future",
+          "prefix": "What is",
           "accept": [
             "seeing the future",
             "see the future",
@@ -80,6 +83,7 @@
           "value": 800,
           "clue": "This Brooklyn Nine-Nine actress gave Mirabel Madrigal her speaking and singing voice in Encanto.",
           "answer": "Stephanie Beatriz",
+          "prefix": "Who is",
           "accept": [
             "stephanie beatriz",
             "beatriz"
@@ -97,6 +101,7 @@
           "value": 1000,
           "clue": "Tío Bruno, the uncle nobody talks about, is voiced by this actor, also the voice of Sid the sloth.",
           "answer": "John Leguizamo",
+          "prefix": "Who is",
           "accept": [
             "john leguizamo",
             "leguizamo"
@@ -127,6 +132,7 @@
           "value": 200,
           "clue": "This summer-loving snowman from Frozen likes warm hugs.",
           "answer": "Olaf",
+          "prefix": "Who is",
           "accept": [
             "olaf"
           ],
@@ -141,8 +147,9 @@
         },
         {
           "value": 400,
-          "clue": "Rapunzel's loyal pet chameleon in Tangled.",
+          "clue": "This chameleon is Rapunzel's loyal pet in Tangled.",
           "answer": "Pascal",
+          "prefix": "Who is",
           "accept": [
             "pascal"
           ],
@@ -157,8 +164,9 @@
         },
         {
           "value": 600,
-          "clue": "In Zootopia, Judy and Nick visit the DMV, where they meet this painfully slow sloth.",
+          "clue": "Judy and Nick meet this painfully slow sloth at the Zootopia DMV.",
           "answer": "Flash",
+          "prefix": "Who is",
           "accept": [
             "flash"
           ],
@@ -175,6 +183,7 @@
           "value": 800,
           "clue": "Big Hero 6's kabuki-masked villain Yokai turns out to be this kindly robotics professor.",
           "answer": "Robert Callaghan",
+          "prefix": "Who is",
           "accept": [
             "robert callaghan",
             "professor callaghan",
@@ -191,8 +200,9 @@
         },
         {
           "value": 1000,
-          "clue": "Frozen's Let It Go won the Oscar for this married songwriting duo, who also wrote the music for Coco's Remember Me.",
+          "clue": "This married songwriting duo won the Oscar for Frozen's Let It Go and also wrote Coco's Remember Me.",
           "answer": "Kristen Anderson-Lopez and Robert Lopez",
+          "prefix": "Who are",
           "accept": [
             "kristen anderson-lopez and robert lopez",
             "the lopezes",
@@ -224,8 +234,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which demigod says this line?",
+          "clue": "This demigod says the line heard here.",
           "answer": "Maui",
+          "prefix": "Who is",
           "accept": [
             "maui"
           ],
@@ -241,8 +252,9 @@
         },
         {
           "value": 400,
-          "clue": "Which Tangled character says this line while trying to charm his way out of trouble?",
+          "clue": "This Tangled character says the line heard here while trying to charm his way out of trouble.",
           "answer": "Flynn Rider",
+          "prefix": "Who is",
           "accept": [
             "flynn rider",
             "flynn",
@@ -261,8 +273,9 @@
         },
         {
           "value": 600,
-          "clue": "Which Zootopia character tells Judy Hopps this?",
+          "clue": "This Zootopia character tells Judy Hopps the line heard here.",
           "answer": "Nick Wilde",
+          "prefix": "Who is",
           "accept": [
             "nick wilde",
             "nick"
@@ -279,8 +292,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Frozen character sings this line to his best friend?",
+          "clue": "This Frozen character sings the line heard here to his best friend.",
           "answer": "Kristoff",
+          "prefix": "Who is",
           "accept": [
             "kristoff"
           ],
@@ -296,8 +310,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which Big Hero 6 character teases his little brother with this line?",
+          "clue": "This Big Hero 6 character teases his little brother with the line heard here.",
           "answer": "Tadashi Hamada",
+          "prefix": "Who is",
           "accept": [
             "tadashi",
             "tadashi hamada"
@@ -329,6 +344,7 @@
           "value": 200,
           "clue": "Opened in 2014 in Magic Kingdom's Fantasyland, this family coaster swings you through a gem mine.",
           "answer": "Seven Dwarfs Mine Train",
+          "prefix": "What is",
           "accept": [
             "seven dwarfs mine train",
             "7 dwarfs mine train",
@@ -347,6 +363,7 @@
           "value": 400,
           "clue": "This EPCOT boat ride through Arendelle replaced Maelstrom in the Norway pavilion in 2016.",
           "answer": "Frozen Ever After",
+          "prefix": "What is",
           "accept": [
             "frozen ever after"
           ],
@@ -363,6 +380,7 @@
           "value": 600,
           "clue": "This Animal Kingdom land, opened in 2017, features floating mountains and bioluminescent plants inspired by James Cameron's films.",
           "answer": "Pandora - The World of Avatar",
+          "prefix": "Where is",
           "accept": [
             "pandora",
             "pandora the world of avatar",
@@ -379,8 +397,9 @@
         },
         {
           "value": 800,
-          "clue": "Magic Kingdom got TRON Lightcycle / Run in 2023, but the coaster first launched in 2016 at this park.",
+          "clue": "TRON Lightcycle / Run reached Magic Kingdom in 2023, but the coaster first launched in 2016 at this park.",
           "answer": "Shanghai Disneyland",
+          "prefix": "Where is",
           "accept": [
             "shanghai disneyland",
             "shanghai disney",
@@ -397,8 +416,9 @@
         },
         {
           "value": 1000,
-          "clue": "In November 2023, this park opened World of Frozen, the world's first Frozen-themed land.",
+          "clue": "This park opened World of Frozen, the world's first Frozen-themed land, in November 2023.",
           "answer": "Hong Kong Disneyland",
+          "prefix": "Where is",
           "accept": [
             "hong kong disneyland",
             "hong kong"
@@ -427,8 +447,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this sidekick",
+          "clue": "Name this sidekick.",
           "answer": "Heihei",
+          "prefix": "Who is",
           "accept": [
             "heihei",
             "hei hei",
@@ -457,6 +478,7 @@
           "value": 400,
           "clue": "Tangled's palace guard sidekick Maximus is this kind of animal.",
           "answer": "A horse",
+          "prefix": "What is",
           "accept": [
             "horse",
             "a horse"
@@ -474,6 +496,7 @@
           "value": 600,
           "clue": "Zootopia's tiny but tough Finnick, who works scams with Nick, is this kind of animal.",
           "answer": "A fennec fox",
+          "prefix": "What is",
           "accept": [
             "fennec fox",
             "a fennec fox",
@@ -491,8 +514,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Frozen II sidekick",
+          "clue": "Name this Frozen II sidekick.",
           "answer": "Bruni",
+          "prefix": "Who is",
           "accept": [
             "bruni"
           ],
@@ -517,8 +541,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this talking goat",
+          "clue": "Name this talking goat.",
           "answer": "Valentino",
+          "prefix": "Who is",
           "accept": [
             "valentino"
           ],
