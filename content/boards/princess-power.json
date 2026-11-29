@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Merida's wild, curly hair is this color.",
           "answer": "Red",
+          "prefix": "What is",
           "accept": [
             "red",
             "ginger",
@@ -48,6 +49,7 @@
           "value": 400,
           "clue": "Merida's magic cake turns her mother, Queen Elinor, into this animal.",
           "answer": "A bear",
+          "prefix": "What is",
           "accept": [
             "a bear",
             "bear",
@@ -64,8 +66,9 @@
         },
         {
           "value": 600,
-          "clue": "Merida follows these glowing blue spirits, which are said to lead you to your fate.",
+          "clue": "Merida follows these glowing blue spirits, said to lead you to your fate.",
           "answer": "Will-o'-the-wisps",
+          "prefix": "What are",
           "accept": [
             "will-o'-the-wisps",
             "will o the wisps",
@@ -84,8 +87,9 @@
         },
         {
           "value": 800,
-          "clue": "Merida speaks and sings with the voice of this Scottish actress, also of Boardwalk Empire.",
+          "clue": "This Scottish actress, also of Boardwalk Empire, gives Merida her speaking and singing voice.",
           "answer": "Kelly Macdonald",
+          "prefix": "Who is",
           "accept": [
             "kelly macdonald",
             "kelly mcdonald",
@@ -104,6 +108,7 @@
           "value": 1000,
           "clue": "This giant demon bear was once a prince who wanted more power.",
           "answer": "Mor'du",
+          "prefix": "Who is",
           "accept": [
             "mor'du",
             "mor du",
@@ -133,8 +138,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Elsa can create this out of thin air with her hands.",
+          "clue": "Elsa can create this out of thin air with a wave of her hands.",
           "answer": "Ice and snow",
+          "prefix": "What is",
           "accept": [
             "ice and snow",
             "frost",
@@ -153,8 +159,9 @@
         },
         {
           "value": 400,
-          "clue": "Tiana works two waitress jobs to save up for this dream.",
+          "clue": "Tiana works two waitress jobs to save up for this dream of hers.",
           "answer": "Her own restaurant",
+          "prefix": "What is",
           "accept": [
             "her own restaurant",
             "a restaurant",
@@ -173,8 +180,9 @@
         },
         {
           "value": 600,
-          "clue": "Belle's favorite pastime, which makes the townsfolk think she's odd.",
+          "clue": "This favorite pastime of Belle's makes the townsfolk think she's odd.",
           "answer": "Reading",
+          "prefix": "What is",
           "accept": [
             "reading",
             "books",
@@ -194,6 +202,7 @@
           "value": 800,
           "clue": "Moana learns this ancient Polynesian skill of navigating by stars, waves and wind.",
           "answer": "Wayfinding",
+          "prefix": "What is",
           "accept": [
             "wayfinding",
             "navigation",
@@ -210,8 +219,9 @@
         },
         {
           "value": 1000,
-          "clue": "Rapunzel's hair glows and heals when she sings this song, known as 'Flower, Gleam and Glow.'",
+          "clue": "Rapunzel's hair glows and heals when she sings this song, also known as 'Flower, Gleam and Glow.'",
           "answer": "Healing Incantation",
+          "prefix": "What is",
           "accept": [
             "healing incantation",
             "flower gleam and glow",
@@ -242,8 +252,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which princess owns this pet?",
+          "clue": "This princess owns this pet.",
           "answer": "Rapunzel",
+          "prefix": "Who is",
           "accept": [
             "rapunzel"
           ],
@@ -268,8 +279,9 @@
         },
         {
           "value": 400,
-          "clue": "Which princess owns this pet?",
+          "clue": "This princess owns this pet.",
           "answer": "Jasmine",
+          "prefix": "Who is",
           "accept": [
             "jasmine",
             "princess jasmine"
@@ -295,8 +307,9 @@
         },
         {
           "value": 600,
-          "clue": "Which princess owns these pets?",
+          "clue": "This princess owns these pets.",
           "answer": "Pocahontas",
+          "prefix": "Who is",
           "accept": [
             "pocahontas"
           ],
@@ -316,8 +329,9 @@
         },
         {
           "value": 800,
-          "clue": "Which princess owns these pets?",
+          "clue": "These pets belong to this princess.",
           "answer": "Moana",
+          "prefix": "Who is",
           "accept": [
             "moana"
           ],
@@ -342,8 +356,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which princess owns this pet?",
+          "clue": "This princess owns this pet.",
           "answer": "Cinderella",
+          "prefix": "Who is",
           "accept": [
             "cinderella"
           ],
@@ -378,6 +393,7 @@
           "value": 200,
           "clue": "Tiana's Bayou Adventure, seen here, replaced this classic log flume ride.",
           "answer": "Splash Mountain",
+          "prefix": "What is",
           "accept": [
             "splash mountain"
           ],
@@ -403,6 +419,7 @@
           "value": 400,
           "clue": "Princesses dine with guests at Akershus Royal Banquet Hall, seen here, in this EPCOT World Showcase pavilion.",
           "answer": "Norway",
+          "prefix": "Where is",
           "accept": [
             "norway",
             "norway pavilion"
@@ -427,8 +444,9 @@
         },
         {
           "value": 600,
-          "clue": "Hong Kong Disneyland opened the world's first Frozen land in 2023. It recreates this kingdom.",
+          "clue": "Hong Kong Disneyland opened the world's first Frozen land in 2023, recreating this kingdom.",
           "answer": "Arendelle",
+          "prefix": "Where is",
           "accept": [
             "arendelle"
           ],
@@ -454,6 +472,7 @@
           "value": 800,
           "clue": "Fantasy Springs, home of Frozen Kingdom and Rapunzel's Forest, opened in 2024 at this park.",
           "answer": "Tokyo DisneySea",
+          "prefix": "Where is",
           "accept": [
             "tokyo disneysea",
             "disneysea",
@@ -479,8 +498,9 @@
         },
         {
           "value": 1000,
-          "clue": "This Magic Kingdom dark ride, seen here, closed in 2012. Its space now hosts princess meet-and-greets. Name the new attraction.",
+          "clue": "This Magic Kingdom dark ride, seen here, closed in 2012, and its space became this princess meet-and-greet.",
           "answer": "Princess Fairytale Hall",
+          "prefix": "What is",
           "accept": [
             "princess fairytale hall",
             "fairytale hall",
@@ -519,8 +539,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "'Let It Go'",
+          "clue": "This royal sings 'Let It Go.'",
           "answer": "Elsa",
+          "prefix": "Who is",
           "accept": [
             "elsa",
             "queen elsa"
@@ -536,8 +557,9 @@
         },
         {
           "value": 400,
-          "clue": "'How Far I'll Go'",
+          "clue": "This royal sings 'How Far I'll Go.'",
           "answer": "Moana",
+          "prefix": "Who is",
           "accept": [
             "moana"
           ],
@@ -552,8 +574,9 @@
         },
         {
           "value": 600,
-          "clue": "'When Will My Life Begin'",
+          "clue": "This royal sings 'When Will My Life Begin.'",
           "answer": "Rapunzel",
+          "prefix": "Who is",
           "accept": [
             "rapunzel"
           ],
@@ -568,8 +591,9 @@
         },
         {
           "value": 800,
-          "clue": "'Almost There'",
+          "clue": "This royal sings 'Almost There.'",
           "answer": "Tiana",
+          "prefix": "Who is",
           "accept": [
             "tiana",
             "princess tiana"
@@ -585,8 +609,9 @@
         },
         {
           "value": 1000,
-          "clue": "'Just Around the Riverbend'",
+          "clue": "This royal sings 'Just Around the Riverbend.'",
           "answer": "Pocahontas",
+          "prefix": "Who is",
           "accept": [
             "pocahontas"
           ],

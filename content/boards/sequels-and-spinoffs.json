@@ -24,8 +24,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this character",
+          "clue": "Name this character.",
           "answer": "Forky",
+          "prefix": "Who is",
           "accept": [
             "forky"
           ],
@@ -52,6 +53,7 @@
           "value": 400,
           "clue": "In Toy Story 3, the toys get donated to this daycare, which turns out to be a toy prison.",
           "answer": "Sunnyside Daycare",
+          "prefix": "What is",
           "accept": [
             "sunnyside daycare",
             "sunnyside",
@@ -68,8 +70,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Canadian stunt toy",
+          "clue": "Name this Canadian stunt toy.",
           "answer": "Duke Caboom",
+          "prefix": "Who is",
           "accept": [
             "duke caboom",
             "duke",
@@ -96,8 +99,9 @@
         },
         {
           "value": 800,
-          "clue": "In Toy Story 2, Stinky Pete the Prospector is voiced by this Frasier star.",
+          "clue": "This Frasier star voices Stinky Pete the Prospector in Toy Story 2.",
           "answer": "Kelsey Grammer",
+          "prefix": "Who is",
           "accept": [
             "kelsey grammer",
             "grammer"
@@ -115,6 +119,7 @@
           "value": 1000,
           "clue": "In Toy Story 3, Lotso turns villain after being lost by this girl, who then replaced him with a new bear.",
           "answer": "Daisy",
+          "prefix": "Who is",
           "accept": [
             "daisy"
           ],
@@ -142,8 +147,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "In Frozen II, a mysterious voice calls Elsa away, and she sings that she is going Into the this.",
+          "clue": "In Frozen II, a mysterious voice calls Elsa away, and she sings that she's going Into the this.",
           "answer": "Unknown",
+          "prefix": "What is",
           "accept": [
             "unknown",
             "the unknown",
@@ -162,6 +168,7 @@
           "value": 400,
           "clue": "In Finding Dory, Dory searches for her parents at the Marine Life Institute in this U.S. state.",
           "answer": "California",
+          "prefix": "Where is",
           "accept": [
             "california"
           ],
@@ -178,6 +185,7 @@
           "value": 600,
           "clue": "In Incredibles 2, this Parr family member becomes the face of the superhero comeback while Bob stays home with the kids.",
           "answer": "Elastigirl",
+          "prefix": "Who is",
           "accept": [
             "elastigirl",
             "helen",
@@ -196,6 +204,7 @@
           "value": 800,
           "clue": "In the prequel Monsters University, Mike and Sulley join this fraternity of misfits to compete in the Scare Games.",
           "answer": "Oozma Kappa",
+          "prefix": "What is",
           "accept": [
             "oozma kappa",
             "ok"
@@ -213,6 +222,7 @@
           "value": 1000,
           "clue": "In Finding Dory, the Marine Life Institute's recorded voice belongs to this actress, playing herself.",
           "answer": "Sigourney Weaver",
+          "prefix": "Who is",
           "accept": [
             "sigourney weaver",
             "weaver"
@@ -241,8 +251,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which sequel is this scene from?",
+          "clue": "This scene comes from this sequel.",
           "answer": "Frozen II",
+          "prefix": "What is",
           "accept": [
             "frozen ii",
             "frozen 2",
@@ -264,8 +275,9 @@
         },
         {
           "value": 400,
-          "clue": "Which sequel is this scene from?",
+          "clue": "This scene comes from this sequel.",
           "answer": "Finding Dory",
+          "prefix": "What is",
           "accept": [
             "finding dory"
           ],
@@ -285,8 +297,9 @@
         },
         {
           "value": 600,
-          "clue": "Which sequel is this scene from?",
+          "clue": "This scene comes from this sequel.",
           "answer": "Toy Story 3",
+          "prefix": "What is",
           "accept": [
             "toy story 3",
             "toy story three"
@@ -307,8 +320,9 @@
         },
         {
           "value": 800,
-          "clue": "Which sequel is this scene from?",
+          "clue": "This scene comes from this sequel.",
           "answer": "Incredibles 2",
+          "prefix": "What is",
           "accept": [
             "incredibles 2",
             "the incredibles 2",
@@ -330,8 +344,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which sequel is this scene from?",
+          "clue": "This scene comes from this sequel.",
           "answer": "Cars 3",
+          "prefix": "What is",
           "accept": [
             "cars 3",
             "cars three"
@@ -365,8 +380,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Hop aboard a giant toy dog on Slinky Dog Dash in this land at Disney's Hollywood Studios.",
+          "clue": "You hop aboard a giant toy dog on Slinky Dog Dash in this land at Disney's Hollywood Studios.",
           "answer": "Toy Story Land",
+          "prefix": "Where is",
           "accept": [
             "toy story land"
           ],
@@ -383,6 +399,7 @@
           "value": 400,
           "clue": "Radiator Springs Racers is the headliner of Cars Land in this park.",
           "answer": "Disney California Adventure",
+          "prefix": "Where is",
           "accept": [
             "disney california adventure",
             "california adventure",
@@ -401,6 +418,7 @@
           "value": 600,
           "clue": "This classic boat ride inspired a 2003 movie that spawned four sequels.",
           "answer": "Pirates of the Caribbean",
+          "prefix": "What is",
           "accept": [
             "pirates of the caribbean",
             "pirates"
@@ -418,6 +436,7 @@
           "value": 800,
           "clue": "Based on a Disney attraction, this 2002 film stars a family band of singing animals.",
           "answer": "The Country Bears",
+          "prefix": "What is",
           "accept": [
             "the country bears",
             "country bears"
@@ -435,6 +454,7 @@
           "value": 1000,
           "clue": "Steve Guttenberg and Kirsten Dunst starred in this 1997 TV movie based on a Disney attraction.",
           "answer": "Tower of Terror",
+          "prefix": "What is",
           "accept": [
             "tower of terror",
             "the twilight zone tower of terror",
@@ -466,6 +486,7 @@
           "value": 200,
           "clue": "This 2022 Pixar film is the movie Andy saw that made him want his very own space ranger toy.",
           "answer": "Lightyear",
+          "prefix": "What is",
           "accept": [
             "lightyear",
             "light year"
@@ -483,6 +504,7 @@
           "value": 400,
           "clue": "This 2013 spinoff takes the world of Cars into the sky with a crop duster named Dusty.",
           "answer": "Planes",
+          "prefix": "What is",
           "accept": [
             "planes",
             "disney's planes"
@@ -500,6 +522,7 @@
           "value": 600,
           "clue": "A meerkat and a warthog from The Lion King got their own 1995 TV series with this title.",
           "answer": "Timon and Pumbaa",
+          "prefix": "What is",
           "accept": [
             "timon and pumbaa",
             "timon & pumbaa",
@@ -518,6 +541,7 @@
           "value": 800,
           "clue": "Rapunzel's adventures continued in this 2017 Disney Channel series, later renamed Rapunzel's Tangled Adventure.",
           "answer": "Tangled: The Series",
+          "prefix": "What is",
           "accept": [
             "tangled the series",
             "tangled: the series",
@@ -536,6 +560,7 @@
           "value": 1000,
           "clue": "Launchpad McQuack first flew into this series, before teaming up with Darkwing Duck in his own spinoff.",
           "answer": "DuckTales",
+          "prefix": "What is",
           "accept": [
             "ducktales",
             "duck tales"

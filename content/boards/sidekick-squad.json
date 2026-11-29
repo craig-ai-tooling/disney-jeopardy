@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "Quasimodo lives high in the bell tower of this famous Paris cathedral.",
           "answer": "Notre-Dame",
+          "prefix": "What is",
           "accept": [
             "notre dame",
             "notre-dame",
@@ -48,6 +49,7 @@
           "value": 400,
           "clue": "Esmeralda's clever little pet, who head-butts Frollo's guards, is this kind of animal.",
           "answer": "A goat",
+          "prefix": "What is",
           "accept": [
             "goat",
             "a goat",
@@ -66,6 +68,7 @@
           "value": 600,
           "clue": "The bell tower's three gargoyle pals are Hugo, Victor and this wise, pigeon-shooing lady.",
           "answer": "Laverne",
+          "prefix": "Who is",
           "accept": [
             "laverne"
           ],
@@ -80,8 +83,9 @@
         },
         {
           "value": 800,
-          "clue": "Judge Claude Frollo's chilling voice, including the song Hellfire, belongs to this British actor.",
+          "clue": "This British actor gives Judge Claude Frollo his chilling voice, including on the song Hellfire.",
           "answer": "Tony Jay",
+          "prefix": "Who is",
           "accept": [
             "tony jay"
           ],
@@ -98,6 +102,7 @@
           "value": 1000,
           "clue": "Laverne's voice actress Mary Wickes died during production, so this former child movie star finished recording her lines.",
           "answer": "Jane Withers",
+          "prefix": "Who is",
           "accept": [
             "jane withers",
             "withers"
@@ -126,8 +131,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Captain Hook's round, rosy-cheeked first mate is named this.",
+          "clue": "Captain Hook's round, rosy-cheeked first mate goes by this name.",
           "answer": "Mr. Smee",
+          "prefix": "Who is",
           "accept": [
             "smee",
             "mr. smee",
@@ -144,8 +150,9 @@
         },
         {
           "value": 400,
-          "clue": "In The Emperor's New Groove, Yzma's lovable, spinach-puff-cooking henchman is named this.",
+          "clue": "In The Emperor's New Groove, Yzma's lovable, spinach-puff-cooking henchman goes by this name.",
           "answer": "Kronk",
+          "prefix": "Who is",
           "accept": [
             "kronk"
           ],
@@ -160,8 +167,9 @@
         },
         {
           "value": 600,
-          "clue": "Maleficent's loyal black raven, who searches for Aurora for 16 years, is named this.",
+          "clue": "Maleficent's loyal black raven, who searches for Aurora for 16 years, goes by this name.",
           "answer": "Diablo",
+          "prefix": "Who is",
           "accept": [
             "diablo"
           ],
@@ -176,8 +184,9 @@
         },
         {
           "value": 800,
-          "clue": "Sir Hiss in Robin Hood is voiced by this gap-toothed British comic actor.",
+          "clue": "This gap-toothed British comic actor voices Sir Hiss in Robin Hood.",
           "answer": "Terry-Thomas",
+          "prefix": "Who is",
           "accept": [
             "terry-thomas",
             "terry thomas"
@@ -195,6 +204,7 @@
           "value": 1000,
           "clue": "In The Rescuers, Madame Medusa's two pet alligators who guard Penny are named Brutus and this.",
           "answer": "Nero",
+          "prefix": "Who is",
           "accept": [
             "nero",
             "brutus and nero"
@@ -223,8 +233,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this sidekick",
+          "clue": "Name this sidekick.",
           "answer": "Meeko",
+          "prefix": "Who is",
           "accept": [
             "meeko"
           ],
@@ -249,8 +260,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this sidekick",
+          "clue": "Name this sidekick.",
           "answer": "Rajah",
+          "prefix": "Who is",
           "accept": [
             "rajah"
           ],
@@ -275,8 +287,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this sidekick",
+          "clue": "Name this sidekick.",
           "answer": "Louis",
+          "prefix": "Who is",
           "accept": [
             "louis",
             "louis the alligator"
@@ -302,8 +315,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this sidekick",
+          "clue": "Name this sidekick.",
           "answer": "Percy",
+          "prefix": "Who is",
           "accept": [
             "percy"
           ],
@@ -328,8 +342,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this sidekick",
+          "clue": "Name this sidekick.",
           "answer": "Cri-Kee",
+          "prefix": "Who is",
           "accept": [
             "cri-kee",
             "crikee",
@@ -371,6 +386,7 @@
           "value": 200,
           "clue": "Mike Wazowski hosts this live, interactive comedy show in Magic Kingdom's Tomorrowland.",
           "answer": "Monsters, Inc. Laugh Floor",
+          "prefix": "What is",
           "accept": [
             "monsters inc laugh floor",
             "monsters, inc. laugh floor",
@@ -390,6 +406,7 @@
           "value": 400,
           "clue": "On Gran Fiesta Tour in EPCOT's Mexico pavilion, José Carioca and Panchito search for this missing pal.",
           "answer": "Donald Duck",
+          "prefix": "Who is",
           "accept": [
             "donald",
             "donald duck"
@@ -407,6 +424,7 @@
           "value": 600,
           "clue": "Disney's Animal Kingdom's Wilderness Explorers badge program is inspired by this young scout from Up.",
           "answer": "Russell",
+          "prefix": "Who is",
           "accept": [
             "russell"
           ],
@@ -423,6 +441,7 @@
           "value": 800,
           "clue": "From 1998 to 2011, Iago and Zazu took over Magic Kingdom's Tiki Room in a version with this subtitle.",
           "answer": "Under New Management",
+          "prefix": "What is",
           "accept": [
             "under new management",
             "the enchanted tiki room under new management"
@@ -440,6 +459,7 @@
           "value": 1000,
           "clue": "In 2021 at Shanghai Disneyland, Duffy the Disney Bear got this pink fox friend, a curious detective.",
           "answer": "LinaBell",
+          "prefix": "Who is",
           "accept": [
             "linabell",
             "lina bell"
@@ -470,6 +490,7 @@
           "value": 200,
           "clue": "This hero's best buddy is a crab named Sebastian.",
           "answer": "Ariel",
+          "prefix": "Who is",
           "accept": [
             "ariel",
             "the little mermaid"
@@ -487,6 +508,7 @@
           "value": 400,
           "clue": "This hero's best friend is a tiny pixie named Tinker Bell.",
           "answer": "Peter Pan",
+          "prefix": "Who is",
           "accept": [
             "peter pan",
             "peter"
@@ -504,6 +526,7 @@
           "value": 600,
           "clue": "This hero's helpers include two mice named Jaq and Gus.",
           "answer": "Cinderella",
+          "prefix": "Who is",
           "accept": [
             "cinderella"
           ],
@@ -520,6 +543,7 @@
           "value": 800,
           "clue": "In Frozen II, this hero befriends Bruni, a fiery little salamander spirit.",
           "answer": "Elsa",
+          "prefix": "Who is",
           "accept": [
             "elsa",
             "queen elsa"
@@ -537,6 +561,7 @@
           "value": 1000,
           "clue": "This hero's chatty sidekick is B.E.N., a robot missing part of his memory circuit.",
           "answer": "Jim Hawkins",
+          "prefix": "Who is",
           "accept": [
             "jim hawkins",
             "hawkins"

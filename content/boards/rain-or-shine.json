@@ -30,6 +30,7 @@
           "value": 200,
           "clue": "Ember Lumen, the hot-tempered hero of Elemental, is made of this element.",
           "answer": "Fire",
+          "prefix": "What is",
           "accept": [
             "fire"
           ],
@@ -46,6 +47,7 @@
           "value": 400,
           "clue": "Wade Ripple, the emotional city inspector who falls for Ember, is made of this.",
           "answer": "Water",
+          "prefix": "What is",
           "accept": [
             "water"
           ],
@@ -62,6 +64,7 @@
           "value": 600,
           "clue": "Elemental takes place in this metropolis where all four elements live together.",
           "answer": "Element City",
+          "prefix": "Where is",
           "accept": [
             "element city"
           ],
@@ -76,8 +79,9 @@
         },
         {
           "value": 800,
-          "clue": "Wade Ripple, the water guy who cries at absolutely everything, is voiced by this actor.",
+          "clue": "This actor voices Wade Ripple, the water guy who cries at absolutely everything.",
           "answer": "Mamoudou Athie",
+          "prefix": "Who is",
           "accept": [
             "mamoudou athie",
             "athie"
@@ -93,8 +97,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name Ember's father",
+          "clue": "Ember's father goes by this name.",
           "answer": "Bernie",
+          "prefix": "Who is",
           "accept": [
             "bernie",
             "bernie lumen"
@@ -135,6 +140,7 @@
           "value": 200,
           "clue": "Pocahontas asks if you can paint with all the colors of this.",
           "answer": "The wind",
+          "prefix": "What is",
           "accept": [
             "the wind",
             "wind"
@@ -150,8 +156,9 @@
         },
         {
           "value": 400,
-          "clue": "Ariel rescues this prince from the sea when a storm wrecks his ship.",
+          "clue": "Ariel rescues this prince from the sea after a storm wrecks his ship.",
           "answer": "Prince Eric",
+          "prefix": "Who is",
           "accept": [
             "prince eric",
             "eric"
@@ -167,8 +174,9 @@
         },
         {
           "value": 600,
-          "clue": "Under Scar's rule, the Pride Lands suffer from this weather disaster.",
+          "clue": "Under Scar's rule, the Pride Lands suffer this weather disaster.",
           "answer": "A drought",
+          "prefix": "What is",
           "accept": [
             "a drought",
             "drought"
@@ -186,6 +194,7 @@
           "value": 800,
           "clue": "Pirates of the Caribbean: At World's End climaxes with a ship battle inside this giant whirlpool.",
           "answer": "The maelstrom",
+          "prefix": "What is",
           "accept": [
             "the maelstrom",
             "maelstrom",
@@ -204,6 +213,7 @@
           "value": 1000,
           "clue": "In Frozen 2, this playful wind spirit pushes Elsa and Anna around the Enchanted Forest.",
           "answer": "Gale",
+          "prefix": "Who is",
           "accept": [
             "gale"
           ],
@@ -231,8 +241,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the film from this windy close-up.",
+          "clue": "This windy close-up comes from this film.",
           "answer": "Mary Poppins",
+          "prefix": "What is",
           "accept": [
             "mary poppins"
           ],
@@ -252,8 +263,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the film from this stormy sail.",
+          "clue": "This stormy sail comes from this film.",
           "answer": "Moana",
+          "prefix": "What is",
           "accept": [
             "moana"
           ],
@@ -273,8 +285,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the film from this sky-high close-up.",
+          "clue": "This sky-high close-up comes from this film.",
           "answer": "Up",
+          "prefix": "What is",
           "accept": [
             "up"
           ],
@@ -294,8 +307,9 @@
         },
         {
           "value": 800,
-          "clue": "Name the film from this twisty close-up.",
+          "clue": "This twisty close-up comes from this film.",
           "answer": "Oz the Great and Powerful",
+          "prefix": "What is",
           "accept": [
             "oz the great and powerful",
             "oz"
@@ -316,8 +330,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the film from this stormy shoreline.",
+          "clue": "This stormy shoreline comes from this film.",
           "answer": "Pete's Dragon",
+          "prefix": "What is",
           "accept": [
             "pete's dragon",
             "petes dragon"
@@ -353,6 +368,7 @@
           "value": 200,
           "clue": "Legend says a furious storm swept ships ashore to create this Walt Disney World water park.",
           "answer": "Disney's Typhoon Lagoon",
+          "prefix": "Where is",
           "accept": [
             "disney's typhoon lagoon",
             "typhoon lagoon"
@@ -377,8 +393,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Typhoon Lagoon water coaster",
+          "clue": "Name this Typhoon Lagoon water coaster.",
           "answer": "Crush 'n' Gusher",
+          "prefix": "What is",
           "accept": [
             "crush 'n' gusher",
             "crush n gusher",
@@ -405,8 +422,9 @@
         },
         {
           "value": 600,
-          "clue": "Before each new set of waves rolls across this pool, Miss Tilly warns guests with this sound.",
+          "clue": "Miss Tilly warns guests with this sound before each new set of waves rolls across the pool.",
           "answer": "A whistle",
+          "prefix": "What is",
           "accept": [
             "a whistle",
             "whistle",
@@ -433,8 +451,9 @@
         },
         {
           "value": 800,
-          "clue": "The storm struck the tropical region of Blustery Bay and this resort village, which shared its name with calm palms.",
+          "clue": "Along with the tropical region of Blustery Bay, the storm struck this resort village, which shares its name with calm palms.",
           "answer": "Placid Palms",
+          "prefix": "Where is",
           "accept": [
             "placid palms"
           ],
@@ -456,6 +475,7 @@
           "value": 1000,
           "clue": "Miss Tilly's crew wrote a postcard to this bartender, now displayed in his Enchanted Tiki Bar at Disney's Polynesian Village Resort.",
           "answer": "Trader Sam",
+          "prefix": "Who is",
           "accept": [
             "trader sam",
             "trader sam's"
@@ -491,6 +511,7 @@
           "value": 200,
           "clue": "In Frozen, Olaf sings about all the things he'll do in this season.",
           "answer": "Summer",
+          "prefix": "What is",
           "accept": [
             "summer",
             "in summer"
@@ -508,6 +529,7 @@
           "value": 400,
           "clue": "Blizzard Beach's mascot is this reptile wearing a scarf.",
           "answer": "Ice Gator",
+          "prefix": "Who is",
           "accept": [
             "ice gator",
             "an alligator",
@@ -524,8 +546,9 @@
         },
         {
           "value": 600,
-          "clue": "Toy Story 4 opens with Woody rescuing this remote control car from a rainy storm drain.",
+          "clue": "Toy Story 4 opens with Woody rescuing this remote-control car from a rainy storm drain.",
           "answer": "RC",
+          "prefix": "Who is",
           "accept": [
             "rc",
             "r.c."
@@ -541,8 +564,9 @@
         },
         {
           "value": 800,
-          "clue": "Mary Poppins arrives with the wind blowing from this direction.",
+          "clue": "Mary Poppins arrives on a wind blowing from this direction.",
           "answer": "The east",
+          "prefix": "What is",
           "accept": [
             "the east",
             "east",
@@ -560,8 +584,9 @@
         },
         {
           "value": 1000,
-          "clue": "This 1937 Silly Symphony shows a windmill in a thunderstorm and first used the multiplane camera.",
+          "clue": "This 1937 Silly Symphony shows a windmill in a thunderstorm and was the first to use the multiplane camera.",
           "answer": "The Old Mill",
+          "prefix": "What is",
           "accept": [
             "the old mill",
             "old mill"

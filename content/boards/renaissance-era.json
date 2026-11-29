@@ -26,6 +26,7 @@
           "value": 200,
           "clue": "Ariel's nervous best friend is this yellow and blue tropical fish.",
           "answer": "Flounder",
+          "prefix": "Who is",
           "accept": [
             "flounder"
           ],
@@ -40,8 +41,9 @@
         },
         {
           "value": 400,
-          "clue": "As payment for a pair of human legs, Ursula takes this from Ariel.",
+          "clue": "Ursula takes this from Ariel as payment for a pair of human legs.",
           "answer": "Her voice",
+          "prefix": "What is",
           "accept": [
             "voice",
             "her voice"
@@ -59,6 +61,7 @@
           "value": 600,
           "clue": "Scuttle confidently tells Ariel that a fork is called this, and that humans use it to straighten their hair.",
           "answer": "A dinglehopper",
+          "prefix": "What is",
           "accept": [
             "dinglehopper",
             "a dinglehopper"
@@ -74,8 +77,9 @@
         },
         {
           "value": 800,
-          "clue": "Name these two henchmen",
+          "clue": "These two henchmen go by these names.",
           "answer": "Flotsam and Jetsam",
+          "prefix": "Who are",
           "accept": [
             "flotsam and jetsam",
             "jetsam and flotsam"
@@ -103,6 +107,7 @@
           "value": 1000,
           "clue": "This directing duo made The Little Mermaid, then went on to direct Aladdin, Hercules, and Moana.",
           "answer": "Ron Clements and John Musker",
+          "prefix": "Who are",
           "accept": [
             "ron clements and john musker",
             "clements and musker",
@@ -133,8 +138,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this character",
+          "clue": "Name this character.",
           "answer": "Rafiki",
+          "prefix": "Who is",
           "accept": [
             "rafiki"
           ],
@@ -159,8 +165,9 @@
         },
         {
           "value": 400,
-          "clue": "Aladdin's light-fingered monkey sidekick.",
+          "clue": "This light-fingered monkey is Aladdin's sidekick.",
           "answer": "Abu",
+          "prefix": "Who is",
           "accept": [
             "abu"
           ],
@@ -175,8 +182,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this character",
+          "clue": "Name this character.",
           "answer": "Lumiere",
+          "prefix": "Who is",
           "accept": [
             "lumiere",
             "lumière"
@@ -202,8 +210,9 @@
         },
         {
           "value": 800,
-          "clue": "Jafar's loudmouthed parrot Iago is voiced by this famously screechy comedian.",
+          "clue": "This famously screechy comedian voices Jafar's loudmouthed parrot, Iago.",
           "answer": "Gilbert Gottfried",
+          "prefix": "Who is",
           "accept": [
             "gilbert gottfried",
             "gottfried"
@@ -221,6 +230,7 @@
           "value": 1000,
           "clue": "Released in 1990, this was Disney's first animated theatrical sequel, sending two mice to Australia.",
           "answer": "The Rescuers Down Under",
+          "prefix": "What is",
           "accept": [
             "the rescuers down under",
             "rescuers down under"
@@ -249,8 +259,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🦁👑🌅🐗 Hint: The circle of life.",
+          "clue": "This film in emoji: 🦁👑🌅🐗 Hint: The circle of life.",
           "answer": "The Lion King",
+          "prefix": "What is",
           "accept": [
             "the lion king",
             "lion king"
@@ -266,8 +277,9 @@
         },
         {
           "value": 400,
-          "clue": "🧞🪔🐒🕌 Hint: Three wishes.",
+          "clue": "This film in emoji: 🧞🪔🐒🕌 Hint: Three wishes.",
           "answer": "Aladdin",
+          "prefix": "What is",
           "accept": [
             "aladdin"
           ],
@@ -282,8 +294,9 @@
         },
         {
           "value": 600,
-          "clue": "🦍👶🌿🎶 Hint: Two worlds, one family.",
+          "clue": "This film in emoji: 🦍👶🌿🎶 Hint: Two worlds, one family.",
           "answer": "Tarzan",
+          "prefix": "What is",
           "accept": [
             "tarzan"
           ],
@@ -298,8 +311,9 @@
         },
         {
           "value": 800,
-          "clue": "🐉🦗🗡️🏯 Hint: A lucky cricket tags along to war.",
+          "clue": "This film in emoji: 🐉🦗🗡️🏯 Hint: A lucky cricket tags along to war.",
           "answer": "Mulan",
+          "prefix": "What is",
           "accept": [
             "mulan"
           ],
@@ -314,8 +328,9 @@
         },
         {
           "value": 1000,
-          "clue": "🔔⛪🎭🗿 Hint: The Feast of Fools in 1482 Paris.",
+          "clue": "This film in emoji: 🔔⛪🎭🗿 Hint: The Feast of Fools in 1482 Paris.",
           "answer": "The Hunchback of Notre Dame",
+          "prefix": "What is",
           "accept": [
             "the hunchback of notre dame",
             "hunchback of notre dame",
@@ -347,6 +362,7 @@
           "value": 200,
           "clue": "At Magic Kingdom, you ride a clamshell under the sea with Ariel on this Fantasyland dark ride.",
           "answer": "Under the Sea - Journey of the Little Mermaid",
+          "prefix": "What is",
           "accept": [
             "under the sea",
             "journey of the little mermaid",
@@ -364,8 +380,9 @@
         },
         {
           "value": 400,
-          "clue": "At Animal Kingdom, this Broadway-style show in the round stars music from Simba's story.",
+          "clue": "This Broadway-style show in the round at Animal Kingdom stars music from Simba's story.",
           "answer": "Festival of the Lion King",
+          "prefix": "What is",
           "accept": [
             "festival of the lion king",
             "the festival of the lion king"
@@ -383,6 +400,7 @@
           "value": 600,
           "clue": "This Magic Kingdom restaurant lets you dine inside the Beast's castle, including the ballroom and the West Wing.",
           "answer": "Be Our Guest Restaurant",
+          "prefix": "What is",
           "accept": [
             "be our guest restaurant",
             "be our guest"
@@ -400,6 +418,7 @@
           "value": 800,
           "clue": "In Magic Kingdom's Enchanted Tales with Belle, guests first wander through this character's cottage and workshop.",
           "answer": "Maurice",
+          "prefix": "Who is",
           "accept": [
             "maurice",
             "maurice's cottage"
@@ -417,6 +436,7 @@
           "value": 1000,
           "clue": "Beauty and the Beast Live on Stage performs at this outdoor theater on Sunset Boulevard at Disney's Hollywood Studios.",
           "answer": "Theater of the Stars",
+          "prefix": "What is",
           "accept": [
             "theater of the stars",
             "theatre of the stars"
@@ -447,6 +467,7 @@
           "value": 200,
           "clue": "This scarred lion is Simba's evil uncle.",
           "answer": "Scar",
+          "prefix": "Who is",
           "accept": [
             "scar"
           ],
@@ -463,6 +484,7 @@
           "value": 400,
           "clue": "This Lord of the Underworld in Hercules has a fast mouth and flaming blue hair.",
           "answer": "Hades",
+          "prefix": "Who is",
           "accept": [
             "hades"
           ],
@@ -479,6 +501,7 @@
           "value": 600,
           "clue": "Jafar's sinister staff is shaped like the head of this animal.",
           "answer": "A cobra",
+          "prefix": "What is",
           "accept": [
             "cobra",
             "a cobra",
@@ -496,8 +519,9 @@
         },
         {
           "value": 800,
-          "clue": "Clayton, the gorilla-hunting villain of 1999's Tarzan, is voiced by this booming British actor.",
+          "clue": "This booming British actor voices Clayton, the gorilla-hunting villain of 1999's Tarzan.",
           "answer": "Brian Blessed",
+          "prefix": "Who is",
           "accept": [
             "brian blessed",
             "blessed"
@@ -515,6 +539,7 @@
           "value": 1000,
           "clue": "David Ogden Stiers voiced Cogsworth in Beauty and the Beast and this greedy villain in Pocahontas.",
           "answer": "Governor Ratcliffe",
+          "prefix": "Who is",
           "accept": [
             "ratcliffe",
             "governor ratcliffe",

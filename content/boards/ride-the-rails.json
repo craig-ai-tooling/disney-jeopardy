@@ -29,6 +29,7 @@
           "value": 200,
           "clue": "In Dumbo, the circus travels on a cheerful little train with this name.",
           "answer": "Casey Jr.",
+          "prefix": "What is",
           "accept": [
             "casey jr.",
             "casey jr",
@@ -48,6 +49,7 @@
           "value": 400,
           "clue": "Judy Hopps rides a train from her small town into this big city.",
           "answer": "Zootopia",
+          "prefix": "Where is",
           "accept": [
             "zootopia"
           ],
@@ -64,6 +66,7 @@
           "value": 600,
           "clue": "At the start of Toy Story 3, Woody chases this train-robbing toy, called One-Eyed Bart.",
           "answer": "Mr. Potato Head",
+          "prefix": "Who is",
           "accept": [
             "mr potato head",
             "potato head",
@@ -82,6 +85,7 @@
           "value": 800,
           "clue": "The runaway-train finale of Disney's 2013 The Lone Ranger is scored to a remix of this classical piece.",
           "answer": "William Tell Overture",
+          "prefix": "What is",
           "accept": [
             "william tell overture",
             "the william tell overture",
@@ -98,8 +102,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Disney's 1956 film The Great Locomotive Chase, Union raiders steal this famous Civil War locomotive.",
+          "clue": "Union raiders steal this famous Civil War locomotive in Disney's 1956 film The Great Locomotive Chase.",
           "answer": "The General",
+          "prefix": "What is",
           "accept": [
             "general",
             "the general"
@@ -128,8 +133,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Walt Disney loved riding these so much that he built one big enough to sit on in his own backyard.",
+          "clue": "Walt Disney loved these so much that he built one big enough to sit on in his own backyard.",
           "answer": "Trains",
+          "prefix": "What are",
           "accept": [
             "train",
             "trains",
@@ -148,6 +154,7 @@
           "value": 400,
           "clue": "Walt's backyard train ran through a 90-foot one of these under his wife Lillian's flower bed.",
           "answer": "Tunnel",
+          "prefix": "What is",
           "accept": [
             "tunnel",
             "a tunnel"
@@ -165,6 +172,7 @@
           "value": 600,
           "clue": "Walt's barn, the control center of his backyard railroad, now stands in this Los Angeles park.",
           "answer": "Griffith Park",
+          "prefix": "Where is",
           "accept": [
             "griffith park",
             "griffith"
@@ -182,6 +190,7 @@
           "value": 800,
           "clue": "The Carolwood Pacific was named for the street Walt lived on in this wealthy Los Angeles neighborhood.",
           "answer": "Holmby Hills",
+          "prefix": "Where is",
           "accept": [
             "holmby hills",
             "holmby"
@@ -199,6 +208,7 @@
           "value": 1000,
           "clue": "This Disney machinist, later an Imagineering legend, helped Walt build his backyard engine, the Lilly Belle.",
           "answer": "Roger Broggie",
+          "prefix": "Who is",
           "accept": [
             "roger broggie",
             "broggie"
@@ -227,8 +237,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Where are you riding?",
+          "clue": "Name this ride.",
           "answer": "Monorail",
+          "prefix": "What is",
           "accept": [
             "monorail",
             "the monorail",
@@ -255,8 +266,9 @@
         },
         {
           "value": 400,
-          "clue": "Ride in a circus animal cage on this little Fantasyland train at Disneyland.",
+          "clue": "You ride in a circus animal cage on this little Fantasyland train at Disneyland.",
           "answer": "Casey Jr. Circus Train",
+          "prefix": "What is",
           "accept": [
             "casey jr circus train",
             "casey jr. circus train",
@@ -283,8 +295,9 @@
         },
         {
           "value": 600,
-          "clue": "Name this Disneyland Railroad diorama",
+          "clue": "Name this Disneyland Railroad diorama.",
           "answer": "Grand Canyon",
+          "prefix": "What is",
           "accept": [
             "grand canyon",
             "the grand canyon",
@@ -313,6 +326,7 @@
           "value": 800,
           "clue": "Right after the canyon, the Disneyland Railroad travels back in time to this dinosaur diorama.",
           "answer": "Primeval World",
+          "prefix": "What is",
           "accept": [
             "primeval world",
             "the primeval world",
@@ -338,8 +352,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name this Disneyland Railroad parlor car",
+          "clue": "Name this Disneyland Railroad parlor car.",
           "answer": "Lilly Belle",
+          "prefix": "What is",
           "accept": [
             "lilly belle",
             "the lilly belle",
@@ -381,6 +396,7 @@
           "value": 200,
           "clue": "The Disneyland Railroad's first station sits right at the park entrance at the start of this street.",
           "answer": "Main Street, U.S.A.",
+          "prefix": "Where is",
           "accept": [
             "main street",
             "main street usa",
@@ -399,6 +415,7 @@
           "value": 400,
           "clue": "Besides Main Street, New Orleans Square and Tomorrowland, the Disneyland Railroad stops in this land.",
           "answer": "Mickey's Toontown",
+          "prefix": "Where is",
           "accept": [
             "mickey's toontown",
             "toontown",
@@ -417,6 +434,7 @@
           "value": 600,
           "clue": "The Walt Disney World Railroad's four steam engines were found working in this country.",
           "answer": "Mexico",
+          "prefix": "Where is",
           "accept": [
             "mexico"
           ],
@@ -433,6 +451,7 @@
           "value": 800,
           "clue": "Disneyland Railroad's engine No. 1, the C. K. Holliday, is named for the founder of this famous railroad.",
           "answer": "Santa Fe",
+          "prefix": "What is",
           "accept": [
             "santa fe",
             "the santa fe",
@@ -452,6 +471,7 @@
           "value": 1000,
           "clue": "Disneyland Railroad's engine No. 5, added in 2005, honors this animator and fellow train fan.",
           "answer": "Ward Kimball",
+          "prefix": "Who is",
           "accept": [
             "ward kimball",
             "kimball"
@@ -480,8 +500,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "🚂🐘🎪 Hint: a baby elephant with big ears travels with the circus.",
+          "clue": "This film in emoji: 🚂🐘🎪 Hint: A baby elephant with big ears travels with the circus.",
           "answer": "Dumbo",
+          "prefix": "What is",
           "accept": [
             "dumbo"
           ],
@@ -496,8 +517,9 @@
         },
         {
           "value": 400,
-          "clue": "🦸‍♀️🚝💨🤸 Hint: a super mom stretches to stop a runaway train in this sequel.",
+          "clue": "This sequel in emoji: 🦸‍♀️🚝💨🤸 Hint: A super mom stretches to stop a runaway train.",
           "answer": "Incredibles 2",
+          "prefix": "What is",
           "accept": [
             "incredibles 2",
             "the incredibles 2",
@@ -514,8 +536,9 @@
         },
         {
           "value": 600,
-          "clue": "🚂🦒🦓🌍 Hint: Animal Kingdom's train that runs from Harambe to Conservation Station.",
+          "clue": "This attraction in emoji: 🚂🦒🦓🌍 Hint: Animal Kingdom's train that runs from Harambe to Conservation Station.",
           "answer": "Wildlife Express Train",
+          "prefix": "What is",
           "accept": [
             "wildlife express",
             "wildlife express train"
@@ -531,8 +554,9 @@
         },
         {
           "value": 800,
-          "clue": "⛏️🚂🦌🏜️ Hint: Disneyland's long-gone Frontierland train ride through a wild nature land.",
+          "clue": "This attraction in emoji: ⛏️🚂🦌🏜️ Hint: Disneyland's long-gone Frontierland train ride through a wild nature land.",
           "answer": "Mine Train Through Nature's Wonderland",
+          "prefix": "What is",
           "accept": [
             "mine train through nature's wonderland",
             "mine train through natures wonderland",
@@ -550,8 +574,9 @@
         },
         {
           "value": 1000,
-          "clue": "🌴🚂🏝️🗾 Hint: the jungle steam train that circles Adventureland at Tokyo Disneyland.",
+          "clue": "This attraction in emoji: 🌴🚂🏝️🗾 Hint: The jungle steam train that circles Adventureland at Tokyo Disneyland.",
           "answer": "Western River Railroad",
+          "prefix": "What is",
           "accept": [
             "western river railroad",
             "western river"

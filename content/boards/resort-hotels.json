@@ -28,8 +28,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Stitch was created as an alien experiment. What is his experiment number?",
+          "clue": "Stitch was created as an alien experiment with this number.",
           "answer": "626",
+          "prefix": "What is",
           "accept": [
             "626",
             "experiment 626",
@@ -47,8 +48,9 @@
         },
         {
           "value": 400,
-          "clue": "What Hawaiian word means family, where nobody gets left behind or forgotten?",
+          "clue": "This Hawaiian word means family, and family means nobody gets left behind or forgotten.",
           "answer": "Ohana",
+          "prefix": "What is",
           "accept": [
             "ohana",
             "'ohana",
@@ -65,8 +67,9 @@
         },
         {
           "value": 600,
-          "clue": "Lilo is a huge fan of which singer, whose songs fill the movie's soundtrack?",
+          "clue": "Lilo is a huge fan of this singer, whose songs fill the movie's soundtrack.",
           "answer": "Elvis Presley",
+          "prefix": "Who is",
           "accept": [
             "elvis presley",
             "elvis",
@@ -83,8 +86,9 @@
         },
         {
           "value": 800,
-          "clue": "Lilo's big sister Nani is voiced by this Wayne's World actress, who also sings on the soundtrack.",
+          "clue": "This Wayne's World actress voices Lilo's big sister Nani and also sings on the soundtrack.",
           "answer": "Tia Carrere",
+          "prefix": "Who is",
           "accept": [
             "tia carrere",
             "carrere"
@@ -100,8 +104,9 @@
         },
         {
           "value": 1000,
-          "clue": "What is the name of Lilo's lumpy homemade doll?",
+          "clue": "Lilo's lumpy homemade doll goes by this name.",
           "answer": "Scrump",
+          "prefix": "Who is",
           "accept": [
             "scrump",
             "scrumps"
@@ -130,8 +135,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name this Walt Disney World resort",
+          "clue": "Name this Walt Disney World resort.",
           "answer": "Disney's Contemporary Resort",
+          "prefix": "Where is",
           "accept": [
             "disney's contemporary resort",
             "contemporary",
@@ -159,8 +165,9 @@
         },
         {
           "value": 400,
-          "clue": "Name this Walt Disney World resort",
+          "clue": "Name this Walt Disney World resort.",
           "answer": "Disney's Grand Floridian Resort",
+          "prefix": "Where is",
           "accept": [
             "disney's grand floridian resort",
             "grand floridian",
@@ -188,8 +195,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the Walt Disney World resort with this lobby",
+          "clue": "This lobby welcomes guests to this Walt Disney World resort.",
           "answer": "Disney's Animal Kingdom Lodge",
+          "prefix": "Where is",
           "accept": [
             "disney's animal kingdom lodge",
             "animal kingdom lodge",
@@ -217,8 +225,9 @@
         },
         {
           "value": 800,
-          "clue": "Name this Walt Disney World resort",
+          "clue": "Name this Walt Disney World resort.",
           "answer": "Disney's Polynesian Village Resort",
+          "prefix": "Where is",
           "accept": [
             "disney's polynesian village resort",
             "polynesian",
@@ -248,8 +257,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which resort's lakeside geyser is this?",
+          "clue": "This lakeside geyser erupts at this Walt Disney World resort.",
           "answer": "Disney's Wilderness Lodge",
+          "prefix": "Where is",
           "accept": [
             "disney's wilderness lodge",
             "wilderness lodge",
@@ -289,8 +299,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which Disney resort and spa sits on the island of Oahu in Hawaii?",
+          "clue": "This Disney resort and spa sits on the island of Oahu in Hawaii.",
           "answer": "Aulani",
+          "prefix": "Where is",
           "accept": [
             "aulani",
             "aulani a disney resort",
@@ -308,8 +319,9 @@
         },
         {
           "value": 400,
-          "clue": "Which Tokyo DisneySea hotel is built right into the park itself, with Italian-style architecture?",
+          "clue": "This Tokyo DisneySea hotel, with Italian-style architecture, is built right into the park itself.",
           "answer": "Hotel MiraCosta",
+          "prefix": "Where is",
           "accept": [
             "hotel miracosta",
             "mira costa",
@@ -327,8 +339,9 @@
         },
         {
           "value": 600,
-          "clue": "Disney's Grand Californian Hotel in Anaheim celebrates which architectural style?",
+          "clue": "Disney's Grand Californian Hotel in Anaheim celebrates this architectural style.",
           "answer": "Arts and Crafts",
+          "prefix": "What is",
           "accept": [
             "arts and crafts",
             "american arts and crafts",
@@ -347,8 +360,9 @@
         },
         {
           "value": 800,
-          "clue": "The Disneyland Hotel's three towers are named Adventure, Frontier, and what?",
+          "clue": "The Disneyland Hotel's three towers are named Adventure, Frontier and this.",
           "answer": "Fantasy",
+          "prefix": "What is",
           "accept": [
             "fantasy",
             "fantasy tower",
@@ -365,8 +379,9 @@
         },
         {
           "value": 1000,
-          "clue": "Which Disneyland Paris hotel reopened in 2021 as a showcase for Marvel artwork?",
+          "clue": "This Disneyland Paris hotel reopened in 2021 as a showcase for Marvel artwork.",
           "answer": "Disney's Hotel New York",
+          "prefix": "Where is",
           "accept": [
             "disney's hotel new york",
             "disney's hotel new york the art of marvel",
@@ -398,8 +413,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "A hotel just for Mickey and Minnie, which is also a nickname for the whole Disney company.",
+          "clue": "A hotel just for Mickey and Minnie, also a nickname for the whole Disney company, is this rhyme.",
           "answer": "Mouse House",
+          "prefix": "What is",
           "accept": [
             "mouse house",
             "the mouse house"
@@ -415,8 +431,9 @@
         },
         {
           "value": 400,
-          "clue": "A giant room service dinner delivered to the castle's furry, grumpy prince.",
+          "clue": "A giant room service dinner delivered to the castle's furry, grumpy prince is this rhyme.",
           "answer": "Beast Feast",
+          "prefix": "What is",
           "accept": [
             "beast feast",
             "beast's feast"
@@ -432,8 +449,9 @@
         },
         {
           "value": 600,
-          "clue": "A cozy little reading corner reserved for Peter Pan's pirate nemesis.",
+          "clue": "A cozy little reading corner reserved for Peter Pan's pirate nemesis is this rhyme.",
           "answer": "Hook Nook",
+          "prefix": "What is",
           "accept": [
             "hook nook",
             "hook's nook",
@@ -450,8 +468,9 @@
         },
         {
           "value": 800,
-          "clue": "Fantasia's magical mop-pusher, hired by housekeeping to sweep your suite.",
+          "clue": "Fantasia's magical mop-pusher, hired by housekeeping to sweep your suite, is this rhyme.",
           "answer": "Room Broom",
+          "prefix": "What is",
           "accept": [
             "room broom",
             "broom room",
@@ -468,8 +487,9 @@
         },
         {
           "value": 1000,
-          "clue": "A ride for the Aladdin villain who wants to be sultan, parked by the hotel valet. Two words, no apostrophe.",
+          "clue": "A ride for the Aladdin villain who wants to be sultan, parked by the hotel valet, is this two-word rhyme, no apostrophe.",
           "answer": "Jafar Car",
+          "prefix": "What is",
           "accept": [
             "jafar car",
             "jafar's car",
@@ -500,8 +520,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Which of the Seven Dwarfs can barely keep his eyes open?",
+          "clue": "This one of the Seven Dwarfs can barely keep his eyes open.",
           "answer": "Sleepy",
+          "prefix": "Who is",
           "accept": [
             "sleepy",
             "sleepy dwarf"
@@ -517,8 +538,9 @@
         },
         {
           "value": 400,
-          "clue": "Princess Aurora falls into an enchanted sleep after pricking her finger on what?",
+          "clue": "Princess Aurora falls into an enchanted sleep after pricking her finger on this.",
           "answer": "A spinning wheel",
+          "prefix": "What is",
           "accept": [
             "a spinning wheel",
             "a spindle",
@@ -538,8 +560,9 @@
         },
         {
           "value": 600,
-          "clue": "Which Jungle Book python sings Trust in Me while trying to hypnotize Mowgli to sleep?",
+          "clue": "This Jungle Book python sings Trust in Me while trying to hypnotize Mowgli to sleep.",
           "answer": "Kaa",
+          "prefix": "Who is",
           "accept": [
             "kaa",
             "ka"
@@ -555,8 +578,9 @@
         },
         {
           "value": 800,
-          "clue": "Which Alice in Wonderland tea party guest keeps dozing off and ends up stuffed in a teapot?",
+          "clue": "This Alice in Wonderland tea party guest keeps dozing off and ends up stuffed in a teapot.",
           "answer": "The Dormouse",
+          "prefix": "Who is",
           "accept": [
             "the dormouse",
             "dor mouse",
@@ -573,8 +597,9 @@
         },
         {
           "value": 1000,
-          "clue": "In Sleeping Beauty, which good fairy decides to put the whole kingdom to sleep until Briar Rose awakens?",
+          "clue": "In Sleeping Beauty, this good fairy decides to put the whole kingdom to sleep until Briar Rose awakens.",
           "answer": "Flora",
+          "prefix": "Who is",
           "accept": [
             "flora",
             "flora the fairy"
