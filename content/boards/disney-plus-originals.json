@@ -31,6 +31,7 @@
           "value": 200,
           "clue": "Name this foundling. His real name, please!",
           "answer": "Grogu",
+          "prefix": "Who is",
           "accept": [
             "grogu"
           ],
@@ -55,8 +56,9 @@
         },
         {
           "value": 400,
-          "clue": "This actor plays Din Djarin.",
+          "clue": "This actor gets top billing as Din Djarin in The Mandalorian.",
           "answer": "Pedro Pascal",
+          "prefix": "Who is",
           "accept": [
             "pedro pascal",
             "pascal"
@@ -72,8 +74,9 @@
         },
         {
           "value": 600,
-          "clue": "The Mandalorian's real name.",
+          "clue": "Under the helmet, The Mandalorian goes by this real name.",
           "answer": "Din Djarin",
+          "prefix": "Who is",
           "accept": [
             "din djarin",
             "din",
@@ -91,8 +94,9 @@
         },
         {
           "value": 800,
-          "clue": "This director and actor created The Mandalorian.",
+          "clue": "This director, who also acts, created The Mandalorian for Disney Plus.",
           "answer": "Jon Favreau",
+          "prefix": "Who is",
           "accept": [
             "jon favreau",
             "favreau",
@@ -111,6 +115,7 @@
           "value": 1000,
           "clue": "This composer wrote The Mandalorian's theme music, and won Oscars for Black Panther and Oppenheimer.",
           "answer": "Ludwig Göransson",
+          "prefix": "Who is",
           "accept": [
             "ludwig goransson",
             "ludwig göransson",
@@ -144,6 +149,7 @@
           "value": 200,
           "clue": "Hocus Pocus 2 brought back this trio of witches.",
           "answer": "The Sanderson Sisters",
+          "prefix": "Who are",
           "accept": [
             "the sanderson sisters",
             "sanderson sisters",
@@ -161,8 +167,9 @@
         },
         {
           "value": 400,
-          "clue": "The sitcom-style New Jersey town where WandaVision takes place.",
+          "clue": "WandaVision takes place in this sitcom-style New Jersey town.",
           "answer": "Westview",
+          "prefix": "Where is",
           "accept": [
             "westview",
             "west view"
@@ -180,6 +187,7 @@
           "value": 600,
           "clue": "In Loki, the agency that polices the timeline goes by these three letters.",
           "answer": "TVA",
+          "prefix": "What is",
           "accept": [
             "tva",
             "the tva",
@@ -199,6 +207,7 @@
           "value": 800,
           "clue": "This actor stars as Cassian Andor in the Star Wars series Andor.",
           "answer": "Diego Luna",
+          "prefix": "Who is",
           "accept": [
             "diego luna",
             "luna"
@@ -214,8 +223,9 @@
         },
         {
           "value": 1000,
-          "clue": "Hocus Pocus 2 premiered on Disney Plus in 2022, 29 years after the original. Which actress returned as Mary Sanderson?",
+          "clue": "29 years after the original, this actress returned as Mary Sanderson in 2022's Hocus Pocus 2 on Disney Plus.",
           "answer": "Kathy Najimy",
+          "prefix": "Who is",
           "accept": [
             "kathy najimy",
             "najimy"
@@ -244,8 +254,9 @@
       "clues": [
         {
           "value": 200,
-          "clue": "Name the movie.",
+          "clue": "Name this Disney Plus movie.",
           "answer": "Hocus Pocus 2",
+          "prefix": "What is",
           "accept": [
             "hocus pocus 2",
             "hocus pocus two",
@@ -267,8 +278,9 @@
         },
         {
           "value": 400,
-          "clue": "Name the series.",
+          "clue": "Name this Disney Plus series.",
           "answer": "High School Musical: The Musical: The Series",
+          "prefix": "What is",
           "accept": [
             "high school musical the musical the series",
             "high school musical: the musical: the series",
@@ -292,8 +304,9 @@
         },
         {
           "value": 600,
-          "clue": "Name the series.",
+          "clue": "Name this Disney Plus series.",
           "answer": "Hawkeye",
+          "prefix": "What is",
           "accept": [
             "hawkeye"
           ],
@@ -315,6 +328,7 @@
           "value": 800,
           "clue": "Name this Disney+ series from one frame.",
           "answer": "WandaVision",
+          "prefix": "What is",
           "accept": [
             "wandavision",
             "wanda vision"
@@ -340,8 +354,9 @@
         },
         {
           "value": 1000,
-          "clue": "Name the series.",
+          "clue": "Name this Disney Plus series.",
           "answer": "Percy Jackson and the Olympians",
+          "prefix": "What is",
           "accept": [
             "percy jackson and the olympians",
             "percy jackson"
@@ -377,6 +392,7 @@
           "value": 200,
           "clue": "At Disneyland and Hollywood Studios, you can pilot the Millennium Falcon in this land.",
           "answer": "Star Wars: Galaxy's Edge",
+          "prefix": "Where is",
           "accept": [
             "star wars galaxy's edge",
             "star wars: galaxy's edge",
@@ -397,6 +413,7 @@
           "value": 400,
           "clue": "This 2021 Dwayne Johnson movie, based on a classic riverboat ride, debuted in theaters and on Disney Plus Premier Access.",
           "answer": "Jungle Cruise",
+          "prefix": "What is",
           "accept": [
             "jungle cruise",
             "the jungle cruise"
@@ -412,8 +429,9 @@
         },
         {
           "value": 600,
-          "clue": "The 2019 Disney Plus docuseries The Imagineering Story is about the designers who build the parks. What does Disney call them?",
+          "clue": "The 2019 Disney Plus docuseries The Imagineering Story profiles the park designers known by this Disney job title.",
           "answer": "Imagineers",
+          "prefix": "Who are",
           "accept": [
             "imagineers",
             "imagineer",
@@ -430,8 +448,9 @@
         },
         {
           "value": 800,
-          "clue": "In 2021's Muppets Haunted Mansion, Gonzo spends a spooky night in the mansion. This actor plays the Ghost Host.",
+          "clue": "In 2021's Muppets Haunted Mansion, Gonzo spends a spooky night in the mansion, where this actor plays the Ghost Host.",
           "answer": "Will Arnett",
+          "prefix": "Who is",
           "accept": [
             "will arnett",
             "arnett"
@@ -449,6 +468,7 @@
           "value": 1000,
           "clue": "The Imagineering Story was directed by this filmmaker, the granddaughter of Mickey co-creator Ub Iwerks.",
           "answer": "Leslie Iwerks",
+          "prefix": "Who is",
           "accept": [
             "leslie iwerks",
             "iwerks",
@@ -480,6 +500,7 @@
           "value": 200,
           "clue": "At the 2019 launch, Disney Plus debuted shorts where this Toy Story 4 character asks a question each episode.",
           "answer": "Forky",
+          "prefix": "Who is",
           "accept": [
             "forky"
           ],
@@ -496,6 +517,7 @@
           "value": 400,
           "clue": "The Disney Plus home screen has brand tiles for Disney, Pixar, Marvel, Star Wars and this yellow-bordered brand.",
           "answer": "National Geographic",
+          "prefix": "What is",
           "accept": [
             "national geographic",
             "nat geo",
@@ -515,6 +537,7 @@
           "value": 600,
           "clue": "In July 2020, Disney Plus premiered the filmed stage version of this Broadway smash by Lin-Manuel Miranda.",
           "answer": "Hamilton",
+          "prefix": "What is",
           "accept": [
             "hamilton"
           ],
@@ -531,6 +554,7 @@
           "value": 800,
           "clue": "This live-action remake, starring a real rescue dog, premiered on Disney Plus on launch day in 2019.",
           "answer": "Lady and the Tramp",
+          "prefix": "What is",
           "accept": [
             "lady and the tramp",
             "lady & the tramp"
@@ -548,6 +572,7 @@
           "value": 1000,
           "clue": "Anna Kendrick played Santa's daughter in this Disney Plus launch-day holiday movie.",
           "answer": "Noelle",
+          "prefix": "What is",
           "accept": [
             "noelle"
           ],
