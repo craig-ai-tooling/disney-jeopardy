@@ -2,8 +2,9 @@
   {
     "film": "Aladdin",
     "category": "Aladdin",
-    "clue": "When Aladdin first frees him, the Genie complains about the crick in his neck from being trapped in the lamp for this long",
+    "clue": "Freed by Aladdin, the Genie complains of a crick in his neck after being cooped up in the lamp for this long.",
     "answer": "10,000 years",
+    "prefix": "What is",
     "accept": [
       "10,000 years",
       "10000 years",
@@ -22,8 +23,9 @@
   {
     "film": "Snow White and the Seven Dwarfs",
     "category": "Snow White and the Seven Dwarfs",
-    "clue": "Snow White, Disney's first full-length animated feature, premiered in this year",
+    "clue": "Snow White, Disney's first full-length animated feature, premiered in this year, just days before Christmas.",
     "answer": "1937",
+    "prefix": "What is",
     "accept": [
       "1937",
       "nineteen thirty seven",
@@ -40,8 +42,9 @@
   {
     "film": "Lilo & Stitch",
     "category": "Lilo & Stitch",
-    "clue": "Lilo feeds this fish a peanut butter sandwich every Thursday, because she believes he controls the weather",
+    "clue": "Every Thursday, Lilo feeds a peanut butter sandwich to this fish, because she believes he controls the weather.",
     "answer": "Pudge",
+    "prefix": "Who is",
     "accept": [
       "pudge",
       "pudge the fish"
@@ -57,8 +60,9 @@
   {
     "film": "Coco",
     "category": "Coco",
-    "clue": "Miguel discovers that this charming trickster, not Ernesto de la Cruz, wrote 'Remember Me' and is his great-great-grandfather",
+    "clue": "Miguel learns that this charming skeleton trickster, not Ernesto de la Cruz, wrote 'Remember Me' and is his great-great-grandfather.",
     "answer": "Hector",
+    "prefix": "Who is",
     "accept": [
       "hector",
       "héctor",
@@ -75,8 +79,9 @@
   {
     "film": "Encanto",
     "category": "Encanto",
-    "clue": "Mirabel's mischievous cousin Camilo Madrigal has this magical gift",
+    "clue": "Mirabel's mischievous cousin Camilo Madrigal uses this magical gift to pass himself off as anyone in the family.",
     "answer": "Shape-shifting",
+    "prefix": "What is",
     "accept": [
       "shape-shifting",
       "shapeshifting",
@@ -96,8 +101,9 @@
   {
     "film": "Zootopia",
     "category": "Zootopia",
-    "clue": "Officer Judy Hopps grew up on her family's carrot farm in this rural hometown",
+    "clue": "Officer Judy Hopps grew up among 275 brothers and sisters on a carrot farm in this rural hometown.",
     "answer": "Bunnyburrow",
+    "prefix": "Where is",
     "accept": [
       "bunnyburrow",
       "bunny burrow",
@@ -114,8 +120,9 @@
   {
     "film": "The Incredibles",
     "category": "The Incredibles",
-    "clue": "Before becoming the villain Syndrome, this was the name of Mr. Incredible's number-one fan",
+    "clue": "Before he became the villain Syndrome, Mr. Incredible's rocket-booted number-one fan went by this name.",
     "answer": "Buddy Pine",
+    "prefix": "Who is",
     "accept": [
       "buddy pine",
       "buddy",
@@ -132,8 +139,9 @@
   {
     "film": "Pinocchio",
     "category": "Pinocchio",
-    "clue": "Besides Figaro the kitten, Geppetto shares his workshop with this pet goldfish",
+    "clue": "Besides Figaro the kitten, Geppetto shares his workshop with this flirty pet goldfish.",
     "answer": "Cleo",
+    "prefix": "Who is",
     "accept": [
       "cleo"
     ],

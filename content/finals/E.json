@@ -2,8 +2,9 @@
   {
     "film": "Sleeping Beauty",
     "category": "Once Upon a Dream",
-    "clue": "While hiding in the woodcutter's cottage with three good fairies, Princess Aurora goes by this name.",
+    "clue": "Hidden in the woodcutter's cottage by three good fairies, Princess Aurora grows up under this peasant name.",
     "answer": "Briar Rose",
+    "prefix": "What is",
     "accept": [
       "briar rose",
       "briar-rose"
@@ -19,8 +20,9 @@
   {
     "film": "Alice in Wonderland",
     "category": "Down the Rabbit Hole",
-    "clue": "The Mad Hatter and the March Hare celebrate this every day of the year, except for one.",
+    "clue": "The Mad Hatter and the March Hare celebrate this 364 days of the year.",
     "answer": "An unbirthday",
+    "prefix": "What is",
     "accept": [
       "unbirthday",
       "an unbirthday",
@@ -38,8 +40,9 @@
   {
     "film": "Lady and the Tramp",
     "category": "Bella Notte",
-    "clue": "Lady's loving owners are known in the film only as Jim Dear and this.",
+    "clue": "Lady's owners are only ever called by pet names: Jim Dear and this.",
     "answer": "Darling",
+    "prefix": "Who is",
     "accept": [
       "darling"
     ],
@@ -54,8 +57,9 @@
   {
     "film": "The Princess and the Frog",
     "category": "Almost There",
-    "clue": "This is the name on the sign of Tiana's dream restaurant when it finally opens at the end of the film.",
+    "clue": "The heroine's dream finally comes true at this jazzy New Orleans restaurant in the film's last scene.",
     "answer": "Tiana's Palace",
+    "prefix": "What is",
     "accept": [
       "tiana's palace",
       "tianas palace"
@@ -71,8 +75,9 @@
   {
     "film": "Pocahontas",
     "category": "Just Around the Riverbend",
-    "clue": "Governor Ratcliffe's pampered pet pug is named this.",
+    "clue": "Governor Ratcliffe dotes on this pampered pet pug.",
     "answer": "Percy",
+    "prefix": "Who is",
     "accept": [
       "percy"
     ],
@@ -87,8 +92,9 @@
   {
     "film": "The Hunchback of Notre Dame",
     "category": "Out There",
-    "clue": "Quasimodo's three gargoyle pals are Victor, Hugo and this wisecracking one.",
+    "clue": "Victor and Hugo are two of Quasimodo's gargoyle pals; this wisecracking one completes the trio.",
     "answer": "Laverne",
+    "prefix": "Who is",
     "accept": [
       "laverne"
     ],
@@ -103,8 +109,9 @@
   {
     "film": "Tarzan",
     "category": "You'll Be in My Heart",
-    "clue": "This gentle gorilla adopts baby Tarzan and raises him as her own son.",
+    "clue": "Baby Tarzan finds a mother in this gentle gorilla, who raises him as her own son.",
     "answer": "Kala",
+    "prefix": "Who is",
     "accept": [
       "kala"
     ],
@@ -119,8 +126,9 @@
   {
     "film": "Big Hero 6",
     "category": "Hello, Baymax",
-    "clue": "Hiro, Baymax and the Big Hero 6 team protect this futuristic mash-up city.",
+    "clue": "Hiro and Baymax's Big Hero 6 team protects this futuristic mash-up city.",
     "answer": "San Fransokyo",
+    "prefix": "Where is",
     "accept": [
       "san fransokyo",
       "sanfransokyo"

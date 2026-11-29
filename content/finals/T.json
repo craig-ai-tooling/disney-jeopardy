@@ -2,8 +2,9 @@
   {
     "film": "The Black Cauldron",
     "category": "The Black Cauldron",
-    "clue": "The Horned King uses the cauldron to raise an army of undead warriors known by this name.",
+    "clue": "The Horned King taps the evil pot's power to raise this army of undead warriors.",
     "answer": "The Cauldron Born",
+    "prefix": "Who are",
     "accept": [
       "cauldron born",
       "the cauldron born",
@@ -20,8 +21,9 @@
   {
     "film": "Treasure Planet",
     "category": "Treasure Planet",
-    "clue": "Jim Hawkins's golden map sphere leads to the loot of a thousand worlds, hidden by this legendary pirate.",
+    "clue": "A golden map sphere leads Jim Hawkins to the loot of a thousand worlds, hidden by this legendary pirate.",
     "answer": "Captain Flint",
+    "prefix": "Who is",
     "accept": [
       "flint",
       "captain flint",
@@ -39,8 +41,9 @@
   {
     "film": "The Adventures of Ichabod and Mr. Toad",
     "category": "The Adventures of Ichabod and Mr. Toad",
-    "clue": "This actor, famous for playing Sherlock Holmes, narrates the Wind in the Willows half of the film.",
+    "clue": "Famous for playing Sherlock Holmes, this actor narrates the Wind in the Willows half of the film.",
     "answer": "Basil Rathbone",
+    "prefix": "Who is",
     "accept": [
       "basil rathbone",
       "rathbone"
@@ -56,8 +59,9 @@
   {
     "film": "The Rescuers",
     "category": "The Rescuers",
-    "clue": "Bernard and Bianca are agents of this mouse group that meets in the basement of the United Nations.",
+    "clue": "Bernard and Bianca are agents of this mouse organization, which meets in the basement of the United Nations.",
     "answer": "The Rescue Aid Society",
+    "prefix": "What is",
     "accept": [
       "rescue aid society",
       "the rescue aid society",
@@ -74,8 +78,9 @@
   {
     "film": "Bedknobs and Broomsticks",
     "category": "Bedknobs and Broomsticks",
-    "clue": "Eglantine Price learns witchcraft by mail from a correspondence college run by this phony professor.",
+    "clue": "Eglantine Price's mail-order witchcraft lessons come from a correspondence college run by this phony professor.",
     "answer": "Emelius Browne",
+    "prefix": "Who is",
     "accept": [
       "emelius browne",
       "emelius brown",
@@ -93,8 +98,9 @@
   {
     "film": "Chicken Little",
     "category": "Chicken Little",
-    "clue": "Chicken Little's friends include Abby Mallard, Runt of the Litter, and this little fish who wears a helmet full of water.",
+    "clue": "Chicken Little's friends include Abby Mallard, Runt of the Litter, and this silent little swimmer who wears a helmet full of water.",
     "answer": "Fish Out of Water",
+    "prefix": "Who is",
     "accept": [
       "fish out of water",
       "fish"
@@ -110,8 +116,9 @@
   {
     "film": "Home on the Range",
     "category": "Home on the Range",
-    "clue": "The cows try to catch this yodeling cattle rustler so they can use his reward to save their farm.",
+    "clue": "The cows hope to save their farm with the reward on this yodeling cattle rustler.",
     "answer": "Alameda Slim",
+    "prefix": "Who is",
     "accept": [
       "alameda slim",
       "slim"
@@ -127,8 +134,9 @@
   {
     "film": "Strange World",
     "category": "Strange World",
-    "clue": "The Clade family's loyal three-legged dog goes by this name.",
+    "clue": "This loyal three-legged dog follows the Clade family into the world beneath Avalonia.",
     "answer": "Legend",
+    "prefix": "Who is",
     "accept": [
       "legend"
     ],
