@@ -110,7 +110,7 @@ const duckBed = () => { if (bed) bed.volume = bedVol(); };
 for (const ev of ['playing', 'pause', 'ended']) document.addEventListener(ev, (e) => { if (e.target.closest?.('.clue .media')) audio.muted = ev === 'playing'; }, true);
 
 // ---------- pick zoom ----------
-// Jeopardy-style pick: the chosen monitor blinks, a banner names who picked what, then the monitor grows from its
+// Jeopardy-style pick: the chosen monitor lights up, a banner names who picked what, then the monitor grows from its
 // board position to full screen and fades into the clue (or the Daily Double reveal). Server holds the read ~1.6s.
 let pickHold = false;
 function pickZoom() {
@@ -133,6 +133,8 @@ const sock = new Socket({ role: 'tv', tv: tvId }, (m) => {
   if (m.t === 'state') {
     // While a pick zooms, later states queue up behind the frozen board; prev stays the board for effects().
     if (pickHold) { S = m; return; }
+    // Each new board turn starts unlit until the viewer drives the board again.
+    if (m.phase !== 'board' || S?.phase !== 'board') document.body.classList.remove('remote');
     const picked = S?.phase === 'board' && ['reading', 'ddWager'].includes(m.phase) && m.clue;
     prev = S || {}; S = m;
     if (!picked || !pickZoom()) render();
@@ -208,6 +210,7 @@ function moveFocus(dx, dy) {
 const closeOverlay = () => { overlay = null; setBg(S?.board ? artOf(S.board) : themeBg(null)); render(); };
 document.addEventListener('keydown', (e) => {
   const k = e.key;
+  if (k.startsWith('Arrow') || k === 'Tab') document.body.classList.add('remote');
   if (k === 'ArrowLeft') moveFocus(-1, 0); else if (k === 'ArrowRight') moveFocus(1, 0);
   else if (k === 'ArrowUp') moveFocus(0, -1); else if (k === 'ArrowDown') moveFocus(0, 1);
   else if (k === 'Escape' || k === 'Backspace' || k === 'GoBack') { if (overlay) closeOverlay(); else return; }
