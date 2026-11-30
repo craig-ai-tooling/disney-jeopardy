@@ -210,7 +210,7 @@ function moveFocus(dx, dy) {
 const closeOverlay = () => { overlay = null; setBg(S?.board ? artOf(S.board) : themeBg(null)); render(); };
 document.addEventListener('keydown', (e) => {
   const k = e.key;
-  if (k.startsWith('Arrow')) document.body.classList.add('remote');
+  if (k.startsWith('Arrow') || k === 'Tab') document.body.classList.add('remote');
   if (k === 'ArrowLeft') moveFocus(-1, 0); else if (k === 'ArrowRight') moveFocus(1, 0);
   else if (k === 'ArrowUp') moveFocus(0, -1); else if (k === 'ArrowDown') moveFocus(0, 1);
   else if (k === 'Escape' || k === 'Backspace' || k === 'GoBack') { if (overlay) closeOverlay(); else return; }
