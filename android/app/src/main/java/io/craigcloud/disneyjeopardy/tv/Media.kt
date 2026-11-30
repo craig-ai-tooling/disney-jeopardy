@@ -112,6 +112,17 @@ class Narrator(ctx: Context) {
         }
     }
 
+    /** A Chet moment plays its own soundtrack; the line is held open until the overlay reports back. */
+    fun hold(m: Say, done: () -> Unit) {
+        fallback?.let(main::removeCallbacks)
+        player.stop()
+        current = m
+        onDone = done
+    }
+
+    fun finishIf(m: Say) { if (current === m) finish() }
+    fun fallbackFor(m: Say) { if (current === m) fallbackTimer() }
+
     fun mute(on: Boolean) { player.volume = if (on) 0f else 1f }
 
     private fun fallbackTimer() {

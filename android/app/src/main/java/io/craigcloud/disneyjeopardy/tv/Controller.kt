@@ -14,14 +14,13 @@ import coil3.request.ImageRequest
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 
-enum class Mood { idle, talk, celebrate, wrong }
 enum class Overlay { boards, settings }
 
 /** A just-picked clue: the board stays up (frozen at [board]) while its monitor flashes and zooms to full screen. */
 data class PickFx(val seq: Int, val clueId: String, val picker: Player?, val category: String, val value: Int, val board: GameState, val hold: Boolean = true)
 
 /**
- * Holds the latest server state plus the TV-only presentation state (narration, host mood, flashes, overlays) and
+ * Holds the latest server state plus the TV-only presentation state (narration, Chet moments, flashes, overlays) and
  * runs the same side effects as `effects()` in public/tv.js. Game rules live on the server; this only renders.
  */
 class Controller(private val ctx: Context, tvId: String) {
@@ -36,8 +35,8 @@ class Controller(private val ctx: Context, tvId: String) {
         private set
     var conn by mutableStateOf(Conn.Loading)
     var speaking by mutableStateOf<Say?>(null)
-    var pitchIdx by mutableIntStateOf(0)
-    var mood by mutableStateOf(Mood.idle)
+    var chet by mutableStateOf<ChetClip?>(null)
+    private var chetSeq = 0
     var overlay by mutableStateOf<Overlay?>(null)
     var flash by mutableStateOf<String?>(null)
     var flashSeq by mutableIntStateOf(0)
@@ -58,8 +57,6 @@ class Controller(private val ctx: Context, tvId: String) {
     /** Board monitor bounds in root px by clue id, written on layout; read when a pick starts zooming. */
     val cells = HashMap<String, androidx.compose.ui.geometry.Rect>()
 
-    private var moodUntil = 0L
-    private val moodReset = Runnable { moodUntil = 0; setMood(if (speaking != null) Mood.talk else Mood.idle) }
     private val prefetched = HashSet<String>()
 
     val client = GameClient(Http.client(ctx), tvId, ::onState, ::onSay) { c ->
@@ -91,43 +88,45 @@ class Controller(private val ctx: Context, tvId: String) {
         Thread { val i = fetchInfo(Http.client(ctx), origin); main.post { if (i != null) info = i } }.start()
     }
 
-    fun setMood(m: Mood, holdMs: Long = 0) {
-        if (holdMs > 0) {
-            moodUntil = SystemClock.elapsedRealtime() + holdMs
-            main.removeCallbacks(moodReset); main.postDelayed(moodReset, holdMs)
-        } else if (SystemClock.elapsedRealtime() < moodUntil) return
-        mood = m
-    }
-
     private fun onSay(m: Say) {
         var fired = false
-        val ownLine = m.tag?.startsWith("pitch:") != true
         speaking = m
         music.duck(true)
-        if (ownLine) setMood(Mood.talk)
-        narrator.say(m.copy(url = abs(m.url))) {
-            if (fired) return@say
-            fired = true
-            if (ownLine && speaking === m) { speaking = null; setMood(Mood.idle) }
-            if (speaking == null) music.duck(false)
-            val s = state
-            val tag = m.tag
-            when {
-                tag == "cold" && s?.phase == "coldOpen" -> send("next")
-                tag?.startsWith("pitch:") == true -> {
-                    pitchIdx = (tag.substring(6).toIntOrNull() ?: 0) + 1
-                    val next = pitchIdx
-                    if (s?.phase == "hostDraft" && next < 6) main.postDelayed({ send("pitch", "i" to next) }, 400)
+        val done = {
+            if (!fired) {
+                fired = true
+                if (speaking === m) speaking = null
+                if (speaking == null) music.duck(false)
+                val tag = m.tag
+                when {
+                    tag == "cold" && state?.phase == "coldOpen" -> send("next")
+                    tag != null -> send("readDone", "seq" to tag)
                 }
-                tag != null -> send("readDone", "seq" to tag)
             }
         }
+        val mo = m.moment
+        val src = abs(mo?.src)
+        if (mo != null && src != null) {
+            chet = ChetClip(m, mo, src, ++chetSeq)
+            narrator.hold(m, done)
+        } else {
+            chet = null
+            narrator.say(m.copy(url = abs(m.url)), done)
+        }
+    }
+
+    /** The Chet overlay's clip finished (its line is over) or failed (the subtitle timer takes over). */
+    fun chetEnded(c: ChetClip, ok: Boolean) {
+        if (chet !== c) return
+        chet = null
+        if (ok) narrator.finishIf(c.say) else narrator.fallbackFor(c.say)
     }
 
     private fun onState(s: GameState) {
         val prev = state
         state = s
         if (overlay != null && s.phase != "lobby") overlay = null
+        if (s.phase == "lobby" && prev?.phase != "lobby") chet?.let { chetEnded(it, true) }
         deadlineTotal = s.deadline
         deadlineAt = if (s.deadline > 0) SystemClock.elapsedRealtime() + s.deadline else 0
         effects(s, prev)
@@ -154,8 +153,7 @@ class Controller(private val ctx: Context, tvId: String) {
             if (ph == "ddWager") { if (picked) main.postDelayed({ if (state?.phase == "ddWager") music.sting("daily-double.mp3") }, PICK_HOLD_MS) else music.sting("daily-double.mp3") }
             if (ph == "finalWager") music.sting("final-reveal.mp3")
             music.think(ph == "finalThink")
-            if (ph == "podium") { sfx.play("fanfare"); podiumShow(); setMood(Mood.celebrate, 8000) }
-            if (ph == "hostDraft") { pitchIdx = 0; send("pitch", "i" to 0) }
+            if (ph == "podium") { sfx.play("fanfare"); podiumShow() }
             if (ph == "finalWheel") { wheelSpin = false; main.postDelayed({ wheelSpin = true }, 300) }
         }
         if (ph == "answering" && pp != "answering") sfx.play("buzz")
@@ -176,7 +174,6 @@ class Controller(private val ctx: Context, tvId: String) {
         val r = settled(s.clue?.results.orEmpty(), if (sameClue) p?.clue?.results.orEmpty() else emptyList())
             ?: settled(fr, p?.fin?.results.orEmpty())
         if (r != null) {
-            setMood(if (r.verdict == "correct") Mood.celebrate else Mood.wrong, 4000)
             val inFinal = r !in s.clue?.results.orEmpty()
             // The real score change: overrides and penalty settings make it differ from the clue value.
             val amount = (s.players.firstOrNull { it.id == r.pid }?.score ?: 0) - (p?.players?.firstOrNull { it.id == r.pid }?.score ?: 0)
@@ -216,7 +213,6 @@ class Controller(private val ctx: Context, tvId: String) {
             if (a.endsWith(".mp4") || a.endsWith(".webm") || a.endsWith(".mp3")) MediaCache.prefetch(a)
             else loader.enqueue(ImageRequest.Builder(ctx).data(a).build())
         }
-        s.host?.anim?.let { base -> Mood.entries.forEach { m -> abs("$base-${m.name}.mp4")?.let { if (prefetched.add(it)) MediaCache.prefetch(it) } } }
     }
 
     val mems = HashMap<String, FocusMemory>()

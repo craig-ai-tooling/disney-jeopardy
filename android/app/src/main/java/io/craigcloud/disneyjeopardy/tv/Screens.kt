@@ -50,7 +50,6 @@ import com.google.zxing.EncodeHintType
 import com.google.zxing.qrcode.QRCodeWriter
 
 val MODES = mapOf("mc" to "Multiple choice", "typed" to "Type / speak", "mixed" to "Mixed")
-fun hostLabel(s: GameState, id: String) = if (id == "draft") "Vote each game" else s.hosts?.firstOrNull { it.id == id }?.name ?: id
 
 @Composable
 fun Badge(t: String) = Box(Modifier.clip(RoundedCornerShape(50)).background(Gold).padding(horizontal = .55f.vw, vertical = .1f.vw)) {
@@ -99,7 +98,7 @@ fun Lobby(ctl: Controller, s: GameState, mem: FocusMemory) {
                 TvButton("Surprise me", "shuffle", mem, secondary = true) { ctl.send("shuffle") }
                 TvButton("Settings", "settings", mem, secondary = true) { ctl.openOverlay(Overlay.settings) }
             }
-            Txt("${MODES[set.mode] ?: set.mode} answers · Wrong answers ${if (set.negatives) "lose $" else "cost nothing"} · Host voice ${if (set.voice) "on" else "off"} · Host: ${hostLabel(s, set.host)}",
+            Txt("${MODES[set.mode] ?: set.mode} answers · Wrong answers ${if (set.negatives) "lose $" else "cost nothing"} · Host voice ${if (set.voice) "on" else "off"}",
                 1.05f, color = Color(0xCCFFFFFF), weight = FontWeight.Normal)
         }
         JoinCard(ctl, s)
@@ -193,7 +192,6 @@ fun SettingsPanel(ctl: Controller, s: GameState, mem: FocusMemory) {
                     for ((v, l) in listOf("off" to "None", "light" to "Light", "full" to "Full")) Opt("narr:$v", l, set.narration == v) { it.copy(narration = v, voice = v != "off") }
                 }
             SetRow("Host voice") { Opt("voice:1", "On", set.voice) { it.copy(voice = true, narration = if (it.narration == "off") "light" else it.narration) }; Opt("voice:0", "Off", !set.voice) { it.copy(voice = false, narration = "off") } }
-            SetRow("Host") { (listOf("draft") + s.hosts.orEmpty().map { it.id }).forEach { id -> Opt("host:$id", hostLabel(s, id), set.host == id) { it.copy(host = id) } } }
             Txt("Players can turn on \"always multiple choice\" or become moderator on their phones.", 1f, Modifier.padding(top = 1.vw), color = Color(0xBBFFFFFF), weight = FontWeight.Normal)
             Spacer(Modifier.height(1.4f.vw))
             TvButton("Done", "close", mem) { ctl.closeOverlay() }
@@ -209,39 +207,16 @@ fun Center(content: @Composable androidx.compose.foundation.layout.ColumnScope.(
 fun Subtitle(t: String, size: Float = 1.9f) = Txt(t, size, Modifier.padding(vertical = .4f.vw).width(70.vw), weight = FontWeight.Bold)
 
 @Composable
-fun HostDraft(ctl: Controller, s: GameState, mem: FocusMemory) {
-    val sp = ctl.speaking?.tag
-    val talking = if (ctl.pitchIdx in 0..5 && sp?.startsWith("pitch:") == true) sp.substring(6).toIntOrNull() ?: -1 else -1
-    mem.default = "draftDone"
-    Center {
-        GoldText("PICK TONIGHT'S HOST!", 3.6f)
-        Subtitle("Vote on your phones · ${s.hosts.orEmpty().sumOf { it.votes }}/${s.players.count { it.online }} votes")
-        Row(Modifier.padding(vertical = 1.vw), horizontalArrangement = Arrangement.spacedBy(1.2f.vw)) {
-            s.hosts.orEmpty().forEachIndexed { i, h ->
-                val on = i == talking
-                val shape = RoundedCornerShape(1.4f.vw)
-                Column(Modifier.width(14.vw).scale(if (on) 1.08f else 1f).shadow(if (on) 2.vw else .8f.vw, shape, spotColor = Gold).background(Card, shape)
-                    .border(.25f.vw, if (on) Gold else Gold.copy(alpha = .5f), shape).clip(shape), horizontalAlignment = Alignment.CenterHorizontally) {
-                    Img(h.img, Modifier.fillMaxWidth().aspectRatio(1f))
-                    Txt(h.name, 1.3f, Modifier.padding(top = .4f.vw), maxLines = 1)
-                    Txt("★".repeat(h.votes), 1.6f, Modifier.padding(bottom = .4f.vw).height(2.2f.vw), color = Gold)
-                }
-            }
-        }
-        TvButton("Done voting ▶", "draftDone", mem) { ctl.send("draftDone") }
-    }
-}
-
-@Composable
 fun ColdOpen(ctl: Controller, s: GameState, mem: FocusMemory) {
     mem.default = "next"
-    Center {
-        HostCam(ctl, s.host?.anim, s.host?.img, 30.vw)
+    // Chet's cold-open clip enters on the right, so the transcript keeps to the left of him.
+    Box(Modifier.fillMaxWidth().padding(end = 40.vw)) { Center {
+        Spacer(Modifier.height(30.vw))
         GoldText(s.host?.name ?: "", 3.4f, Modifier.padding(top = 1.vw))
         Subtitle(ctl.speaking?.text ?: "")
         Spacer(Modifier.height(1.vw))
         TvButton("Skip ▶", "next", mem) { ctl.send("next") }
-    }
+    } }
 }
 
 @Composable
