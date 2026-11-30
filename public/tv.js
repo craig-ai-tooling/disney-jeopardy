@@ -133,7 +133,8 @@ const sock = new Socket({ role: 'tv', tv: tvId }, (m) => {
   if (m.t === 'state') {
     // While a pick zooms, later states queue up behind the frozen board; prev stays the board for effects().
     if (pickHold) { S = m; return; }
-    if (m.phase !== 'board') document.body.classList.remove('remote');
+    // Each new board turn starts unlit until the viewer drives the board again.
+    if (m.phase !== 'board' || S?.phase !== 'board') document.body.classList.remove('remote');
     const picked = S?.phase === 'board' && ['reading', 'ddWager'].includes(m.phase) && m.clue;
     prev = S || {}; S = m;
     if (!picked || !pickZoom()) render();
