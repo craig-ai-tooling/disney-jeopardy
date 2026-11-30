@@ -166,28 +166,3 @@ fun Flash(ctl: Controller) {
     if (a.value > 0f) Box(Modifier.fillMaxSize().alpha(a.value).background(
         Brush.radialGradient(listOf(Color.Transparent, if (ctl.flash == "correct") Color(0xFFFFC61A) else Color(0xFFFF2A2A)), radius = 1600f)))
 }
-
-/**
- * Animated host: four muted, always-looping players (idle/talk/celebrate/wrong) stacked on TextureViews; switching
- * mood just crossfades alpha, so the loops never stall or restart.
- */
-@Composable
-fun HostCam(ctl: Controller, anim: String?, still: String?, size: Dp, modifier: Modifier = Modifier, label: String? = null) {
-    val ctx = LocalContext.current
-    Box(modifier.height(size).widthIn(max = size * 1.78f).clip(RoundedCornerShape(size * .08f))
-        .border(size * .02f, Gold, RoundedCornerShape(size * .08f)).background(Navy)) {
-        if (anim == null) { Img(still, Modifier.fillMaxSize()); return@Box }
-        val players = remember(anim) { Mood.entries.associateWith { MediaCache.player(ctx).apply { volume = 0f; repeatMode = Player.REPEAT_MODE_ONE } } }
-        DisposableEffect(anim) {
-            for ((m, p) in players) MediaCache.item(ctl.abs("$anim-${m.name}.mp4")!!) { p.setMediaItem(it); p.prepare(); p.play() }
-            onDispose { players.values.forEach(ExoPlayer::release) }
-        }
-        for ((m, p) in players) {
-            val a by animateFloatAsState(if (ctl.mood == m) 1f else 0f, tween(260, easing = LinearEasing), label = "mood")
-            AndroidView({ TextureView(it).also(p::setVideoTextureView) }, Modifier.fillMaxSize().alpha(if (m == Mood.idle) 1f else a))
-        }
-        if (label != null) Box(Modifier.align(Alignment.BottomCenter).fillMaxWidth().background(Brush.verticalGradient(listOf(Color.Transparent, Color(0xE6050A2A))))) {
-            Txt(label, .9f, Modifier.align(Alignment.Center).padding(vertical = .2f.vw), weight = FontWeight.Black)
-        }
-    }
-}

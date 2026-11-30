@@ -31,7 +31,7 @@ data class GameState(
 @Serializable data class HostChoice(val id: String = "", val name: String = "", val img: String? = null, val votes: Int = 0)
 @Serializable data class Settings(
     val mode: String = "mixed", val moderator: String? = null, val negatives: Boolean = true,
-    val voice: Boolean = true, val host: String = "draft", val buzzMs: Int = 9000,
+    val voice: Boolean = true, val host: String = "chet", val buzzMs: Int = 9000,
     val autoAdvance: Boolean = true, val narration: String = "light",
 )
 @Serializable data class Player(
@@ -67,7 +67,8 @@ data class GameState(
     val answerShown: Boolean = false, val answer: String? = null, val response: String? = null, val reveal: String? = null,
     val results: List<Result> = emptyList(), val wagers: Map<String, Int> = emptyMap(),
 )
-@Serializable data class Say(val text: String = "", val tag: String? = null, val url: String? = null)
+@Serializable data class Say(val text: String = "", val tag: String? = null, val url: String? = null, val moment: Moment? = null)
+@Serializable data class Moment(val id: String = "", val src: String = "", val w: Int = 0, val h: Int = 0, val ms: Long = 0, val side: String = "right")
 @Serializable data class ApkInfo(val versionCode: Int = 0, val versionName: String = "")
 @Serializable data class Info(val joinBase: String? = null, val voice: Boolean = false, val apk: ApkInfo? = null)
 

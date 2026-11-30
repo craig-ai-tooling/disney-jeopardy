@@ -278,13 +278,13 @@ fun ClueScreen(ctl: Controller, s: GameState, mem: FocusMemory) {
 fun DdWager(ctl: Controller, s: GameState) {
     val a = remember { Animatable(.2f) }
     LaunchedEffect(Unit) { a.animateTo(1f, tween(700, easing = CubicBezierEasing(.2f, 1.6f, .4f, 1f))) }
-    Center {
+    Box(Modifier.fillMaxSize().padding(start = 28.vw)) { Center {
         Box(Modifier.scale(a.value), contentAlignment = Alignment.Center) {
-            Img(themeAsset("theme/daily-double.webp"), Modifier.width(56.vw).aspectRatio(16f / 9), androidx.compose.ui.layout.ContentScale.Fit)
+            Img(themeAsset("theme/daily-double.webp"), Modifier.width(46.vw).aspectRatio(16f / 9), androidx.compose.ui.layout.ContentScale.Fit)
         }
         GoldText("DAILY DOUBLE!", 5f)
         Txt("${s.players.firstOrNull { it.id == s.control }?.name ?: "?"} is making a wager…", 2.6f, weight = FontWeight.Bold)
-    }
+    } }
 }
 
 private val WHEEL = listOf(0xFFE53935, 0xFFFB8C00, 0xFFFDD835, 0xFF43A047, 0xFF1E88E5, 0xFF8E24AA).map { Color(it) }
