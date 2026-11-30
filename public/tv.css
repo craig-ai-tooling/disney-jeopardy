@@ -83,7 +83,8 @@ button.opt { font-size: 1.15vw; padding: .5vw 1.3vw; }
 .cell { font: 4.2vw/1 Anton, 'Luckiest Guy', sans-serif; color: #ffcb2e; letter-spacing: .02em; text-shadow: .22vw .22vw 0 #000, 0 0 1.4vw rgba(255,190,40,.35); cursor: pointer; transition: transform .12s, filter .12s; }
 .cell span { position: relative; z-index: 1; }
 .cell.used { cursor: default; background: radial-gradient(ellipse 85% 75% at 50% 42%, #12308c, #071650 75%, #030a2c); }
-.cell:focus { transform: scale(1.07); z-index: 3; filter: brightness(1.22); border-color: #fff8d8; box-shadow: 0 0 0 .2vw #ffe27a, 0 0 2.4vw .8vw rgba(255,214,90,.8), inset 0 0 1.4vw rgba(0,0,12,.5); }
+/* Focus starts on the first clue; it only shows once the viewer drives the board with the remote. */
+body.remote .cell:focus { transform: scale(1.07); z-index: 3; filter: brightness(1.22); border-color: #fff8d8; box-shadow: 0 0 0 .2vw #ffe27a, 0 0 2.4vw .8vw rgba(255,214,90,.8), inset 0 0 1.4vw rgba(0,0,12,.5); }
 .pickhint { text-align: center; margin-top: .2vw; }
 /* scores: contestant lecterns */
 .scores { display: flex; flex-wrap: wrap; gap: 1vw; justify-content: center; padding: .7vw 0 1.1vw; }
@@ -227,14 +228,15 @@ button.opt { font-size: 1.15vw; padding: .5vw 1.3vw; }
 .pickzoom { position: fixed; inset: 0; z-index: 60; pointer-events: none; transition: opacity .45s; }
 .pickzoom.out { opacity: 0; }
 .pztile { position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; border: .3vw solid #ffd34d; border-radius: .4vw; overflow: hidden;
-  background: radial-gradient(ellipse 85% 75% at 50% 42%, #4c7bff, #1238d6 42%, #071c8c 80%, #04104f); animation: pzblink .2s steps(1) 3;
-  transition: left .55s cubic-bezier(.5,0,.3,1), top .55s cubic-bezier(.5,0,.3,1), width .55s cubic-bezier(.5,0,.3,1), height .55s cubic-bezier(.5,0,.3,1), border-radius .55s; }
-.pickzoom.grow .pztile { left: 0 !important; top: 0 !important; width: 100vw !important; height: 100vh !important; border-radius: 0; }
+  background: radial-gradient(ellipse 85% 75% at 50% 42%, #b4cbff, #5a86ff 40%, #2f5cff 75%, #1a3fd0); border-color: #fff4c4;
+  box-shadow: 0 0 3vw 1vw rgba(120,170,255,.85), inset 0 0 2vw rgba(255,255,255,.45); animation: pzlit .65s ease-out;
+  transition: filter .55s, box-shadow .55s, left .55s cubic-bezier(.5,0,.3,1), top .55s cubic-bezier(.5,0,.3,1), width .55s cubic-bezier(.5,0,.3,1), height .55s cubic-bezier(.5,0,.3,1), border-radius .55s; }
+.pickzoom.grow .pztile { filter: brightness(.7); box-shadow: none; left: 0 !important; top: 0 !important; width: 100vw !important; height: 100vh !important; border-radius: 0; }
 .pzcat { font: 1.4vw/1.1 'Luckiest Guy'; text-transform: uppercase; color: #fff; text-shadow: .15vw .15vw 0 #000; opacity: 0; transition: font-size .55s, opacity .4s; padding: 0 2vw; }
 .pzval { font: 4.2vw/1 Anton, 'Luckiest Guy', sans-serif; color: #ffcb2e; text-shadow: .22vw .22vw 0 #000; transition: font-size .55s; }
 .pickzoom.grow .pzcat { font-size: 4vw; opacity: 1; }
 .pickzoom.grow .pzval { font-size: 9vw; }
 .pzbanner { position: absolute; left: 50%; bottom: 7vw; transform: translateX(-50%); max-width: 80vw; padding: .8vw 2vw; border-radius: 1vw; background: rgba(6,18,96,.92); border: .25vw solid #ffd34d;
   font: 2.4vw/1.2 'Luckiest Guy'; text-transform: uppercase; color: #fff; text-align: center; animation: pzbanner 1.25s both; }
-@keyframes pzblink { 50% { filter: brightness(2.2); } }
+@keyframes pzlit { 0% { filter: brightness(1.9); } 100% { filter: brightness(1); } }
 @keyframes pzbanner { 0% { opacity: 0; transform: translateX(-50%) scale(.8); } 12%, 80% { opacity: 1; transform: translateX(-50%) scale(1); } 100% { opacity: 0; } }

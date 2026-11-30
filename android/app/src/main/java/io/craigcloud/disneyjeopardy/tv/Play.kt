@@ -120,11 +120,13 @@ fun BoardScreen(ctl: Controller, s: GameState, mem: FocusMemory) {
 @Composable
 private fun Cell(ctl: Controller, q: CellInfo, mem: FocusMemory) {
     var f by remember { mutableStateOf(false) }
+    // Focus starts on the first clue; it only shows once the viewer drives the board with the remote.
+    val lit = f && mem.user
     Box(Modifier.fillMaxSize().onGloballyPositioned { ctl.cells[q.id] = it.boundsInRoot() }.then(mem.item("pick:${q.id}")).onFocusChanged { f = it.isFocused }
         .tvClickable { mem.chose("pick:${q.id}"); ctl.send("pick", "clue" to q.id) }
-        .background(if (f) Brush.radialGradient(listOf(Color(0xFF4C7BFF), Color(0xFF1438B8))) else Brush.radialGradient(listOf(Color(0xFF2457F5), Color(0xFF071A7C))))
-        .then(if (f) Modifier.border(.3f.vw, Color.White) else Modifier).glass(), contentAlignment = Alignment.Center) {
-        Box(Modifier.scale(if (f) 1.12f else 1f)) {
+        .background(if (lit) Brush.radialGradient(listOf(Color(0xFF4C7BFF), Color(0xFF1438B8))) else Brush.radialGradient(listOf(Color(0xFF2457F5), Color(0xFF071A7C))))
+        .then(if (lit) Modifier.border(.3f.vw, Color.White) else Modifier).glass(), contentAlignment = Alignment.Center) {
+        Box(Modifier.scale(if (lit) 1.12f else 1f)) {
             Txt("$${q.value}", 4.2f, Modifier.offset(.22f), color = Color.Black, family = Anton, weight = FontWeight.Normal, shadow = false)
             Txt("$${q.value}", 4.2f, color = Color(0xFFFFCB2E), family = Anton, weight = FontWeight.Normal, shadow = false)
         }
