@@ -147,6 +147,8 @@ class Controller(private val ctx: Context, tvId: String) {
         val pp = p?.phase
         if (s.players.size > (p?.players?.size ?: 0) && pp != null) sfx.play("join")
         if (ph != pp) {
+            // Each new board turn starts unlit until the viewer drives the board again.
+            if (ph == "board") mems["board"]?.reset()
             val picked = pp == "board" && (ph == "reading" || ph == "ddWager") && s.clue != null && p != null
             if (picked) startPick(s, p!!) else if (ph != "reading" && ph != "ddWager") pickFx = null
             if (ph == "buzzing") sfx.play("open")
