@@ -395,6 +395,7 @@ fun Podium(ctl: Controller, s: GameState, mem: FocusMemory) {
                 rest.forEachIndexed { i, p -> Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(.4f.vw)) {
                     Txt("${i + 4}.", 1.4f); Avatar(p.avatar, 2.4f.vw, parseColor(p.color)); Txt("${p.name} · ${money(p.score)}", 1.4f) } }
             }
+            HallOfFame(s.highScores, Modifier.padding(top = 1.vw), row = true)
             Box(Modifier.padding(vertical = 1.4f.vw)) { TvButton("Play another episode ▶", "newGame", mem) { ctl.send("newGame") } }
         }
     }

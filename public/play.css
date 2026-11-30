@@ -115,3 +115,8 @@ body.done::before { background: radial-gradient(circle at 50% 28%, rgba(120,150,
 @keyframes rise { from { transform: translateY(20px); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes shake { 0%, 100% { transform: none; } 20%, 60% { transform: translateX(-10px); } 40%, 80% { transform: translateX(10px); } }
 @media (prefers-reduced-motion: reduce) { .hero .burst, .hero .word, .hero .delta, .medal { animation: none; } }
+
+.hof { margin-top: 12px; }
+.hof .hoft { font: 18px 'Luckiest Guy'; color: var(--gold); text-align: center; letter-spacing: .04em; }
+.hof .newhs { color: #fff; animation: pulse 1.2s infinite; }
+.hof .li small { display: block; font-size: 12px; font-weight: 700; opacity: .65; }

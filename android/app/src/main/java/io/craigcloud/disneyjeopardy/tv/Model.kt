@@ -24,6 +24,7 @@ data class GameState(
     @SerialName("final") val fin: Final? = null,
     val boards: List<BoardSummary>? = null,
     val prefetch: List<String>? = null,
+    val highScores: List<HighScore>? = null,
 )
 
 @Serializable data class Host(val id: String = "", val name: String = "", val img: String? = null, val anim: String? = null)
@@ -55,6 +56,7 @@ data class GameState(
     val answer: String? = null, val response: String? = null, val reveal: String? = null, val results: List<Result> = emptyList(),
     val buzzOrder: List<Buzz> = emptyList(),
 )
+@Serializable data class HighScore(val name: String = "", val score: Int = 0, val avatar: String? = null, val color: String = "#ffcf3f", val board: String = "", val at: Long = 0, val isNew: Boolean = false)
 @Serializable data class Buzz(val pid: String = "", val rt: Int = 0)
 @Serializable data class Ruling(val pid: String = "", val heard: String? = null, val by: String = "vote", val voters: List<String> = emptyList(), val votes: Int = 0, val challenge: Boolean = false)
 @Serializable data class LastRuling(val pid: String? = null, val accept: Boolean = false, val yes: Int = 0, val no: Int = 0)

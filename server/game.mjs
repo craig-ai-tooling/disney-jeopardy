@@ -705,7 +705,14 @@ export class Room {
   podium() {
     this.clearTimer();
     this.phase = 'podium';
-    this.moment('podium', line('podium'), true);
+    const at = Date.now();
+    this.podiumAt = at;
+    const made = this.rooms.store.addScores(this.tvId, [...this.players.values()].map((p) => ({ name: p.name, score: p.score, avatar: p.avatar, color: p.color, board: this.board?.title || '', at })));
+    const top = made.find((e) => this.rooms.store.highScores(this.tvId)[0] === e);
+    const fame = top ? `And that's a brand-new all-time high score for ${top.name}!` : made.length ? `${made.map((e) => e.name).join(' and ')} just made the Hall of Fame!` : '';
+    const clipMs = this.moment('podium', `${line('podium')}${fame ? ` ${fame}` : ''}`, true);
+    // The podium clip has its own soundtrack, so the Hall of Fame call-out follows once it ends.
+    if (clipMs && fame) setTimeout(() => this.phase === 'podium' && this.podiumAt === at && this.say(fame), clipMs + 300);
     this.broadcast();
   }
 
@@ -720,12 +727,12 @@ export class Room {
   moment(kind, fallback, wait, tag) {
     const voiced = this.settings.voice && this.settings.narration !== 'off';
     const m = voiced && this.tv && this.host?.id === 'chet' && pickMoment(kind, this.seenMoments ||= new Set());
-    if (!m) return this.say(fallback, wait, tag);
+    if (!m) { this.say(fallback, wait, tag); return 0; }
     // A line still waiting on ElevenLabs must not land after (and replace) this clip.
     this.momentGen = this.sayGen = (this.sayGen || 0) + 1;
     // `url` is the same clip, so TV apps that predate moments still play the line's audio.
     this.sendTo(this.tv, { t: 'say', text: plain(m.text), tag: tag || null, url: m.src, moment: { id: m.id, src: m.src, w: m.w, h: m.h, ms: m.ms, side: m.side } });
-    return null;
+    return m.ms || 1;
   }
 
   // Narration goes to the TV only. `wait` means the TV should report readDone when it finishes speaking.
@@ -779,6 +786,7 @@ export class Room {
       lastRuling: this.lastRuling?.done ? { pid: this.lastRuling.res.pid, ...this.lastRuling.done } : null,
       final: this.final && this.publicFinal(),
       stats: { boards: this.rooms.content.boards.length },
+      highScores: this.phase === 'lobby' || this.phase === 'podium' ? this.rooms.store.highScores(this.tvId).map((e) => ({ ...e, isNew: this.phase === 'podium' && e.at === this.podiumAt })) : null,
     };
     if (role === 'tv') {
       s.boards = this.boardList();

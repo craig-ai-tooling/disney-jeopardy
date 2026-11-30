@@ -306,6 +306,13 @@ function countUp() {
   requestAnimationFrame(f);
 }
 
+function hallOfFame() {
+  const hs = S.highScores || [];
+  if (!hs.length) return '';
+  const d = (at) => new Date(at).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+  return `<div class="card list hof"><div class="hoft">Hall of Fame${hs.some((e) => e.isNew) ? ' · <span class="newhs">New high score!</span>' : ''}</div>${hs.map((e, i) => `<div class="li ${e.isNew ? 'me' : ''}"><b>${i + 1}</b>${avatarImg(e.avatar)}<span>${esc(e.name)}<small>${d(e.at)}</small></span><em>${money(e.score)}</em></div>`).join('')}</div>`;
+}
+
 function render() {
   if (!S || !me) return;
   const ph = S.phase; const c = S.clue; const F = S.final;
@@ -341,8 +348,10 @@ function render() {
     document.body.classList.add(rank === 1 ? 'win' : 'done');
     h = `${top()}<div class="medal r${Math.min(rank, 4)}"><span>${ORD(rank)}</span></div><h2 class="gold">${rank === 1 ? 'CHAMPION!' : `You finished ${ORD(rank)}!`}</h2>
       <div class="card list">${order.map((p, i) => `<div class="li ${p.id === me ? 'me' : ''}"><b>${i + 1}</b>${avatarImg(p.avatar)}<span>${esc(p.name)}</span><em>${money(p.score)}</em></div>`).join('')}</div>
+      ${hallOfFame()}
       ${S.captain === me ? '<button id="again">Play another episode</button>' : ''}`;
   }
+  if (ph === 'lobby') h += hallOfFame();
   if (ph !== 'reveal' && ph !== 'podium') document.body.classList.remove('win', 'lose', 'close', 'done');
   app.innerHTML = h;
   clock();

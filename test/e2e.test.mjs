@@ -65,6 +65,8 @@ test('full game: lobby -> clues -> final -> podium', { timeout: 60000 }, async (
     assert.ok(firstAnswerers.size > 0, 'no buzz-ins recorded');
     assert.deepEqual([...firstAnswerers], [states.Ana.you]);
     assert.ok(buzzOrders.some((o) => o[0].pid === states.Ana.you && o.length === 2 && o[0].rt <= o[1].rt), 'buzz order lists both buzzers, fastest first');
+    assert.ok(Array.isArray(tv.highScores), 'podium sends the hall of fame');
+    assert.ok(tv.highScores.every((e) => e.score > 0 && e.at && e.name), 'hall of fame entries have name, score and date');
     assert.equal(finalEntrants, 2, 'everyone plays Final Jeopardy, even at $0 or below');
     assert.ok(!/Error|at .*\.mjs/.test(log), log);
   } finally { srv.kill(); }
