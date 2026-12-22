@@ -4,7 +4,7 @@ const app = $('#app');
 const code = (new URLSearchParams(location.search).get('code') || location.pathname.split('/').filter(Boolean).pop() || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
 const key = `dj:${code}`;
 const saved = JSON.parse(localStorage[key] || '{}');
-let S = null, me = saved.pid || null, sock = null, draft = '', recording = null, lastPhase = '', micBusy = false;
+let S = null, me = saved.pid || null, seatKey = saved.key || null, sock = null, draft = '', recording = null, lastPhase = '', micBusy = false;
 const prefName = localStorage.djName || '';
 let avatar = localStorage.djAvatar || Object.keys(AVATARS)[Math.floor(Math.random() * 12)];
 
@@ -30,8 +30,8 @@ const mine = () => P(me);
 
 function connect(name) {
   sock = new Socket({ role: 'player', room: code }, (m) => {
-    if (m.t === 'open') send({ t: 'join', pid: me, name, avatar });
-    else if (m.t === 'joined') { me = m.pid; localStorage[key] = JSON.stringify({ pid: me }); }
+    if (m.t === 'open') send({ t: 'join', pid: me, key: seatKey, name, avatar });
+    else if (m.t === 'joined') { me = m.pid; seatKey = m.key; localStorage[key] = JSON.stringify({ pid: me, key: seatKey }); }
     else if (m.t === 'state') { const prevPhase = S?.phase; S = m; onPhase(prevPhase); render(); }
     else if (m.t === 'toast') toast(m.msg);
     else if (m.t === 'early') { toast('Too early! Locked for a moment. Wait for BUZZ!'); vibrate(200); const b = $('#buzz'); if (b) { b.classList.remove('early'); void b.offsetWidth; b.classList.add('early'); } }
@@ -181,7 +181,8 @@ function bindMic(btn) {
       status('Got it! Working out what you said<span class="dots"></span> (clock paused)', 'busy');
       const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 12000);
       try {
-        const r = await fetch(`/api/audio?room=${S.code}&pid=${me}`, { method: 'POST', headers: { 'content-type': blob.type }, body: blob, signal: ctl.signal });
+        const r = await fetch(`/api/audio?room=${S.code}&pid=${me}`, { method: 'POST', headers: { 'content-type': blob.type, 'x-seat-key': seatKey }, body: blob, signal: ctl.signal });
+        if (r.status === 409) return reset('Too late for that one!');
         if (!r.ok) throw new Error(r.status);
         const { text } = await r.json();
         if (text) reset(null, text); else reset("Didn't catch that. Try again or type it!");

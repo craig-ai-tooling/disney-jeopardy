@@ -89,6 +89,20 @@ function readBody(req, limit) {
   });
 }
 
+// Transcribes one spoken answer and plays it as the player's answer. The words are never logged: they are people talking at home.
+async function hear(req, room, player) {
+  const audio = await readBody(req, 1024 * 1024);
+  const q = room.phase === 'finalThink' ? room.final?.chosen : room.clue?.q;
+  const hints = q ? [...new Set([q.answer, ...(q.accept || []), ...(q.choices || [])])] : [];
+  room.holdAnswer(player);
+  const { text, ms } = await transcribe(audio, req.headers['content-type'] || 'audio/webm', hints);
+  console.log(`stt ${ms}ms room=${room.code} ${text ? `-> ${q ? judge(text, q).verdict : 'wrong'}` : 'silence'}`);
+  // Silence isn't an answer: the player can try again or type before the clock runs out.
+  if (text) room.onPlayer(player.ws || { pid: player.id }, { t: 'answer', text, spoken: true });
+  else room.resumeAnswer(player);
+  return { text, ms };
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
   const p = url.pathname;
@@ -106,27 +120,16 @@ const server = http.createServer(async (req, res) => {
     if (p === '/api/audio' && req.method === 'POST') {
       const room = rooms.get(url.searchParams.get('room'));
       const pid = url.searchParams.get('pid');
-      const player = room?.players.get(pid);
+      const player = room?.seat(pid, req.headers['x-seat-key']);
       if (!player) return json(res, 403, { error: 'not in room' });
       if (!sttEnabled()) return json(res, 503, { error: 'stt disabled' });
-      const audio = await readBody(req, 4 * 1024 * 1024);
-      const q = room.phase === 'finalThink' ? room.final?.chosen : room.clue?.q;
-      const hints = q ? [...new Set([q.answer, ...(q.accept || []), ...(q.choices || [])])] : [];
-      room.holdAnswer?.(player);
-      const resume = () => room.resumeAnswer?.(player);
-      let out;
-      try { out = await transcribe(audio, req.headers['content-type'] || 'audio/webm', hints); } catch (e) {
+      if (player.hearing || !room.canSpeak(player)) return json(res, 409, { error: 'not your turn to answer' });
+      player.hearing = true;
+      try { return json(res, 200, await hear(req, room, player)); } catch (e) {
         console.error(`stt failed room=${room.code}: ${e.cause?.code || e.message}`);
-        resume();
+        room.resumeAnswer(player);
         return json(res, 503, { error: 'stt unavailable' });
-      }
-      const { text, ms } = out;
-      const verdict = q && text ? judge(text, q).verdict : 'wrong';
-      console.log(`stt ${ms}ms room=${room.code} "${text}" -> ${verdict}`);
-      // Silence isn't an answer: the player can try again or type before the clock runs out.
-      if (text) room.onPlayer(player.ws || { pid }, { t: 'answer', text, spoken: true });
-      else resume();
-      return json(res, 200, { text, ms });
+      } finally { player.hearing = false; }
     }
     if (p.startsWith('/m/')) { const f = media.map.get(p.slice(3)); return f ? sendFile(req, res, f, 'public, max-age=86400') : notFound(res); }
     if (p.startsWith('/voice/')) { const f = safeJoin(voice.dir, p.slice(7)); return f ? sendFile(req, res, f, 'public, max-age=31536000, immutable') : notFound(res); }
