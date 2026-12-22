@@ -3,6 +3,7 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { pipeline } from 'node:stream';
 import { WebSocketServer } from 'ws';
 import QRCode from 'qrcode';
 import { loadContent, ROOT } from './content.mjs';
@@ -48,25 +49,30 @@ setInterval(() => { rooms.sweep(); missedCodes.sweep(); newTvs.sweep(); }, 600e3
 voice.prefetch(allLines().filter((l) => !l.includes('${')).map((l) => [l, 'host']));
 console.log(`content: ${content.boards.length} boards, ${content.finals.length} finals; voice ${voice.disabled ? 'off' : 'on'}; stt ${sttEnabled() ? 'on' : 'off'}`);
 
+// pipeline() closes the file when the client goes away mid-download (TVs do this on every seek); pipe() would leave it open.
+const stream = (file, res, opts) => pipeline(fs.createReadStream(file, opts), res, (e) => { if (e && e.code !== 'ERR_STREAM_PREMATURE_CLOSE') console.error(`send ${path.basename(file)}: ${e.message}`); });
+
 function sendFile(req, res, file, cache = 'public, max-age=300') {
   fs.stat(file, (err, st) => {
     if (err || !st.isFile()) return notFound(res);
     const type = MIME[path.extname(file).toLowerCase()] || 'application/octet-stream';
-    const range = req.headers.range && /bytes=(\d*)-(\d*)/.exec(req.headers.range);
-    const headers = { 'content-type': type, 'cache-control': cache, 'accept-ranges': 'bytes', 'last-modified': st.mtime.toUTCString() };
+    const range = /^bytes=(?!-$)(\d*)-(\d*)$/.exec(req.headers.range || '');
+    const headers = { 'content-type': type, 'cache-control': cache, 'accept-ranges': 'bytes', 'x-content-type-options': 'nosniff', 'last-modified': st.mtime.toUTCString() };
     // Lets clients (the native TV app's HTTP cache) revalidate instead of re-downloading or showing stale art.
     const since = Date.parse(req.headers['if-modified-since'] || '');
     if (!range && since && Math.floor(st.mtimeMs / 1000) <= Math.floor(since / 1000)) { res.writeHead(304, headers); return res.end(); }
     if (range) {
-      const start = range[1] ? Number(range[1]) : 0;
-      const end = range[2] ? Math.min(Number(range[2]), st.size - 1) : st.size - 1;
+      // "bytes=-500" is the last 500 bytes.
+      const start = range[1] ? Number(range[1]) : Math.max(0, st.size - Number(range[2]));
+      const end = range[1] && range[2] ? Math.min(Number(range[2]), st.size - 1) : st.size - 1;
       if (!(start <= end && start < st.size)) { res.writeHead(416, { 'content-range': `bytes */${st.size}` }); return res.end(); }
       res.writeHead(206, { ...headers, 'content-range': `bytes ${start}-${end}/${st.size}`, 'content-length': end - start + 1 });
-      return fs.createReadStream(file, { start, end }).pipe(res);
+      if (req.method === 'HEAD') return res.end();
+      return stream(file, res, { start, end });
     }
     res.writeHead(200, { ...headers, 'content-length': st.size });
     if (req.method === 'HEAD') return res.end();
-    fs.createReadStream(file).pipe(res);
+    stream(file, res);
   });
 }
 // The served sideload APK (data dir first, then the bundled copy) and its optional version file
@@ -108,7 +114,7 @@ async function hear(req, room, player) {
 }
 
 const server = http.createServer(async (req, res) => {
-  const url = new URL(req.url, 'http://x');
+  let url; try { url = new URL(req.url, 'http://x'); } catch { return json(res, 400, { error: 'bad address' }); }
   const p = url.pathname;
   try {
     if (p === '/healthz') return json(res, 200, { ok: true, boards: content.boards.length, rooms: rooms.rooms.size });
@@ -149,12 +155,13 @@ const server = http.createServer(async (req, res) => {
     notFound(res);
   } catch (e) {
     console.error(`${p}: ${e.message}`);
-    if (!res.headersSent) json(res, 500, { error: e.message });
+    if (!res.headersSent) json(res, 500, { error: 'server error' });
   }
 });
 
 const wss = new WebSocketServer({ server, path: '/ws', maxPayload: 64 * 1024 });
 wss.on('connection', (ws, req) => {
+  ws.on('error', (e) => console.error(`ws: ${e.message}`)); // e.g. a message over maxPayload
   const url = new URL(req.url, 'http://x');
   const role = url.searchParams.get('role');
   const who = visitor(req);
