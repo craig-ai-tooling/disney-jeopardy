@@ -12,6 +12,7 @@ import { transcribe, sttEnabled } from './stt.mjs';
 import { judge } from './match.mjs';
 import { allLines } from './lines.mjs';
 import { Rooms } from './game.mjs';
+import { DistinctLimit, visitor } from './limits.mjs';
 
 const PORT = Number(process.env.PORT || 8080);
 const DATA = path.resolve(process.env.DATA_DIR || path.join(ROOT, '.data'));
@@ -40,7 +41,10 @@ let content = loadContent();
 const store = new Store(DATA);
 const voice = new Voice(DATA);
 const rooms = new Rooms({ content, store, voice, media });
-setInterval(() => rooms.sweep(), 600e3).unref();
+// Different room codes that missed, and new TVs, per visitor.
+const missedCodes = new DistinctLimit(20, 600e3);
+const newTvs = new DistinctLimit(20, 600e3);
+setInterval(() => { rooms.sweep(); missedCodes.sweep(); newTvs.sweep(); }, 600e3).unref();
 voice.prefetch(allLines().filter((l) => !l.includes('${')).map((l) => [l, 'host']));
 console.log(`content: ${content.boards.length} boards, ${content.finals.length} finals; voice ${voice.disabled ? 'off' : 'on'}; stt ${sttEnabled() ? 'on' : 'off'}`);
 
@@ -153,16 +157,25 @@ const wss = new WebSocketServer({ server, path: '/ws', maxPayload: 64 * 1024 });
 wss.on('connection', (ws, req) => {
   const url = new URL(req.url, 'http://x');
   const role = url.searchParams.get('role');
+  const who = visitor(req);
   let room = null;
   ws.isAlive = true;
   ws.on('pong', () => { ws.isAlive = true; });
   if (role === 'tv') {
     const tvId = String(url.searchParams.get('tv') || '').slice(0, 64) || crypto.randomUUID();
+    const refuse = () => { ws.send(JSON.stringify({ t: 'error', code: 'busy', msg: 'The game server is busy. Try again in a few minutes.' })); return ws.close(1013); };
+    if (!rooms.hasTv(tvId)) {
+      if (newTvs.full(who)) return refuse();
+      newTvs.add(who, tvId);
+    }
     room = rooms.forTv(tvId);
+    if (!room) return refuse();
     room.attachTv(ws);
   } else {
-    room = rooms.get(url.searchParams.get('room'));
-    if (!room) { ws.send(JSON.stringify({ t: 'error', code: 'noroom', msg: 'That room code does not exist. Check the TV!' })); return ws.close(); }
+    const code = String(url.searchParams.get('room') || '').toUpperCase().slice(0, 8);
+    if (missedCodes.full(who)) { ws.send(JSON.stringify({ t: 'error', code: 'slow', msg: 'Too many wrong room codes. Wait 10 minutes and check the TV.' })); return ws.close(); }
+    room = rooms.get(code);
+    if (!room) { missedCodes.add(who, code); ws.send(JSON.stringify({ t: 'error', code: 'noroom', msg: 'That room code does not exist. Check the TV!' })); return ws.close(); }
   }
   ws.on('message', (data) => {
     let m; try { m = JSON.parse(data); } catch { return; }
