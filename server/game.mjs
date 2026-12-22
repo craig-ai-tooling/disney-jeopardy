@@ -113,13 +113,19 @@ export class Room {
     this.broadcast();
   }
 
-  join(ws, { pid, name, avatar }) {
+  // Every phone in the room can read player ids, so a seat is only given back to the phone that holds its key.
+  seat(pid, key) {
+    const p = this.players.get(pid);
+    return p && typeof key === 'string' && key === p.key ? p : null;
+  }
+
+  join(ws, { pid, key, name, avatar }) {
     this.touched = now();
-    let p = pid && this.players.get(pid);
+    let p = this.seat(pid, key) || this.players.get(ws.pid);
     if (!p) {
       if (this.players.size >= 12) return this.sendTo(ws, { t: 'error', msg: 'Room is full (12 players).' });
       const used = new Set([...this.players.values()].map((x) => x.color));
-      p = { id: id(), name: '', score: 0, color: COLORS.find((c) => !used.has(c)) || COLORS[0], avatar: AVATARS[this.players.size % AVATARS.length], alwaysMc: false, joined: now() };
+      p = { id: id(), key: id(18), name: '', score: 0, color: COLORS.find((c) => !used.has(c)) || COLORS[0], avatar: AVATARS[this.players.size % AVATARS.length], alwaysMc: false, joined: now() };
       this.players.set(p.id, p);
       this.chatter() && this.say(`${plain(name) || 'A new player'} has entered the game!`, false);
     }
@@ -128,7 +134,7 @@ export class Room {
     if (p.ws && p.ws !== ws) try { p.ws.close(4000, 'replaced'); } catch {}
     p.ws = ws;
     ws.pid = p.id;
-    this.sendTo(ws, { t: 'joined', pid: p.id, code: this.code });
+    this.sendTo(ws, { t: 'joined', pid: p.id, key: p.key, code: this.code });
     this.broadcast();
   }
 
@@ -417,6 +423,12 @@ export class Room {
     this.phase = 'answering';
     this.setTimer(c.mode === 'mc' ? T.answer : T.answerTyped, () => this.answer(p, { timeout: true }));
     this.broadcast();
+  }
+
+  // Whether a recording from this player would be judged right now: their typed/spoken turn, or an open Final answer.
+  canSpeak(p) {
+    if (this.phase === 'answering') return this.clue?.answerer === p.id && this.clue.mode !== 'mc';
+    return this.phase === 'finalThink' && this.final.entrants.has(p.id) && !this.final.answers.has(p.id) && this.answerMode(p) !== 'mc';
   }
 
   // The answer clock stops while the answerer is talking or their recording is being transcribed.
