@@ -17,6 +17,9 @@ const core = (t) => plain(t).toLowerCase().replace(/^(a|an|the)\s+/, '').replace
 const mentions = (text, q) => { const t = ` ${core(text).replace(/\s+/g, ' ')} `; return [q.answer, ...(q.accept || [])].map(core).some((a) => a && t.includes(` ${a.replace(/\s+/g, ' ')} `)); };
 const hype = (t) => (!t || /^\s*\[/.test(t) ? t : `${HYPE[t.length % HYPE.length]} ${t}`);
 const BUZZ_WINDOW = 250;
+const MAX_ROOMS = Number(process.env.MAX_ROOMS || 2000);
+const EMPTY_ROOM_MS = 15 * 60e3; // no TV and nobody ever joined
+const cleanName = (n) => String(n ?? '').replace(/[\[\]\u0000-\u001f\u007f\u200b\u200c\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, '').replace(/\s+/g, ' ').trim().slice(0, 16).trim();
 const NARRATION = ['off', 'light', 'full'];
 const T = { buzz: 9000, answer: 15000, answerTyped: 22000, ddWager: 25000, finalWager: 35000, finalThink: 35000, ruling: 20000, reveal: 6000, earlyLock: 300, draft: 30000, pick: 1600, ddSting: 1800 };
 
@@ -35,15 +38,18 @@ export class Rooms {
       if (!this.rooms.has(c)) return c;
     }
   }
+  hasTv(tvId) { return [...this.rooms.values()].some((r) => r.tvId === tvId); }
   forTv(tvId) {
     for (const r of this.rooms.values()) if (r.tvId === tvId) return r;
+    if (this.rooms.size >= MAX_ROOMS) this.sweep();
+    if (this.rooms.size >= MAX_ROOMS) return null;
     const r = new Room(this, this.newCode(), tvId);
     this.rooms.set(r.code, r);
     return r;
   }
   get(code) { return this.rooms.get(String(code || '').toUpperCase()); }
   sweep() {
-    for (const [c, r] of this.rooms) if (!r.tv && ![...r.players.values()].some((p) => p.ws) && now() - r.touched > 6 * 3600e3) { r.clearTimer(); this.rooms.delete(c); }
+    for (const [c, r] of this.rooms) if (!r.tv && ![...r.players.values()].some((p) => p.ws) && now() - r.touched > (r.players.size ? 6 * 3600e3 : EMPTY_ROOM_MS)) { r.clearTimer(); this.rooms.delete(c); }
   }
 }
 
@@ -121,15 +127,17 @@ export class Room {
 
   join(ws, { pid, key, name, avatar }) {
     this.touched = now();
+    name = cleanName(name);
     let p = this.seat(pid, key) || this.players.get(ws.pid);
     if (!p) {
       if (this.players.size >= 12) return this.sendTo(ws, { t: 'error', msg: 'Room is full (12 players).' });
       const used = new Set([...this.players.values()].map((x) => x.color));
       p = { id: id(), key: id(18), name: '', score: 0, color: COLORS.find((c) => !used.has(c)) || COLORS[0], avatar: AVATARS[this.players.size % AVATARS.length], alwaysMc: false, joined: now() };
       this.players.set(p.id, p);
-      this.chatter() && this.say(`${plain(name) || 'A new player'} has entered the game!`, false);
+      p.name = name;
+      this.chatter() && this.say(`${name || 'A new player'} has entered the game!`, false);
     }
-    p.name = String(name || p.name || 'Player').replace(/\s+/g, ' ').trim().slice(0, 16) || 'Player';
+    p.name = name || p.name || 'Player';
     if (AVATARS.includes(avatar)) p.avatar = avatar;
     if (p.ws && p.ws !== ws) try { p.ws.close(4000, 'replaced'); } catch {}
     p.ws = ws;
@@ -757,8 +765,9 @@ export class Room {
     const send = (url) => { if (this.momentGen > gen) return null; this.sendTo(this.tv, { ...msg, url: voiced ? url : null }); return voiced ? url : null; };
     const ready = voiced ? v.cached(text, voiceId) : null;
     if (ready || !voiced || v.disabled) return send(ready);
+    const personal = [...this.players.values()].some((p) => p.name && text.includes(p.name));
     // Wait for a fresh clip; if ElevenLabs never delivers, the TV shows the line as a subtitle only.
-    return Promise.race([v.get(text, voiceId), new Promise((r) => setTimeout(() => r(null), wait ? 9000 : 5000))]).then(send, () => send(null));
+    return Promise.race([v.get(text, voiceId, personal), new Promise((r) => setTimeout(() => r(null), wait ? 9000 : 5000))]).then(send, () => send(null));
   }
 
   publicClue() {
