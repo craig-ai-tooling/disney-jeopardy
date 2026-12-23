@@ -23,10 +23,33 @@ test('retrying one old code is one miss; trying codes in turn runs out until the
 });
 
 test('an allowance refills once per window', () => {
-  const a = new Allowance(100, 1000);
-  a.left(5000); a.spend(90);
-  assert.equal(a.left(5999), 10);
-  assert.equal(a.left(6000), 100);
+  const a = new Allowance(100, 100, 1000);
+  assert.ok(a.take(90, false, 5000));
+  assert.equal(a.take(11, false, 5999), null);
+  assert.equal(a.left(false, 5999), 10);
+  assert.equal(a.left(false, 6000), 100);
+});
+
+test('the shared part refills with the whole, not on a clock of its own', () => {
+  const a = new Allowance(100, 30, 1000);
+  a.take(10, false, 5000);
+  assert.ok(a.take(30, true, 5900));
+  assert.equal(a.left(true, 5999), 0);
+  assert.equal(a.left(true, 6000), 30);
+  assert.ok(a.take(30, true, 6000));
+  assert.equal(a.left(true, 6900), 0, 'not a second share in the same window');
+  a.take(60, false, 6900);
+  assert.equal(a.left(true, 6950), 0);
+});
+
+test('a refund counts only in the window that paid', () => {
+  const a = new Allowance(100, 30, 1000);
+  const sameDay = a.take(20, true, 5000), late = a.take(5, false, 5000);
+  sameDay();
+  assert.deepEqual([a.left(false, 5500), a.left(true, 5500)], [95, 30]);
+  a.take(50, false, 6000);
+  late();
+  assert.equal(a.left(false, 6000), 50);
 });
 
 test('visitors: Cloudflare address first, one IPv6 home is one visitor', () => {
@@ -60,6 +83,24 @@ test('the voice stops buying new clips when the day is spent, and keeps playing 
   assert.ok(await v.get(x(15, 'f')));
 });
 
+test('clips still queued when the allowance refills are charged to the new day', async (t) => {
+  Object.assign(process.env, { ELEVENLABS_API_KEY: 'test-key', TTS_CHARS_PER_DAY: '100', TTS_PERSONAL_CHARS_PER_DAY: '30' });
+  const { Voice } = await import('../server/tts.mjs?queued');
+  let clock = Date.now();
+  t.mock.method(Date, 'now', () => clock);
+  t.mock.method(console, 'error', () => {});
+  const open = [];
+  t.mock.method(globalThis, 'fetch', () => new Promise((ok) => open.push(() => ok(new Response(Buffer.alloc(10))))));
+  const v = new Voice(tmp());
+  const lines = ['a', 'b', 'c', 'd', 'e'].map((c) => c.repeat(20));
+  const all = lines.map((l) => v.get(l)); // three go out, two wait
+  assert.equal(open.length, 3);
+  clock += 25 * 3600e3;
+  while (open.length) { open.splice(0).forEach((f) => f()); await sleep(20); }
+  assert.ok((await Promise.all(all)).every(Boolean));
+  assert.equal(v.day.left(), 60);
+});
+
 function rooms(store) {
   const b = { id: 'b', title: 'b', intro: 'Hi!', categories: [] };
   const asked = [];
@@ -79,6 +120,19 @@ test('names are short and plain before they are spoken, and count as player-made
   assert.equal([...room.players.values()].at(-1).name, 'Player');
   room.say('A plain clue.', false);
   assert.equal(asked.at(-1).personal, false);
+  // A film title that happens to contain a name is still stock.
+  room.onPlayer(sock(), { t: 'join', name: 'Al' });
+  room.say('The category is... Aladdin!', false);
+  assert.equal(asked.at(-1).personal, false);
+  const al = [...room.players.values()].at(-1);
+  room.host = { ...room.host, id: 'guest' }; // Chet has ready-made clips for these moments
+  for (const [kind, personal] of [['cold', true], ['podium', false]]) { room.moment(kind, 'x', false, null, personal); assert.equal(asked.at(-1).personal, personal, kind); }
+  room.clue = { q: { answer: 'Jafar', reveal: 'It was Jafar.' }, seq: 1, eliminated: new Set(), attempted: new Set(), results: [], lockouts: new Map(), choices: null, cat: { id: 'c', title: 'c' } };
+  room.reveal(null, al);
+  assert.ok(asked.at(-1).personal && asked.at(-1).text.includes('Al'));
+  room.reveal();
+  assert.equal(asked.at(-1).personal, false);
+  room.clearTimer();
 });
 
 test('a TV that only looks is not stored, and empty rooms are cleared first', () => {

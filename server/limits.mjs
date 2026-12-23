@@ -23,11 +23,23 @@ export class DistinctLimit {
   sweep(now = Date.now()) { for (const k of [...this.keys.keys()]) this.#entry(k, now); }
 }
 
-// A spending allowance that refills in full once per window.
+// A spending allowance that refills in full once per window. Spending marked `shared` may take only `share` of it, and
+// both counts refill together.
 export class Allowance {
-  constructor(max, windowMs = 24 * 3600e3) { Object.assign(this, { max, windowMs, at: 0, used: 0 }); }
-  left(now = Date.now()) { if (now - this.at >= this.windowMs) { this.at = now; this.used = 0; } return this.max - this.used; }
-  spend(n) { this.used += n; }
+  constructor(max, share = max, windowMs = 24 * 3600e3) { Object.assign(this, { max, share, windowMs, at: 0, used: 0, usedShare: 0 }); }
+  left(shared = false, now = Date.now()) {
+    if (now - this.at >= this.windowMs) Object.assign(this, { at: now, used: 0, usedShare: 0 });
+    return shared ? Math.min(this.max - this.used, this.share - this.usedShare) : this.max - this.used;
+  }
+  // Takes n and returns how to give it back, or null when it no longer fits. A refund that arrives after a refill does
+  // nothing: that window's spending is already forgotten.
+  take(n, shared = false, now = Date.now()) {
+    if (this.left(shared, now) < n) return null;
+    const add = (k) => { this.used += k; if (shared) this.usedShare += k; };
+    add(n);
+    const { at } = this;
+    return () => { if (this.at === at) add(-n); };
+  }
 }
 
 // The visitor's address. Cloudflare sets cf-connecting-ip on the public route. One home usually has a whole IPv6 /64.

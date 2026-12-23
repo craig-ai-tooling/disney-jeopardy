@@ -34,5 +34,6 @@ export function coldOpen({ host, players, theme }) {
   const names = players.length ? [...players].sort(() => Math.random() - 0.5) : ['you'];
   const pool = COLD_OPENS.filter((t) => players.length >= 2 || !/\{p2\}/.test(t)).filter((t) => players.length || !/\{p1\}/.test(t));
   const t = Math.random() < 0.15 ? VARIETY_OPEN : pool[Math.floor(Math.random() * pool.length)];
-  return t.replaceAll('{host}', host).replaceAll('{p1}', names[0]).replaceAll('{p2}', names[1] || names[0]).replaceAll('{theme}', theme || 'Disney');
+  const text = t.replaceAll('{host}', host).replaceAll('{p1}', names[0]).replaceAll('{p2}', names[1] || names[0]).replaceAll('{theme}', theme || 'Disney');
+  return { text, named: /\{p[12]\}/.test(t) && players.length > 0 };
 }

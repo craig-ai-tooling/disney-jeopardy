@@ -28,22 +28,27 @@ export class Voice {
     this.queue = [];
     this.active = 0;
     this.pausedUntil = 0;
-    this.day = new Allowance(DAILY);
-    this.personalDay = new Allowance(DAILY_PERSONAL);
+    this.day = new Allowance(DAILY, DAILY_PERSONAL);
   }
 
   // Off without a key, and for a while after ElevenLabs refuses (bad key or quota), so it comes back without a restart.
   get disabled() { return !KEY || !VOICES.host || Date.now() < this.pausedUntil; }
 
-  // Takes a new clip's characters from today's allowance; null when they no longer fit.
-  #afford(text, personal) {
-    const pots = personal ? [this.day, this.personalDay] : [this.day];
-    if (pots.some((p) => p.left() < text.length)) {
-      if (!(Date.now() - this.warned < 3600e3)) { this.warned = Date.now(); console.error(`tts: today's ${personal ? 'player-name ' : ''}allowance is used up; new lines show as subtitles`); }
-      return null;
-    }
-    for (const p of pots) p.spend(text.length);
-    return pots;
+  // Whether a new clip still fits today's allowance; says so in the log at most once an hour when it does not.
+  #fits(text, personal) {
+    if (this.day.left(personal) >= text.length) return true;
+    if (!(Date.now() - this.warned < 3600e3)) { this.warned = Date.now(); console.error(`tts: today's ${personal ? 'player-name ' : ''}allowance is used up; new lines show as subtitles`); }
+    return false;
+  }
+
+  // Buys a new clip if its characters still fit today's allowance, else null. Runs when the request is about to go out,
+  // not when it is queued, so clips are always charged to the day they are bought.
+  async #buy(id, text, who, personal) {
+    if (this.disabled || !this.#fits(text, personal)) return null;
+    const refund = this.day.take(text.length, personal);
+    const url = await this.#generate(id, text, who);
+    if (!url) refund(); // a refused request made no speech
+    return url;
   }
 
   key(text, who = 'host') {
@@ -59,10 +64,8 @@ export class Voice {
     if (fs.existsSync(this.file(id))) return `/voice/${id}.mp3`;
     if (this.disabled) return null;
     if (!this.inflight.has(id)) {
-      const pots = this.#afford(text, personal);
-      if (!pots) return null;
-      // A refused request made no speech, so it gives its characters back.
-      const made = this.#schedule(() => this.#generate(id, text, who)).then((url) => { if (!url) for (const p of pots) p.spend(-text.length); return url; });
+      if (!this.#fits(text, personal)) return null; // no point waiting in the queue for a no
+      const made = this.#schedule(() => this.#buy(id, text, who, personal));
       this.inflight.set(id, made.finally(() => this.inflight.delete(id)));
     }
     return this.inflight.get(id);
@@ -98,7 +101,6 @@ export class Voice {
   }
 
   async #generate(id, text, who) {
-    if (this.disabled) return null;
     const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${VOICES[who] || who}?output_format=mp3_44100_96`, {
       method: 'POST',
       headers: { 'xi-api-key': KEY, 'content-type': 'application/json', accept: 'audio/mpeg' },

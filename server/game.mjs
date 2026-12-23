@@ -135,7 +135,7 @@ export class Room {
       p = { id: id(), key: id(18), name: '', score: 0, color: COLORS.find((c) => !used.has(c)) || COLORS[0], avatar: AVATARS[this.players.size % AVATARS.length], alwaysMc: false, joined: now() };
       this.players.set(p.id, p);
       p.name = name;
-      this.chatter() && this.say(`${name || 'A new player'} has entered the game!`, false);
+      this.chatter() && this.say(`${name || 'A new player'} has entered the game!`, false, null, { personal: true });
     }
     p.name = name || p.name || 'Player';
     if (AVATARS.includes(avatar)) p.avatar = avatar;
@@ -162,7 +162,7 @@ export class Room {
       case 'kick': this.players.delete(m.pid); return this.broadcast();
       case 'newGame': return this.reset();
       case 'draftDone': return this.finishDraft();
-      case 'pitch': { const h = HOSTS[m.i]; if (h && this.phase === 'hostDraft') this.say(h.pitch, false, `pitch:${m.i}`, voiceFor(h)); return this.broadcast(); }
+      case 'pitch': { const h = HOSTS[m.i]; if (h && this.phase === 'hostDraft') this.say(h.pitch, false, `pitch:${m.i}`, { voiceId: voiceFor(h) }); return this.broadcast(); }
       case 'resetHistory': this.rooms.store.reset(this.tvId); return this.chooseBoard();
       case 'override': return this.override(m.pid, m.correct);
     }
@@ -247,7 +247,8 @@ export class Room {
     this.phase = 'coldOpen';
     this.prefetchBoard();
     if (this.settings.narration === 'off') { this.broadcast(); return this.setTimer(1500, () => this.advance()); }
-    this.moment('cold', coldOpen({ host: this.host.name, players: [...this.players.values()].map((p) => p.name), theme: this.board.theme }), true, 'cold');
+    const cold = coldOpen({ host: this.host.name, players: [...this.players.values()].map((p) => p.name), theme: this.board.theme });
+    this.moment('cold', cold.text, true, 'cold', cold.named);
     this.broadcast();
   }
 
@@ -490,7 +491,7 @@ export class Room {
       return this.reveal(res);
     }
     if (this.settings.negatives) p.score -= amount;
-    this.say(m.timeout ? `${p.name}, time's up!` : this.oops(p), false);
+    this.say(m.timeout ? `${p.name}, time's up!` : this.oops(p), false, null, { personal: true });
     if (this.dd || !this.canRebuzz()) return this.reveal();
     this.openBuzzers();
   }
@@ -510,7 +511,7 @@ export class Room {
     const c = this.clue;
     c.revealedAt = now();
     const text = `${this.revealLine(c.q, winner)} ${pending ? '' : this.storyline(winner)}`.trim();
-    this.say(text, true, `rev-${c.seq}`);
+    this.say(text, true, `rev-${c.seq}`, { personal: Boolean(winner) });
     if (pending) this.openRuling(pending);
     else this.autoNext(3000 + plain(text).split(/\s+/).length * 380, () => this.afterReveal());
     this.broadcast();
@@ -545,7 +546,7 @@ export class Room {
       if (r.challenge) {
         if (accept) { p.score += r.res.amount * (this.settings.negatives ? 2 : 1); r.res.verdict = 'correct'; this.control = p.id; }
       } else if (accept) { p.score += r.res.amount; r.res.verdict = 'correct'; this.control = p.id; } else { if (this.settings.negatives) p.score -= r.res.amount; r.res.verdict = 'wrong'; }
-      this.say(accept ? `The judges say... YES! Points to ${p.name}!` : `The judges say... no! So sorry, ${p.name}.`, false);
+      this.say(accept ? `The judges say... YES! Points to ${p.name}!` : `The judges say... no! So sorry, ${p.name}.`, false, null, { personal: true });
     }
     r.done = { accept, yes, no };
     this.lastRuling = r;
@@ -710,7 +711,7 @@ export class Room {
         if (this.ruling) { this.ruling.final = true; F.current = a; return this.broadcast(); }
       }
       if (p) p.score += a.verdict === 'correct' ? a.amount : -a.amount;
-      this.say(`${p?.name} wrote... ${a.heard || 'nothing'}! ${a.verdict === 'correct' ? 'CORRECT!' : 'Ohh, no.'} They wagered ${a.amount}.`, false);
+      this.say(`${p?.name} wrote... ${a.heard || 'nothing'}! ${a.verdict === 'correct' ? 'CORRECT!' : 'Ohh, no.'} They wagered ${a.amount}.`, false, null, { personal: true });
       this.autoNext(6500, () => this.finalStep());
     } else {
       // closeRuling already applied the wager for an accepted close answer; a rejected one still loses the wager (negatives or not).
@@ -730,9 +731,9 @@ export class Room {
     const made = this.rooms.store.addScores(this.tvId, [...this.players.values()].map((p) => ({ name: p.name, score: p.score, avatar: p.avatar, color: p.color, board: this.board?.title || '', at })));
     const top = made.find((e) => this.rooms.store.highScores(this.tvId)[0] === e);
     const fame = top ? `And that's a brand-new all-time high score for ${top.name}!` : made.length ? `${made.map((e) => e.name).join(' and ')} just made the Hall of Fame!` : '';
-    const clipMs = this.moment('podium', `${line('podium')}${fame ? ` ${fame}` : ''}`, true);
+    const clipMs = this.moment('podium', `${line('podium')}${fame ? ` ${fame}` : ''}`, true, null, Boolean(fame));
     // The podium clip has its own soundtrack, so the Hall of Fame call-out follows once it ends.
-    if (clipMs && fame) setTimeout(() => this.phase === 'podium' && this.podiumAt === at && this.say(fame), clipMs + 300);
+    if (clipMs && fame) setTimeout(() => this.phase === 'podium' && this.podiumAt === at && this.say(fame, false, null, { personal: true }), clipMs + 300);
     this.broadcast();
   }
 
@@ -744,10 +745,10 @@ export class Room {
 
   // A Chet moment: the TV plays a full-body clip whose own soundtrack is the line. Without one (other host, voice off,
   // no clip for this kind) the fallback line is narrated as usual. Variants don't repeat until all have played.
-  moment(kind, fallback, wait, tag) {
+  moment(kind, fallback, wait, tag, personal = false) {
     const voiced = this.settings.voice && this.settings.narration !== 'off';
     const m = voiced && this.tv && this.host?.id === 'chet' && pickMoment(kind, this.seenMoments ||= new Set());
-    if (!m) { this.say(fallback, wait, tag); return 0; }
+    if (!m) { this.say(fallback, wait, tag, { personal }); return 0; }
     // A line still waiting on ElevenLabs must not land after (and replace) this clip.
     this.momentGen = this.sayGen = (this.sayGen || 0) + 1;
     // `url` is the same clip, so TV apps that predate moments still play the line's audio.
@@ -756,7 +757,8 @@ export class Room {
   }
 
   // Narration goes to the TV only. `wait` means the TV should report readDone when it finishes speaking.
-  say(text, wait, tag, voiceId = voiceFor(this.host)) {
+  // `personal` marks a line with player-made words in it (a name, a typed answer), which has a smaller allowance.
+  say(text, wait, tag, { voiceId = voiceFor(this.host), personal = false } = {}) {
     if (!text || !this.tv) return;
     const v = this.rooms.voice;
     const msg = { t: 'say', text: plain(text), tag: tag || null };
@@ -765,7 +767,6 @@ export class Room {
     const send = (url) => { if (this.momentGen > gen) return null; this.sendTo(this.tv, { ...msg, url: voiced ? url : null }); return voiced ? url : null; };
     const ready = voiced ? v.cached(text, voiceId) : null;
     if (ready || !voiced || v.disabled) return send(ready);
-    const personal = [...this.players.values()].some((p) => p.name && text.includes(p.name));
     // Wait for a fresh clip; if ElevenLabs never delivers, the TV shows the line as a subtitle only.
     return Promise.race([v.get(text, voiceId, personal), new Promise((r) => setTimeout(() => r(null), wait ? 9000 : 5000))]).then(send, () => send(null));
   }
