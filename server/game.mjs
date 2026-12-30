@@ -333,7 +333,8 @@ export class Room {
     const url = this.say(callout, false, `pick:${clue.seq}`);
     if (typeof url !== 'string') return; // subtitle only: nothing to cut off
     const cap = (this.rooms.voice.durationMs?.(url) || 3500) + T.callSlack;
-    clue.called = new Promise((resolve) => { clue.callDone = resolve; setTimeout(resolve, cap * SCALE); });
+    clue.called = new Promise((resolve) => { clue.callDone = resolve; setTimeout(resolve, cap * SCALE); })
+      .then(() => new Promise((resolve) => setTimeout(resolve, T.callGap * SCALE)));
   }
 
   // The TV flashes the picked monitor and zooms it to full screen, and the host finishes calling the pick, before the
@@ -341,8 +342,7 @@ export class Room {
   afterPickZoom(fn, extra = 0) {
     const clue = this.clue;
     const zoom = new Promise((resolve) => setTimeout(resolve, (T.pick + extra) * SCALE));
-    const called = clue.called?.then(() => new Promise((resolve) => setTimeout(resolve, T.callGap * SCALE)));
-    Promise.all([zoom, called]).then(() => { if (this.clue === clue) fn(); });
+    Promise.all([zoom, clue.called]).then(() => { if (this.clue === clue) fn(); });
   }
 
   // The reading timer starts once the clip is on its way to the TV and lasts as long as the clip, so the
@@ -368,7 +368,9 @@ export class Room {
       this.dd.wager = Math.max(5, Math.min(this.dd.max, Math.round(Number(amount) || 0)));
       this.clearTimer();
       this.phase = 'reading';
-      this.readClue(this.clue.q.clue, this.clue.seq, () => this.readDone(this.clue?.seq));
+      const clue = this.clue;
+      const read = () => { if (this.clue === clue && this.phase === 'reading') this.readClue(clue.q.clue, clue.seq, () => this.readDone(this.clue?.seq)); };
+      if (clue.called) clue.called.then(read); else read(); // a quick wager must not cut off the dollar amount either
       return this.broadcast();
     }
     if (this.phase === 'finalWager' && this.final.entrants.has(p.id) && !this.final.wagers.has(p.id)) {

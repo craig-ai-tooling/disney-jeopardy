@@ -132,3 +132,18 @@ test('a short callout keeps the zoom pace, and a Daily Double waits for the amou
   assert.equal(b.said.length, 2);
   b.r.clearTimer();
 });
+
+test('a quick Daily Double wager does not cut off the dollar amount', async () => {
+  const { r, said } = boardRoom(2600, true);
+  r.pick('q1', null);
+  r.wager(r.players.get('p1'), 500);
+  assert.equal(r.dd.wager, 500);
+  assert.equal(r.phase, 'reading');
+  await wait(600);
+  assert.equal(said.length, 1, 'the clue waits for the callout');
+  r.readDone(said[0].tag);
+  await wait(400);
+  assert.equal(said.length, 2);
+  assert.match(said[1].text, /snowman/);
+  r.clearTimer();
+});
