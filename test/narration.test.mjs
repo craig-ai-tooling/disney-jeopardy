@@ -66,3 +66,69 @@ test('the answer clock pauses while a spoken answer is heard', () => {
   assert.equal(r.clue.held, 0, 'no pause for multiple choice');
   r.clearTimer();
 });
+
+// A room on its board with one clue, whose pick callout is a ready clip of `callMs`.
+function boardRoom(callMs, dailyDouble = false) {
+  const r = room();
+  const q = { id: 'q1', value: 400, clue: 'This snowman loves summer.', answer: 'Olaf', choices: ['Olaf', 'Sven'], reveal: 'Olaf!', dailyDouble };
+  r.board.categories[0].clues = [q];
+  r.rooms.store.markClue = () => {};
+  r.rooms.voice = { prefetch() {}, cached: (text) => `/voice/${text.includes('$400') ? 'ca11' : 'c1e0'}.mp3`, durationMs: (url) => (url.includes('ca11') ? callMs : 1000) };
+  clearTimeout(r.bcast);
+  const said = [];
+  r.tv = {};
+  r.broadcast = () => {};
+  r.sendTo = (_, m) => { if (m.t === 'say') said.push({ ...m, at: Date.now() }); };
+  const p = { id: 'p1', name: 'Ana', score: 0, ws: {} };
+  r.players.set(p.id, p);
+  r.control = p.id;
+  r.phase = 'board';
+  return { r, said };
+}
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+test('the host finishes calling the dollar amount before reading the clue', async () => {
+  const { r, said } = boardRoom(2600);
+  r.pick('q1', null);
+  assert.match(said[0].text, /for \$400!$/);
+  await wait(2300);
+  assert.equal(said.length, 1, 'still calling: the clue must not start over it');
+  r.readDone(said[0].tag);
+  assert.equal(r.phase, 'reading', 'the end of the callout does not open the buzzers');
+  await wait(400);
+  assert.equal(said.length, 2);
+  assert.match(said[1].text, /snowman/);
+  r.clearTimer();
+});
+
+test('a TV that never reports the callout still gets the clue after the clip', async () => {
+  const { r, said } = boardRoom(1000);
+  r.pick('q1', null);
+  await wait(2300);
+  assert.equal(said.length, 1);
+  await wait(800);
+  assert.equal(said.length, 2, 'clip + slack + gap = 2.75 s');
+  r.clearTimer();
+});
+
+test('a short callout keeps the zoom pace, and a Daily Double waits for the amount too', async () => {
+  const a = boardRoom(900);
+  a.r.pick('q1', null);
+  await wait(900);
+  a.r.readDone(a.said[0].tag);
+  await wait(500);
+  assert.equal(a.said.length, 1, 'the zoom is still playing');
+  await wait(400);
+  assert.equal(a.said.length, 2);
+  a.r.clearTimer();
+
+  const b = boardRoom(4000, true);
+  b.r.pick('q1', null);
+  assert.equal(b.r.phase, 'ddWager');
+  await wait(3700);
+  assert.equal(b.said.length, 1, 'the sting line waits for the amount');
+  b.r.readDone(b.said[0].tag);
+  await wait(400);
+  assert.equal(b.said.length, 2);
+  b.r.clearTimer();
+});

@@ -21,7 +21,7 @@ const MAX_ROOMS = Number(process.env.MAX_ROOMS || 2000);
 const EMPTY_ROOM_MS = 15 * 60e3; // no TV and nobody ever joined
 const cleanName = (n) => String(n ?? '').replace(/[\[\]\u0000-\u001f\u007f\u200b\u200c\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, '').replace(/\s+/g, ' ').trim().slice(0, 16).trim();
 const NARRATION = ['off', 'light', 'full'];
-const T = { buzz: 9000, answer: 15000, answerTyped: 22000, ddWager: 25000, finalWager: 35000, finalThink: 35000, ruling: 20000, reveal: 6000, earlyLock: 300, draft: 30000, pick: 1600, ddSting: 1800 };
+const T = { buzz: 9000, answer: 15000, answerTyped: 22000, ddWager: 25000, finalWager: 35000, finalThink: 35000, ruling: 20000, reveal: 6000, earlyLock: 300, draft: 30000, pick: 1600, ddSting: 1800, callGap: 250, callSlack: 1500 };
 
 const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = crypto.randomInt(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const now = () => Date.now();
@@ -310,7 +310,7 @@ export class Room {
     this.clue = { ...f, choices, attempted: new Set(), eliminated: new Set(), buzzOpen: false, lockouts: new Map(), seq: id(4), answerer: null, results: [] };
     // Only call the pick when its clip is ready, so a slow clip can't land on top of the clue read.
     const callout = this.pickLine(f.cat, f.q);
-    if (this.settings.narration !== 'off' && this.rooms.voice.cached?.(callout, voiceFor(this.host))) this.say(callout, false);
+    if (this.settings.narration !== 'off' && this.rooms.voice.cached?.(callout, voiceFor(this.host))) this.callPick(callout);
     if (f.q.dailyDouble && this.players.has(this.control)) {
       this.phase = 'ddWager';
       const cp = this.players.get(this.control);
@@ -326,10 +326,23 @@ export class Room {
 
   pickLine(cat, q) { return `${cat.title} for $${q.value}!`; }
 
-  // The TV flashes the picked monitor and zooms it to full screen before the host starts reading.
+  // Speaks the category and dollar amount. `clue.called` settles when the TV reports the line is over, or once the clip
+  // must have ended if no report comes, so the clue read never cuts the amount off.
+  callPick(callout) {
+    const clue = this.clue;
+    const url = this.say(callout, false, `pick:${clue.seq}`);
+    if (typeof url !== 'string') return; // subtitle only: nothing to cut off
+    const cap = (this.rooms.voice.durationMs?.(url) || 3500) + T.callSlack;
+    clue.called = new Promise((resolve) => { clue.callDone = resolve; setTimeout(resolve, cap * SCALE); });
+  }
+
+  // The TV flashes the picked monitor and zooms it to full screen, and the host finishes calling the pick, before the
+  // host starts reading.
   afterPickZoom(fn, extra = 0) {
     const clue = this.clue;
-    setTimeout(() => { if (this.clue === clue) fn(); }, (T.pick + extra) * SCALE);
+    const zoom = new Promise((resolve) => setTimeout(resolve, (T.pick + extra) * SCALE));
+    const called = clue.called?.then(() => new Promise((resolve) => setTimeout(resolve, T.callGap * SCALE)));
+    Promise.all([zoom, called]).then(() => { if (this.clue === clue) fn(); });
   }
 
   // The reading timer starts once the clip is on its way to the TV and lasts as long as the clip, so the
@@ -367,6 +380,7 @@ export class Room {
 
   readDone(seq) {
     if (seq === this.narrating) this.narrating = null;
+    if (this.clue && seq === `pick:${this.clue.seq}`) return this.clue.callDone?.();
     if ((this.phase === 'intro' && seq === 'intro') || (this.phase === 'categories' && seq === `cat:${this.catIdx}`)) return this.setTimer(900, () => this.advance());
     if (this.phase === 'reveal' && !this.ruling && this.clue && seq === `rev-${this.clue.seq}`) return this.autoNext(2500, () => this.afterReveal());
     if (this.phase !== 'reading' || !this.clue || (seq && seq !== this.clue.seq)) return;
